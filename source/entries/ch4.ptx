@@ -688,6 +688,7 @@
                 En ajoutant les deux équations précédentes, on a
                 <m>d\alpha + d\beta = 0</m>, et si l'on retranche l'une des équations de
                 l'autre, on a <m>d\alpha - d\beta + 2(\alpha - \beta)\frac{K}{m}\,dt = 0</m>, et, faisant
+                <!-- FLAG y/gamma (conventions: not settled): every y on this page read as italic y, the new unknown alpha - beta; context settles it. -->
                 <m>\alpha - \beta = y</m>, <m>dy + 2\frac{K}{m}y\,dt = 0</m>. Intégrant et déterminant
                 la constante par la condition que la valeur initiale soit
                 <m>a - b</m>, on a <m>y = (a - b)e^{-2\frac{K}{m}t}</m>. La différence <m>y</m> des températures
@@ -718,6 +719,7 @@
                 dans lesquelles <m>K</m> serait égal à la fonction de <m>\alpha</m> et <m>\beta</m>, que
                 nous désignons par <m>\varphi(\alpha, \beta)</m>. Il sera facile de connaître la loi
                 que suivent les températures variables <m>\alpha</m> et <m>\beta</m> lorsqu'elles
+                <!-- FLAG y/gamma (conventions: not settled): every y on this page read as italic y, the unknown paired with z; context settles it. -->
                 approchent extrêmement de leur dernier état. Soit <m>y</m> une
                 nouvelle indéterminée égale à la différence entre <m>\alpha</m> et la
                 dernière valeur qui est <m>\frac{1}{2}(a + b)</m> ou <m>c</m>. Soit <m>z</m> une seconde
@@ -728,6 +730,7 @@
                 substitutions que la première puissance de <m>y</m> et de <m>z</m>. On
                 trouvera donc les deux équations
                 <!-- page 287 (PDF 319) -->
+                <!-- FLAG y/gamma (conventions: not settled): every y on this page read as italic y, the unknown paired with z; context settles it. -->
                 <!-- As printed: a comma after K/m in the first equation, where the second has phi (zoomed). -->
                 <md>
                     <mrow>-dy = -(z - y)\frac{K}{m},(c - y, c - z)\,dt\text{ et }-dz = \frac{K}{m}(z - y)\varphi(c - y, c - z)\,dt,</mrow>
@@ -1653,8 +1656,8 @@
                     <mrow>\qquad + B_1\cos.1.0.\frac{2\pi}{n} + B_2\sin.1.1.\frac{2\pi}{n} + B_3\cos.1.2.\frac{2\pi}{n} + \text{etc.}</mrow>
                     <mrow>\alpha_3 = A_1\sin.2.0.\frac{2\pi}{n} + A_2\sin.2.1.\frac{2\pi}{n} + A_3\sin.2.2.\frac{2\pi}{n} + \text{etc.}</mrow>
                     <mrow>\qquad + B_1\cos.2.0.\frac{2\pi}{n} + B_2\cos.2.1.\frac{2\pi}{n} + B_3\cos.2.2.\frac{2\pi}{n} + \text{etc.}</mrow>
-                    <mrow>\alpha_n = A_1\sin.\overline{n-1}.0.\frac{2\pi}{n} + A_2\sin.\overline{n-1}.1.\frac{2\pi}{n} + A_3\sin.\overline{n-1}\ \cdots + \text{etc.}</mrow>
-                    <mrow xml:id="ch4-eq-m">\qquad + B_1\cos.\overline{n-1}.0.\frac{2\pi}{n} + B_2\cos.\overline{n-1}.1.\frac{2\pi}{n} + B_3\sin.\overline{n-1}\ \cdots + \text{etc.} \tag{m}</mrow>
+                    <mrow>\alpha_n = A_1\sin.\overline{n-1}.0.\frac{2\pi}{n} + A_2\sin.\overline{n-1}.1.\frac{2\pi}{n} + A_3\sin.\overline{n-1}\ + \text{etc.}</mrow>
+                    <mrow xml:id="ch4-eq-m">\qquad + B_1\cos.\overline{n-1}.0.\frac{2\pi}{n} + B_2\cos.\overline{n-1}.1.\frac{2\pi}{n} + B_3\sin.\overline{n-1}\ + \text{etc.} \tag{m}</mrow>
                 </md>
             </p>
         </subsection>
@@ -2436,6 +2439,7 @@
                 arbitrairement la fonction de <m>x</m>, qui correspond à un certain
                 état, et la fonction de deux variables <m>x</m> et <m>t</m> se trouve alors
                 déterminée. Il n'en est pas de même de l'équation
+                <!-- FLAG y/gamma (conventions: not settled): the y of this display and of "en x et y" below read as the coordinate y; context settles it. -->
                 <md>
                     <mrow>\frac{d^2v}{dx^2} + \frac{d^2v}{dy^2} = 0</mrow>
                 </md>
