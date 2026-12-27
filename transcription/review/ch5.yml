@@ -1,0 +1,10 @@
+entry: ch5
+decisions:
+  - pdf_page: 385
+    where: "the whole page (art. on very small h or X)"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "the page has no displayed formulas: every formula (ε/tang.ε = 1 − hX/K, the ε(1 − ½ε²) fraction, ε² = 3hX/K, the sin.(εx/X) quotient, v = e^(−3ht/C.D.X), X/3h · log.m/C.D) is tall but sits inside a line of running text, and the transcription sets them all inline as <m>"
+summary: "The claude reviewer reported no findings. The single automatic check (no display on PDF 385) is rejected: the page sets every formula inline within running text, as the transcription does. The entry file is unchanged."
