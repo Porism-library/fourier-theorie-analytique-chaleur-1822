@@ -1126,23 +1126,20 @@
                         facile de prouver <em>que ce flux ou la quantité de chaleur qui
                         traverse le plan <m>M</m> pendant l'unité de temps, équivaut à celle
                         qui traverse, pendant le même temps, un autre plan <m>N</m> parallèle
-                        au premier</em>.
+                        au premier</em>. En effet, la partie de la masse qui est
+                        comprise entre les deux surfaces <m>M</m> et <m>N</m>, recevra continuellement,
+                        à travers le plan <m>M</m>, autant de chaleur qu'elle en perd
+                        à travers le plan <m>N</m>. Si la quantité de chaleur qui, pénétrant
+                        au-delà du plan <m>M</m>, entre dans la partie de la masse que l'on
+                        considère, n'était point égale à celle qui en sort par la surface
+                        opposée <m>N</m>, le solide compris entre les deux surfaces
+                        acquérerait une nouvelle chaleur, ou perdrait une partie de
+                        <!-- page 127 (PDF 159) -->
+                        celle qu'il a, et ses températures ne seraient point constantes,
+                        ce qui est contraire au lemme précédent.
                     </p>
                 </statement>
             </corollary>
-            <p>
-                En effet, la partie de la masse qui est
-                comprise entre les deux surfaces <m>M</m> et <m>N</m>, recevra continuellement,
-                à travers le plan <m>M</m>, autant de chaleur qu'elle en perd
-                à travers le plan <m>N</m>. Si la quantité de chaleur qui, pénétrant
-                au-delà du plan <m>M</m>, entre dans la partie de la masse que l'on
-                considère, n'était point égale à celle qui en sort par la surface
-                opposée <m>N</m>, le solide compris entre les deux surfaces
-                acquérerait une nouvelle chaleur, ou perdrait une partie de
-                <!-- page 127 (PDF 159) -->
-                celle qu'il a, et ses températures ne seraient point constantes,
-                ce qui est contraire au lemme précédent.
-            </p>
         </subsection>
 
         <!-- Original: 135. -->
@@ -1733,7 +1730,8 @@
                 <m>K</m> désignant la conducibilité spécifique de la masse. D'un
                 <!-- page 140 (PDF 172) -->
                 autre côté la surface <m>\omega</m> laisse échapper dans l'air, pendant
-                l'instant <m>dt</m>, une quantité de chaleur égale à <m>hv\omega\,dt</m>; <m>h</m> étant
+                <!-- "égale a", without the accent, so printed (PDF 172). -->
+                l'instant <m>dt</m>, une quantité de chaleur égale a <m>hv\omega\,dt</m>; <m>h</m> étant
                 la conducibilité relative à l'air atmosphérique. Ainsi le flux
                 de chaleur à l'extrémité de la normale a deux expressions
                 <!-- The lower-case k here and in art. 147 is so printed (PDF 172). -->
@@ -1832,7 +1830,7 @@
                 On peut aussi considérer sous un autre point de vue cette
                 équation (<xref ref="ch2-eq-B" text="custom">B</xref>), qui se rapporte à l'état de la surface; il
                 faut auparavant déduire une conséquence remarquable du
-                <xref ref="ch2-theorem-3" text="custom">théorème III</xref> (<xref ref="ch2-art-140" text="custom">art. 140</xref>). Nous conserverons la construction
+                <xref ref="ch2-theorem-3" text="custom">théorême III</xref> (<xref ref="ch2-art-140" text="custom">art. 140</xref>). Nous conserverons la construction
                 rapportée dans le corollaire du même théorême (<xref ref="ch2-art-141" text="custom">art. 141</xref>).
                 Soient <m>x, y, z</m> les coordonnées du point <m>p</m> et
                 <md>
