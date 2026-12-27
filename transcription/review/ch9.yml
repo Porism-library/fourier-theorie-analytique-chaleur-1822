@@ -1,0 +1,59 @@
+entry: ch9
+decisions:
+  - pdf_page: 462
+    where: "art. 346, prose 'prise pour r; on aura r = q_j dq'"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    cause: dropped
+    note: "the zoom shows a clear raised prime after q in 'r = q'_j dq' (none on the q_j of the line above); a misprint, now kept as printed, q'_j, with a comment"
+  - pdf_page: 473
+    where: "art. 354, display after 'On en conclut', exponent e^{-kq^2t}"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    cause: misread
+    note: "the whole page is very faintly inked (the integral limits barely show). The 2 of q^2 has faded in this display, but a trace of it shows in the next two displays, which are the same expression, and the mathematics needs q^2. Kept e^{-kq^2t}"
+  - pdf_page: 514
+    where: "whole page"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "every formula on the page (∫dα fα, the fraction e^{-x²/4t}/2√π√t, z = ...) is set tall but inside a line of running text; the page has no display, so inline m is right"
+  - pdf_page: 537
+    where: "art. 392, display (e) (ch9-eq-e-392), numerator"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "the page prints (h−y)² (an open arch, unlike the b of ∫db on the same line); the transcription had silently set b. Now (h - y)^2 with a comment saying it is a misprint for (b - y)^2"
+  - pdf_page: 541
+    where: "art. 395, 'condi-/tious'"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "the page prints 'tious' (a turned n); the file already keeps it with a comment"
+  - pdf_page: 579
+    where: "whole page"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "the integrals and fractions on the page (∫dx sin.x/x, sin.(10x)/x, ...) all stand inside lines of running text; no display on the page"
+  - pdf_page: 604
+    where: "art. 424, display fx = a + a_1 cos.x/b_1 sin.x + ..., general column"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: misread
+    note: "the full-size photograph settles it (zooms p604-general-col, p604-general-ai-close): the subscripts of a and b in the general column are a small italic i, a slanted stem with its foot hooked to the right and a dot above. They match the clear a_i and μ_i at the end of the line 'a_1 sin.(μ_1x) ... + a_i sin.(μ_ix)' and the 'a_i, b_i' at the foot of the page (p604-ai-sin, p604-ai-bi-bottom). They differ from the page's ₁ (a_1, b_1 of the first column, a_1 and μ_1 in the text: p604-first-col, p604-a1-mu1-line, p604-racines), an upright figure with a flat serif foot and no dot. The text's a_i, b_i is what is printed"
+  - pdf_page: 608
+    where: "art. 426, display (E) (ch9-eq-E-426), numerator sin.(μ α)"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: misread
+    note: "the full-size photograph settles it (zooms p608-numerator-wide, p608-num-sub-close): the subscript under μ in the numerator is a small italic i, slanted, with its foot hooked to the right. It has the same shape as the clear μ_i of Σ sin.(μ_ix), of the exponent Kμ_i²t, of the denominator and of 'a_i sin.(μ_ix)' higher on the page (p608-sum-mu, p608-exp-mu, p608-den-mu, p608-ai-line). It is unlike the upright, flat-footed ₁ of PDF 604. The text's μ_i is what is printed. The display's comment, which recorded the reading ₁, is corrected to say so"
+summary: "Two real misprints had been silently corrected and are now kept as printed with comments: q'_j on PDF 462 and (h−y)² on PDF 537. Six findings were rejected after looking at the page: the faded exponent on PDF 473, the no-display flags on PDF 514 and 579, 'conditious', which really is printed, and the two subscripts on PDF 604 and 608, which the full-size photographs show to be an italic i, as the text has. No questions remain. Note: codex checked only PDF 457–476."
