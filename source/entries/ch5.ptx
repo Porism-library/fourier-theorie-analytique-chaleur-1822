@@ -2,7 +2,1069 @@
 <!-- Original: V. De la propagation de la chaleur dans une sphère solide -->
 <chapter xml:id="ch5" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>De la propagation de la chaleur dans une sphère solide</title>
-    <p>
-        Not yet transcribed (printed pages 340-368).
-    </p>
+    <!-- page 340 (PDF 372) -->
+    <!-- The page opens with "CHAPITRE V." over the title in spaced small capitals, which prints -->
+    <!-- "DANS UNF SPHÈRE SOLIDE" (a damaged or wrong E, PDF 372, zoomed); the title is given as "une". -->
+
+    <!-- Original: SECTION PREMIÈRE. -->
+    <section xml:id="ch5-sec-1">
+        <title>Solution générale</title>
+
+        <!-- Original: 283. -->
+        <subsection xml:id="ch5-art-283">
+            <title/>
+            <p>
+                La question de la propagation de la chaleur a été exposée
+                dans le <xref ref="ch2" text="custom">chapitre II</xref>, <xref ref="ch2-sec-2" text="custom">section 2</xref>, <xref ref="ch2-art-117" text="custom">article 117</xref> (<xref ref="ch2-art-117" text="custom">page 111</xref>); elle
+                consiste à intégrer l'équation <m>\frac{dv}{dt} = K\left(\frac{d^2v}{dx^2} + \frac{2}{x}\,\frac{dv}{dx}\right)</m> en sorte
+                que l'intégrale satisfasse, lorsque <m>x = X</m>, à la condition
+                <!-- The first K (the symbol defined) is upright, the K of the numerator K/CD is italic, like the K of h/K (PDF 372, zoomed): both written K. -->
+                <m>\frac{dv}{dx} + hv = 0</m>, <m>K</m> désigne le rapport <m>\frac{K}{CD}</m> et <m>h</m> désigne le rapport
+                <m>\frac{h}{K}</m> des deux conducibilités; <m>v</m> est la température que
+                l'on observerait après le temps écoulé <m>t</m> dans une couche
+                sphérique dont le rayon est <m>x</m>; <m>X</m> est le rayon de la sphère;
+                <m>v</m> est une fonction de <m>x</m> et <m>t</m> qui équivaut à <m>Fx</m> lorsqu'on
+                suppose <m>t = 0</m>. La fonction <m>Fx</m> est donnée, elle représente
+                l'état initial et arbitraire du solide.
+            </p>
+            <p>
+                Si l'on fait <m>y = vx</m>, <m>y</m> étant une nouvelle indéterminée,
+                on aura, après les substitutions, <m>\frac{dy}{dt} = K\frac{d^2y}{dx^2}</m>: ainsi il faut
+                <!-- page 341 (PDF 373) -->
+                intégrer cette dernière équation, et l'on prendra ensuite
+                <m>v = \frac{y}{x}</m>. On cherchera en premier lieu quelles sont les valeurs
+                les plus simples que l'on puisse attribuer à <m>y</m>, ensuite on
+                en formera une valeur générale qui satisfera en même temps
+                à l'équation différentielle, à celle de la surface et à l'état
+                initial. Il sera facile de reconnaître que lorsque ces trois
+                conditions sont remplies, la solution est complète, et que
+                l'on ne pourrait en trouver aucune autre.
+            </p>
+        </subsection>
+
+        <!-- Original: 284. -->
+        <subsection xml:id="ch5-art-284">
+            <title/>
+            <p>
+                Soit <m>y = e^{mt}u</m>, <m>u</m> étant une fonction de <m>x</m>, on aura
+                <m>mu = K\frac{d^2u}{dx^2}</m>. On voit d'abord que la valeur de <m>t</m> devenant
+                infinie, celle de <m>v</m> doit être nulle dans tous les points; puisque
+                le corps est entièrement refroidi. On ne peut donc
+                prendre pour <m>m</m> qu'une quantité négative. Or <m>K</m> a une
+                valeur numérique positive; on en conclut que la valeur de
+                <m>u</m> dépend des arcs de cercle, ce qui résulte de la nature
+                connue de l'équation <m>mu = K\frac{d^2u}{dx^2}</m>. Soit <m>u = A\cos.nx + B\sin.nx</m>;
+                on aura cette condition <m>m = -Kn^2</m>. Ainsi
+                l'on peut exprimer une valeur particulière de <m>v</m> par l'équation
+                <!-- The exponent prints a small lower-case k (PDF 373, zoomed), where the text has K. -->
+                <m>v = \frac{e^{-kn^2t}}{x}(A\cos.nx + B\sin.nx)</m>, <m>n</m> est un nombre
+                positif quelconque, et <m>A</m> et <m>B</m> sont des constantes. On
+                remarquera d'abord que la constante <m>A</m> doit être nulle; car
+                la valeur de <m>v</m> qui exprime la température du centre, lorsqu'on
+                fait <m>x = 0</m> ne peut pas être infinie, donc le terme
+                <!-- "A cos. x", without n, so printed (PDF 373). -->
+                <m>A\cos.x</m> doit être omis.
+            </p>
+            <p>
+                De plus le nombre <m>n</m> ne peut pas être pris arbitrairement.
+                <!-- page 342 (PDF 374) -->
+                En effet si dans l'équation déterminée <m>\frac{dv}{dx} + hv = 0</m> on substitue
+                la valeur de <m>v</m>, on trouvera
+                <!-- No sign between "cos. nx" and "(hx - 1)": so printed (PDF 374, zoomed at 300 dpi). -->
+                <md>
+                    <mrow>nx\cos.nx\,(hx - 1)\sin.nx = 0.</mrow>
+                </md>
+            </p>
+            <p>
+                Comme l'équation doit avoir lieu à la surface, on y
+                supposera <m>x = X</m> rayon de la sphère, ce qui donnera
+                <m>\frac{nX}{\operatorname{tang.}nX} = 1 - hX</m>. Soit <m>\lambda</m> le nombre <m>1 - hX</m> et <m>nX = \varepsilon</m>,
+                on aura <m>\frac{\varepsilon}{\operatorname{tang.}\varepsilon} = \lambda</m>. Il faut donc trouver un arc <m>\varepsilon</m> qui, divisé
+                par sa tangente donne un quotient connu <m>\lambda</m>, et l'on prendra
+                <m>n = \frac{\varepsilon}{X}</m>. Il est visible qu'il y a une infinité de tels arcs, qui
+                ont avec leur tangente un rapport donné; en sorte que
+                l'équation de condition <m>\frac{nX}{\operatorname{tang.}nX} = 1 - hX</m> a une infinité
+                de racines réelles.
+            </p>
+        </subsection>
+
+        <!-- Original: 285. -->
+        <subsection xml:id="ch5-art-285">
+            <title/>
+            <p>
+                Les constructions sont très-propres à faire connaître la
+                nature de cette équation. Soit <m>u = \operatorname{tang.}\varepsilon</m> (<em>voy.</em> <xref ref="ch5-figure-12" text="custom">fig. 12</xref>),
+                l'équation d'une ligne dont l'arc <m>\varepsilon</m> est l'abscisse, et <m>u</m> l'ordonnée;
+                et soit <m>u = \frac{\varepsilon}{\lambda}</m> l'équation d'une droite dont <m>\varepsilon</m> et <m>u</m> désignent
+                aussi les coordonnées. Si on élimine <m>u</m> avec ces deux
+                équations, on a la proposée <m>\frac{\varepsilon}{\lambda} = \operatorname{tang.}\varepsilon</m>. L'inconnue <m>\varepsilon</m> est
+                donc l'abscisse du point d'intersection de la courbe et de la
+                droite. Cette ligne courbe est composée d'une infinité d'arcs;
+                toutes les ordonnées correspondantes aux abscisses <m>\frac{1}{2}\pi</m>, <m>\frac{3}{2}\pi</m>,
+                <m>\frac{5}{2}\pi</m>, <m>\frac{7}{2}\pi</m>, etc. sont infinies, et toutes celles qui répondent
+                aux points <m>0</m>, <m>\pi</m>, <m>2\pi</m>, <m>3\pi</m>, <m>4\pi</m>, etc. sont nulles. Pour tracer
+                la droite dont l'équation est <m>u = \frac{\varepsilon}{\lambda} = \frac{\varepsilon}{1 - hX}</m>, on forme le
+                <!-- page 343 (PDF 375) -->
+                <!-- Point labels: "o 1 ω 1", an old-style 1 and a small upright omega (PDF 375, zoomed). -->
+                quarré <m>o\,1\,\omega\,1</m>, et portant la quantité <m>hX</m> de <m>\omega</m> en <m>h</m>, on
+                joint le point <m>h</m> avec l'origine <m>o</m>. La courbe dont l'équation
+                est <m>u = \operatorname{tang.}\varepsilon</m> a pour tangente à l'origine <m>n\,o\,n</m> une ligne qui
+                divise l'angle droit en deux parties égales, parce que la dernière
+                raison de l'arc à sa tangente est 1. On conclut de là que
+                si <m>\lambda</m> ou <m>1 - hX</m> est une quantité moindre que l'unité, la droite
+                <m>m\,o\,m</m> passe à l'origine au-dessus de la courbe <m>n\,o\,n</m> et qu'il y
+                a un point d'intersection de cette droite avec la première
+                branche. Il est également évident que la même droite coupe
+                <!-- "n ω n, n 2 ω n": a round omega, not the π of this page (PDF 375, zoomed). -->
+                toutes les branches ultérieures <m>n\,\omega\,n</m>, <m>n\,2\,\omega\,n</m>, etc. Donc
+                l'équation <m>\frac{\varepsilon}{\operatorname{tang.}\varepsilon} = \lambda</m> a un nombre infini de racines réelles.
+                La première est comprise entre <m>0</m> et <m>\frac{\pi}{2}</m>, la seconde entre <m>\pi</m>
+                et <m>3\,\frac{\pi}{2}</m>, la troisième entre <m>2\pi</m> et <m>5\,\frac{\pi}{2}</m>, ainsi de suite. Ces racines
+                approchent extrêmement de leurs limites supérieures
+                lorsque leur rang est très-avancé.
+            </p>
+            <figure xml:id="ch5-figure-12">
+                <!-- Original: Fig. 12, Plate II (PDF 675), at the end of the volume -->
+                <caption/>
+                <image source="ch5-figure-12" width="70%">
+                    <description>
+                        <p>
+                            The construction of the roots of <m>\frac{\varepsilon}{\operatorname{tang.}\varepsilon} = \lambda</m>:
+                            a horizontal axis crossed by vertical asymptotes, the successive branches of the curve
+                            <m>u = \operatorname{tang.}\varepsilon</m> rising steeply between them, and, at the left, the small
+                            square at the origin from which the straight line <m>u = \frac{\varepsilon}{\lambda}</m> is drawn.
+                            The plate is so faint in the scan that only traces of the lines remain and no lettering can be read.
+                        </p>
+                    </description>
+                </image>
+            </figure>
+        </subsection>
+
+        <!-- Original: 286. -->
+        <subsection xml:id="ch5-art-286">
+            <title/>
+            <p>
+                Si l'on veut calculer la valeur d'une de ces racines, par
+                exemple<nbsp/>: de la première, on peut employer la règle suivante:
+                on écrira les deux équations <m>\varepsilon = \operatorname{arc.\,tang.}u</m> et
+                <m>u = \frac{\varepsilon}{\lambda}</m>, <m>\operatorname{arc.\,tang.}u</m> désignant la longueur de l'arc dont la
+                tangente est <m>u</m>. Ensuite prenant un nombre quelconque
+                pour <m>u</m>, on en conclura, au moyen de la première équation,
+                la valeur de <m>\varepsilon</m>; on substituera cette valeur dans la
+                seconde équation, et l'on en déduira une autre valeur de <m>u</m>;
+                on substituera cette seconde valeur de <m>u</m> dans la première
+                équation; on en déduira la valeur de <m>\varepsilon</m> qui, au moyen de
+                la seconde équation, fera connaître une troisième valeur
+                <!-- page 344 (PDF 376) -->
+                de <m>u</m>. En la substituant dans la première équation on aura
+                une nouvelle valeur de <m>\varepsilon</m>. On continuera ainsi de déterminer
+                <!-- "équatiou" so printed, with a turned n (PDF 376, zoomed). -->
+                <m>u</m> par la seconde équatiou, et <m>\varepsilon</m> par la première. Cette opération
+                donnera des valeurs de plus en plus approchées de
+                l'inconnue <m>\varepsilon</m>, la construction suivante rend cette convergence
+                manifeste.
+            </p>
+            <p>
+                En effet, si le point <m>u</m> correspond (<em>voy.</em> <xref ref="ch5-figure-13" text="custom">fig. 13</xref>) à la
+                valeur arbitraire que l'on attribue à l'ordonnée <m>u</m>; et si l'on
+                substitue cette valeur dans la première équation <m>\varepsilon = \operatorname{arc.\,tang.}u</m>,
+                le point <m>\varepsilon</m> correspondra à l'abscisse que l'on aura calculée,
+                au moyen de cette équation. Si l'on substitue cette
+                abscisse <m>\varepsilon</m> dans la seconde équation <m>u = \frac{\varepsilon}{\lambda}</m>, on trouvera une
+                ordonnée <m>u'</m> qui correspond au point <m>u'</m>. Substituant <m>u'</m> dans
+                la première équation, on trouvera une abscisse <m>\varepsilon'</m> qui répond
+                <!-- "abcisse" so printed (PDF 376, zoomed); "abscisse" elsewhere. -->
+                au point <m>\varepsilon'</m>; ensuite cette abcisse étant substituée dans la
+                seconde équation fera connaître une ordonnée <m>u''</m> qui, étant
+                substituée dans la première, fera connaître une troisième
+                abscisse <m>\varepsilon''</m>, ainsi de suite à l'infini. C'est-à-dire que, pour
+                représenter l'emploi continuel et alternatif des deux équations
+                précédentes, il faut par le point <m>u</m> mener l'horizontale
+                jusqu'à la courbe, par le point d'intersection <m>\varepsilon</m> mener la
+                verticale jusqu'à la droite, par le point d'intersection <m>u'</m>
+                mener l'horizontale jusqu'à la courbe, par le point d'intersection
+                <m>\varepsilon'</m> mener la verticale jusqu'à la droite, ainsi de suite
+                à l'infini, en s'abaissant de plus en plus vers le point cherché.
+            </p>
+            <figure xml:id="ch5-figure-13">
+                <!-- Original: Fig. 13, Plate II (PDF 675), at the end of the volume -->
+                <caption/>
+                <image source="ch5-figure-13" width="35%">
+                    <description>
+                        <p>
+                            The approximation from above: between two vertical lines over a horizontal axis, the
+                            straight line and the rising branch of the curve, with a staircase of horizontal and
+                            vertical segments descending from the arbitrary ordinate <m>u</m> through
+                            <m>\varepsilon</m>, <m>u'</m>, <m>\varepsilon'</m>, … towards their intersection.
+                            The plate is so faint in the scan that only traces of the lines remain and no lettering can be read.
+                        </p>
+                    </description>
+                </image>
+            </figure>
+        </subsection>
+
+        <!-- Original: 287. -->
+        <subsection xml:id="ch5-art-287">
+            <title/>
+            <p>
+                La figure précédente (<xref ref="ch5-figure-13" text="custom">13</xref>) représente le cas où l'ordonnée
+                prise arbitrairement pour <m>u</m> est plus grande que celle qui
+                répond au point d'intersection. Si l'on choisit au contraire
+                <!-- page 345 (PDF 377) -->
+                pour la valeur initiale de <m>u</m>, une quantité plus petite, et
+                que l'on emploie de la même manière les deux équations
+                <m>\varepsilon = \operatorname{arc.\,tang.}u</m>, <m>u = \frac{\varepsilon}{\lambda}</m>, on parviendrait encore à des valeurs
+                de plus en plus approchées de l'inconnue. La figure (<xref ref="ch5-figure-14" text="custom">14</xref>) fait
+                connaître que dans ce cas on s'élève continuellement vers le
+                point d'intersection en passant par les points <m>u\,\varepsilon\,u'\,\varepsilon'\,u''\,\varepsilon''</m>, etc.
+                qui terminent des droites horizontales et verticales. On
+                obtient, en partant d'une valeur de <m>u</m> trop petite, des quantités
+                <m>\varepsilon\,\varepsilon'\,\varepsilon''\,\varepsilon'''\,\varepsilon^{\text{iv}}</m>, etc. qui convergent vers l'inconnue et sont
+                plus petites qu'elles; et l'on obtient, en partant d'une valeur
+                de <m>u</m> trop grande, des quantités qui convergent aussi vers
+                l'inconnue, et dont chacune est plus grande qu'elle. On
+                connaît donc des limites de plus en plus resserrées, et entre
+                lesquelles la grandeur cherchée sera toujours comprise.
+                L'une et l'autre approximation sont représentées par la
+                formule
+                <md>
+                    <mrow>\varepsilon = \ldots\operatorname{arc.\,tang.}\left(\frac{1}{\lambda}\operatorname{arc.\,tang.}\left(\frac{1}{\lambda}\operatorname{arc.\,tang.}\left(\frac{1}{\lambda}\operatorname{arc.\,tang.}\frac{1}{\lambda}\right)\right)\right)</mrow>
+                </md>
+                Lorsqu'on aura effectué quelques-unes des opérations indiquées,
+                les résultats successifs différeront moins et l'on sera
+                parvenu à une valeur approchée de <m>\varepsilon</m>.
+            </p>
+            <figure xml:id="ch5-figure-14">
+                <!-- Original: Fig. 14, Plate II (PDF 675), at the end of the volume -->
+                <caption/>
+                <image source="ch5-figure-14" width="35%">
+                    <description>
+                        <p>
+                            The approximation from below: the same straight line and branch of the curve as in
+                            Fig. 13, with a staircase of horizontal and vertical segments rising from a small initial
+                            ordinate <m>u</m> through <m>\varepsilon</m>, <m>u'</m>, <m>\varepsilon'</m>, … towards their intersection.
+                            The plate is so faint in the scan that only traces of the lines remain and no lettering can be read.
+                        </p>
+                    </description>
+                </image>
+            </figure>
+        </subsection>
+
+        <!-- Original: 288. -->
+        <subsection xml:id="ch5-art-288">
+            <title/>
+            <p>
+                On pourrait se proposer d'appliquer les deux équations
+                <m>\varepsilon = \operatorname{arc.\,tang.}u</m>, et <m>u = \frac{\varepsilon}{\lambda}</m> dans un ordre différent, en leur
+                donnant cette forme <m>u = \operatorname{tang.}\varepsilon</m> et <m>\varepsilon = \lambda u</m>. On prendrait
+                pour <m>\varepsilon</m> une valeur arbitraire, et, en la substituant dans la
+                première équation, on trouverait la valeur de <m>u</m>, qui étant
+                substituée dans la seconde équation donnerait une seconde
+                <!-- page 346 (PDF 378) -->
+                valeur de <m>\varepsilon</m>; on emploierait ensuite cette nouvelle valeur de
+                <m>\varepsilon</m> de la même manière qu'on a employé la première. Mais il
+                est facile de reconnaître, par les constructions, qu'en suivant
+                le cours de ces opérations, on s'éloigne de plus en
+                plus du point d'intersection, au lieu de s'en approcher,
+                comme dans le cas précédent. Les valeurs successives de <m>\varepsilon</m>
+                que l'on obtiendrait diminueraient continuellement jusqu'à
+                zéro, ou augmenteraient sans limite. On passerait successivement
+                de <m>\varepsilon''</m> en <m>u''</m>, de <m>u''</m> en <m>\varepsilon'</m>, de <m>\varepsilon'</m> en <m>u'</m>, de <m>u'</m> en <m>\varepsilon</m>, ainsi
+                de suite à l'infini.
+            </p>
+            <p>
+                La règle que l'on vient d'exposer pouvant s'appliquer au
+                calcul de chacune des racines de l'équation <m>\frac{\varepsilon}{\operatorname{tang.}\varepsilon} = 1 - hX</m>
+                qui ont d'ailleurs des limites données, on doit regarder
+                toutes ces racines comme des nombres connus. Au reste il
+                <!-- The c of "nécessaire" is broken to a speck (PDF 378, zoomed). -->
+                était seulement nécessaire de se convaincre que l'équation
+                a une infinité de racines réelles. On a rapporté ici ce procédé
+                d'approximation parce qu'il est fondé sur une construction
+                remarquable, qu'on peut employer utilement dans
+                plusieurs cas, et qu'il fait connaître sur-le-champ la nature
+                et les limites des racines; mais l'application qu'on ferait
+                de ce procédé à l'équation dont il s'agit serait beaucoup
+                trop lente; il serait facile de recourir dans la pratique à une
+                autre méthode d'approximation.
+            </p>
+        </subsection>
+
+        <!-- Original: 289. -->
+        <subsection xml:id="ch5-art-289">
+            <title/>
+            <p>
+                On connaît maintenant une forme particulière que l'on
+                peut donner à la fonction <m>v</m>, et qui satisfait à deux conditions
+                de la question. Cette solution est représentée par
+                l'équation <m>v = \frac{A.e^{-kn^2t}\sin.nx}{x}</m> ou <m>v = a\,e^{-kn^2t}\,\frac{\sin.nx}{nx}</m>. Le
+                <!-- page 347 (PDF 379) -->
+                coëfficient <m>a</m> est un nombre quelconque, et le nombre <m>n</m> est
+                tel que l'on a <m>\frac{nX}{\operatorname{tang.}nX} = 1 - hX</m>. Il en résulte que si les
+                températures initiales des différentes couches étaient proportionnelles
+                au quotient <m>\frac{\sin.nx}{nx}</m>, elles diminueraient toutes
+                à-la-fois, en conservant entre elles pendant toute la durée
+                du refroidissement les rapports qui avaient été établis; et la
+                température de chaque point s'abaisserait comme l'ordonnée
+                d'une logarithmique dont l'abscisse désignerait le temps
+                écoulé. Supposons donc que, l'arc <m>\varepsilon</m> étant divisé en parties
+                égales et pris pour abscisse, on élève en chaque point de
+                division une ordonnée égale au rapport du sinus à l'arc. Le
+                système de toutes ces ordonnées sera celui des températures
+                initiales, qu'il faut attribuer aux différentes couches,
+                depuis le centre jusqu'à la surface, le rayon total <m>X</m> étant
+                divisé en parties égales. L'arc <m>\varepsilon</m> dont la longueur représenterait
+                dans cette construction le rayon <m>X</m> ne doit pas être
+                pris arbitrairement: il est nécessaire que cet arc ait avec
+                sa tangente un rapport donné. Comme il y a une infinité
+                d'arcs qui satisfont à cette condition, on formerait ainsi
+                une infinité de systèmes des températures initiales, qui
+                peuvent subsister d'eux-mêmes dans la sphère, sans que
+                les rapports des températures changent pendant la durée
+                du refroidissement.
+            </p>
+        </subsection>
+
+        <!-- Original: 290. -->
+        <subsection xml:id="ch5-art-290">
+            <title/>
+            <p>
+                <!-- The mark after "quelconque" is worn: a comma or a period (PDF 379, zoomed); read as a comma. -->
+                Il ne reste plus qu'à former un état initial quelconque,
+                au moyen d'un certain nombre ou d'une infinité d'états
+                partiels, dont chacun représente un de ces systèmes de
+                <!-- "précedemment" so printed (PDF 379, zoomed). -->
+                température que nous avons considérés précedemment, et
+                <!-- page 348 (PDF 380) -->
+                dans lesquels l'ordonnée varie avec la distance <m>x</m>, proportionnellement
+                au quotient du sinus par l'arc. Le mouvement
+                général de la chaleur dans l'intérieur de la sphère, sera alors
+                décomposé en autant de mouvements particuliers dont
+                chacun s'accomplira librement comme s'il était seul.
+            </p>
+            <p>
+                Désignant par <m>n_1\,n_2\,n_3\,n_4\,n_5</m>, etc. les quantités qui satisfont
+                à l'équation <m>\frac{nX}{\operatorname{tang.}nX} = 1 - hX</m>, et que l'on suppose
+                rangées par ordre, en commençant par la plus petite; on
+                formera l'équation générale
+                <md>
+                    <mrow>vx = a_1e^{-kn_1^2t}\sin.n_1x + a_2e^{-kn_2^2t}\sin.n_2x + a_3e^{-kn_3^2t}\sin.n_3x + \text{etc.}</mrow>
+                </md>
+                Si l'on fait <m>t = 0</m>, on aura pour exprimer l'état initial des
+                températures
+                <md>
+                    <mrow>xv = a_1\sin.n_1x + a_2\sin.n_2x + a_3\sin.n_3x + a_4\sin.n_4x + \text{etc.}</mrow>
+                </md>
+                La question consiste à déterminer, quel que soit l'état
+                initial, les coëfficients <m>a_1\,a_2\,a_3\,a_4</m>, etc. Supposons donc que
+                l'on connaisse les valeurs de <m>v</m> depuis <m>x = 0</m> jusqu'à <m>x = X</m>,
+                et représentons ce système de valeurs par <m>Fx</m>; on aura
+                <md>
+                    <mrow xml:id="ch5-eq-e">Fx = \frac{1}{x}(a_1\sin.n_1x + a_2\sin.n_2x + a_3\sin.n_3x + a_4\sin.n_4x + \text{etc.}) \tag{e}</mrow>
+                </md>
+            </p>
+        </subsection>
+
+        <!-- Original: 291. -->
+        <subsection xml:id="ch5-art-291">
+            <title/>
+            <p>
+                <!-- "les deux nombres de l'équation" so printed (PDF 380, zoomed), for "membres". -->
+                Pour déterminer le coëfficient <m>a_1</m>, on multipliera les deux
+                nombres de l'équation par <m>x\sin.nx\,dx</m>, et l'on intégrera
+                depuis <m>x = 0</m> jusqu'à <m>x = X</m>. L'intégrale <m>\int\sin.mx\sin.nx\,dx</m>
+                prise entre ces limites, est
+                <md>
+                    <mrow>\frac{1}{m^2 - n^2}\left(-m\sin.nX\cos.mX + n\sin.mX\cos.nX\right).</mrow>
+                </md>
+                <!-- page 349 (PDF 381) -->
+                <!-- The c of "racines" is worn (PDF 381). -->
+                Si <m>m</m> et <m>n</m> sont des nombres choisis parmi les racines
+                <m>n_1\,n_2\,n_3\,n_4</m>, et qui satisfont à l'équation <m>\frac{nX}{\operatorname{tang.}nX} = 1 - hX</m>,
+                on aura
+                <!-- The last factor prints "cos. nx" with a small italic x (PDF 381, zoomed), where the rest has X. -->
+                <md>
+                    <mrow>\frac{mX}{\operatorname{tang.}mX} = \frac{nX}{\operatorname{tang.}nX} \text{ ou } m\cos.mX\sin.nX - n\sin.mX\cos.nx = 0.</mrow>
+                </md>
+                On voit par-là que la valeur totale de l'intégrale est nulle;
+                mais il y a un seul cas où cette intégrale ne s'évanouit pas,
+                c'est lorsque <m>m = n</m>. Elle devient alors <m>\frac{0}{0}</m>, et, par l'application
+                des règles connues, elle se réduit à <m>\frac{1}{2}X - \frac{1}{4n}\sin.2nX</m>.
+                Il résulte de là que pour avoir la valeur du coëfficient <m>a_1</m>,
+                dans l'équation (<xref ref="ch5-eq-e" text="custom"><m>e</m></xref>), il faut écrire
+                <md>
+                    <mrow>2\int x\sin.n_1x.dx\,Fx = a_1\left(X - \frac{1}{2n_1}\sin.2n_1X\right).</mrow>
+                </md>
+                Le signe <m>\int</m> indiquant que l'on prend l'intégrale depuis <m>x = 0</m>
+                jusqu'à <m>x = X</m>. On aura pareillement
+                <md>
+                    <mrow>2\int x\sin.n_2x\,dx\,Fx = a_2\left(X - \frac{1}{2n_2}\sin.2n_2X\right).</mrow>
+                </md>
+                On déterminera de même tous les coëfficients suivants. Il
+                est aisé de voir que l'intégrale définie <m>2\int x\,.\sin.nx\,dx\,Fx</m>
+                a toujours une valeur déterminée, quelle que puisse être la
+                fonction arbitraire <m>Fx</m>. Si cette fonction <m>Fx</m> est représentée
+                par l'ordonnée variable d'une ligne qu'on aurait tracée
+                d'une manière quelconque, la fonction <m>xFx.\sin.nx</m>, correspondra
+                aussi à l'ordonnée d'une seconde ligne que l'on
+                construirait facilement au moyen de la première. L'aire
+                <!-- The last e of "terminée" is broken, its bar lost, so that it looks like a c (PDF 381, zoomed). -->
+                terminée par cette dernière ligne entre les abscisses <m>x = 0</m>,
+                <!-- page 350 (PDF 382) -->
+                <m>x = X</m> fera connaître le coëfficient <m>a_i</m>, <m>i</m> étant l'indice du
+                rang de la racine <m>n</m>.
+            </p>
+            <p>
+                La fonction arbitraire <m>Fx</m> entre dans chaque coëfficient
+                sous le signe de l'intégration, et donne à la valeur de <m>v</m>
+                toute la généralité que la question exige, on parvient ainsi
+                à l'équation suivante
+                <md>
+                    <mrow>\frac{xv}{2} = \frac{\sin.n_1x\int x\sin.n_1x\,Fx.dx}{X - \frac{1}{2n_1}\sin.2n_1X}\,e^{-kn_1^2t} + \frac{\sin.n_2x\int x\sin.n_2x\,Fx\,dx}{X - \frac{1}{2n_2}\sin.2n_2X}\,e^{-kn_2^2t} + \text{etc.}</mrow>
+                </md>
+                Telle est la forme que l'on doit donner à l'intégrale générale
+                <!-- No brackets round the two terms of the right-hand side: so printed (PDF 382, zoomed). -->
+                de l'équation <m>\frac{dv}{dt} = K\frac{d^2v}{dx^2} + \frac{2}{x}\,\frac{dv}{dx}</m>, pour qu'elle représente
+                le mouvement de la chaleur dans la sphère solide. En effet
+                toutes les conditions de la question seront remplies<nbsp/>: 1<degree/> l'équation
+                aux différences partielles sera satisfaite; 2<degree/> la quantité
+                de chaleur qui s'écoule à la surface conviendra à-la-fois à
+                l'action mutuelle des dernières couches et à l'action de l'air
+                sur la surface; c'est-à-dire que l'équation <m>\frac{dv}{dx} + hv = 0</m>, à
+                laquelle chacune des parties de la valeur de <m>v</m> satisfait
+                lorsque <m>x = X</m>, aura lieu aussi lorsqu'on prendra pour <m>v</m>
+                la somme de toutes ces parties; 3<degree/> la solution donnée conviendra
+                à l'état initial lorsqu'on supposera le temps nul.
+            </p>
+        </subsection>
+
+        <!-- Original: 292. -->
+        <subsection xml:id="ch5-art-292">
+            <title/>
+            <p>
+                Les racines <m>n_1\,n_2\,n_3\,n_4</m>, etc. de l'équation <m>\frac{nX}{\operatorname{tang.}nX} = 1 - hX</m>
+                sont très-inégales; d'où l'on conclut que si la valeur du
+                temps écoulé <m>t</m> est considérable, chaque terme de la valeur
+                de <m>v</m> est extrêmement petit par rapport à celui qui le précède.
+                A mesure que le temps du refroidissement augmente,
+                les dernières parties de la valeur de <m>v</m> cessent d'avoir aucune
+                <!-- page 351 (PDF 383) -->
+                influence sensible; et ces états partiels et élémentaires qui
+                composent d'abord le mouvement général, afin qu'il puisse
+                comprendre l'état initial, disparaissent presqu'entièrement,
+                excepté un seul. Dans ce dernier état, les températures des
+                différentes couches décroissent depuis le centre jusqu'à la
+                surface, de même que dans le cercle les rapports du sinus
+                à l'arc décroissent à mesure que cet arc augmente. Cette loi
+                règle naturellement la distribution de la chaleur dans une
+                sphère solide. Lorsqu'elle commence à subsister, elle se
+                conserve pendant toute la durée du refroidissement. Quelle
+                que soit la fonction <m>Fx</m> qui représente l'état initial, la loi
+                dont il s'agit tend de plus en plus à s'établir; et lorsque le
+                refroidissement a duré quelque temps, on peut supposer
+                qu'elle existe sans erreur sensible.
+            </p>
+        </subsection>
+
+        <!-- Original: 293. -->
+        <subsection xml:id="ch5-art-293">
+            <title/>
+            <p>
+                Nous appliquerons la solution générale au cas où la sphère
+                ayant été long-temps plongée dans un liquide, a acquis dans
+                tous ses points une même température. Dans ce cas, la
+                fonction <m>Fx</m> est 1, et la détermination des coëfficients se
+                réduit à intégrer <m>x\sin.nx\,dx</m>, depuis <m>x = 0</m> jusqu'à
+                <m>x = X</m>, cette intégrale est <m>\frac{\sin.nX - nX\cos.nX}{n^2}</m>. Donc la valeur
+                d'un coëfficient quelconque est exprimée ainsi
+                <md>
+                    <mrow>a = \frac{2}{n}\cdot\frac{\sin.nX - nX\cos.nX}{nX - \sin.nX\cos.nX};</mrow>
+                </md>
+                le rang du coëfficient est déterminé par celui de la racine <m>n</m>,
+                l'équation qui donne ces valeurs de <m>n</m> est
+                <md>
+                    <mrow>\frac{nX\cos.nX}{\sin.nX} = 1 - hX.</mrow>
+                </md>
+                <!-- page 352 (PDF 384) -->
+                <!-- "cos. ec n X", the word cosec. split by a space, so printed (PDF 384, zoomed). -->
+                on trouvera donc <m>a = \frac{2}{n}\cdot\frac{hX}{nX\cos.ec\,nX - \cos.nX}</m>.
+            </p>
+            <p>
+                Il est aisé maintenant de former la valeur générale; elle
+                est donnée par l'équation
+                <!-- The second denominator begins "n(n_2 X ...", the first factor without its subscript: so printed (PDF 384, zoomed). -->
+                <md>
+                    <mrow>\frac{vx}{2Xh} = \frac{e^{-kn_1^2t}\sin.n_1x}{n_1(n_1X\operatorname{cosec.}n_1X - \cos.n_1X)} + \frac{e^{-kn_2^2t}\sin.n_2x}{n(n_2X\operatorname{cosec.}n_2X - \cos.n_2X)} + \text{etc.}</mrow>
+                </md>
+                En désignant par <m>\varepsilon_1\,\varepsilon_2\,\varepsilon_3\,\varepsilon_4</m>, etc. les racines de l'équation
+                <m>\frac{\varepsilon}{\operatorname{tang.}\varepsilon} = 1 - hX</m>, et les supposant rangées par ordre en
+                commençant par la plus petite; remplaçant <m>n_1X</m>, <m>n_2X</m>, <m>n_3X</m>, etc.
+                par <m>\varepsilon_1\,\varepsilon_2\,\varepsilon_3</m>, etc., et mettant au lieu de <m>K</m> et <m>h</m> leurs valeurs
+                <m>\frac{K}{C.D}</m> et <m>\frac{h}{K}</m>, on aura pour exprimer les variations des températures
+                pendant le refroidissement d'une sphère solide qui
+                avait été uniformément échauffée, l'équation
+                <!-- So printed (PDF 384, zoomed at 300 dpi): in the first term "x/x" (italic x over italic x) twice, where the -->
+                <!-- second term has x/X; the first denominator ends "cos. ε'" with a raised mark where ε_1 is meant; the -->
+                <!-- first exponent has X squared, the second X with a subscript 2. Large braces enclose the sum. -->
+                <md>
+                    <mrow>v = \frac{2h}{K}X\left\{\frac{\sin.\varepsilon_1\frac{x}{x}}{\varepsilon_1\frac{x}{x}}\,\frac{e^{-\frac{K}{C.D}\frac{\varepsilon_1^2}{X^2}t}}{\varepsilon_1\operatorname{cosec.}\varepsilon_1 - \cos.\varepsilon'} + \frac{\sin.\varepsilon_2\frac{x}{X}}{\varepsilon_2\frac{x}{X}}\,\frac{e^{-\frac{K}{C.D}\frac{\varepsilon_2^2}{X_2}t}}{\varepsilon_2\operatorname{cosec.}\varepsilon_2 - \cos.\varepsilon_2} + \text{etc.}\right\}</mrow>
+                </md>
+            </p>
+        </subsection>
+    </section>
+
+    <!-- Original: SECTION II. -->
+    <section xml:id="ch5-sec-2">
+        <title>Remarques diverses sur cette solution</title>
+
+        <!-- Original: 294. -->
+        <subsection xml:id="ch5-art-294">
+            <title/>
+            <p>
+                Nous exposerons quelques-unes des conséquences que
+                l'on peut déduire de la solution précédente. Si l'on suppose
+                que le coëfficient <m>h</m> qui mesure la facilité avec laquelle la
+                chaleur passe dans l'air, a une très-petite valeur, ou que le
+                <!-- page 353 (PDF 385) -->
+                rayon <m>X</m> de la sphère est très-petit, la moindre valeur de <m>\varepsilon</m>
+                sera extrêmement voisine de zéro, en sorte que l'équation
+                <m>\frac{\varepsilon}{\operatorname{tang.}\varepsilon} = 1 - \frac{h}{K}X</m> se réduit à <m>\frac{\varepsilon\left(1 - \frac{1}{2}\varepsilon^2\right)}{\varepsilon - \frac{1}{2.3}\varepsilon^3} = 1 - \frac{hX}{K}</m>, ou, en
+                omettant les puissances supérieures de <m>\varepsilon</m>, <m>\varepsilon^2 = 3\,\frac{hX}{K}</m>. D'un
+                autre côté la quantité <m>\frac{\varepsilon}{\sin.\varepsilon} - \cos.\varepsilon</m> devient, dans la même
+                hypothèse, <m>\frac{2hX}{K}</m>. Quant au terme <m>\frac{\sin.\left(\varepsilon\frac{x}{X}\right)}{\varepsilon\frac{x}{X}}</m> il se réduit à
+                1. En faisant ces substitutions dans l'équation générale,
+                on aura <m>v = e^{-\frac{3h}{C.D.X}t} + \text{etc.}</m> On peut remarquer que les
+                termes suivants décroissent très-rapidement en comparaison
+                <!-- The subscript of "n_2" is a worn old-style 2 (PDF 385, zoomed at 800 dpi). -->
+                du premier, parce que la seconde racine <m>n_2</m> est beaucoup
+                plus grande que zéro; en sorte que si les quantités <m>h</m> ou <m>X</m>
+                ont une petite valeur, on doit prendre, pour exprimer les
+                variations des températures, l'équation <m>v = e^{-\frac{3ht}{C.D.X}}</m>. Ainsi
+                les différentes enveloppes sphériques dont le solide est
+                composé conservent une température commune pendant
+                toute la durée du refroidissement. Cette température diminue
+                comme l'ordonnée d'une logarithmique, le temps étant pris
+                pour abscisse; la température initiale qui est 1 se réduit
+                après le temps <m>t</m> à <m>e^{-\frac{3ht}{C.D.X}}</m>. Pour que la température initiale
+                devienne la fraction <m>\frac{1}{m}</m>, il faut que la valeur de <m>t</m> soit <m>\frac{X}{3h}\cdot\frac{\log.m}{C.D}</m>.
+                Ainsi, pour des sphères de même matière qui ont des diamètres
+                <!-- page 354 (PDF 386) -->
+                différents, les temps qu'elles mettent à perdre la
+                moitié ou une même partie déterminée de leur chaleur
+                actuelle, lorsque la conducibilité extérieure est extrêmement
+                petite, sont proportionnels à leurs diamètres. Il en est de
+                même des sphères solides dont le rayon est très-petit; et
+                l'on trouverait encore le même résultat en attribuant à la
+                conducibilité intérieure <m>K</m> une très-grande valeur. Il a lieu
+                en général lorsque la quantité <m>\frac{hX}{K}</m> est très-petite. On peut
+                regarder le rapport <m>\frac{h}{K}</m> comme très-petit, lorsque le corps
+                qui se refroidit est formé d'un liquide continuellement agité
+                que renferme un vase sphérique d'une petite épaisseur.
+                Cette hypothèse est en quelque sorte la même que celle
+                d'une conducibilité parfaite<nbsp/>: donc la température décroît
+                suivant la loi exprimée par l'équation <m>v = e^{-3\frac{h}{C.D.X}t}</m>.
+            </p>
+        </subsection>
+
+        <!-- Original: 295. -->
+        <subsection xml:id="ch5-art-295">
+            <title/>
+            <p>
+                On voit par ce qui précède que dans une sphère solide
+                qui se refroidit depuis long-temps, les températures décroissent
+                depuis le centre jusqu'à la surface comme le quotient
+                du sinus par l'arc décroît depuis l'origine où il est 1 jusqu'à
+                l'extrémité d'un arc donné <m>\varepsilon</m>, le rayon de chaque couche
+                étant représenté par la longueur variable de cet arc. Si la
+                sphère a un petit diamètre, ou si la conducibilité propre
+                est beaucoup plus grande que la conducibilité extérieure,
+                les températures des couches successives diffèrent très-peu
+                entre elles, parce que l'arc total <m>\varepsilon</m> qui représente le rayon <m>X</m>
+                de la sphère a très-peu d'étendue. Alors la variation de la
+                température <m>v</m> commune à tous les points est donnée par
+                <!-- page 355 (PDF 387) -->
+                l'équation <m>v = e^{-3\frac{h.t}{C.D.X}}</m>. Ainsi, en comparant les temps
+                respectifs que deux petites sphères emploient à perdre la
+                moitié ou une partie aliquote de leur chaleur actuelle, on
+                doit trouver que ces temps sont proportionnels aux diamètres.
+            </p>
+        </subsection>
+
+        <!-- Original: 296. -->
+        <subsection xml:id="ch5-art-296">
+            <title/>
+            <p>
+                Le résultat exprimé par l'équation <m>v = e^{-3\frac{ht}{C.D.X}}</m> ne convient
+                qu'à des masses d'une forme semblable et de petite
+                dimension. Il était connu depuis long-temps des physiciens,
+                et il se présente pour ainsi dire de lui-même. En effet si
+                un corps quelconque est assez petit pour que l'on puisse
+                regarder comme égales les températures des différents
+                <!-- The second e of "reconnaître" is broken (PDF 387). -->
+                points, il est facile de reconnaître la loi du refroidissement.
+                Soit 1 la température initiale commune à tous les points,
+                et <m>v</m> la valeur de cette température après le temps écoulé <m>t</m>;
+                il est visible que la quantité de chaleur qui s'écoule pendant
+                l'instant <m>dt</m> dans le milieu supposé entretenu à la température
+                0 est <m>hSv\,dt</m>, en désignant par <m>S</m> la surface extérieure
+                du corps. D'un autre côté <m>C</m> étant la chaleur qui est
+                nécessaire pour élever l'unité de poids de la température 0
+                à la température 1, on aura <m>C.D.V</m> pour l'expression de la
+                quantité de chaleur qui porterait le volume <m>V</m> du corps dont
+                la densité est <m>D</m> de la température 0 à la température 1.
+                Donc <m>\frac{hSv\,dt}{C.D.V}</m> est la quantité dont la température <m>v</m> est diminuée
+                lorsque le corps perd une quantité de chaleur égale à
+                <m>hSv\,dt</m>. On doit donc avoir l'équation <m>dv = -\frac{hSv\,dt}{C.D.V}</m>,
+                ou <m>v = e^{-\frac{hSt}{C.D.V}}</m>. Si le corps a la forme sphérique, on aura,
+                <!-- page 356 (PDF 388) -->
+                en appelant <m>X</m> le rayon total, l'équation <m>v = e^{-\frac{3ht}{C.D.X}}</m>.
+            </p>
+        </subsection>
+
+        <!-- Original: 297. -->
+        <subsection xml:id="ch5-art-297">
+            <title/>
+            <p>
+                Supposons que l'on puisse observer pendant le refroidissement
+                du corps dont il s'agit deux températures <m>v_1</m> et <m>v_2</m>,
+                correspondantes aux temps <m>t_1</m> et <m>t_2</m>; on aura
+                <md>
+                    <mrow>\frac{hS}{C.D.V} = \frac{\log.v_1 - \log.v_2}{t_2 - t_1}.</mrow>
+                </md>
+                On connaîtra donc facilement par l'expérience l'exposant
+                <m>\frac{hS}{C.D.V}</m>. Si l'on fait cette même observation sur des corps
+                différents, et si l'on connaît d'avance le rapport de leurs
+                chaleurs spécifiques <m>C</m> et <m>C'</m>; on trouvera celui de leurs
+                conducibilités extérieures <m>h</m> et <m>h'</m>. Réciproquement, si l'on
+                est fondé à regarder comme égales les valeurs <m>h</m> et <m>h'</m> de la
+                conducibilité extérieure des deux corps différents, on connaîtra
+                le rapport des chaleurs spécifiques. On voit par-là
+                qu'en observant les temps du refroidissement pour divers
+                liquides et autres substances enfermées successivement dans
+                un même vase d'une très-petite épaisseur, on peut déterminer
+                exactement les chaleurs spécifiques de ces substances.
+            </p>
+            <p>
+                Nous remarquerons encore que le coëfficient <m>K</m> qui mesure
+                la conducibilité propre n'entre point dans l'équation
+                <md>
+                    <mrow>v = e^{-3\frac{ht}{C.D.X}},</mrow>
+                </md>
+                ainsi les temps du refroidissement dans les corps de petite
+                dimension ne dépendent point de la conducibilité propre;
+                et l'observation de ces temps ne peut rien apprendre sur
+                cette dernière propriété; mais on pourrait la déterminer en
+                <!-- page 357 (PDF 389) -->
+                mesurant les temps du refroidissement dans des vases de
+                différentes épaisseurs.
+            </p>
+        </subsection>
+
+        <!-- Original: 298. -->
+        <subsection xml:id="ch5-art-298">
+            <title/>
+            <p>
+                Ce que nous avons dit plus haut sur le refroidissement
+                d'une sphère de petite dimension, s'applique au mouvement
+                du thermomètre dans l'air ou dans les liquides. Nous ajouterons
+                les remarques suivantes sur l'usage de ces instruments.
+            </p>
+            <p>
+                Supposons qu'un thermomètre à mercure soit plongé
+                dans un vase rempli d'eau échauffée, et que ce vase se
+                refroidisse librement dans l'air dont la température est
+                constante. Il s'agit de trouver la loi des abaissements successifs
+                du thermomètre.
+            </p>
+            <p>
+                Si la température du liquide était constante, et que le
+                thermomètre y fut plongé, il changerait de température en
+                s'approchant très-promptement de celle du liquide. Soit <m>v</m>
+                la température variable indiquée par le thermomètre, c'est-à-dire
+                son élévation au-dessus de la température de l'air;
+                soit <m>u</m> l'élévation de la température du liquide au-dessus de
+                celle de l'air, et <m>t</m> le temps correspondant à ces deux valeurs
+                <m>v</m> et <m>u</m>. Au commencement de l'instant <m>dt</m> qui va s'écouler,
+                la différence de la température du thermomètre à celle du
+                <!-- "celle du mercure" so printed (PDF 389), where the liquid is meant. -->
+                mercure étant <m>v - u</m> la variable <m>v</m> tend à diminuer, et elle
+                perdra dans l'instant <m>dt</m> une quantité proportionnelle à
+                <m>v - u</m>; en sorte que l'on aura l'équation <m>dv = -h(v - u)dt</m>.
+                Pendant le même instant <m>dt</m> la variable <m>u</m> tend à diminuer,
+                et elle perd une quantité proportionnelle à <m>u</m>, en sorte que
+                l'on a l'équation <m>du = -Hu\,dt</m>. Le coëfficient <m>H</m> exprime
+                la vîtesse du refroidissement du liquide dans l'air, quantité
+                que l'on peut facilement reconnaître par l'expérience, et le
+                <!-- page 358 (PDF 390) -->
+                coëfficient <m>h</m> exprime la vîtesse avec laquelle le thermomètre
+                se refroidit dans le liquide. Cette dernière vîtesse est beaucoup
+                plus grande que <m>H</m>. On peut pareillement trouver par
+                l'expérience le coëfficient <m>h</m> en faisant refroidir le thermomètre
+                dans le liquide entretenu à une température constante.
+                Les deux équations <m>du = -Hu\,dt</m> et <m>dv = -h(v - u)dt</m>
+                <!-- The exponent of "hAe^{-ht}" prints a small italic h (PDF 390, zoomed at 800 dpi), where u = Ae^{-Ht}. -->
+                ou <m>u = Ae^{-Ht}</m> et <m>\frac{dv}{dt} = -hv + hAe^{-ht}</m> fournissent
+                celle-ci <m>v - u = be^{-ht} + aHe^{-Ht}</m>, <m>a</m> et <m>b</m> étant des constantes
+                arbitraires. Supposons maintenant que la valeur
+                initiale de <m>v - u</m> soit <m>\Delta</m>, c'est-à-dire que la hauteur du
+                thermomètre surpasse de <m>\Delta</m> la vraie température du liquide
+                au commencement de l'immersion; et que la valeur initiale
+                de <m>u</m> soit <m>E</m>, on déterminera <m>a</m> et <m>b</m>, et l'on aura
+                <md>
+                    <mrow>v - u = \Delta e^{-ht} + \frac{H.E}{h - H}\left(e^{-Ht} - e^{-ht}\right).</mrow>
+                </md>
+                La quantité <m>v - u</m> est l'erreur du thermomètre, c'est-à-dire
+                la différence qui se trouve entre la température indiquée
+                par le thermomètre et la température réelle du liquide au
+                même instant. Cette différence est variable, et l'équation
+                précédente nous fait connaître suivant quelle loi elle tend à
+                décroître. On voit par l'expression de cette différence <m>v - u</m>
+                que deux de ses termes qui contiennent <m>e^{-ht}</m> diminuent
+                très-rapidement, avec la vîtesse qu'on remarquerait dans
+                le thermomètre, si on le plongeait dans le liquide à température
+                constante. A l'égard du terme qui contient <m>e^{-Ht}</m>,
+                son décroissement est beaucoup plus lent, et s'opère avec
+                <!-- page 359 (PDF 391) -->
+                la vîtesse du refroidissement du vase dans l'air. Il résulte
+                de là qu'après un temps bien peu considérable, l'erreur du
+                thermomètre est représentée par le seul terme
+                <md>
+                    <mrow>\frac{H.E}{h - H}\,e^{-Ht} \text{ ou } \frac{H}{h - H}.\,u.</mrow>
+                </md>
+            </p>
+        </subsection>
+
+        <!-- Original: 299. -->
+        <subsection xml:id="ch5-art-299">
+            <title/>
+            <p>
+                Voici maintenant ce que l'expérience apprend sur les
+                valeurs de <m>H</m> et <m>h</m>. On a plongé dans l'eau, à 8<degree/><nbsp/><m>\frac{1}{2}</m> (division
+                octogésimale), un thermomètre qui avait d'abord été
+                échauffé, et il est descendu dans l'eau de 40 à 20 degrés en
+                six secondes. On a répété plusieurs fois et avec soin cette
+                expérience. On trouve d'après cela que la valeur de <m>e^{-h}</m>
+                est 0,000042, si le temps est compté en minutes, c'est-à-dire
+                que l'élévation du thermomètre étant <m>E</m> au commencement
+                d'une minute, elle sera <m>E</m> (0,000042) à la fin de cette
+                minute. On trouve aussi <m>h\log.e = -4{,}3761271</m>. On a
+                laissé en même temps se refroidir dans l'air à 12<degree/> un vase
+                de porcelaine, rempli d'eau échauffée à 60<degree/>. La valeur de
+                <m>e^{-H}</m> dans ce cas a été trouvée de 0,98514, celle de <m>H\log.e</m>
+                <!-- Printed "— o , oo65oo", with spaces about the comma (PDF 391). -->
+                est <m>-0{,}006500</m>. On voit par-là combien est petite la valeur
+                de la fraction <m>e^{-h}</m>, et qu'après une seule minute chaque
+                terme multiplié par <m>e^{-ht}</m> n'est pas la moitié de la dix-millième
+                partie de ce qu'il était au commencement de cette
+                minute. On doit donc n'avoir aucun égard à ces termes
+                dans la valeur de <m>v - u</m>. Il reste l'équation <m>v - u = \frac{H.u}{h - H}</m>
+                ou <m>v - u = \frac{Hu}{h} - \frac{H}{h - H}\cdot\frac{Hu}{h}</m>. D'après les valeurs trouvées
+                pour <m>H</m> et <m>h</m>, on voit que cette dernière quantité <m>h</m> est plus
+                <!-- page 360 (PDF 392) -->
+                de 673 fois plus grande que <m>H</m>, c'est-à-dire que le thermomètre
+                se refroidit dans l'eau plus de six cent fois plus vîte
+                que le vase ne se refroidit dans l'air. Ainsi le terme <m>\frac{Hu}{h}</m> est
+                <!-- "600e": the e is a superior letter in the print (PDF 392). -->
+                certainement moindre que la 600e partie de l'élévation de
+                <!-- A speck over the first e of "température" looks like an accent (PDF 392, zoomed). -->
+                la température de l'eau au-dessus de celle de l'air, et comme
+                le terme <m>\frac{H}{h - H}\cdot\frac{Hu}{h}</m> est moindre que la 600e partie du précédent
+                qui est déja très-petit, il s'ensuit que l'équation
+                qu'on doit employer pour représenter très-exactement
+                l'erreur du thermomètre est <m>v - u = \frac{H.u}{h}</m>. En général si <m>h</m>
+                est une quantité très-grande par rapport à <m>H</m>, on aura toujours
+                l'équation <m>v - u = \frac{H.u}{h}</m>.
+            </p>
+        </subsection>
+
+        <!-- Original: 300. -->
+        <subsection xml:id="ch5-art-300">
+            <title/>
+            <p>
+                L'examen dans lequel on vient d'entrer fournit des conséquences
+                très-utiles pour la comparaison des thermomètres.
+            </p>
+            <p>
+                La température marquée par un thermomètre plongé dans
+                un liquide qui se refroidit est toujours un peu plus forte
+                que celle du liquide. Cet excès ou erreur du thermomètre
+                diminue en même temps que l'élévation du thermomètre.
+                On trouverait la quantité de la correction en multipliant
+                l'élévation actuelle <m>u</m> du thermomètre, par le rapport de la
+                vîtesse <m>H</m> du refroidissement du vase dans l'air à la vîtesse
+                <m>h</m> du refroidissement du thermomètre dans le liquide. On
+                pourrait supposer que le thermomètre, lorsqu'il a été plongé
+                dans le liquide, marquait une température inférieure. C'est
+                même ce qui arrive presque toujours; mais cet état ne peut
+                durer<nbsp/>; le thermomètre commence à se rapprocher de la
+                température du liquide<nbsp/>; en même temps le liquide se
+                <!-- page 361 (PDF 393) -->
+                refroidit, de sorte que le thermomètre passe d'abord à la
+                température même du liquide, ensuite il indique une température
+                extrêmement peu différente et toujours supérieure.
+            </p>
+        </subsection>
+
+        <!-- Original: 300. (the number is printed a second time, PDF 393, zoomed at 600 dpi; the next article is 301) -->
+        <subsection xml:id="ch5-art-300-bis">
+            <title/>
+            <p>
+                On voit par ces résultats que si l'on plonge dans un même
+                vase rempli d'un liquide qui se refroidit lentement différents
+                thermomètres, ils doivent tous indiquer à très-peu-près
+                la même température dans le même instant. Appelant
+                <m>h</m>, <m>h'</m>, <m>h''</m>, les vîtesses du refroidissement de chacun de ces
+                thermomètres dans le liquide, on aura <m>\frac{H.u}{h}</m>, <m>\frac{Hu}{h'}</m>, <m>\frac{Hu}{h''}</m> pour
+                les erreurs respectives. Si deux thermomètres sont également
+                sensibles, c'est-à-dire si les quantités <m>h</m> et <m>h'</m> sont les
+                mêmes, leurs températures différeront également de celles
+                du liquide. Les coëfficients <m>h</m>, <m>h'</m>, <m>h''</m>, ont de grandes valeurs
+                en sorte que les erreurs des thermomètres sont des quantités
+                extrêmement petites et souvent inappréciables. On conclut
+                de là que si un thermomètre est construit avec soin et
+                peut être regardé comme exact, il sera facile de construire
+                plusieurs autres thermomètres d'une exactitude égale. Il
+                suffira de placer tous les thermomètres que l'on voudra
+                diviser dans un vase rempli d'un liquide qui se refroidit
+                lentement, et d'y placer en même temps le thermomètre qui
+                doit servir de modèle; on n'aura plus qu'à les observer tous
+                de degré en degré, ou à de plus grands intervalles, et l'on
+                marquera les points où le mercure se trouve en même temps
+                dans les différents thermomètres. Ces points seront ceux
+                <!-- The o of "procédé" is broken to a speck (PDF 393). -->
+                des divisions cherchées. Nous avons appliqué ce procédé à
+                la construction des thermomètres employés dans nos expériences,
+                <!-- page 362 (PDF 394) -->
+                en sorte que ces instruments coïncidaient toujours
+                exactement dans des circonstances semblables.
+            </p>
+            <p>
+                Non-seulement cette comparaison des thermomètres pendant
+                la durée du refroidissement du liquide établit entre eux
+                une coïncidence parfaite, et les rend tous semblables à un
+                seul modèle; mais on en déduit aussi le moyen de diviser
+                exactement le tube de ce thermomètre principal sur lesquels
+                tous les autres doivent être réglés. On satisfait ainsi à la
+                condition fondamentale de cet instrument, qui est que
+                deux intervalles quelconques comprenant sur l'échelle un
+                même nombre de degrés contiennent la même quantité de
+                mercure. Au reste nous omettons ici plusieurs détails qui
+                n'appartiennent point directement à l'objet de notre ouvrage.
+            </p>
+        </subsection>
+
+        <!-- Original: 301. -->
+        <subsection xml:id="ch5-art-301">
+            <title/>
+            <p>
+                On a déterminé dans les articles précédents la température
+                <m>v</m> que reçoit après le temps écoulé <m>t</m> une couche sphérique
+                intérieure placée à la distance <m>x</m> du centre. Il s'agit
+                maintenant de calculer la valeur de la température moyenne
+                de la sphère, ou celle qu'aurait ce solide si toute la quantité
+                de chaleur qu'elle contient était également distribuée entre
+                tous les points de la masse. Le solide de la sphère dont le
+                rayon est <m>x</m> étant <m>4\pi\frac{x^3}{3}</m>, la quantité de chaleur contenue
+                dans une enveloppe sphérique dont la température est <m>v</m>,
+                et qui est placée à la distance <m>x</m>, sera <m>4v\,d\left(\frac{\pi x^3}{3}\right)</m>. Ainsi la
+                chaleur moyenne est <m>4\int\frac{v.d\left(\frac{\pi x^3}{3}\right)}{4\pi\frac{X^3}{3}}</m> ou <m>\frac{3}{X^3}\int x^2v\,dx</m>, l'intégrale
+                <!-- page 363 (PDF 395) -->
+                étant prise depuis <m>x = 0</m> jusqu'à <m>x = X</m>. On mettra
+                pour <m>v</m> sa valeur
+                <md>
+                    <mrow>\frac{a_1}{x}e^{-kn_1^2t}\sin.n_1x + \frac{a_2}{x}e^{-kn_2^2t}\sin.n_2x + \frac{a_3}{x}e^{-kn_3^2t}\sin.n_3x + \text{etc.}</mrow>
+                </md>
+                et l'on aura l'équation
+                <!-- Two lines in the print, inside one brace opened on the first and closed on the second. -->
+                <md>
+                    <mrow>\frac{3}{X^3}\int x^2v\,dx = \frac{3}{X^3}\left\{a_1\frac{\sin.n_1X - n_1X\cos.n_1X}{n_1^2}\,4e^{-kn_1^2t}\right.</mrow>
+                    <mrow>\left.\qquad + a_2\frac{\sin.n_2X - n_2X\cos.n_2X}{n_2^2}\,4e^{-kn_2^2t} + \text{etc.}\right\}</mrow>
+                </md>
+                On a trouvé précédemment <m>a_1 = \frac{2}{n_1}\cdot\frac{\sin.n_1X - n_1X\cos.n_1X}{2n_1X - \frac{1}{2}\sin.2n_1X}</m>. On
+                aura donc, en désignant par <m>z</m> la température moyenne,
+                <!-- So printed (PDF 395, zoomed at 300 dpi): each denominator closes its bracket before a last factor -->
+                <!-- ("ε_1^2(2ε_1 - sin. 2ε_1) ε_1"), and the second exponent is the inverted fraction C.D.X^2 / ε_2^2. -->
+                <md>
+                    <mrow>\frac{z}{3.4} = \frac{\sin.\varepsilon_1 - \varepsilon_1\cos.\varepsilon_1}{\varepsilon_1^2(2\varepsilon_1 - \sin.2\varepsilon_1)\varepsilon_1}\,e^{-K\frac{\varepsilon_1^2}{C.D.X^2}t} + \frac{\sin.\varepsilon_2 - \varepsilon_2\cos.\varepsilon_2}{\varepsilon_2^2(2\varepsilon_2 - \sin.2\varepsilon_2)\varepsilon_2}\,e^{-K\frac{C.D.X^2}{\varepsilon_2^2}t} + \text{etc.}</mrow>
+                </md>
+                équation dans laquelle tous les coëfficients des exponentielles
+                sont positifs.
+            </p>
+        </subsection>
+
+        <!-- Original: 302. -->
+        <subsection xml:id="ch5-art-302">
+            <title/>
+            <p>
+                Nous considérerons le cas où toutes les autres conditions
+                demeurant les mêmes, la valeur <m>X</m> du rayon de la sphère
+                deviendra infiniment grande. En reprenant la construction
+                <!-- "HX/K" with a capital H, so printed (PDF 395, zoomed), where the construction has hX. -->
+                rapportée en l'<xref ref="ch5-art-285" text="custom">article 285</xref>, on voit que la quantité <m>\frac{HX}{K}</m> devenant
+                infinie, la droite menée par l'origine, et qui doit couper
+                les différentes branches de la courbe se confond avec l'axe
+                des <m>x</m>. On trouve donc pour les différentes valeurs de <m>\varepsilon</m> les
+                quantités <m>\pi</m>, <m>2\pi</m>, <m>3\pi</m>, etc.
+            </p>
+            <p>
+                Le terme de la valeur de <m>z</m> qui contient <m>e^{-\frac{K}{C.D}\cdot\frac{\varepsilon_1^2}{X^2}t}</m> devenant,
+                <!-- page 364 (PDF 396) -->
+                à mesure que le temps augmente, beaucoup plus grand
+                que les suivants; cette valeur de <m>z</m> après un certain temps
+                est exprimée sans erreur sensible par le premier terme seulement.
+                L'exposant <m>\frac{Kn^2}{C.D}</m> étant égal à <m>K\frac{\pi^2}{C.D.X^2}</m>, on voit que
+                le refroidissement final est très-lent dans les sphères d'un
+                grand diamètre, et que l'exposant de <m>e</m> qui mesure la vîtesse
+                du refroidissement est en raison inverse du quarré des
+                diamètres.
+            </p>
+        </subsection>
+
+        <!-- Original: 303. -->
+        <subsection xml:id="ch5-art-303">
+            <title/>
+            <p>
+                On peut d'après les remarques précédentes se former une
+                idée exacte des variations que subissent les températures
+                pendant le refroidissement d'une sphère solide. Les valeurs
+                initiales de ces températures changent successivement, à
+                mesure que la chaleur se dissipe par la surface. Si les températures
+                des diverses couches sont d'abord égales, ou si
+                elles diminuent depuis la surface jusqu'au centre, elles ne
+                peuvent point conserver leurs premiers rapports, et dans tous
+                les cas, le système tend de plus en plus vers un état durable
+                qu'il ne tarde point à atteindre sensiblement. Dans ce dernier
+                état, les températures décroissent depuis le centre
+                jusqu'à la surface. Si l'on représente par un certain arc <m>\varepsilon</m>
+                moindre que le quart de la circonférence le rayon total de
+                la sphère, et que, divisant cet arc en parties égales, on
+                prenne en chaque point le quotient du sinus par l'arc, le
+                système de ces rapports représentera celui qui s'établit de
+                lui-même entre les températures des couches d'une égale
+                épaisseur. Dès que ces derniers rapports ont lieu, ils continuent
+                de subsister pendant toute la durée du refroidissement.
+                Alors chacune des températures diminue comme l'ordonnée
+                <!-- page 365 (PDF 397) -->
+                d'une logarithmique, le temps étant pris pour
+                <!-- A speck over the e of "est" looks like an accent ("ést", PDF 397, zoomed). -->
+                abscisse. On peut reconnaître que cet ordre est établi en
+                observant plusieurs valeurs successives <m>z\,z'\,z''\,z'''</m>, etc. qui
+                <!-- θ: a small upright Greek letter of x-height, an oval with a bar (PDF 397, zoomed); read as small theta. -->
+                désignent la température moyenne pour les temps <m>t</m>, <m>t + \theta</m>,
+                <m>t + 2\theta</m>, <m>t + 3\theta</m>, etc. la suite de ces valeurs converge toujours
+                vers une progression géométrique, et lorsque les quotients
+                successifs <m>\frac{z}{z'}</m>, <m>\frac{z'}{z''}</m>, <m>\frac{z''}{z'''}</m>, etc. ne changent plus, on en conclut
+                que les rapports dont il s'agit sont établis entre les températures.
+                <!-- A speck after "sphère" (PDF 397, zoomed) is not a hyphen of the text. -->
+                Lorsque la sphère est d'un petit diamètre, ces
+                quotients sont sensiblement égaux dès que le corps commence
+                à se refroidir. La durée du refroidissement pour un
+                intervalle donné, c'est-à-dire le temps nécessaire pour que
+                la température moyenne <m>z</m> soit réduite à une partie déterminée
+                d'elle-même <m>\frac{z}{m}</m>, est d'autant plus grande que la sphère
+                a un plus grand diamètre.
+            </p>
+        </subsection>
+
+        <!-- Original: 304. -->
+        <subsection xml:id="ch5-art-304">
+            <title/>
+            <p>
+                Si deux sphères de même matière et de dimensions différentes
+                sont parvenues à cet état final où les températures
+                s'abaissent en conservant leurs rapports, et que l'on veuille
+                comparer les durées d'un même refroidissement, c'est-à-dire
+                le temps <m>\theta</m> que la température moyenne <m>z</m> de la première
+                emploie pour se réduire à <m>\frac{z}{m}</m>, et le temps <m>\theta'</m> que la
+                température <m>z'</m> de la seconde met à devenir <m>\frac{z'}{m}</m>; il faut considérer
+                trois cas différents. Si les sphères ont l'une et l'autre
+                un petit diamètre, les durées <m>\theta</m> et <m>\theta'</m> sont dans le rapport
+                même des diamètres. Si les sphères ont l'une et l'autre un
+                diamètre très-grand, les durées <m>\theta</m> et <m>\theta'</m> sont dans le rapport
+                <!-- page 366 (PDF 398) -->
+                des quarrés des diamètres; et si les sphères ont des diamètres
+                compris entre ces deux limites, les rapports des temps
+                seront plus grands que ceux des diamètres, et moindres
+                que ceux de leurs quarrés. On a rapporté plus haut les
+                valeurs exactes de ces rapports.
+            </p>
+            <p>
+                La question du mouvement de la chaleur dans une sphère
+                comprend celle des températures terrestres. Pour traiter
+                cette dernière question avec plus d'étendue, nous en avons
+                fait l'objet d'un chapitre séparé.<!-- XREF: a chapter on terrestrial temperatures, not in this book -->
+            </p>
+        </subsection>
+
+        <!-- Original: 305. -->
+        <subsection xml:id="ch5-art-305">
+            <title/>
+            <p>
+                L'usage que l'on a fait précédemment de l'équation
+                <m>\frac{\varepsilon}{\operatorname{tang.}\varepsilon} = \lambda</m> est fondée sur une construction géométrique qui
+                est très-propre à expliquer la nature de ces équations. En
+                effet cette construction fait voir clairement que toutes les
+                racines sont réelles; en même temps elle en fait connaître
+                les limites, et indique les moyens de déterminer la valeur
+                numérique de chacune d'elles. L'examen analytique des
+                équations de ce genre donnerait les mêmes résultats. On
+                <!-- "ε — λ tang. ε", a minus sign and no "= 0", so printed (PDF 398, zoomed at 600 dpi). -->
+                pourra d'abord reconnaître que l'équation <m>\varepsilon - \lambda\operatorname{tang.}\varepsilon</m>,
+                dans laquelle <m>\lambda</m> est un nombre connu moindre que l'unité,
+                n'a aucune racine imaginaire de la forme <m>m + n\sqrt{-1}</m>. Il
+                suffit de substituer au lieu de <m>\varepsilon</m> cette dernière quantité, et
+                l'on voit après les transformations que le premier membre
+                ne peut devenir nul lorsqu'on attribue à <m>m</m> et <m>n</m> des valeurs
+                réelles, à moins que <m>n</m> ne soit nulle. On démontre aussi qu'il
+                ne peut y avoir dans cette même équation
+                <md>
+                    <mrow>\varepsilon - \lambda\operatorname{tang.}\varepsilon = 0, \text{ ou } \frac{\varepsilon\cos.\varepsilon - \lambda\sin.\varepsilon}{\cos.\varepsilon} = 0,</mrow>
+                </md>
+                aucune racine imaginaire de quelque forme que ce soit.
+            </p>
+            <p>
+                <!-- page 367 (PDF 399) -->
+                En effet, 1<degree/> les racines imaginaires du facteur <m>\frac{1}{\cos.\varepsilon} = 0</m>
+                n'appartiennent point à l'équation <m>\varepsilon - \lambda\operatorname{tang.}\varepsilon = 0</m> puisque
+                ces racines sont toutes de la forme <m>m + n\sqrt{-1}</m>; 2<degree/> l'équation
+                <m>\sin.\varepsilon - \frac{\varepsilon}{\lambda}\cos.\varepsilon = 0</m> a nécessairement toutes ses racines
+                réelles lorsque <m>\lambda</m> est moindre que l'unité. Pour prouver cette
+                dernière proposition, il faut considérer <m>\sin.\varepsilon</m> comme le
+                produit d'une infinité de facteurs qui sont
+                <md>
+                    <mrow>\varepsilon\left(1 - \frac{\varepsilon^2}{\pi^2}\right)\left(1 - \frac{\varepsilon^2}{2^2\pi^2}\right)\left(1 - \frac{\varepsilon^2}{3^2\pi^2}\right)\left(1 - \frac{\varepsilon^2}{4^2\pi^2}\right)</mrow>
+                </md>
+                et considérer <m>\cos.\varepsilon</m> comme dérivant de <m>\sin.\varepsilon</m> par la différentiation.
+                On supposera qu'au lieu de former <m>\sin.\varepsilon</m> du produit
+                d'un nombre infini de facteurs, on emploie seulement les
+                <m>m</m> premiers, et que l'on désigne le produit par <m>\varphi_m\varepsilon</m>. Pour
+                trouver la valeur correspondante qui remplace <m>\cos.\varepsilon</m>, on
+                prendra <m>d\frac{(\varphi_m\varepsilon)}{d\varepsilon}</m> ou <m>\varphi'_m\varepsilon</m>. Cela posé, on aura l'équation
+                <m>\varphi_m\varepsilon - \frac{\varepsilon}{\lambda}\varphi'_m\varepsilon = 0</m>. Or, en donnant au nombre <m>m</m> ses valeurs
+                successives 1, 2, 3, 4, etc. depuis 1 jusqu'à l'infini, on
+                reconnaîtra, par les principes ordinaires de l'algèbre, la nature
+                des fonctions de <m>\varepsilon</m> qui correspondent à ces différentes
+                valeurs de <m>m</m>. On verra que, quelque soit le nombre <m>m</m> des
+                facteurs, les équations en <m>\varepsilon</m> qui en proviennent ont les caractères
+                distinctifs de celles qui ont toutes leurs racines réelles.
+                De là on conclut rigoureusement que l'équation <m>\frac{\varepsilon}{\operatorname{tang.}\varepsilon} = \lambda</m>,
+                dans laquelle <m>\lambda</m> est moindre que l'unité ne peut avoir aucune
+                <!-- "propoposition" so printed (PDF 399, zoomed). -->
+                racine imaginaire. Cette même propoposition pourrait
+                <!-- page 368 (PDF 400) -->
+                encore être déduite d'une analyse différente que nous emploierons
+                dans un des chapitres suivants.
+            </p>
+            <p>
+                Au reste la solution que nous avons donnée n'est point
+                fondée sur la propriété dont jouit cette équation d'avoir
+                toutes ses racines réelles. Il n'aurait donc pas été nécessaire
+                de démontrer cette proposition par les principes de l'analyse
+                algébrique. Il suffit pour l'exactitude de la solution que
+                l'intégrale puisse coïncider avec un état initial quelconque;
+                car il s'ensuit rigoureusement qu'elle doit représenter aussi
+                tous les états subséquents.
+            </p>
+        </subsection>
+    </section>
 </chapter>
