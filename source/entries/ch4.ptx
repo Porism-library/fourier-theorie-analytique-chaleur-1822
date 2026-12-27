@@ -2,7 +2,2560 @@
 <!-- Original: IV. Du mouvement linéaire et varié de la chaleur dans une armille -->
 <chapter xml:id="ch4" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Du mouvement linéaire et varié de la chaleur dans une armille</title>
-    <p>
-        Not yet transcribed (printed pages 266-339).
-    </p>
+    <!-- page 266 (PDF 298) -->
+    <!-- The page opens with "CHAPITRE IV." over the title in spaced small capitals. -->
+
+    <!-- Original: SECTION PREMIÈRE. -->
+    <section xml:id="ch4-sec-1">
+        <title>Solution générale de la question</title>
+
+        <!-- Original: 238. -->
+        <subsection xml:id="ch4-art-238">
+            <title/>
+            <p>
+                L'équation qui exprime le mouvement de la chaleur
+                dans une armille a été rapportée dans l'<xref ref="ch2-art-105" text="custom">article 105</xref>; elle est
+                <md>
+                    <mrow xml:id="ch4-eq-b-238">\frac{dv}{dt} = \frac{K}{CD}\,\frac{d^2v}{dx^2} - \frac{hl}{CDS}\,v. \tag{b}</mrow>
+                </md>
+                Il s'agit maintenant d'intégrer cette équation, on écrira seulement
+                <m>\frac{dv}{dt} = K\frac{d^2v}{dx^2} - hv</m>, la valeur de <m>K</m> représentera <m>\frac{K}{CD}</m>,
+                celle de <m>h</m> sera <m>\frac{hl}{CDS}</m>, <m>x</m> désigne la longueur de l'arc compris
+                entre un point <m>m</m> de l'anneau et l'origine o, <m>v</m> est la température
+                que l'on observerait en ce point <m>m</m> après un temps
+                donné <m>t</m>. On supposera d'abord <m>v = e^{-ht}u</m>, <m>u</m> étant une
+                nouvelle indéterminée, on en tirera <m>\frac{du}{dt} = K\frac{d^2u}{dx^2}</m>; or cette
+                dernière équation convient au cas où l'irradiation serait
+                nulle à la surface, puisqu'on la déduirait de la précédente
+                <!-- page 267 (PDF 299) -->
+                en y faisant <m>h = 0</m><nbsp/>: on conclut de là que les différents
+                points de l'anneau se refroidissent successivement, par
+                l'action du milieu, sans que cette circonstance trouble en
+                aucune manière la loi de la distribution de la chaleur.
+                En effet, en intégrant l'équation <m>\frac{du}{dt} = K\frac{d^2u}{dx^2}</m>, on trouverait
+                les valeurs de <m>u</m> qui répondent aux différents points de
+                l'anneau dans un même instant, et l'on connaîtrait quel serait
+                l'état du solide si la chaleur s'y propageait sans qu'il y eût
+                aucune déperdition à la surface; pour déterminer ensuite
+                quel aurait été l'état du solide au même instant, si cette
+                déperdition eût eu lieu, il suffirait de multiplier toutes les
+                valeurs de <m>u</m> prises pour les divers points, et pour un même
+                instant, par une même fraction qui est <m>e^{-ht}</m>. Ainsi le refroidissement
+                qui s'opère à la surface ne change point la loi de
+                la distribution de la chaleur; il en résulte seulement que la
+                température de chaque point est moindre qu'elle n'eût été
+                sans cette circonstance, et elle diminue pour cette cause
+                proportionnellement aux puissances successives de la fraction
+                <m>e^{-ht}</m>.
+            </p>
+        </subsection>
+
+        <!-- Original: 239. -->
+        <subsection xml:id="ch4-art-239">
+            <title/>
+            <p>
+                La question étant réduite à intégrer l'équation <m>\frac{du}{dt} = K\frac{d^2u}{dx^2}</m>,
+                on cherchera, en premier lieu, les valeurs particulières les
+                plus simples que l'on puisse attribuer à la variable
+                <!-- As printed: an italic a (for u), confirmed at 600 dpi. -->
+                <m>a</m>; on en
+                composera ensuite une valeur générale, et l'on démontrera
+                que cette valeur est aussi étendue que l'intégrale qui
+                contient une fonction arbitraire en <m>x</m>, ou plutôt qu'elle est
+                cette intégrale elle-même, mise sous la forme qu'exige la
+                question, en sorte qu'il ne peut y avoir aucune solution
+                différente.
+            </p>
+            <!-- page 268 (PDF 300) -->
+            <p>
+                On remarquera d'abord que l'équation est satisfaite si l'on
+                donne à <m>u</m> la valeur particulière <m>ae^{mt}\sin.nx</m>, <m>m</m> et <m>n</m> étant
+                assujétis à la condition <m>m = -Kn^2</m>. On prendra donc pour
+                une valeur particulière de <m>u</m> la fonction <m>ae^{-kn^2t}\sin.nx</m>.
+                Pour que cette valeur de <m>u</m> convienne à la question, il faut
+                qu'elle ne change point lorsque la distance <m>x</m> est augmentée
+                de la quantité <m>2\pi r</m>, <m>r</m> désignant le rayon moyen de l'anneau.
+                Donc <m>2n\pi r</m> doit être un multiple <m>i</m> de la circonférence <m>2\pi</m>;
+                ce qui donne <m>n = \frac{i}{r}</m>. On peut prendre pour <m>i</m> un nombre
+                entier quelconque; on le supposera toujours positif parce
+                que, s'il était négatif, il suffirait de changer dans la valeur
+                <m>ae^{-kn^2t}\sin.nx</m> le signe du coëfficient <m>a</m>. Cette valeur particulière
+                <m>ae^{-\frac{ki^2t}{r^2}}\sin.\frac{ix}{r}</m> ne pourrait satisfaire à la question
+                proposée qu'autant qu'elle représenterait l'état initial du
+                solide. Or en faisant <m>t = 0</m>, on trouve
+                <!-- As printed: n (for u), confirmed at 600 dpi. -->
+                <m>n = a\sin.\frac{ix}{r}</m><nbsp/>: supposons
+                donc que les valeurs initiales de <m>u</m> soient exprimées
+                en effet par <m>a\sin.\frac{ix}{r}</m>, c'est-à-dire que les températures primitives
+                des différents points soient proportionnelles aux
+                sinus des angles compris entre les rayons qui passent par
+                ces points et celui qui passe par l'origine, le mouvement de
+                la chaleur dans l'intérieur de l'anneau sera exactement
+                représenté par l'équation <m>u = ae^{-\frac{kt}{r^2}}\sin.\frac{x}{r}</m>, et si l'on a
+                égard à la déperdition de la chaleur par la surface, on
+                <!-- page 269 (PDF 301) -->
+                trouvera <m>v = ae^{-\left(h + \frac{k}{r^2}\right)t}\sin.\frac{x}{r}</m>. Dans le cas dont il s'agit,
+                qui est le plus simple de tous ceux que l'on puisse concevoir,
+                les températures variables conservent leurs rapports
+                primitifs, et celle d'un point quelconque diminue comme
+                les puissances successives d'une fraction qui est la même
+                pour tous les points.
+            </p>
+            <p>
+                On remarquera les mêmes propriétés si l'on suppose que
+                les températures initiales sont proportionnelles au sinus du
+                double de l'arc <m>\frac{x}{r}</m>, et cela a lieu en général lorsque les températures
+                données sont représentées par <m>a\sin.i\frac{x}{r}</m>, <m>i</m> étant
+                un nombre entier quelconque.
+            </p>
+            <p>
+                On arrivera aux mêmes conséquences, en prenant pour
+                valeur particulière de <m>u</m> la quantité <m>ae^{-kn^2t}\cos.nx</m><nbsp/>: on
+                a aussi <m>2n\pi r = 2i\pi</m> et <m>n = \frac{i}{r}</m><nbsp/>: donc l'équation
+                <md>
+                    <mrow>u = ae^{-k\frac{i^2t}{r^2}}\cos.\frac{ix}{r}</mrow>
+                </md>
+                exprimera le mouvement de la chaleur dans l'intérieur de
+                l'anneau si les températures initiales sont représentées par
+                <m>\cos.\frac{ix}{r}</m>.
+            </p>
+            <p>
+                Dans tous ces cas, où les températures données sont proportionnelles
+                aux sinus ou aux cosinus d'un multiple de
+                l'arc <m>\frac{x}{r}</m>, les rapports établis entre ces températures subsistent
+                continuellement pendant la durée infinie du refroidissement.
+                <!-- page 270 (PDF 302) -->
+                Il en serait de même si les températures initiales
+                étaient représentées par la fonction <m>a\sin.\frac{ix}{r} + b\cos.\frac{ix}{r}</m>,
+                <m>i</m> étant un nombre entier, <m>a</m> et <m>b</m> des coëfficients quelconques.
+            </p>
+        </subsection>
+
+        <!-- Original: 240. -->
+        <subsection xml:id="ch4-art-240">
+            <title/>
+            <p>
+                Venons maintenant au cas général dans lequel les températures
+                initiales n'ont point les rapports que l'on vient de
+                supposer, mais sont représentées par une fonction quelconque
+                <m>Fx</m>. Donnons à cette fonction la forme <m>\varphi\left(\frac{x}{r}\right)</m> en sorte
+                qu'on ait <m>Fx = \varphi\left(\frac{x}{r}\right)</m>, et concevons que la fonction <m>\varphi\left(\frac{x}{r}\right)</m>
+                est décomposée en une série de sinus ou de cosinus d'arcs
+                multiples affectés de coëfficients convenables. On posera
+                l'équation
+                <!-- The page sets the right-hand side on two lines, with phi(x/r) = centred between them and the label at right. -->
+                <!-- As printed: the first coefficient is a, without subscript. -->
+                <md>
+                    <mrow xml:id="ch4-eq-epsilon">\varphi\left(\frac{x}{r}\right) = \begin{array}{l} a\sin.\left(0\frac{x}{r}\right) + a_1\sin.\left(1\frac{x}{r}\right) + a_2\sin.\left(2\frac{x}{r}\right) + \text{etc.}\\ {}+ b_0\cos.\left(0\frac{x}{r}\right) + b_1\cos.\left(1\frac{x}{r}\right) + b_2\cos.\left(2\frac{x}{r}\right) + \text{etc.}\end{array} \tag{$\varepsilon$}</mrow>
+                </md>
+                Les nombres <m>a_0\, a_1\, a_2 \ldots\; b_0\, b_1\, b_2\ldots</m> sont regardés comme
+                connus et calculés d'avance. Il est visible que la valeur de
+                <m>u</m> sera alors représentée par l'équation<nbsp/>:
+                <!-- Fourier's bracket notation: the two terms stacked in a column, closed by a vertical rule, -->
+                <!-- are both multiplied by the factor after the rule.  As printed: b with a raised o (b°), -->
+                <!-- and the second exponent -kt/r^2 as in the first. -->
+                <md>
+                    <mrow>u = b^0 + \left.\begin{array}{r} a_1\sin.\frac{x}{r}\\ \\ b_1\cos.\frac{x}{r}\end{array}\right|\, e^{-\frac{kt}{r^2}} + \left.\begin{array}{r} a_2\sin.2\frac{x}{r}\\ \\ b_2\cos.2\frac{x}{r}\end{array}\right|\, e^{-\frac{kt}{r^2}} + \text{etc.}</mrow>
+                </md>
+                En effet, 1<degree/> cette valeur de <m>u</m> satisfera à l'équation
+                <md>
+                    <mrow>\frac{du}{dt} = K\frac{d^2u}{dx^2},</mrow>
+                </md>
+                <!-- page 271 (PDF 303) -->
+                parce qu'elle est la somme de plusieurs valeurs particulières;
+                2<degree/> elle ne changera point lorsqu'on
+                <!-- As printed: "augmentéra", with an acute accent. -->
+                augmentéra la
+                distance <m>x</m> d'un multiple quelconque de la circonférence de
+                l'anneau; 3<degree/> elle satisfera à l'état initial, parce qu'en faisant
+                <m>t = 0</m>, on trouvera l'<xref ref="ch4-eq-epsilon" text="custom">équation (ε)</xref>. Donc toutes les conditions
+                de la question seront remplies, et il ne restera plus qu'à
+                multiplier par <m>e^{-ht}</m> cette valeur de <m>u</m>.
+            </p>
+        </subsection>
+
+        <!-- Original: 241. -->
+        <subsection xml:id="ch4-art-241">
+            <title/>
+            <p>
+                A mesure que le temps <m>t</m> augmente, chacun des termes
+                qui compose la valeur de <m>u</m> devient de plus en plus petit; le
+                système des températures tend donc continuellement à se
+                confondre avec l'état régulier et constant dans lequel la
+                différence de la température <m>u</m> a la constante <m>b_0</m> est représentée
+                par <m>\left(a\sin.\frac{x}{r} + b\cos.\frac{x}{r}\right)e^{-\frac{kt}{r^2}}</m>. Ainsi les valeurs
+                particulières que nous avons considérées précédemment,
+                et dont nous composons la valeur générale, tirent
+                leur origine de la question elle-même. Chacune d'elles représente
+                un état élémentaire qui peut subsister de lui-même
+                dès qu'on le suppose formé; ces valeurs ont une relation
+                naturelle et nécessaire avec les propriétés physiques de la
+                chaleur.
+            </p>
+            <p>
+                Pour déterminer les coëfficients <m>a_0\, a_1\, a_2\, a_3 \ldots\; b_0\, b_1\, b_2\, b_3</m> etc.
+                on emploiera l'équation (H)<!-- XREF: ch3, (H), art. 234 --> art. 234<!-- XREF: ch3, art. 234 -->, qui a été démontrée
+                dans la dernière section<!-- XREF: ch3, Section VII --> du <xref ref="ch3" text="custom">chapitre précédent</xref>.
+            </p>
+            <p>
+                L'abscisse totale désignée par <m>X</m> dans cette équation sera
+                <m>2\pi r</m>, <m>x</m> sera l'abscisse variable, et <m>fx</m> représentera l'état
+                initial de l'anneau, les intégrales seront prises depuis <m>x = 0</m>
+                <!-- page 272 (PDF 304) -->
+                jusqu'à <m>x = 2\pi r</m>, on aura donc
+                <md>
+                    <mrow>\pi rfx = \frac{1}{2}\int fx\,dx + \begin{array}{l} \cos.\left(\frac{x}{r}\right)\int\cos.\left(\frac{x}{r}\right)fx\,dx + \cos.\left(2\frac{x}{r}\right)\int\cos.\left(2\frac{x}{r}\right)fx\,dx\\ \\ \sin.\left(\frac{x}{r}\right)\int\sin.\left(\frac{x}{r}\right)fx\,dx + \sin.\left(2\frac{x}{r}\right)\int\sin.\left(2\frac{x}{r}\right)fx\,dx\end{array} + \text{etc.}</mrow>
+                </md>
+                Connaissant ainsi les valeurs de <m>a_0\, a_1\, a_2\, a_3 \ldots b_0\, b_1\, b_2\, b_3</m>, etc.
+                on les substituera dans l'équation, et l'on aura l'équation
+                suivante, qui contient la solution complète de la question
+                <!-- As printed: the parenthesis opened after e^{-ht} is not closed; the second exponent is -kt/r^2 as in the first. -->
+                <md>
+                    <mrow xml:id="ch4-eq-E">\pi rv = e^{-ht}\left(\frac{1}{2}\int fx\,dx + \left.\begin{array}{r} \sin.\frac{x}{r}\int\left(\sin.\frac{x}{r}fx\,dx\right)\\ \\ \cos.\frac{x}{r}\int\left(\cos.\frac{x}{r}fx\,dx\right)\end{array}\right|\, e^{-\frac{kt}{r^2}} + \left.\begin{array}{r} \sin.\left(2\frac{x}{r}\right)\int\sin.\left(2\frac{x}{r}\right)fx\,dx\\ \\ \cos.\left(2\frac{x}{r}\right)\int\cos.\left(2\frac{x}{r}\right)fx\,dx\end{array}\right|\, e^{-\frac{kt}{r^2}} + \text{etc.}\right. \tag{E}</mrow>
+                </md>
+                Toutes les intégrales doivent être prises depuis <m>x = 0</m>
+                jusqu'à <m>x = 2\pi r</m>. Le premier terme <m>\frac{\int(fx.dx)}{2\pi r}</m>, qui sert à
+                former la valeur de <m>v</m>, est évidemment la température
+                moyenne initiale, c'est-à-dire, celle qu'aurait chaque point
+                si toute la chaleur initiale était également répartie entre
+                tous les points.
+            </p>
+        </subsection>
+
+        <!-- Original: 242. -->
+        <subsection xml:id="ch4-art-242">
+            <title/>
+            <p>
+                On peut appliquer l'<xref ref="ch4-eq-E" text="custom">équation précédente (E)</xref>, quelle que
+                soit la forme de la fonction donnée <m>fx</m>. Nous considérerons
+                deux cas particuliers, savoir<nbsp/>: 1<degree/> celui qui a lieu lorsque
+                l'anneau ayant été élevé par l'action d'un foyer à des températures
+                permanentes, on supprime tout-à-coup le foyer;
+                2<degree/> le cas où la moitié de l'anneau échauffée également dans
+                <!-- page 273 (PDF 305) -->
+                tous ses points serait réunie subitement à l'autre moitié qui
+                aurait, dans toutes ses parties, la température initiale 0.
+            </p>
+            <p>
+                On a vu précédemment (<xref ref="ch2-art-106" text="custom">art. 106</xref>) que les températures
+                permanentes de l'anneau sont exprimées par l'équation
+                <m>v = a\alpha^x + b\alpha^{-x}</m>, et la quantité <m>\alpha</m> a pour valeur <m>e^{-\sqrt{\frac{hl}{ks}}}</m>,
+                <m>l</m> est le contour de la section génératrice, et <m>s</m> la surface de
+                cette section. Si l'on suppose qu'il y ait un seul foyer, il sera
+                nécessaire que l'on ait l'équation <m>\frac{dv}{dx} = 0</m> au point opposé à
+                celui qui est occupé par le foyer. La condition <m>a\alpha^x - b\alpha^{-x} = 0</m>
+                sera donc satisfaite en ce point. Regardons, pour plus de
+                facilité dans le calcul, la fraction <m>\frac{hl}{ks}</m> comme égale à l'unité,
+                et prenons le rayon <m>r</m> de l'anneau pour le rayon des tables
+                trigonométriques, on aura <m>v = ae^x + be^{-x}</m>, donc l'état initial
+                de l'anneau est représenté par l'équation
+                <md>
+                    <mrow>v = be^{-\pi}\left(e^{-\pi + x} + e^{\pi - x}\right).</mrow>
+                </md>
+            </p>
+            <p>
+                Il ne reste plus qu'à appliquer l'<xref ref="ch4-eq-E" text="custom">équation générale (E)</xref>, et
+                en désignant par <m>M</m> la chaleur moyenne initiale, on aura
+                <md>
+                    <mrow>v = 2e^{-ht}M\left(\frac{1}{2} - \frac{\cos.x}{1^2+1}e^{-kt} + \frac{\cos.2x}{2^2+1}e^{-2^2kt} - \frac{\cos.3x}{3^2+1}e^{-3^2kt} + \frac{\cos.4x}{4^2+1}e^{-4^2kt} - \text{etc.}\right).</mrow>
+                </md>
+                Cette équation exprime l'état variable d'un anneau solide,
+                qui, ayant été échauffé par un de ses points et élevé à des
+                températures stationnaires, se refroidit dans l'air après la
+                suppression du foyer.
+            </p>
+        </subsection>
+
+        <!-- page 274 (PDF 306) -->
+        <!-- Original: 243. -->
+        <subsection xml:id="ch4-art-243">
+            <title/>
+            <p>
+                Pour faire une seconde application de l'<xref ref="ch4-eq-E" text="custom">équation générale (E)</xref>
+                nous supposerons que la chaleur initiale est tellement
+                distribuée, qu'une moitié de l'anneau comprise depuis
+                <m>x = 0</m> jusqu'à <m>x = \pi</m> a dans tous ses points la température 1
+                et que l'autre partie a la température 0. Il s'agit de déterminer
+                l'état de l'anneau après un temps écoulé <m>t</m>.
+            </p>
+            <p>
+                La fonction <m>fx</m> qui représente l'état initial est telle dans
+                ce cas que sa valeur est 1 toutes les fois que la variable est
+                comprise entre 0 et <m>\pi</m>. Il en résulte que l'on doit supposer
+                <m>fx = 1</m> et ne prendre les intégrales que depuis <m>x = 0</m>
+                jusqu'à <m>x = \pi</m>, les autres parties des intégrales sont nulles
+                d'après l'hypothèse. On obtiendra d'abord l'équation suivante
+                qui donne le développement de la fonction proposée
+                dont la valeur est 1 depuis <m>x = 0</m> jusqu'à <m>x = \pi</m> et nulle
+                depuis <m>x = \pi</m> jusqu'à <m>x = 2\pi</m>
+                <md>
+                    <mrow>fx = \frac{1}{2} + \frac{2}{\pi}\left(\sin.x + \frac{1}{3}\sin.3x + \frac{1}{5}\sin.5x + \frac{1}{7}\sin.7x + \text{etc.}\right)</mrow>
+                </md>
+                Si maintenant on substitue dans l'équation générale les
+                valeurs qu'on vient de trouver pour les coëfficients constants,
+                on aura l'équation
+                <md>
+                    <mrow>\frac{1}{2}\pi v = e^{-ht}\left(\frac{1}{4}\pi + \sin.x\,e^{-kt} + \frac{1}{3}\sin.3x\,e^{-3^2kt} + \frac{1}{5}\sin.5x\,e^{-5^2kt} + \text{etc.}\right)</mrow>
+                </md>
+                qui exprime la loi suivant laquelle varie la température à
+                chaque point de l'anneau, et fait connaître son état après
+                un terme donné, nous nous bornerons aux deux applications
+                précédentes, et nous ajouterons seulement quelques
+                observations sur la solution générale exprimée par l'<xref ref="ch4-eq-E" text="custom">équation (E)</xref>
+            </p>
+        </subsection>
+
+        <!-- page 275 (PDF 307) -->
+        <!-- Original: 244. -->
+        <subsection xml:id="ch4-art-244">
+            <title/>
+            <p>
+                1<degree/> Si l'on suppose <m>k</m> infini, l'état de l'anneau sera exprimé
+                ainsi <m>\pi rv = e^{-ht}\frac{1}{2}\int fx\,dx</m>, ou désignant par <m>M</m> la température
+                moyenne initiale <m>v = e^{-ht}M</m>. La température d'un
+                point quelconque deviendra subitement égale à la température
+                moyenne et les différents points conserveront toujours
+                des températures égales, ce qui est une conséquence nécessaire
+                de l'hypothèse où l'on admet une conducibilité infinie.
+            </p>
+            <p>
+                2<degree/> On aura le même résultat si le rayon <m>r</m> de l'anneau est
+                infiniment petit.
+            </p>
+            <p>
+                3<degree/> Pour trouver la température moyenne de l'anneau
+                après un temps <m>t</m> il faut prendre l'intégrale <m>\int fx\,dx</m> depuis
+                <m>x = 0</m> jusqu'à <m>x = 2\pi r</m>, et diviser par <m>2\pi r</m>. En intégrant
+                entre ces limites les différentes parties de la valeur de <m>u</m>, et
+                supposant ensuite <m>x = 2\pi r</m>, on trouvera que les valeurs
+                totales des intégrales sont nulles excepté pour le premier
+                terme; la température moyenne a donc pour valeur, après
+                le temps <m>t</m>, la quantité <m>e^{-ht}M</m>. Ainsi, la température
+                moyenne de l'anneau décroît de la même manière que si la
+                conducibilité était infinie, les variations occasionnées par la
+                propagation de la chaleur dans ce solide n'influent point
+                sur la valeur de cette température.
+            </p>
+            <p>
+                Dans les trois cas que nous venons de considérer la température
+                décroît proportionnellement aux puissances de la
+                fraction <m>e^{-h}</m>, ou, ce qui est la même chose, à l'ordonnée
+                d'une courbe logarithmique, l'abscisse étant égale au temps
+                écoulé. Cette loi est connue depuis long-temps, mais il faut
+                <!-- page 276 (PDF 308) -->
+                remarquer qu'elle n'a lieu en général que si les corps ont
+                une petite dimension. L'analyse précédente nous apprend
+                que si le diamètre d'un anneau n'est pas très-petit, le refroidissement
+                d'un point déterminé ne serait pas d'abord
+                assujéti à cette loi, il n'en est pas de même de la température
+                moyenne qui décroît toujours proportionnellement
+                aux ordonnées d'une logarithmique. Au reste, il ne faut
+                point perdre de vue que la section génératrice de l'armille
+                est supposée avoir des dimensions assez petites pour que les
+                points de la même section ne diffèrent point sensiblement
+                de température.
+            </p>
+            <p>
+                4<degree/> Si l'on voulait connaître quelle est la quantité de
+                chaleur qui s'échappe dans un temps donné par la superficie
+                d'une portion donnée de l'anneau, il faudrait employer l'intégrale
+                <m>hl\int dt\int v\,dx</m>, et prendre cette intégrale entre les
+                limites qui se rapportent au temps. Par exemple, si l'on
+                choisit <m>0</m>, <m>2\pi</m> pour les limites de <m>x</m>, et <m>0</m>, <m>\frac{1}{0}</m> pour les limites
+                de <m>t</m>, c'est-à-dire si l'on veut déterminer toute la
+                quantité de chaleur qui s'échappe de la superficie entière
+                pendant toute la durée du refroidissement, on doit trouver
+                après les intégrations un résultat égal à toute la chaleur
+                initiale, ou <m>2\pi rM</m>, <m>M</m> étant la température moyenne
+                initiale.
+            </p>
+            <p>
+                5<degree/> Si l'on veut connaître combien il s'écoule de chaleur
+                dans un temps donné, à travers une section déterminée de
+                l'anneau, il faudra employer l'intégrale <m>-KS\int dt\frac{dv}{dx}</m>, en
+                mettant pour <m>\frac{dv}{dx}</m> la valeur de cette fonction, prise au point
+                dont il s'agit.
+            </p>
+        </subsection>
+
+        <!-- page 277 (PDF 309) -->
+        <!-- Original: 245. -->
+        <subsection xml:id="ch4-art-245">
+            <title/>
+            <p>
+                6<degree/> La chaleur tend à se distribuer dans l'anneau, suivant
+                une loi qui doit être remarquée. Plus le temps écoulé augmente
+                et plus les termes qui composent la valeur de <m>v</m> dans
+                l'<xref ref="ch4-eq-E" text="custom">équation (E)</xref> deviennent petits par rapport à ceux qui les
+                précèdent. Il y a donc une certaine valeur de <m>t</m> pour laquelle
+                le mouvement de la chaleur commence à être sensiblement
+                représenté par l'équation
+                <md>
+                    <mrow>u = a_0 + \left(a_1\sin.\frac{x}{r} + b_1\cos.\frac{x}{r}\right)e^{-\frac{kt}{r^2}}.</mrow>
+                </md>
+                Cette même relation continue à subsister pendant la durée
+                infinie du refroidissement. Si dans cet état on choisit deux
+                points de l'anneau, situés aux deux extrémités d'un même
+                diamètre; en représentant par <m>x_1</m> et <m>x_2</m> leurs distances respectives
+                à l'origine, par <m>v_1</m> et <m>v_2</m> leurs températures correspondantes
+                au temps <m>t</m>; on aura
+                <md>
+                    <mrow>v_1 = \left(a_0 + \left(a_1\sin.\frac{x_1}{r} + b_1\cos.\frac{x_1}{r}\right)e^{-\frac{kt}{r^2}}\right)e^{-ht}</mrow>
+                    <mrow>v_2 = \left(a_0 + \left(a_1\sin.\frac{x_2}{r} + b_1\cos.\frac{x_2}{r}\right)e^{-\frac{kt}{r^2}}\right)e^{-ht}</mrow>
+                </md>
+                Les sinus des arcs <m>\frac{x_1}{r}</m> et <m>\frac{x_2}{r}</m> ne diffèrent que par le signe, et
+                il en est de même des quantités <m>\cos.\frac{x_1}{r}</m> et <m>\cos.\frac{x_2}{r}</m>; donc
+                <md>
+                    <mrow>\frac{v_1 + v_2}{2} = ae^{-ht},</mrow>
+                </md>
+                ainsi la demi-somme des températures des points opposés
+                donne une quantité <m>ae^{-ht}</m> qui serait encore la même si
+                <!-- page 278 (PDF 310) -->
+                l'on avait choisi deux points situés aux extrémités d'un autre
+                diamètre. Cette quantité <m>ae^{-ht}</m> est, comme on l'a vu plus
+                haut, la valeur de la température moyenne après le temps <m>t</m>.
+                Donc la demi-somme des températures des deux points
+                opposés quelconques décroît continuellement avec la température
+                moyenne de l'anneau, et en représente la valeur
+                sans erreur sensible, après que le refroidissement a duré un
+                certain temps. Examinons plus particulièrement en quoi
+                consiste ce dernier état qui est exprimé par l'équation
+                <md>
+                    <mrow>v = \left(a_0 + \left(a_1\sin.\frac{x}{r} + b_1\cos.\frac{x}{r}\right)e^{-\frac{kt}{r^2}}\right)e^{-ht}</mrow>
+                </md>
+                Si l'on cherche d'abord le point de l'anneau pour lequel on
+                a la condition
+                <md>
+                    <mrow>a_1\sin.\left(\frac{x}{r}\right) + b_1\cos.\frac{x}{r} = 0,\text{ ou }\frac{x}{r} = -\text{arc. tang.}\left(\frac{b_1}{a_1}\right)</mrow>
+                </md>
+                On voit que la température de ce point est à chaque instant
+                la température moyenne de l'anneau<nbsp/>: il en est de même du
+                point diamétralement opposé<nbsp/>: car l'abscisse <m>x</m> de ce dernier
+                point satisferait encore à l'équation précédente
+                <md>
+                    <mrow>\frac{x}{r} = \text{arc. tang.}\left(-\frac{b_1}{a_1}\right).</mrow>
+                </md>
+                Désignons par <m>X</m> la distance à laquelle le premier de ces
+                points est placé, on aura
+                <!-- As printed: "cos" without its period in the denominator. -->
+                <md>
+                    <mrow>b_1 = -a_1\frac{\sin.\frac{X}{r}}{\cos\frac{X}{r}},</mrow>
+                </md>
+                <!-- page 279 (PDF 311) -->
+                et substituant cette valeur de <m>b_1</m>, on a
+                <md>
+                    <mrow>v = \left(a_0 + \frac{a_1}{\cos.\frac{X}{r}}\sin.\left(\frac{x}{r} - \frac{X}{r}\right)e^{-\frac{kt}{r^2}}\right)e^{-ht}</mrow>
+                </md>
+                Si l'on prend maintenant pour origine des abscisses le point
+                qui répondait à l'abscisse <m>X</m>, et que l'on désigne par <m>u</m> la
+                nouvelle abscisse <m>x - X</m>, on aura
+                <!-- As printed: the subscript of the first term is an italic a (a_a), where a_0 is meant (zoomed). -->
+                <md>
+                    <mrow>v = e^{-ht}\left(a_a + b\sin.\frac{u}{r}\,e^{-\frac{kt}{r^2}}\right).</mrow>
+                </md>
+                A l'origine où l'abscisse <m>u</m> est 0 et au point opposé, la température
+                <m>v</m> est toujours égale à la température moyenne;
+                ces deux points divisent la circonférence de l'anneau en
+                deux parties dont l'état est pareil, mais de signe opposé;
+                chaque point de l'une de ces parties a une température qui
+                excède la température moyenne et la quantité de cet excès
+                est proportionnelle au sinus de la distance à l'origine.
+                Chaque point de l'autre partie a une température moindre
+                que la température moyenne et la différence est la même
+                que l'excès dans le point opposé. Cette distribution symétrique
+                de la chaleur subsiste pendant toute la durée du
+                refroidissement. Il s'établit aux deux extrémités de la moitié
+                échauffée, deux flux de chaleur dirigés vers la moitié froide
+                et dont l'effet est de rapprocher continuellement l'une et
+                l'autre moitié de l'armille de la température moyenne.
+            </p>
+        </subsection>
+
+        <!-- Original: 246. -->
+        <subsection xml:id="ch4-art-246">
+            <title/>
+            <p>
+                On remarquera maintenant que dans l'équation générale
+                qui donne la valeur de <m>v</m> chacun des termes est de la forme
+                <md>
+                    <mrow>\left(a_i\sin.i\frac{x}{r} + b_i\cos.i\frac{x}{r}\right)e^{-i^2\frac{kt}{r^2}},</mrow>
+                </md>
+                <!-- page 280 (PDF 312) -->
+                on pourra donc tirer, par rapport à chaque terme, des
+                conséquences analogues aux précédentes. En effet, désignant
+                par <m>X</m> la distance pour laquelle le coëfficient
+                <md>
+                    <mrow>a_i\sin.i\frac{x}{r} + b_i\cos.i\frac{x}{r}</mrow>
+                </md>
+                est nul, on aura l'équation <m>b_i = -a_i\,\text{tang.}\,i\frac{X}{r}</m>, et cette
+                substitution donne, pour la valeur du coëfficient,
+                <md>
+                    <mrow>a\sin.i\left(\frac{x - X}{r}\right),</mrow>
+                </md>
+                <m>a</m> étant une constante. Il suit de là qu'en prenant pour
+                l'origine des coordonnées le point dont l'abscisse était <m>X</m>,
+                et désignant par <m>u</m> la nouvelle abscisse <m>x - X</m>, on aura pour
+                exprimer les changements de cette partie de la valeur de <m>v</m>
+                la fonction <m>ae^{-ht}\sin.\frac{u}{r}\,e^{-\frac{kt}{r^2}}</m>.
+            </p>
+            <p>
+                Si cette même partie de la valeur de <m>v</m> subsistait seule
+                en sorte que les coëfficients de toutes les autres fussent nuls,
+                l'état de l'anneau serait représenté par la fonction
+                <md>
+                    <mrow>ae^{-ht}e^{-i^2\frac{kt}{r^2}}\sin.\left(i.\frac{u}{r}\right)</mrow>
+                </md>
+                et la température de chaque point serait proportionnelle au
+                sinus du multiple <m>i</m> de la distance de ce point à l'origine.
+                Cet état est analogue à celui que nous avons décrit précédemment,
+                il en diffère en ce que le nombre des points qui
+                ont une même température toujours égale à la température
+                moyenne de l'anneau n'est pas seulement 2, mais en général
+                égal à <m>2i</m>. Chacun de ces points ou nœuds sépare deux
+                <!-- page 281 (PDF 313) -->
+                portions contiguës de l'anneau qui sont dans un état semblable,
+                mais de signe opposé. La circonférence se trouve
+                ainsi divisée en plusieurs parties égales dont l'état est alternativement
+                positif ou négatif. Le flux de la chaleur est le
+                plus grand possible dans les nœuds, il se dirige toujours
+                vers la portion qui est dans l'état négatif, et il est nul dans
+                le point qui est à égale distance de deux nœuds consécutifs.
+                Les rapports qui existent alors entre les températures se
+                conservent pendant toute la durée du refroidissement, et
+                ces températures varient ensemble très-rapidement proportionnellement
+                aux puissances successives de la fraction
+                <md>
+                    <mrow>e^{-h}e^{-i^2\frac{K}{r^2}}.</mrow>
+                </md>
+            </p>
+            <p>
+                Si l'on donne successivement à <m>i</m> les valeurs 0, 1, 2, 3, 4, etc.
+                on connaîtra tous les états réguliers et élémentaires que la
+                chaleur peut affecter pendant qu'elle se propage dans un
+                anneau solide. Lorsqu'un de ces modes simples est une fois
+                établi, il se conserve de lui-même; et les rapports qui existaient
+                entre les températures ne changent point; mais quels que
+                soient ces rapports primitifs et de quelque manière que
+                l'anneau ait été échauffé; le mouvement de la chaleur se
+                décompose de lui-même en plusieurs mouvements simples,
+                pareils à ceux que nous venons de décrire, et qui s'accomplissent
+                tous à-la-fois sans se troubler. Dans chacun de ces
+                états la température est proportionnelle au sinus d'un certain
+                multiple de la distance à un point fixe. La somme de
+                toutes ces températures partielles, prises pour un seul point
+                dans un même instant, est la température actuelle de ce
+                point. Or, les parties qui composent cette somme
+                <!-- page 282 (PDF 314) -->
+                décroissent beaucoup plus rapidement les unes que les autres. Il
+                en résulte que ces états élémentaires de l'anneau qui correspondent
+                aux différentes valeurs de <m>i</m>, et dont la superposition
+                détermine le mouvement total de la chaleur, disparaissent en
+                quelque sorte les uns après les autres. Ils cessent bientôt
+                d'avoir une influence sensible sur la valeur de la température,
+                et laissent subsister seul le premier d'entre eux pour
+                lequel la valeur de <m>i</m> est la moindre de toutes. On se formera
+                de cette manière une idée exacte de la loi suivant laquelle
+                la chaleur se distribue dans une armille, et se dissipe par sa
+                surface. L'état de l'armille devient de plus en plus symétrique;
+                il ne tarde point à se confondre avec celui vers
+                lequel il a une tendance naturelle, et qui consiste en ce que
+                les températures des différents points doivent être proportionnels
+                aux sinus d'un même multiple de l'arc qui mesure
+                la distance à l'origine. La disposition initiale n'apporte
+                aucun changement à ces résultats.
+            </p>
+        </subsection>
+    </section>
+
+    <!-- Original: SECTION II. -->
+    <section xml:id="ch4-sec-2">
+        <title>De la communication de la chaleur entre des masses disjointes</title>
+
+        <!-- Original: 247. -->
+        <subsection xml:id="ch4-art-247">
+            <title/>
+            <p>
+                Nous avons maintenant à faire remarquer la conformité
+                de l'analyse précédente avec celle que l'on doit employer
+                pour déterminer les lois de la propagation de la chaleur
+                entre des masses disjointes; nous arriverons ainsi à une
+                seconde solution de la question du mouvement de la chaleur
+                dans une armille. La comparaison de deux résultats fera
+                <!-- page 283 (PDF 315) -->
+                connaître les véritables fondements de la méthode que nous
+                avons suivie, pour intégrer les équations de la propagation
+                de la chaleur dans les corps continus. Nous examinerons en
+                premier lieu un cas extrêmement simple, qui est celui de la
+                communication de la chaleur entre deux masses égales.
+            </p>
+            <p>
+                Supposons que deux masses cubiques <m>m</m> et <m>n</m> d'égale
+                dimension et de même matière soient inégalement échauffées;
+                que leurs températures respectives soient <m>a</m> et <m>b</m>, et qu'elles
+                soient d'une conducibilité infinie. Si l'on mettait ces deux
+                corps en contact, la température deviendrait subitement
+                égale dans l'une et l'autre à la température moyenne <m>\frac{1}{2}(a + b)</m>.
+                Supposons que les deux masses soient séparées par un très-petit
+                intervalle, qu'une tranche infiniment petite du premier
+                corps s'en détache pour se joindre au second, et qu'elle
+                retourne au premier immédiatement après le contact. En
+                continuant ainsi de se porter alternativement, et dans des
+                temps égaux et infiniment petits, de l'une des masses à
+                l'autre, la tranche interposée fait passer successivement la
+                chaleur du corps le plus échauffé dans celui qui l'est moins;
+                il s'agit de déterminer quelle serait, après un temps donné,
+                la température de chaque corps, s'ils ne perdaient par leur
+                surface aucune partie de la chaleur qu'ils contiennent. On
+                ne suppose point que la transmission de la chaleur dans les
+                corps solides continus s'opère d'une manière semblable à
+                celle que l'on vient de décrire<nbsp/>: on veut seulement déterminer
+                par le calcul le résultat d'une telle hypothèse.
+            </p>
+            <p>
+                Chacune des deux masses jouissant d'une conducibilité
+                parfaite, la quantité de chaleur contenue dans la tranche
+                infiniment petite, s'ajoute subitement à celle du corps avec
+                lequel elle est en contact; et il en résulte une température
+                <!-- page 284 (PDF 316) -->
+                commune égale au quotient de la somme des quantités de
+                chaleur par la somme des masses. Soit <m>\omega</m> la masse de la
+                tranche infiniment petite qui se sépare du corps le plus
+                échauffé dont la température est <m>a</m>; soient <m>\alpha</m> et <m>\beta</m> les températures
+                variables qui correspondent au temps <m>t</m>, et qui
+                ont pour valeurs initiales <m>a</m> et <m>b</m>. Lorsque la tranche <m>\omega</m> se
+                sépare de la masse <m>m</m> qui devient <m>m - \omega</m>, elle a comme cette
+                masse la température <m>\alpha</m>, et dès qu'elle touche le second
+                corps affecté de la température <m>\beta</m>, elle prend en même temps
+                que lui une température égale à
+                <!-- As printed: an italic a in the numerator (where alpha is meant), confirmed at 600 dpi. -->
+                <m>\frac{m\beta + a\omega}{m + \omega}</m>. La tranche <m>\omega</m> retenant
+                cette dernière température, retourne au premier
+                corps dont la masse est <m>m - \omega</m> et la température <m>\alpha</m>. On trouvera
+                donc pour la température après le second contact
+                <md>
+                    <mrow>\frac{\alpha(m - \omega) + \left(\frac{m\beta + \alpha\omega}{m + \omega}\right)\omega}{m}\text{ ou }\frac{\alpha m + \beta\omega}{m + \omega}.</mrow>
+                </md>
+            </p>
+            <p>
+                Les températures variables <m>\alpha</m> et <m>\beta</m> deviennent, après l'instant
+                <!-- As printed: "alpha + (alpha - beta) omega/m" with a plus sign (zoomed). -->
+                <m>dt</m>, <m>\alpha + (\alpha - \beta)\frac{\omega}{m}</m> et <m>\beta + (\alpha - \beta)\frac{\omega}{m}</m>; on trouve
+                ces valeurs en supprimant les puissances supérieures de <m>\omega</m>.
+                On a ainsi <m>d\alpha = -(\alpha - \beta)\frac{\omega}{m}</m> et <m>d\beta = (\alpha - \beta)\frac{\omega}{m}</m>; la masse
+                qui avait la température initiale <m>\beta</m> a reçu, dans un instant,
+                une quantité de chaleur égale à <m>m\,d\beta</m> ou <m>(\alpha - \beta)\omega</m>, laquelle
+                a été perdue dans le même temps par la première masse.
+                On voit par-là que la quantité de chaleur qui passe en un
+                instant du corps plus échauffé dans celui qui l'est moins,
+                est, toutes choses d'ailleurs égales, proportionnelle à la
+                différence actuelle des températures de ces deux corps. Le
+                <!-- page 285 (PDF 317) -->
+                temps étant divisé en intervalles égaux, la quantité infiniment
+                petite <m>\omega</m> pourra être remplacée par <m>k\,dt</m>, <m>k</m> étant le
+                nombre des unités de masse dont la somme contient <m>\omega</m> autant
+                de fois que l'unité de temps contient <m>dt</m>, en sorte que
+                l'on a <m>\frac{K}{\omega} = \frac{1}{dt}</m>. On obtient ainsi les équations
+                <!-- As printed: "et de" between the two equations. -->
+                <md>
+                    <mrow>d\alpha = -(\alpha - \beta)\frac{K}{m}\,dt\text{ et de }d\beta = (\alpha - \beta)\frac{K}{m}\,dt.</mrow>
+                </md>
+            </p>
+        </subsection>
+
+        <!-- Original: 248. -->
+        <subsection xml:id="ch4-art-248">
+            <title/>
+            <p>
+                Si l'on attribuait une plus grande valeur au volume <m>\omega</m> qui
+                sert, pour ainsi dire, à puiser la chaleur de l'un des corps
+                pour la porter à l'autre, la transmission serait plus prompte;
+                il faudrait, pour exprimer cette condition augmenter dans
+                la même raison la valeur de <m>K</m> qui entre dans les équations.
+                On pourrait aussi conserver la valeur de <m>\omega</m> et supposer que
+                cette tranche accomplit dans un temps donné un plus grand
+                nombre d'oscillations, ce qui serait encore indiqué par une
+                plus grande valeur de <m>K</m>. Ainsi ce coëfficient représente en
+                quelque sorte la vîtesse de la transmission, ou la facilité
+                avec laquelle la chaleur passe de l'un des corps dans l'autre,
+                c'est-à-dire leur conducibilité réciproque.
+            </p>
+        </subsection>
+
+        <!-- Original: 249. -->
+        <subsection xml:id="ch4-art-249">
+            <title/>
+            <p>
+                En ajoutant les deux équations précédentes, on a
+                <m>d\alpha + d\beta = 0</m>, et si l'on retranche l'une des équations de
+                l'autre, on a <m>d\alpha - d\beta + 2(\alpha - \beta)\frac{K}{m}\,dt = 0</m>, et, faisant
+                <!-- FLAG y/gamma (conventions: not settled): every y on this page read as italic y, the new unknown alpha - beta; context settles it. -->
+                <m>\alpha - \beta = y</m>, <m>dy + 2\frac{K}{m}y\,dt = 0</m>. Intégrant et déterminant
+                la constante par la condition que la valeur initiale soit
+                <m>a - b</m>, on a <m>y = (a - b)e^{-2\frac{K}{m}t}</m>. La différence <m>y</m> des températures
+                <!-- page 286 (PDF 318) -->
+                diminue donc comme l'ordonnée d'une logarithmique,
+                ou comme les puissances successives de la fraction
+                <m>e^{-2\frac{K}{m}}</m>. On a pour les valeurs de <m>\alpha</m> et <m>\beta</m>
+                <!-- The 2 of the second exponent is printed small and raised, like a worn figure; read as 2. -->
+                <md>
+                    <mrow>\alpha = \frac{1}{2}(a + b) - \frac{1}{2}(a - b)e^{-2\frac{K}{m}t},\quad \beta = \frac{1}{2}(a + b) + \frac{1}{2}(a - b)e^{-2\frac{K}{m}t}</mrow>
+                </md>
+            </p>
+        </subsection>
+
+        <!-- Original: 250. -->
+        <subsection xml:id="ch4-art-250">
+            <title/>
+            <p>
+                On suppose, dans le cas qui précède, que la masse infiniment
+                petite <m>\omega</m>, au moyen de laquelle s'opère la transmission,
+                est toujours la même partie de l'unité de masse, ou,
+                ce qui est la même chose, que le coëfficient <m>K</m> qui mesure
+                la conducibilité réciproque est une quantité constante. Pour
+                rendre la recherche dont il s'agit plus générale, il faudrait
+                considérer le coëfficient <m>K</m> comme une fonction de deux
+                températures actuelles <m>\alpha</m> et <m>\beta</m>. On aurait alors les deux
+                équations <m>d\alpha = -(\alpha - \beta)\frac{K}{m}\,dt</m>, et <m>d\beta = (\alpha - \beta)\frac{K}{m}\,dt</m>,
+                dans lesquelles <m>K</m> serait égal à la fonction de <m>\alpha</m> et <m>\beta</m>, que
+                nous désignons par <m>\varphi(\alpha, \beta)</m>. Il sera facile de connaître la loi
+                que suivent les températures variables <m>\alpha</m> et <m>\beta</m> lorsqu'elles
+                <!-- FLAG y/gamma (conventions: not settled): every y on this page read as italic y, the unknown paired with z; context settles it. -->
+                approchent extrêmement de leur dernier état. Soit <m>y</m> une
+                nouvelle indéterminée égale à la différence entre <m>\alpha</m> et la
+                dernière valeur qui est <m>\frac{1}{2}(a + b)</m> ou <m>c</m>. Soit <m>z</m> une seconde
+                indéterminée égale à la différence <m>c - \beta</m>. On substituera au
+                lieu de <m>\alpha</m>, et <m>\beta</m> leurs valeurs <m>c - y</m> et <m>c - z</m>; et, comme il
+                s'agit de trouver les valeurs de <m>y</m> et de <m>z</m>, lorsqu'on les suppose
+                très-petites, on ne doit retenir dans les résultats des
+                substitutions que la première puissance de <m>y</m> et de <m>z</m>. On
+                trouvera donc les deux équations
+                <!-- page 287 (PDF 319) -->
+                <!-- FLAG y/gamma (conventions: not settled): every y on this page read as italic y, the unknown paired with z; context settles it. -->
+                <!-- As printed: a comma after K/m in the first equation, where the second has phi (zoomed). -->
+                <md>
+                    <mrow>-dy = -(z - y)\frac{K}{m},(c - y, c - z)\,dt\text{ et }-dz = \frac{K}{m}(z - y)\varphi(c - y, c - z)\,dt,</mrow>
+                </md>
+                en développant les quantités qui sont sous le signe <m>\varphi</m> et
+                omettant les puissances supérieures de <m>y</m> et de <m>z</m>. On trouvera
+                <m>dy = (z - y)\frac{1}{m}\varphi.dt</m> et <m>dz = -(z - y)\frac{1}{m}\varphi.dt</m>. La quantité
+                <m>\varphi</m> étant constante, il s'ensuit que les équations précédentes
+                donneront pour la valeur de la différence <m>z - y</m>, un
+                résultat semblable à celui que l'on a trouvé plus haut pour
+                la valeur de <m>\alpha - \beta</m>.
+            </p>
+            <p>
+                On en conclut que si le coëfficient <m>K</m>, que l'on avait
+                d'abord supposé constant, était représenté par une fonction
+                quelconque des températures variables, les derniers changements
+                qu'éprouvent ces températures, pendant un temps
+                infini, seraient encore assujéties à la même loi que si la
+                conducibilité réciproque était constante. Il s'agit actuellement
+                de déterminer les lois de la propagation de la chaleur
+                dans un nombre indéfini de masses égales qui ont actuellement
+                des températures différentes.
+            </p>
+        </subsection>
+
+        <!-- Original: 251. -->
+        <subsection xml:id="ch4-art-251">
+            <title/>
+            <p>
+                On suppose que des masses prismatiques en nombre <m>n</m>, et
+                dont chacune est égale à <m>m</m>, sont rangées sur une même ligne
+                droite, et affectées de températures différentes <m>a, b, c, d</m>, etc.;
+                que des tranches infiniment petites qui ont chacune la masse
+                <m>\omega</m> se séparent de ces différents corps excepté du dernier, et
+                se portent en même temps du premier au second, du second
+                au troisième, du troisième au quatrième, ainsi de suite;
+                qu'aussitôt après le contact ces mêmes tranches retournent
+                aux masses dont elles s'étaient séparées; ce double mouvement
+                ayant lieu autant de fois qu'il y a d'instants infiniment
+                <!-- page 288 (PDF 320) -->
+                petits <m>dt</m>; on demande à quelle loi sont assujétis les changements
+                de température.
+            </p>
+            <p>
+                Soient <m>\alpha, \beta, \gamma, \delta \ldots \bar{\omega}</m> les valeurs variables qui correspondent
+                au même temps <m>t</m>, et qui ont succédé aux valeurs
+                initiales <m>a, b, c, d</m>, etc. Lorsque les tranches <m>\omega</m> se seront
+                séparées des <m>\overline{n-1}</m> premières masses, et mises en contact
+                avec les masses voisines, il est aisé de voir que les températures
+                seront devenues
+                <md>
+                    <mrow>\frac{\alpha(m - \omega)}{m - \omega},\ \frac{\beta(m - \omega) + \alpha\omega}{m},\ \frac{\gamma(m - \omega) + \beta\omega}{m},\ \frac{\delta(m - \omega) + \gamma\omega}{m}\ldots\ \frac{\bar{\omega}m + \psi\omega}{m + \omega}</mrow>
+                    <!-- As printed: the last term begins with a plain omega (no bar), zoomed at 600 dpi; a vertical rule -->
+                    <!-- after psi (a space or rule that took ink) is not transcribed. -->
+                    <mrow>\text{ou }\alpha,\ \beta + (\alpha - \beta)\frac{\omega}{m},\ \gamma + (\beta - \gamma)\frac{\omega}{m},\ \delta + (\gamma - \delta)\frac{\omega}{m},\ \omega + (\psi - \bar{\omega})\frac{\omega}{m}.</mrow>
+                </md>
+                Lorsque les tranches <m>\omega</m> seront revenues à leurs premières
+                places, on trouvera les valeurs des nouvelles températures
+                en suivant la même règle qui consiste à diviser la somme
+                des quantités de chaleur par la somme des masses, et l'on
+                aura pour les valeurs de <m>\alpha</m>, <m>\beta</m>, <m>\gamma</m>, <m>\delta</m>, etc. après l'instant <m>dt</m>
+                <!-- As printed: the last term begins with a plain omega (no bar), zoomed at 600 dpi. -->
+                <md>
+                    <mrow>\alpha - (\alpha - \beta)\frac{\omega}{m},\ \beta + (\alpha - \beta - \overline{\beta - \gamma})\frac{\omega}{m},\ \gamma + (\beta - \gamma - \overline{\gamma - \delta})\frac{\omega}{m},\ \omega + (\psi - \bar{\omega})\frac{\omega}{m}.</mrow>
+                </md>
+                le coëfficient de <m>\frac{\omega}{m}</m> est la différence de deux différences consécutives
+                prises dans la suite <m>\alpha, \beta, \gamma \ldots \psi, \bar{\omega}</m>. Quant au premier
+                et au dernier coëfficient de <m>\frac{\omega}{m}</m> ils peuvent être considérés
+                aussi comme des différences du second ordre. Il suffit de
+                supposer que le terme <m>\alpha</m> est précédé d'un terme égal à <m>\alpha</m>, et
+                que le terme <m>\omega</m> est suivi d'un terme égal à <m>\bar{\omega}</m>. On aura donc,
+                <!-- page 289 (PDF 321) -->
+                en substituant, comme précédemment <m>k\,dt</m> à <m>\omega</m>, les équations
+                suivantes<nbsp/>:
+                <!-- As printed: the third line begins "d beta" (for d gamma); the last line has no bars over omega (zoomed). -->
+                <md>
+                    <mrow>d\alpha = \frac{k}{m}\,dt\bigl((\beta - \alpha) - (\alpha - \alpha)\bigr)</mrow>
+                    <mrow>d\beta = \frac{k}{m}\,dt\bigl((\gamma - \beta) - (\beta - \alpha)\bigr)</mrow>
+                    <mrow>d\beta = \frac{k}{m}\,dt\bigl((\delta - \gamma) - (\gamma - \beta)\bigr)</mrow>
+                    <mrow>\vdots</mrow>
+                    <mrow>d\omega = \frac{k}{m}\,dt\bigl((\omega - \omega) - (\omega - \psi)\bigr)</mrow>
+                </md>
+            </p>
+        </subsection>
+
+        <!-- Original: 252. -->
+        <subsection xml:id="ch4-art-252">
+            <title/>
+            <p>
+                Pour intégrer ces équations, on fera, suivant la méthode
+                connue,
+                <md>
+                    <mrow>\alpha = a_1e^{ht}\quad \beta = a_2e^{ht}\quad \gamma = a_3e^{ht}\ldots\ \omega = a_ne^{ht};\quad h, a_1, a_2, a_3, a_n,</mrow>
+                </md>
+                étant des quantités constantes qu'il faudra déterminer. Les
+                substitutions étant faites, on aura les équations suivantes<nbsp/>:
+                <md>
+                    <mrow>a_1h = \frac{k}{m}(a_2 - a_1)</mrow>
+                    <mrow>a_2h = \frac{k}{m}\bigl((a_3 - a_2) - (a_2 - a_1)\bigr)</mrow>
+                    <mrow>a_3h = \frac{k}{m}\bigl((a_4 - a_3) - (a_3 - a_2)\bigr)</mrow>
+                    <mrow>\vdots</mrow>
+                    <mrow>a_nh = \frac{k}{m}\bigl((a_{n+1} - a_n) - (a_n - a_{n-1})\bigr)</mrow>
+                </md>
+                Si l'on regarde <m>a_1</m> comme une quantité connue, on trouvera
+                l'expression de <m>a_2</m> en <m>a_1</m> et <m>h</m>, puis celle de <m>a_3</m> en <m>a_2</m> et <m>h</m>;
+                <!-- page 290 (PDF 322) -->
+                il en est de même de toutes les autres indéterminées <m>a_4\, a_5</m>, etc.
+                La première et la dernière équations peuvent être écrites
+                sous cette forme
+                <md>
+                    <mrow>\amp a_1h = \frac{k}{m}\bigl\{(a_2 - a_1) - (a_1 - a_0)\bigr\}</mrow>
+                    <mrow>\text{et}\qquad \amp a_nh = \frac{k}{m}\bigl\{(a_{n+1} - a_n) - (a_n - a_{n-1})\bigr\}</mrow>
+                </md>
+                en retenant ces deux conditions <m>a_0 = a_1</m> et <m>a_n = a_{n+1}</m>, la
+                valeur de <m>a_2</m> contiendra la première puissance de <m>h</m>, la valeur
+                de <m>a_3</m> contiendra la seconde puissance de <m>h</m>, ainsi de suite
+                jusqu'à <m>a_{n+1}</m> qui contiendra la puissance <m>n^{\text{ième}}</m> de <m>h</m>. Cela
+                posé, <m>a_{n+1}</m> devant être égal à <m>a_n</m>, on aura, pour déterminer
+                <m>h</m>, une équation du <m>n^{\text{ième}}</m> degré, et <m>a</m> demeurera indéterminé.
+            </p>
+            <p>
+                Il suit de là que l'on pourra trouver pour <m>h</m> un nombre <m>n</m>
+                de valeurs, et que d'après la nature des équations linéaires
+                la valeur générale de <m>a</m> sera composée d'un nombre <m>n</m> de
+                termes, en sorte que les quantités <m>\alpha</m>, <m>\beta</m>, <m>\gamma</m>, etc. seront déterminées
+                au moyen des équations
+                <md>
+                    <mrow>\alpha \amp = a_1e^{ht} + a_1'e^{h't} + a_1''e^{h''t} + \text{etc.}</mrow>
+                    <mrow>\beta \amp = a_2e^{ht} + a_2'e^{h't} + a_2''e^{h''t} + \text{etc.}</mrow>
+                    <mrow>\gamma \amp = a_3e^{ht} + a_3'e^{h't} + a_3''e^{h''t} + \text{etc.}</mrow>
+                    <mrow>\amp \vdots</mrow>
+                    <mrow>\omega \amp = a_ne^{ht} + a_n'e^{h't} + a_n''e^{h''t} + \text{etc.}</mrow>
+                </md>
+                les valeurs <m>h\, h'\, h''</m>, etc. sont en nombre <m>n</m> et égales aux <m>n</m>
+                racines de l'équation algébrique du <m>n^{\text{ième}}</m> degré en <m>h</m>, qui
+                <!-- page 291 (PDF 323) -->
+                a, comme on le verra plus bas, toutes ses racines réelles.
+                Les coëfficients de la première équation <m>a_1\, a_1'\, a_1''\, a_1'''</m>, etc.
+                sont arbitraires; quant aux coëfficients des lignes inférieures,
+                ils sont déterminés par un nombre <m>n</m> de systèmes d'équations
+                semblables aux équations précédentes. Il s'agit maintenant
+                de former ces équations.
+            </p>
+        </subsection>
+
+        <!-- Original: 253. -->
+        <subsection xml:id="ch4-art-253">
+            <title/>
+            <p>
+                Ecrivant la lettre <m>q</m> au lieu de <m>\frac{hm}{k}</m>, on aura les équations
+                suivantes<nbsp/>:
+                <!-- As printed: the last line ends "- a_1" (zoomed at 600 dpi). -->
+                <md>
+                    <mrow>a_0 \amp = a_0</mrow>
+                    <mrow>a_1 \amp = a_1</mrow>
+                    <mrow>a_2 \amp = a_1(q + 2) - a_0</mrow>
+                    <mrow>a_3 \amp = a_2(q + 2) - a_1</mrow>
+                    <mrow>\amp \vdots</mrow>
+                    <mrow>a_{n+1} \amp = a_n(q + 2) - a_1</mrow>
+                </md>
+                On voit que ces quantités appartiennent à une série
+                récurrente dont l'échelle de relation a les deux termes
+                <m>(q + 2)</m> et <m>-1</m>. On pourra donc exprimer le terme général
+                <m>a_m</m> par l'équation <m>a_m = A\sin.mu + B\sin.\overline{m-1}\,u</m>, en déterminant
+                convenablement les quantités <m>A</m>, <m>B</m> et <m>u</m>. On trouvera
+                d'abord <m>A</m> et <m>B</m>, en supposant <m>m</m> égal à 0 et ensuite égal à
+                1, ce qui donne <m>a_0 = B\sin.u</m>, et <m>a_1 = A\sin.u</m>, et parconséquent
+                <m>a_m = a_1\sin.mu - \frac{a_1}{\sin.u}\sin.\overline{m-1}\,u</m>. En substituant
+                ensuite les valeurs de <m>a_m\, a_{m-1}, a_{m-2}</m>, etc. dans l'équation
+                générale <m>a_m = a_{m-1}(q + 2) - a_{m-2}</m>; on trouvera
+                <md>
+                    <mrow>\sin.mu = (q + 2)\sin.(m - 1)u - \sin(m - 2)u,</mrow>
+                </md>
+                <!-- page 292 (PDF 324) -->
+                en comparant cette équation à celle-ci
+                <md>
+                    <mrow>\sin.mu = 2\cos.u\sin.\overline{m-1}\,u - \sin.\overline{m-2}\,u,</mrow>
+                </md>
+                qui exprime une propriété connue de sinus d'arcs croissants
+                en progression arithmétique, on en conclut <m>q + 2 = \cos.u</m>,
+                ou <m>q = -2\sin.\text{vers.}\,u</m>; il ne reste plus qu'à déterminer
+                la valeur de l'arc <m>u</m>.
+            </p>
+            <p>
+                La valeur générale de <m>a_m</m> étant
+                <md>
+                    <mrow>\frac{a_1}{\sin.u}\left(\sin.mu - \sin.\overline{m-1}\,u\right)</mrow>
+                </md>
+                on aura, pour satisfaire à la condition <m>a_{n+1} = a_n</m>, l'équation
+                <md>
+                    <mrow>\sin.\overline{n+1}\,u - \sin.u = \sin.nu - \sin.\overline{n-1}\,u,</mrow>
+                </md>
+                d'où l'on tire <m>\sin.nu = 0</m>, ou <m>u = i\frac{\pi}{n}</m>, <m>\pi</m> étant la demi-circonférence
+                et <m>i</m> un nombre entier quelconque, tel que
+                <m>0, 1, 2, 3, 4 \ldots n - 1</m>; on en peut déduire les <m>n</m> valeurs de
+                <m>q</m> ou <m>\frac{hm}{K}</m>. Ainsi toutes les racines de l'équation en <m>h</m>, qui
+                donnent les valeurs de <m>h\, h'\, h''\, h'''</m> sont réelles négatives et
+                fournies par les équations<nbsp/>:
+                <!-- "sin. V" is the versed sine (sin. vers.), as the paragraph above writes it. -->
+                <md>
+                    <mrow>h \amp = -2\frac{k}{m}\sin.\text{V}\left(0\frac{\pi}{n}\right)</mrow>
+                    <mrow>h' \amp = -2\frac{k}{m}\sin.\text{V}\left(1\frac{\pi}{n}\right)</mrow>
+                    <mrow>h'' \amp = -2\frac{k}{m}\sin.\text{V}\left(2\frac{\pi}{n}\right)</mrow>
+                    <mrow>h^{(n-1)} \amp = -2\frac{k}{m}\sin.\text{V}\left(\overline{n-1}\,\frac{\pi}{n}\right)</mrow>
+                </md>
+                Supposons donc qu'on ait divisé la demi-circonférence <m>\pi</m>
+                <!-- page 293 (PDF 325) -->
+                en un nombre <m>n</m> de parties égales, et que l'on prenne pour
+                former l'arc <m>u</m> un nombre entier <m>i</m> de ces parties, <m>i</m> étant
+                moindre que <m>n</m>, on satisfera aux équations différentielles
+                en choisissant pour <m>a</m> une quantité quelconque, et faisant
+                <!-- The k/m of the exponents in the lines for beta and gamma is faint (the m barely printed); read as k/m like the others. -->
+                <md>
+                    <mrow>\alpha \amp = a_1\left(\frac{\sin.u - \sin.0u}{\sin.u}\right)e^{-2\frac{k}{m}t\sin.\text{V}u}</mrow>
+                    <mrow>\beta \amp = a_1\left(\frac{\sin.2u - \sin.1u}{\sin.u}\right)e^{-2\frac{k}{m}t\sin.\text{V}u}</mrow>
+                    <mrow>\gamma \amp = a_1\left(\frac{\sin.3u - \sin.2u}{\sin.u}\right)e^{-2\frac{k}{m}t\sin.\text{V}u}</mrow>
+                    <mrow>\amp \vdots</mrow>
+                    <mrow>\omega \amp = a_1\left(\frac{\sin.nu - \sin.\overline{n-1}\,u}{\sin.u}\right)e^{-2\frac{k}{m}t\sin.\text{V}u}</mrow>
+                </md>
+                Comme il y a un nombre <m>n</m> d'arcs différents que l'on
+                peut prendre pour <m>u</m>, savoir <m>0\frac{\pi}{n}, 1\frac{\pi}{n}, 2\frac{\pi}{n} \ldots \overline{n-1}\,\frac{\pi}{n}</m>. Il y a
+                aussi un nombre <m>n</m> de systèmes de valeurs particulières
+                pour <m>\alpha</m>, <m>\beta</m>, <m>\gamma</m>, <m>\delta</m>, etc. et les valeurs générales de ces variables
+                sont les sommes des valeurs particulières.
+            </p>
+        </subsection>
+
+        <!-- Original: 254. -->
+        <subsection xml:id="ch4-art-254">
+            <title/>
+            <p>
+                On voit d'abord que si l'arc <m>u</m> est nul, les quantités qui
+                multiplient <m>a_1</m> dans les valeurs de <m>\alpha</m>, <m>\beta</m>, <m>\gamma</m>, <m>\delta</m>, etc. deviennent
+                toutes égales à l'unité, car <m>\frac{\sin.u - \sin.0u}{\sin.u}</m> a pour valeur 1
+                lorsque l'arc <m>u</m> est nul; et il en est de même des quantités
+                qui se trouvent dans les équations suivantes. On conclut de
+                là qu'il doit entrer dans les valeurs générales de <m>\alpha, \beta, \gamma, \delta \ldots \omega</m>
+                des termes constants.
+            </p>
+            <!-- page 294 (PDF 326) -->
+            <p>
+                De plus, en ajoutant toutes les valeurs particulières correspondantes
+                de <m>\alpha, \beta, \gamma \ldots</m> etc., on aura
+                <md>
+                    <mrow>\alpha + \beta + \gamma + \delta \ldots\text{ etc.} = a_1\frac{\sin.nu}{\sin.u}\cdot e^{-2\frac{k}{m}t\sin.\text{V}u};</mrow>
+                </md>
+                équation dont le second membre se réduit à 0 toutes les
+                fois que l'arc <m>u</m> n'est pas nul; mais dans ce cas on trouvera
+                <m>n</m> pour la valeur de <m>\frac{\sin.nu}{\sin.u}</m>. On a donc en général
+                <md>
+                    <mrow>\alpha + \beta + \gamma + \delta + \ldots\text{ etc.} = na_1;</mrow>
+                </md>
+                or les valeurs initiales des variables étant <m>a, b, c, d \ldots</m> etc.,
+                il est nécessaire que l'on ait <m>na_1 = a + b + c + d +</m> etc.; il
+                en résulte que le terme constant qui doit entrer dans chacune
+                des valeurs générales de
+                <md>
+                    <mrow>\alpha, \beta, \gamma, \delta \ldots \omega\text{ est }\frac{1}{n}(a + b + c + d + \text{etc.}),</mrow>
+                </md>
+                c'est-à-dire, la température moyenne entre toutes les températures
+                initiales.
+            </p>
+            <p>
+                Quant aux valeurs générales de <m>\alpha, \beta, \gamma \ldots \omega</m>, elles sont exprimées
+                par les équations suivantes<nbsp/>:
+                <!-- As printed: the denominator of the third term is sin. u (not sin. u''). -->
+                <md>
+                    <mrow>\alpha = \frac{1}{n}(a + b + c + \text{etc.}) + a_1\left(\frac{\sin.u - \sin.0u}{\sin.u}\right)e^{-2\frac{k}{m}t\sin.\text{V}.u}</mrow>
+                    <mrow>\qquad + b_1\frac{\sin.u' - \sin.0.u'}{\sin.u'}e^{-2\frac{k}{m}t\sin.\text{V}.u'}</mrow>
+                    <mrow>\qquad + c_1\frac{\sin.u'' - \sin.0.u''}{\sin.u}e^{-2\frac{k}{m}t\sin.\text{V}.u''} + \text{etc.}</mrow>
+                </md>
+                <!-- page 295 (PDF 327) -->
+                <md>
+                    <mrow>\beta = \frac{1}{n}(a + b + c + \text{etc.}) + a_1\left(\frac{\sin.2u - \sin.u}{\sin.u}\right)e^{-2\frac{k}{m}t\sin.\text{V}u}</mrow>
+                    <mrow>\qquad + b_1\left(\frac{\sin.2u' - \sin.u'}{\sin.u'}\right)e^{-2\frac{k}{m}t\sin.\text{V}u'}</mrow>
+                    <mrow>\qquad + c_1\left(\frac{\sin.2u'' - \sin.u''}{\sin.u''}\right)e^{-2\frac{k}{m}t\sin.\text{V}u''} + \text{etc.}</mrow>
+                </md>
+                <!-- As printed (zoomed at 600 dpi): this block begins with delta where gamma is meant, its first -->
+                <!-- fraction is (sin. 3u - sin. u), the exponent of the second line ends sin. V u'', and the third -->
+                <!-- numerator is sin. 3u'' - sin. 3u'.  The m of the first exponent is faint. -->
+                <md>
+                    <mrow>\delta = \frac{1}{n}(a + b + c + \text{etc.}) + a_1\left(\frac{\sin.3u - \sin.u}{\sin.u}\right)e^{-2\frac{k}{m}t\sin.\text{V}u}</mrow>
+                    <mrow>\qquad + b_1\frac{\sin.3u' - \sin.2u'}{\sin.u'}e^{-2\frac{k}{m}t\sin.\text{V}u''}</mrow>
+                    <mrow>\qquad + c_1\frac{\sin.3u'' - \sin.3u'}{\sin.u''}e^{-2\frac{k}{m}t\sin.\text{V}u''} + \text{etc.}</mrow>
+                </md>
+                <md>
+                    <mrow>\omega = \frac{1}{n}(a + b + c + \text{etc.}) + a_1\frac{\sin.nu - \sin.\overline{n-1}.u}{\sin.u}e^{-2\frac{k}{m}t\sin.\text{V}u}</mrow>
+                    <mrow>\qquad + b_1\frac{\sin.nu' - \sin.\overline{n-1}.u'}{\sin.u'}e^{-2\frac{k}{m}t\sin.\text{V}u'}</mrow>
+                    <mrow>\qquad + c_1\frac{\sin.nu'' - \sin.\overline{n-1}.u''}{\sin.u''}e^{-2\frac{k}{m}t\sin.\text{V}u''} + \text{etc.}</mrow>
+                </md>
+            </p>
+        </subsection>
+
+        <!-- Original: 255. -->
+        <subsection xml:id="ch4-art-255">
+            <title/>
+            <p>
+                Pour déterminer les constantes <m>a_1\, b_1\, c_1\, d_1 \ldots</m> etc., il faut
+                considérer l'état initial du système. En effet, lorsque le
+                temps est nul les valeurs de <m>\alpha, \beta, \gamma, \delta \ldots</m> etc., doivent être
+                égales à <m>a, b, c, d</m> etc.; on aura donc <m>n</m> équations semblables
+                pour déterminer les <m>n</m> constantes. Les quantités
+                <md>
+                    <mrow>\sin.u - \sin.0u,\ \sin.2u - \sin.u,\ \sin.3u - \sin.2u, \ldots</mrow>
+                    <mrow>\qquad\qquad \sin.nu - \sin.\overline{n-1}.u,</mrow>
+                </md>
+                <!-- page 296 (PDF 328) -->
+                peuvent être indiquées de cette manière,
+                <md>
+                    <mrow>\Delta\sin.0u,\ \Delta\sin.u,\ \Delta\sin.2u,\ \Delta\sin.3u,\ \Delta\sin4u \ldots \Delta\sin.\overline{n-1}\,u;</mrow>
+                </md>
+                les équations propres à déterminer les constantes sont, en
+                représentant par <m>\mathrm{c}</m> la température moyenne initiale,
+                <!-- The page sets some c's upright (c_1 throughout, the left side of the third line, and the c of the -->
+                <!-- sentence above), others italic (the c after each sign =): kept as printed, the upright ones as \mathrm{c}. -->
+                <!-- As printed: the denominator of the last term of the line for d is sin. u. -->
+                <md>
+                    <mrow>a \amp = c + a_1 + b_1 + \mathrm{c}_1 + \text{etc.}</mrow>
+                    <mrow>b \amp = c + a_1\frac{\Delta\sin.u}{\sin.u} + b_1\frac{\Delta\sin.u'}{\sin.u'} + \mathrm{c}_1\frac{\Delta\sin.u''}{\sin.u''} + \text{etc.}</mrow>
+                    <mrow>\mathrm{c} \amp = c + a_1\frac{\Delta\sin.2u}{\sin.u} + b_1\frac{\Delta\sin.2u'}{\sin.u'} + \mathrm{c}_1\frac{\Delta\sin.2u''}{\sin.u''} + \text{etc.}</mrow>
+                    <mrow>d \amp = c + a_1\frac{\Delta\sin.3u}{\sin.u} + b_1\frac{\Delta\sin.3u'}{\sin.u'} + \mathrm{c}_1\frac{\Delta\sin.3u''}{\sin.u} + \text{etc.}</mrow>
+                    <mrow>\amp \text{etc.}</mrow>
+                </md>
+            </p>
+            <p>
+                Les quantités <m>a_1\, b_1\, c_1\, d_1</m> et <m>\mathrm{c}</m> étant déterminées par ces
+                équations, on connaît entièrement les valeurs des variables
+                <m>\alpha, \beta, \gamma, \delta \ldots \omega</m>.
+            </p>
+            <p>
+                On peut effectuer en général l'élimination des inconnues
+                dans ces équations, et déterminer les valeurs des quantités
+                <m>a_1\, b_1\, c_1\, d_1</m> etc., même lorsque le nombre des équations est
+                infini; on emploiera ce procédé d'élimination dans les articles
+                suivants.
+            </p>
+        </subsection>
+
+        <!-- Original: 256. -->
+        <subsection xml:id="ch4-art-256">
+            <title/>
+            <p>
+                En examinant les équations qui donnent les valeurs générales
+                des variables <m>\alpha, \beta, \gamma \ldots \omega</m>, on voit que le temps
+                venant à augmenter les termes qui se succèdent dans la
+                valeur de chaque variable décroissent très-inégalement<nbsp/>: car
+                les valeurs de <m>u, u', u'', u'''</m>, etc. étant
+                <!-- As printed: omega (no bar) where pi is meant, zoomed at 600 dpi. -->
+                <md>
+                    <mrow>1.\frac{\omega}{n},\ 2.\frac{\omega}{n},\ 3.\frac{\omega}{n},\ 4.\frac{\omega}{n},\text{ etc.},</mrow>
+                </md>
+                <!-- page 297 (PDF 329) -->
+                <!-- As printed: the fourth exponent shows a single prime (sin. V u'), zoomed. -->
+                les exposants <m>\sin.\text{V}u, \sin.\text{V}u', \sin.\text{V}u'', \sin.\text{V}u'</m>, etc. deviennent
+                de plus en plus grands. Si l'on suppose que le temps <m>t</m> est
+                infini, le premier terme de chaque valeur subsiste seul, et
+                la température de chacune des masses devient égale à la
+                température moyenne <m>\frac{1}{n}(a + b + c + \ldots\text{ etc.})</m>. Lorsque le
+                temps <m>t</m> augmente continuellement chacun des termes de la
+                valeur d'une des variables, diminue proportionnellement
+                aux puissances successives d'une fraction qui est, pour le
+                second terme <m>e^{-2\frac{k}{m}\sin.\text{V}u}</m>, pour le troisième terme<ellipsis/>
+                <m>e^{-2\frac{k}{m}\sin.\text{V}u'}</m>, ainsi de suite. La plus grande de ces fractions
+                étant celle qui répond à la moindre des valeurs de <m>u</m>,
+                il s'ensuit que, pour connaître la loi que suivent les derniers
+                changements de température, on ne doit considérer
+                que les deux premiers termes<nbsp/>: car tous les autres deviennent
+                incomparablement plus petits à mesure que le temps <m>t</m>
+                augmente. Les dernières variations de température <m>\alpha, \beta, \gamma, \delta</m>,
+                etc., sont donc exprimées par les équations suivantes<nbsp/>:
+                <md>
+                    <mrow>\alpha = \frac{1}{n}(a + b + c + d,\text{ etc.}) + a_1\left(\frac{\sin.u - \sin.0.u}{\sin.u}\right)e^{-2\frac{k}{m}t\sin.\text{V}.u}</mrow>
+                    <mrow>\beta = \frac{1}{n}(a + b + c + d,\text{ etc.}) + a_1\left(\frac{\sin.2u - \sin.u}{\sin.u}\right)e^{-2\frac{k}{m}t\sin.\text{V}.u}</mrow>
+                    <mrow>\gamma = \frac{1}{n}(a + b + c + d,\text{ etc.}) + a_1\left(\frac{\sin.3u - \sin.2u}{\sin.u}\right)e^{-2\frac{k}{m}t\sin.\text{V}.u}</mrow>
+                    <mrow>\text{etc.}</mrow>
+                </md>
+            </p>
+        </subsection>
+
+        <!-- Original: 257. -->
+        <subsection xml:id="ch4-art-257">
+            <title/>
+            <p>
+                Si l'on divise la demi-circonférence en un nombre <m>n</m> de
+                parties égales, et qu'ayant abaissé les sinus, on prenne les
+                <!-- page 298 (PDF 330) -->
+                différences entre deux sinus consécutifs; ces <m>n</m> différences
+                seront proportionnelles aux coëfficients de <m>e^{-2\frac{k}{m}t\sin.\text{V}u}</m> ou
+                aux seconds termes des valeurs de <m>\alpha, \beta, \gamma \ldots \omega</m>. C'est pourquoi
+                les dernières valeurs de <m>\alpha, \beta, \gamma \ldots \omega</m> sont telles que les différences
+                entre ces températures finales et la température
+                moyenne initiale <m>\frac{1}{n}(a + b + c + \text{etc.})</m> sont toujours proportionnelles
+                aux différences des sinus consécutifs. De quelque
+                manière que les masses aient d'abord été échauffées, la distribution
+                de la chaleur s'opère à la fin suivant une loi constante.
+                Si l'on mesurait les températures dans les derniers
+                instants, où elles diffèrent peu de la température moyenne,
+                on observerait que la différence entre la température d'une
+                masse quelconque et cette température moyenne, décroît
+                continuellement comme les puissances successives de la
+                même fraction; et, en comparant entre elles les températures
+                des différentes masses prises pour un même instant, on verrait
+                que ces différences entre les températures actuelles et
+                la température moyenne, sont proportionnelles aux différences
+                des sinus consécutifs, la demi-circonférence étant
+                divisée en un nombre <m>n</m> de parties égales.
+            </p>
+        </subsection>
+
+        <!-- Original: 258. -->
+        <subsection xml:id="ch4-art-258">
+            <title/>
+            <p>
+                Si l'on suppose que les masses qui se communiquent la
+                chaleur sont en nombre infini, on trouve pour l'arc <m>u</m> une
+                valeur infiniment petite; alors les différences des sinus consécutifs,
+                prises dans le cercle, sont proportionnelles aux
+                cosinus des arcs correspondants<nbsp/>: car <m>\frac{\sin.mu - \sin.\overline{m-1}.u}{\sin.u}</m>
+                équivaut à <m>\cos.mu</m>. lorsque l'arc <m>u</m> est infiniment petit.
+                <!-- page 299 (PDF 331) -->
+                Dans ce cas, les quantités dont les températures prises au
+                même instant, diffèrent de la température moyenne à laquelle
+                elles doivent toutes parvenir, sont proportionnelles
+                aux cosinus qui correspondent aux différents points de la
+                circonférence divisée en une infinité de parties égales. Si les
+                masses qui se transmettent la chaleur sont situées à distances
+                égales les unes des autres sur le périmètre de la demi-circonférence
+                <m>\pi</m>, le cosinus de l'arc à l'extrémité duquel une
+                masse quelconque est placée, est la mesure de la quantité
+                dont la température de cette masse diffère encore de la température
+                moyenne. Ainsi le corps placé au milieu de tous les
+                autres est celui qui parvient le plus promptement à cette
+                température moyenne; ceux qui se trouvent situés d'un
+                même côté du milieu ont tous une température excédente,
+                et qui surpasse d'autant plus la température moyenne, qu'ils
+                sont plus éloignés du milieu; les corps qui sont placés de
+                l'autre côté, ont tous une température moindre que la température
+                moyenne, et ils s'en écartent autant que ceux du
+                côté opposé, mais dans un sens contraire. Enfin ces différences,
+                soit positives, soit négatives, décroissent toutes en
+                même temps, et proportionnellement aux puissances successives
+                de la même fraction; en sorte qu'elles ne cessent pas
+                d'être représentées au même instant par les valeurs des
+                cosinus d'une même demi-circonférence. Telle est en général,
+                et si l'on en excepte les cas singuliers, la loi à laquelle
+                sont assujéties les dernières températures. L'état initial du
+                système ne change point ces résultats. Nous allons présentement
+                traiter une troisième question du même genre que
+                les précédentes, et dont la solution nous fournira plusieurs
+                remarques utiles.
+            </p>
+        </subsection>
+
+        <!-- page 300 (PDF 332) -->
+        <!-- Original: 259. -->
+        <subsection xml:id="ch4-art-259">
+            <title/>
+            <p>
+                On suppose un nombre <m>n</m> de masses prismatiques égales,
+                placées à des distances égales sur la circonférence d'un cercle.
+                Tous ces corps qui jouissent d'une conducibilité parfaite,
+                ont actuellement des températures connues, différentes
+                pour chacun d'eux; ils ne laissent échapper à leur
+                surface aucune partie de la chaleur qu'ils contiennent; une
+                tranche infiniment mince se sépare de la première masse
+                pour se réunir à la seconde, qui est placée vers la droite;
+                dans le même temps une tranche
+                <!-- As printed: "parelèle". -->
+                parelèle se sépare de la
+                seconde masse en se portant de gauche à droite, et se joint
+                à la troisième; il en est de même de toutes les autres masses,
+                de chacune desquelles une tranche infiniment mince se sépare
+                au même instant, et se joint à la masse suivante. Enfin, les
+                mêmes tranches reviennent immédiatement après, et se réunissent
+                aux corps dont elles avaient été détachées. On suppose
+                que la chaleur se propage entre les masses au moyen
+                de ces mouvements alternatifs, qui s'accomplissent deux fois
+                pendant chaque instant d'une égale durée; il s'agit de trouver
+                suivant quelle loi les températures varient, c'est-à-dire que,
+                les valeurs initiales des températures étant données, il faut
+                connaître après un temps quelconque la nouvelle température
+                de chacune des masses.
+            </p>
+            <p>
+                On désignera par <m>a_1\, a_2\, a_3 \ldots a_i \ldots a_n</m> les températures initiales
+                dont les valeurs sont arbitraires, et par <m>\alpha_1\, \alpha_2\, \alpha_3 \ldots \alpha_i \ldots \alpha_n</m>
+                les valeurs de ces mêmes températures après le temps écoulé
+                <m>t</m>. Il est visible que chacune des quantités <m>\alpha</m> est une fonction
+                du temps <m>t</m> et de toutes les valeurs initiales <m>a_1\, a_2\, a_3 \ldots a_n</m><nbsp/>: ce
+                sont ces fonctions qu'il s'agit de déterminer.
+            </p>
+        </subsection>
+
+        <!-- page 301 (PDF 333) -->
+        <!-- Original: 260. -->
+        <subsection xml:id="ch4-art-260">
+            <title/>
+            <p>
+                On représentera par <m>\omega</m> la masse infiniment petite de la
+                tranche qui se porte d'un corps à l'autre. On remarquera en
+                premier lieu que lorsque les tranches ont été séparées des
+                masses dont elles faisaient partie, et mises respectivement
+                en contact avec les masses placées vers la droite, les quantités
+                de chaleur contenue dans les différents corps sont
+                <!-- The end of the line runs into the margin: the subscript of the last alpha shows only "n-" (read n-1). -->
+                <md>
+                    <mrow>(m - \omega)\alpha_1 + \omega\alpha_n,\ (m - \omega)\alpha_2 + \omega\alpha_1,\ (m - \omega)\alpha_3 + \omega\alpha_2 \ldots,\ (m - \omega)\alpha_n + \omega\alpha_{n-1}</mrow>
+                </md>
+                en divisant chacune de ces quantités de chaleur par la
+                masse <m>m</m>, on aura pour les nouvelles valeurs des températures
+                <!-- The subscript of the first alpha did not print (read 1). -->
+                <md>
+                    <mrow>\alpha_1 + \frac{\omega}{m}(\alpha_n - \alpha_1),\ \alpha_2 + \frac{\omega}{m}(\alpha_1 - \alpha_2),\ \alpha_3 + \frac{\omega}{m}(\alpha_2 - \alpha_3)</mrow>
+                    <mrow>\qquad\qquad \alpha_i + \frac{\omega}{m}(\alpha_{i-1} - \alpha_i)\text{ et }\alpha_n + \frac{\omega}{m}(\alpha_{n-1} - \alpha_n);</mrow>
+                </md>
+                c'est-à-dire que, pour trouver le nouvel état de la température
+                après le premier contact, il faut ajouter à la valeur
+                qu'elle avait auparavant le produit de <m>\frac{\omega}{m}</m> par l'excès de la
+                température du corps dont la tranche s'est séparée sur celle
+                du corps auquel s'est jointe. On trouvera, par la même
+                règle, que les températures, après le second contact, sont
+                <!-- This display is very faintly printed: several subscripts and the closing parentheses of the -->
+                <!-- last three lines are barely visible or not visible at all.  They are read from the pattern of the -->
+                <!-- terms that did print. UNREADABLE: PDF page 333, subscripts in the second terms of lines 1, 2 and 4, -->
+                <!-- and the closing parentheses of lines 2-4. -->
+                <md>
+                    <mrow>\alpha_1 + \frac{\omega}{m}(\alpha_n - \alpha_1) + \frac{\omega}{m}(\alpha_2 - \alpha_1)</mrow>
+                    <mrow>\alpha_2 + \frac{\omega}{m}(\alpha_1 - \alpha_2) + \frac{\omega}{m}(\alpha_3 - \alpha_2)</mrow>
+                    <mrow>\alpha_i + \frac{\omega}{m}(\alpha_{i-1} - \alpha_i) + \frac{\omega}{m}(\alpha_{i+1} - \alpha_i)</mrow>
+                    <mrow>\alpha_n + \frac{\omega}{m}(\alpha_{n-1} - \alpha_n) + \frac{\omega}{m}(\alpha_1 - \alpha_n)</mrow>
+                </md>
+            </p>
+            <!-- page 302 (PDF 334) -->
+            <p>
+                Le temps étant divisé en instants égaux, on désignera
+                par <m>dt</m> la durée de cet instant, et si l'on suppose que <m>\omega</m>
+                soit contenu dans un nombre <m>k</m> d'unités de masse autant de
+                fois que <m>dt</m> est contenu dans l'unité de temps, on aura
+                <m>\omega = k\,dt</m>. En appelant <m>d\alpha_1 \ldots d\alpha_2 \ldots d\alpha_3 \ldots d\alpha_i \ldots d\alpha_n</m> les
+                accroissements infiniment petits que reçoivent
+                <!-- As printed: "pendent". -->
+                pendent l'instant
+                <m>dt</m> les températures <m>\alpha_1, \alpha_2 \ldots \alpha_i, \alpha_n</m>, on aura les équations
+                différentielles suivantes<nbsp/>:
+                <!-- As printed (zoomed at 600 dpi): an italic a_n in the first line, and d alpha without subscript in the second. -->
+                <md>
+                    <mrow>d\alpha_1 \amp = \frac{k}{m}\,dt\,(a_n - 2\alpha_1 + \alpha_2)</mrow>
+                    <mrow>d\alpha \amp = \frac{k}{m}\,dt\,(\alpha_1 - 2\alpha_2 + \alpha_3)</mrow>
+                    <mrow>\amp \vdots</mrow>
+                    <mrow>d\alpha_i \amp = \frac{k}{m}\,dt\,(\alpha_{i-1} - 2\alpha_i + \alpha_{i+1})</mrow>
+                    <mrow>\amp \vdots</mrow>
+                    <mrow>d\alpha_{n-1} \amp = \frac{k}{m}\,dt\,(\alpha_{n-2} - 2\alpha_{n-1} + \alpha_n)</mrow>
+                    <mrow>d\alpha_n \amp = \frac{k}{m}\,dt\,(\alpha_{n-1} - 2\alpha_n + \alpha_{n+1})</mrow>
+                </md>
+            </p>
+        </subsection>
+
+        <!-- Original: 261. -->
+        <subsection xml:id="ch4-art-261">
+            <title/>
+            <p>
+                Pour résoudre ces équations, on supposera en premier
+                lieu, suivant la méthode connue
+                <md>
+                    <mrow>\alpha_1 \amp = b_1e^{ht}</mrow>
+                    <mrow>\alpha_2 \amp = b_2e^{ht}</mrow>
+                    <mrow>\alpha_3 \amp = b_3e^{ht}</mrow>
+                    <mrow>\amp \vdots</mrow>
+                    <mrow>\alpha_i \amp = b_ie^{ht}</mrow>
+                    <mrow>\amp \vdots</mrow>
+                    <mrow>\alpha_n \amp = b_ne^{ht}.</mrow>
+                </md>
+                <!-- page 303 (PDF 335) -->
+                Les quantités <m>b_1\, b_2\, b_3 \ldots b_n</m> sont des constantes indéterminées,
+                ainsi que l'exposant <m>h</m>. Il est facile de voir que ces
+                <!-- As printed: italic a's (for alpha) in "a_1 a_2 a_3 ... a_n". -->
+                valeurs de <m>a_1\, a_2\, a_3 \ldots a_n</m> satisfont aux équations différentielles,
+                si l'on a les conditions suivantes<nbsp/>:
+                <!-- Faint print: the subscripts of b_2 (line 2, left), b_{n-1} (line 4, left) and the last b_n of line 4, -->
+                <!-- and some closing parentheses, barely printed; read from the pattern. -->
+                <md>
+                    <mrow>b_1h \amp = \frac{k}{m}(b_n - 2b_1 + b_2)</mrow>
+                    <mrow>b_2h \amp = \frac{k}{m}(b_1 - 2b_2 + b_3)</mrow>
+                    <mrow>\amp \vdots</mrow>
+                    <mrow>b_ih \amp = \frac{k}{m}(b_{i-1} - 2b_i + b_{i+1})</mrow>
+                    <mrow>\amp \vdots</mrow>
+                    <mrow>b_{n-1}h \amp = \frac{k}{m}(b_{n-2} - 2b_{n-1} + b_n)</mrow>
+                    <mrow>b_nh \amp = \frac{k}{m}(b_{n-1} - 2b_n + b_{n+1}),</mrow>
+                </md>
+                soit <m>q = \frac{hm}{k}</m>, on aura, en commençant par la dernière équation,
+                <!-- Faint print: the last subscripts of lines 1-3 and 4 are partly broken; read from the pattern. -->
+                <md>
+                    <mrow>b_1 \amp = b_n(q + 2) - b_{n-1}</mrow>
+                    <mrow>b_2 \amp = b_1(q + 2) - b_n</mrow>
+                    <mrow>b_3 \amp = b_2(q + 2) - b_1</mrow>
+                    <mrow>\amp \vdots</mrow>
+                    <mrow>b_i \amp = b_{i-1}(q + 2) - b_{i-2}</mrow>
+                    <mrow>\amp \vdots</mrow>
+                    <mrow>b_n \amp = b_{n-1}(q + 2) - b_{n-2}.</mrow>
+                </md>
+                Il en résulte que l'on peut prendre pour <m>b_1\, b_2\, b_3 \ldots b_i \ldots b_n</m>,
+                les <m>n</m> sinus consécutifs que l'on obtient en divisant la circonférence
+                entière <m>2\pi</m> en un nombre <m>n</m> de parties égales.
+                En effet, en appelant <m>u</m> l'arc. <m>2\frac{\pi}{n}</m>, les quantités
+                <md>
+                    <mrow>\sin.0u,\ \sin.1u,\ \sin.2u,\ \sin.3u \ldots\ \sin.\overline{n-1}\,u</mrow>
+                </md>
+                <!-- page 304 (PDF 336) -->
+                qui sont en nombre <m>n</m> appartiennent, comme on le sait, à
+                une série récurrente dont l'échelle de relation a deux termes,
+                savoir<nbsp/>: <m>2\cos.u</m> et <m>-1</m>; en sorte que l'on a toujours la condition
+                <m>\sin.iu = 2\cos.u.\sin.(i - 1)u. - \sin.(i - 2)u</m>. On
+                prendra donc pour <m>b_1, b_2, b_3 \ldots b_i \ldots b_n</m> les quantités
+                <m>\sin.0u, \sin.1u, \sin.2u \ldots \sin.\overline{n-1}\,u</m> et l'on aura ensuite
+                <m>q + 2 = 2\cos.u</m> ou <m>q = -\sin.\text{V}.(u)</m> ou
+                <!-- As printed: b (for h). -->
+                <m>b = -2\sin.\text{V}\left(2\frac{\pi}{n}\right)</m>. On a mis précédemment la lettre <m>q</m> au
+                lieu de <m>\frac{hm}{k}</m> en sorte que la valeur de <m>h</m> est <m>\frac{2k}{m}\sin.\text{V}\left(\frac{2\pi}{n}\right)</m>,
+                en substituant dans les équations ces valeurs de <m>b_i</m> et de <m>h</m>,
+                on aura
+                <!-- As printed: no bar over n - 1 in the last line. -->
+                <md>
+                    <mrow>\alpha_1 \amp = \sin.0.u.e^{-2\frac{k}{m}t\sin.\text{V}.2\frac{\pi}{n}}</mrow>
+                    <mrow>\alpha_2 \amp = \sin.1.u.e^{-2\frac{k}{m}t\sin.\text{V}.2\frac{\pi}{n}}</mrow>
+                    <mrow>\alpha_3 \amp = \sin.2.u.e^{-2\frac{k}{m}t\sin.\text{V}.2\frac{\pi}{n}}</mrow>
+                    <mrow>\alpha_n \amp = \sin.n - 1.u.e^{-2\frac{k}{m}t\sin.\text{V}.2\frac{\pi}{n}}.</mrow>
+                </md>
+            </p>
+        </subsection>
+
+        <!-- Original: 262. -->
+        <subsection xml:id="ch4-art-262">
+            <title/>
+            <p>
+                Ces dernières équations ne fournissent qu'une solution
+                très-particulière de la question proposée<nbsp/>: car si l'on suppose
+                <m>t = 0</m>, on aura, pour les valeurs initiales de <m>\alpha_1, \alpha_2, \alpha_3 \ldots \alpha_n</m>,
+                les quantités <m>\sin.0u, \sin.1u, \sin.2u \ldots \sin.\overline{n-1}\,u</m> qui en
+                général diffèrent des valeurs données <m>a_1, a_2, a_3 \ldots a_n</m><nbsp/>: mais
+                la solution précédente mérite d'être remarquée parce qu'elle
+                exprime, comme on le verra par la suite, une circonstance
+                <!-- page 305 (PDF 337) -->
+                qui appartient à tous les cas possibles, et représente les
+                dernières variations des températures. On voit par cette
+                solution que, si les températures initiales <m>a_1\, a_2\, a_3 \ldots a_n</m>
+                étaient proportionnelles aux sinus
+                <md>
+                    <mrow>\sin.0.2\frac{\pi}{n},\ \sin.1.2\frac{\pi}{n},\ \sin.2.2\frac{\pi}{n} \ldots \sin.\overline{n-1}.2\frac{\pi}{n},</mrow>
+                </md>
+                elles demeureraient continuellement proportionnelles à ces
+                mêmes sinus, et l'on aurait les équations
+                <md>
+                    <mrow>\alpha_1 \amp = a_1e^{-ht}\qquad\text{et}\qquad h = 2\frac{k}{m}\sin.\text{V}.2\frac{\pi}{n}</mrow>
+                    <mrow>\alpha_2 \amp = a_2e^{-ht}</mrow>
+                    <mrow>\alpha_3 \amp = a_3e^{-ht}</mrow>
+                    <mrow>\amp \vdots</mrow>
+                    <mrow>\alpha_n \amp = a_ne^{-ht}.</mrow>
+                </md>
+                C'est pourquoi si les masses qui sont placées à distances
+                égales sur la circonférence du cercle, avaient des températures
+                initiales proportionnelles aux perpendiculaires
+                abaissées sur le diamètre qui passe par le premier point;
+                les températures varieraient avec le temps en demeurant
+                proportionnelles à ces perpendiculaires, et ces températures
+                diminueraient toutes à-la-fois comme les termes d'une
+                même progression géométrique dont la raison est la fraction
+                <m>e^{-2\frac{k}{m}\sin.\text{V}.2\frac{\pi}{n}}</m>.
+            </p>
+        </subsection>
+
+        <!-- Original: 263. -->
+        <subsection xml:id="ch4-art-263">
+            <title/>
+            <p>
+                Pour former la solution générale, on remarquera en premier
+                lieu que l'on pourrait prendre pour <m>b_1, b_2, b_3 \ldots b_n</m>
+                les <m>n</m> cosinus correspondants aux points de division de la
+                <!-- page 306 (PDF 338) -->
+                circonférence partagée en un nombre <m>n</m> de parties égales.
+                <!-- The first term is printed "cos. ou", the 0u set upright like the word "ou". -->
+                Ces quantités <m>\cos.0u, \cos.1u, \cos.2u \ldots \cos.\overline{n-1}\,u</m> dans
+                lesquelles <m>u</m> désigne
+                <!-- As printed: "l'art." (for l'arc). -->
+                l'art. <m>2\frac{\pi}{n}</m> forment aussi une série recurrente
+                dont l'échelle de relation a les deux termes <m>2\cos.u</m> et
+                <m>-1</m>, c'est pourquoi l'on pourrait prendre pour satisfaire aux
+                équations différentielles, les équations suivantes<nbsp/>:
+                <md>
+                    <mrow>\alpha_1 \amp = \cos.0.u\,e^{-2\frac{k}{m}t\sin.\text{V}.u}</mrow>
+                    <mrow>\alpha_2 \amp = \cos.1.u\,e^{-2\frac{k}{m}t\sin.\text{V}.u}</mrow>
+                    <mrow>\alpha_3 \amp = \cos.2u.e^{-2\frac{k}{m}t\sin.\text{V}.u}</mrow>
+                    <mrow>\amp \vdots</mrow>
+                    <mrow>\alpha_n \amp = \cos.\overline{n-1}\,u.e^{-2\frac{k}{m}t\sin.\text{V}.u}.</mrow>
+                </md>
+            </p>
+            <p>
+                Indépendamment des deux solutions précédentes, on
+                pourrait choisir pour les valeurs de <m>b_1\, b_2\, b_3 \ldots b_n</m> les quantités
+                <md>
+                    <mrow>\sin.0.2u,\ \sin.1.2u,\ \sin.2.2u,\ \sin.3.2u \ldots \sin.\overline{n-1}.2u</mrow>
+                </md>
+                ou celles-ci,
+                <md>
+                    <mrow>\cos.0.2u,\ \cos.1.2u,\ \cos.2.2u,\ \cos.3.2u \ldots \cos.\overline{n-1}.2u.</mrow>
+                </md>
+                En effet, chacune de ces séries est recurrente et formée de
+                <m>n</m> termes; l'échelle de relation a les deux termes <m>2\cos.2u</m> et
+                <m>-1</m>; et, si l'on continuait la série au-delà de <m>n</m> termes, on
+                en trouverait <m>n</m> autres, qui seraient respectivement égaux
+                aux <m>n</m> précédents. En général, si l'on désigne par <m>u_1\, u_2\, u_3 \ldots u_i \ldots u_n</m>
+                les arcs <m>0.2\frac{\pi}{n}, 1.\frac{2\pi}{n}, 2\frac{2\pi}{n}, 3.\frac{2\pi}{n}, \ldots (n - 1)\frac{2\pi}{n}</m> etc., on pourra
+                <!-- page 307 (PDF 339) -->
+                prendre pour les valeurs de <m>b_1\, b_2\, b_3 \ldots b_n</m> les <m>n</m> quantités
+                <md>
+                    <mrow>\sin.0.u_i,\ \sin.1.u_i,\ \sin.2u_i,\ \sin.3.u_i \ldots \sin.\overline{n-1}.u_i</mrow>
+                </md>
+                ou celles-ci,
+                <md>
+                    <mrow>\cos.0.u_i,\ \cos.1.u_i,\ \cos.2u_i,\ \cos.3.u_i \ldots \cos.\overline{n-1}.u_i</mrow>
+                </md>
+                la valeur de <m>h</m> correspondante à chacune de ces séries est
+                donnée par l'équation <m>h = -2\frac{k}{m}\sin.\text{V}.u_i</m>.
+            </p>
+            <p>
+                On peut donner à <m>i</m> <m>n</m> valeurs différentes, depuis <m>i = 1</m> jusqu'à
+                <m>i = n</m>. En substituant ces valeurs de <m>b_1\, b_2\, b_3 \ldots b_n</m> dans
+                les équations de l'<xref ref="ch4-art-261" text="custom">art. 261</xref>; on aura, pour satisfaire aux équations
+                différentielles de l'<xref ref="ch4-art-260" text="custom">art. 260</xref>, les résultats suivants<nbsp/>:
+                <!-- The page sets the two systems side by side, "ou" between their first lines. Several subscripts i are faint. -->
+                <md>
+                    <mrow>\alpha_1 = \sin.0.u_i\,e^{-2\frac{k}{m}t\sin.\text{V}.u_i}\quad\text{ou}\quad \alpha_1 = \cos.0.u_i\,e^{-2\frac{k}{m}t\sin.\text{V}.u_i}</mrow>
+                    <mrow>\alpha_2 = \sin.1.u_i\,e^{-2\frac{k}{m}t\sin.\text{V}.u_i}\qquad\qquad \alpha_2 = \cos.1.u_i\,e^{-2\frac{k}{m}t\sin.\text{V}.u_i}</mrow>
+                    <mrow>\alpha_3 = \sin.2.u_i\,e^{-2\frac{k}{m}t\sin.\text{V}.u_i}\qquad\qquad \alpha_3 = \cos.2.u_i\,e^{-2\frac{k}{m}t\sin.\text{V}.u_i}</mrow>
+                    <mrow>\vdots\qquad\qquad\qquad\qquad\qquad\qquad \vdots</mrow>
+                    <mrow>\alpha_n = \sin.\overline{n-1}\,u_i\,e^{-2\frac{k}{m}t\sin.\text{V}.u_i}\qquad \alpha_n = \cos.\overline{n-1}.u_i\,e^{-2\frac{k}{m}t\sin.\text{V}.u_i}</mrow>
+                </md>
+            </p>
+        </subsection>
+
+        <!-- Original: 264. -->
+        <subsection xml:id="ch4-art-264">
+            <title/>
+            <p>
+                On satisferait également aux équations de l'<xref ref="ch4-art-260" text="custom">art. 260</xref> en
+                composant les valeurs de chacune des variables <m>\alpha_1\, \alpha_2\, \alpha_3 \ldots \alpha_n</m>
+                de la somme de plusieurs valeurs particulières que l'on aurait
+                trouvées pour cette même variable, et l'on peut aussi
+                multiplier par des coëfficients constants quelconques, chacun
+                des termes qui entrent dans la valeur générale d'une des variables.
+                <!-- page 308 (PDF 340) -->
+                Il suit de là qu'en désignant par <m>A_1B_1\, A_2B_2\, A_3B_3 \ldots A_nB_n</m>
+                des coëfficients quelconques, on pourra prendre, pour
+                exprimer la valeur générale d'une des variables, par exemple,
+                <!-- As printed: an italic a (alpha in the display below). -->
+                de <m>a_{m+1}</m> l'équation
+                <md>
+                    <mrow>\alpha_{m+1} = (A_1\sin.mu_1 + B_1\cos.mu_1)e^{-2\frac{k}{m}t.\sin.\text{V}.u_1}</mrow>
+                    <mrow>\qquad + (A_2\sin.mu_2 + B_2\cos.mu_2)e^{-2\frac{k}{m}t.\sin.\text{V}.u_2}</mrow>
+                    <mrow>\qquad \ldots + (A_n\sin.mu_n + B_n\cos.mu_n)e^{-2\frac{k}{m}t.\sin.\text{V}.u_n}.</mrow>
+                </md>
+                Les quantités <m>A_1\, A_2\, A_3 \ldots A_n</m>, <m>B_1\, B_2\, B_3\, B_n</m> qui entrent dans
+                cette équation, sont arbitraires, et les arcs <m>u_1\, u_2\, u_3 \ldots u_n</m>
+                sont donnés par les équations
+                <md>
+                    <mrow>u_1 = 0.\frac{2\pi}{n},\ u_2 = 1.\frac{2\pi}{n},\ u_3 = 2.\frac{2\pi}{n} \ldots u_n = \overline{n-1}.\frac{2\pi}{n}.</mrow>
+                </md>
+                Les valeurs des variables générales <m>\alpha_1\, \alpha_2\, \alpha_3 \ldots \alpha_n</m> sont donc
+                exprimées par les équations suivantes<nbsp/>:
+                <!-- As printed: the exponent of the third term for alpha_1 ends u_2 (zoomed at 600 dpi). -->
+                <md>
+                    <mrow>\alpha_1 = (A_1\sin.0.u_1 + B_1\cos.0.u_1)e^{-2\frac{k}{m}t\sin.\text{V}.u_1}</mrow>
+                    <mrow>\qquad + (A_2\sin.0.u_2 + B_2\cos.0.u_2)e^{-2\frac{k}{m}t\sin.\text{V}.u_2}</mrow>
+                    <mrow>\qquad + (A_3\sin.0.u_3 + B_3\cos.0.u_3)e^{-2\frac{k}{m}t\sin.\text{V}.u_2} + \text{etc.}</mrow>
+                </md>
+                <md>
+                    <mrow>\alpha_2 = (A_1\sin.1.u_1 + B_1\cos.1.u_1)e^{-2\frac{k}{m}t\sin.\text{V}.u_1}</mrow>
+                    <mrow>\qquad + (A_2\sin.1.u_2 + B_2\cos.1.u_2)e^{-2\frac{k}{m}t\sin.\text{V}.u_2}</mrow>
+                    <mrow>\qquad + (A_3\sin.1.u_3 + B_3\cos.1.u_3)e^{-2\frac{k}{m}t\sin.\text{V}.u_3} + \text{etc.}</mrow>
+                </md>
+                <!-- page 309 (PDF 341) -->
+                <!-- As printed on this page: in every exponent a sign + stands where t is, and a small v where the other -->
+                <!-- pages have V; the first line for alpha_3 has B_1 sin. (for cos.).  In the block for alpha_n the first -->
+                <!-- line has u_2 then a broken subscript (read u_1) and the third line has B_2 (zoomed at 600 dpi). -->
+                <md>
+                    <mrow>\alpha_3 = (A_1\sin.2.u_1 + B_1\sin.2.u_1)e^{-2\frac{k}{m}+\sin.\text{v}.u_1}</mrow>
+                    <mrow>\qquad + (A_2\sin.2.u_2 + B_2\cos.2.u_2)e^{-2\frac{k}{m}+\sin.\text{v}.u_2}</mrow>
+                    <mrow>\qquad + (A_3\sin.2.u_3 + B_3\cos.2.u_3)e^{-2\frac{k}{m}+\sin.\text{v}.u_3} + \text{etc.}</mrow>
+                </md>
+                <md>
+                    <mrow>\alpha_n = (A_1\sin.\overline{n-1}.u_2 + B_1\cos.\overline{n-1}.u_1)e^{-2\frac{k}{m}+\sin.\text{v}.u_1}</mrow>
+                    <mrow>\qquad + (A_2\sin.\overline{n-1}.u_2 + B_2\cos.\overline{n-1}.u_2)e^{-2\frac{k}{m}+\sin.\text{v}.u_2}</mrow>
+                    <mrow>\qquad + (A_3\sin.\overline{n-1}.u_3 + B_2\cos.\overline{n-1}.u_3)e^{-2\frac{k}{m}+\sin.\text{v}.u_3} + \text{etc.}</mrow>
+                </md>
+            </p>
+        </subsection>
+
+        <!-- Original: 265. -->
+        <subsection xml:id="ch4-art-265">
+            <title/>
+            <p>
+                Si l'on suppose le temps nul, les valeurs <m>\alpha_1\, \alpha_2\, \alpha_3\ \alpha_n</m> doivent
+                se confondre avec les valeurs initiales <m>a_1\, a_2\, a_3 \ldots a_n</m>. On
+                tire de là un nombre <m>n</m> d'équations qui doivent servir à déterminer
+                les coëfficients <m>A_1\,B_1\ A_2\,B_2\ A_3\,B_3</m>. On reconnaîtra
+                facilement que le nombre des inconnues est toujours égal à
+                celui des équations. En effet, le nombre des termes qui entrent
+                dans la valeur de chacune des variables, dépend du
+                nombre des quantités différentes <m>\sin.\text{V}u_1, \sin.\text{V}u_2, \sin.\text{V}u_3 \ldots</m>
+                etc., qu'on trouve en divisant la circonférence <m>2\pi</m> en un
+                nombre <m>n</m> de parties égales. Or, le nombre des quantités
+                <m>\sin.\text{V}.0.2\frac{\pi}{n}, \sin.\text{V}.1.2\frac{\pi}{n}, \sin.\text{V}.2.2\frac{\pi}{n} \ldots</m> etc., est beaucoup
+                moindre que <m>n</m>, si l'on ne compte que celles qui
+                sont différentes. En désignant le nombre <m>n</m> par <m>2i + 1</m>,
+                s'il est impair, et par <m>2i</m>, s'il est pair, <m>i + 1</m> désignera toujours
+                le nombre des sinus verses différents. D'un autre
+                côté lorsque dans la suite des quantités
+                <md>
+                    <mrow>\sin.\text{V}.0.2\frac{\pi}{n},\ \sin.\text{V}.1.2\frac{\pi}{n},\ \sin.\text{V}.2.2\frac{\pi}{n},\text{ etc.}</mrow>
+                </md>
+                <!-- page 310 (PDF 342) -->
+                on parviendra à un sinus verse, <m>\sin.\text{V}.\lambda.\frac{2\pi}{n}</m> égal à l'un des
+                précédents <m>\sin.\text{V}.\lambda'.\frac{2\pi}{n}</m>. Les deux termes des équations qui
+                contiendront ce même sinus verse, n'en formeront qu'un
+                seul; les deux arcs différents <m>u_\lambda</m> et <m>u_{\lambda'}</m> qui auront le même
+                sinus verse, auront aussi le même cosinus, et les sinus ne
+                différeront que par le signe. Il est aisé de voir que ces arcs
+                <m>u_\lambda</m> et <m>u_{\lambda'}</m> qui ont le même sinus verse, sont tels que le
+                cosinus d'un multiple quelconque de <m>u_\lambda</m> est égal au cosinus
+                d'un même multiple de <m>u_{\lambda'}</m> et que le sinus d'un multiple
+                quelconque de <m>u_\lambda</m> ne diffère que par le signe du sinus du
+                multiple de <m>u_{\lambda'}</m>. Il suit de là que lorsqu'on réunit en un
+                seul les deux termes correspondants de chacune des équations,
+                les deux indéterminées <m>A_\lambda</m> et <m>A_{\lambda'}</m> qui entrent dans les
+                équations, sont remplacées par une seule indéterminée, savoir<nbsp/>:
+                <m>A_\lambda - A_{\lambda'}</m>. Quant aux deux indéterminées <m>B_\lambda</m> et <m>B_{\lambda'}</m>,
+                elles sont aussi remplacées par une seule, qui est <m>B_\lambda + B_{\lambda'}</m><nbsp/>:
+                il en résulte que le nombre des indéterminées est égal dans
+                tous les cas, au nombre des équations; car le nombre des
+                termes est toujours <m>i + 1</m>. Il faut ajouter que l'indéterminée
+                <m>A</m> disparaît d'elle-même dans tous les premiers termes,
+                parce qu'elle multiplie le sinus d'un arc nul. De plus, lorsque
+                le nombre <m>n</m> est pair, il se trouve à la fin de chaque
+                équation un terme dans lequel une des indéterminées disparaît
+                d'elle-même, parce qu'elle y multiplie un sinus nul;
+                ainsi le nombre des inconnues qui entrent dans les équations
+                <!-- page 311 (PDF 343) -->
+                est égal à <m>2(i + 1) - 2</m>, lorsque le nombre <m>n</m> est pair<nbsp/>:
+                par conséquent le nombre des inconnues est le même dans
+                tous les cas que le nombre des équations.
+            </p>
+        </subsection>
+
+        <!-- Original: 266. -->
+        <subsection xml:id="ch4-art-266">
+            <title/>
+            <p>
+                L'analyse précédente nous fournit, pour exprimer les valeurs
+                générales des températures <m>\alpha_1\, \alpha_2\, \alpha_3 \ldots \alpha_n</m>, les équations
+                <!-- The label (mu) stands at the right of the last line and applies to the whole system. -->
+                <!-- As printed: in the block for alpha_3 the first cos. term has 2pi/pi, and the second line has -->
+                <!-- sin. 2.0 and cos. 2.0 (zoomed). -->
+                <md>
+                    <mrow>\alpha_1 = \left(A_1\sin.0.0.\frac{2\pi}{n} + B_1\cos.0.0.\frac{2\pi}{n}\right)e^{-2\frac{k}{m}t\sin.\text{V}.0.\frac{2\pi}{n}}</mrow>
+                    <mrow>\qquad + \left(A_2\sin.0.1.\frac{2\pi}{n} + B_2\cos.0.1.\frac{2\pi}{n}\right)e^{-2\frac{k}{m}t\sin.\text{V}.1.\frac{2\pi}{n}}</mrow>
+                    <mrow>\qquad + \left(A_3\sin.0.2.\frac{2\pi}{n} + B_3\cos.0.2.\frac{2\pi}{n}\right)e^{-2\frac{k}{m}t\sin.\text{V}.2.\frac{2\pi}{n}}</mrow>
+                    <mrow>\qquad + \text{etc.}</mrow>
+                    <mrow>\alpha_2 = \left(A_1\sin.1.0.\frac{2\pi}{n} + B_1\cos.1.0.\frac{2\pi}{n}\right)e^{-2\frac{k}{m}t\sin.\text{V}.0.\frac{2\pi}{n}}</mrow>
+                    <mrow>\qquad + \left(A_2\sin.1.1.\frac{2\pi}{n} + B_2\cos.1.1.\frac{2\pi}{n}\right)e^{-2\frac{k}{m}t\sin.\text{V}.1\frac{2\pi}{n}}</mrow>
+                    <mrow>\qquad + \left(A_3\sin.1.2.\frac{2\pi}{n} + B_3\cos.1.2.\frac{2\pi}{n}\right)e^{-2\frac{k}{m}t\sin.\text{V}.2\frac{2\pi}{n}}</mrow>
+                    <mrow>\qquad + \text{etc.}</mrow>
+                    <mrow>\alpha_3 = \left(A_1\sin.2.0.\frac{2\pi}{n} + B_1\cos.2.0.\frac{2\pi}{\pi}\right)e^{-2\frac{k}{m}t\sin.\text{V}.0.\frac{2\pi}{n}}</mrow>
+                    <mrow>\qquad + \left(A_2\sin.2.0.\frac{2\pi}{n} + B_2\cos.2.0.\frac{2\pi}{n}\right)e^{-2\frac{k}{m}t\sin.\text{V}.1.\frac{2\pi}{n}}</mrow>
+                    <mrow>\qquad + \left(A_3\sin.2.2.\frac{2\pi}{n} + B_3\cos.2.2.\frac{2\pi}{n}\right)e^{-2\frac{k}{m}t\sin.\text{V}.2.\frac{2\pi}{n}}</mrow>
+                    <mrow xml:id="ch4-eq-mu">\qquad + \text{etc.} \tag{$\mu$}</mrow>
+                </md>
+                <!-- page 312 (PDF 344) -->
+                <!-- As on PDF 341: the exponents have a sign + where t is, and a small v. -->
+                <md>
+                    <mrow>\alpha_n = \left(A_1\sin.\overline{n-1}.0.\frac{2\pi}{n} + B_1\cos.\overline{n-1}.0.\frac{2\pi}{n}\right)e^{-2\frac{k}{m}+\sin.\text{v}.0.\frac{2\pi}{n}}</mrow>
+                    <mrow>\qquad + \left(A_2\sin.\overline{n-1}.1.\frac{2\pi}{n} + B_2\cos.\overline{n-1}.1.\frac{2\pi}{n}\right)e^{-2\frac{k}{m}+\sin.\text{v}.1.\frac{2\pi}{n}}</mrow>
+                    <mrow>\qquad + \left(A_3\sin.\overline{n-1}.2.\frac{2\pi}{n} + B_3\cos.\overline{n-1}.2.\frac{2\pi}{n}\right)e^{-2\frac{k}{m}+\sin.\text{v}.2.\frac{2\pi}{n}}</mrow>
+                    <mrow>\qquad + \text{etc.}</mrow>
+                </md>
+                Pour former ces équations, il faut continuer dans chacune
+                la suite des termes qui contiennent
+                <!-- As printed: a small v in the first term, and 3 in the third (zoomed). -->
+                <md>
+                    <mrow>\sin.\text{v}.0.\frac{2\pi}{n},\quad \sin.\text{V}.1.\frac{2\pi}{n},\quad \sin.\text{V}.3.\frac{2\pi}{n},\text{ etc.}</mrow>
+                </md>
+                jusqu'à ce qu'on ait épuisé tous les sinus verses différents, et
+                omettre tous les termes subséquents, en commençant par
+                celui où il entrerait un sinus verse égal à l'un des précédents.
+                Le nombre des équations est <m>n</m>. Si <m>n</m> est un nombre
+                pair égal à <m>2i</m>, le nombre des termes de chaque équation
+                est <m>i + 1</m>; si le nombre <m>n</m> des équations est un nombre impair
+                représenté par <m>2i + 1</m>, le nombre des termes est encore
+                égal à <m>i + 1</m>. Enfin, parmi les quantités <m>A_1B_1\, A_2B_2</m> etc. qui
+                entrent dans ces équations, il y en a qui doivent être omises
+                et disparaissent d'elles-mêmes, comme multipliant des sinus
+                nuls.
+            </p>
+        </subsection>
+
+        <!-- Original: 267. -->
+        <subsection xml:id="ch4-art-267">
+            <title/>
+            <p>
+                Pour déterminer les quantités <m>A_1B_1\, A_2B_2\, A_3B_3</m> etc., qui
+                entrent dans les équations précédentes, il faut considérer
+                l'état initial qui est connu<nbsp/>: on supposera <m>t = 0</m>, et l'on écrira
+                au lieu de <m>\alpha_1\, \alpha_2\, \alpha_3</m> etc., les quantités données <m>a_1\, a_2\, a_3</m> etc, qui
+                sont les valeurs initiales des températures. On aura donc,
+                <!-- page 313 (PDF 345) -->
+                pour déterminer <m>A_1B_1\, A_2B_2\, A_3B_3</m> etc., les équations suivantes<nbsp/>:
+                <!-- As printed (zoomed): B_2 cos. 1.1 in the second line; A_2 cos. 0.1 and B_2 sin. 1.1 in the block for -->
+                <!-- a_2; the left sides of the last two blocks are alpha_3 and an alpha whose subscript is broken -->
+                <!-- (read n); the third terms of the last block stop at "n-1" before "+ etc.".  The label (m) stands -->
+                <!-- at the left, under the last line. -->
+                <md>
+                    <mrow>a_1 = A_1\sin.0.0.\frac{2\pi}{n} + A_2\sin.0.1.\frac{2\pi}{n} + A_3\sin.0.2.\frac{2\pi}{n} + \text{etc.}</mrow>
+                    <mrow>\qquad + B_1\cos.0.0.\frac{2\pi}{n} + B_2\cos.1.1.\frac{2\pi}{n} + B_3\cos.0.2.\frac{2\pi}{n} + \text{etc.}</mrow>
+                    <mrow>a_2 = A_1\sin.1.0.\frac{2\pi}{n} + A_2\cos.0.1.\frac{2\pi}{n} + A_3\sin.1.2.\frac{2\pi}{n} + \text{etc.}</mrow>
+                    <mrow>\qquad + B_1\cos.1.0.\frac{2\pi}{n} + B_2\sin.1.1.\frac{2\pi}{n} + B_3\cos.1.2.\frac{2\pi}{n} + \text{etc.}</mrow>
+                    <mrow>\alpha_3 = A_1\sin.2.0.\frac{2\pi}{n} + A_2\sin.2.1.\frac{2\pi}{n} + A_3\sin.2.2.\frac{2\pi}{n} + \text{etc.}</mrow>
+                    <mrow>\qquad + B_1\cos.2.0.\frac{2\pi}{n} + B_2\cos.2.1.\frac{2\pi}{n} + B_3\cos.2.2.\frac{2\pi}{n} + \text{etc.}</mrow>
+                    <mrow>\alpha_n = A_1\sin.\overline{n-1}.0.\frac{2\pi}{n} + A_2\sin.\overline{n-1}.1.\frac{2\pi}{n} + A_3\sin.\overline{n-1}\ + \text{etc.}</mrow>
+                    <mrow xml:id="ch4-eq-m">\qquad + B_1\cos.\overline{n-1}.0.\frac{2\pi}{n} + B_2\cos.\overline{n-1}.1.\frac{2\pi}{n} + B_3\sin.\overline{n-1}\ + \text{etc.} \tag{m}</mrow>
+                </md>
+            </p>
+        </subsection>
+
+        <!-- Original: 268. -->
+        <subsection xml:id="ch4-art-268">
+            <title/>
+            <p>
+                Dans ces équations, dont le nombre est <m>n</m>, les quantités
+                inconnues sont <m>A_1B_1\, A_2B_2\, A_3B_3 \ldots</m> etc., il s'agit d'effectuer
+                les éliminations et de trouver les valeurs de ces indéterminées.
+                On remarquera d'abord que la même indéterminée
+                a un multiplicateur différent dans chaque équation, et que
+                la suite de ces multiplicateurs compose une série recurrente.
+                En effet, cette suite est celle des sinus croissants en progression
+                arithmétique, ou celle des cosinus des mêmes arcs;
+                elle peut être représentée par
+                <!-- page 314 (PDF 346) -->
+                <md>
+                    <mrow>\sin.0u \ldots \sin.1u \ldots \sin.2u \ldots \sin.3u \ldots \sin.\overline{n-1}.u,</mrow>
+                    <mrow>\text{ou par }\cos.0u \ldots \cos.1u \ldots \cos.2u \ldots \cos.3u \ldots \cos.\overline{n-1}.u.</mrow>
+                </md>
+                L'arc <m>u</m> est égal à <m>i\left(\frac{2\pi}{n}\right)</m> si l'indéterminée dont il s'agit
+                est <m>A_{i+1}</m> ou <m>B_{i+1}</m>. Cela posé pour déterminer l'inconnue
+                <m>A_{i+1}</m> au moyen des équations précédentes, il faut comparer
+                à la suite des équations la série des multiplicateurs <m>\sin.0u \ldots
+                \sin.1u \ldots \sin.2u \ldots \sin.3u \ldots \sin.\overline{n-1}.u</m>, et multiplier
+                chaque équation par le terme correspondant de la série. Si
+                l'on prend la somme des équations ainsi multipliées, on
+                éliminera toutes les inconnues, excepté celle qu'il s'agit de
+                déterminer. Il en sera de même si l'on veut trouver la valeur
+                de <m>B_{i+1}</m>; il faudra multiplier chaque équation par le multiplicateur
+                de <m>B_{i+1}</m> dans cette même équation, et prendre
+                ensuite la somme de toutes les équations. Il s'agit de démontrer
+                qu'en opérant de cette manière, on fera disparaître en
+                effet des équations toutes les inconnues, excepté une seule.
+                Pour cela il suffit de faire voir 1<degree/> que si l'on multiplie terme
+                à terme les deux suites,
+                <md>
+                    <mrow>\sin.0.u,\ \sin.1.u,\ \sin.2.u,\ \sin.3.u,\ \sin.4.u \ldots \sin.\overline{n-1}.u</mrow>
+                    <mrow>\sin.0.v,\ \sin.1.v,\ \sin.2.v,\ \sin.3.v,\ \sin.4.v \ldots \sin.\overline{n-1}.v</mrow>
+                </md>
+                la somme des produits
+                <md>
+                    <mrow>\sin.0u\sin.0v + \sin.1.u.\sin.1.v + \sin.2u.\sin.2v + \text{etc.}</mrow>
+                </md>
+                sera nulle, excepté lorsque les arcs <m>u</m> et <m>v</m>, seront les mêmes,
+                chacun de ces arcs étant d'ailleurs supposé un multiple d'une
+                <!-- page 315 (PDF 347) -->
+                partie de la circonférence égale à <m>\frac{2\pi}{n}</m>; 2<degree/> que si l'on multiplie
+                terme à terme les deux séries,
+                <md>
+                    <mrow>\cos.0u,\ \cos.1u,\ \cos.2u,\ \cos.3u,\ \cos.4u,\ \cos.5u \ldots\text{ etc.}</mrow>
+                    <mrow>\cos.0v,\ \cos.1v,\ \cos.2v,\ \cos.3v,\ \cos.4v,\ \cos.5v \ldots\text{ etc.}</mrow>
+                </md>
+                la somme des produits sera nulle, excepté le cas où <m>u</m> est
+                égal à <m>v</m>; 3<degree/> que si l'on multiplie terme à terme les deux
+                suites,
+                <md>
+                    <mrow>\sin.0u,\ \sin.1u,\ \sin.2u,\ \sin.3u,\ \sin.4u \ldots\text{ etc.}</mrow>
+                    <mrow>\cos.0v,\ \cos.1v,\ \cos.2v,\ \cos.3v,\ \cos.4v \ldots\text{ etc.}</mrow>
+                </md>
+                la somme des produits sera toujours nulle.
+            </p>
+        </subsection>
+
+        <!-- Original: 269. -->
+        <subsection xml:id="ch4-art-269">
+            <title/>
+            <p>
+                On désignera par <m>q</m> l'arc <m>\frac{2\pi}{n}</m>, par <m>\mu q</m> l'arc <m>u</m>, et par <m>\nu q</m>
+                l'arc <m>v</m>, <m>\mu</m> et <m>\nu</m> étant des nombres entiers positifs moindres
+                que <m>n</m>. Le produit de deux termes correspondants des deux
+                premières séries sera représenté par
+                <md>
+                    <mrow>\sin.j\mu q.\sin.j\nu q\text{ ou }\frac{1}{2}\cos.\overline{j\mu - \nu}\,q - \frac{1}{2}\cos.\overline{j\mu + \nu}\,q</mrow>
+                </md>
+                la lettre <m>j</m> désignant un terme quelconque de la suite, <m>0 \ldots
+                1 \ldots 2 \ldots 2 \ldots 3 \ldots i \ldots n - 1</m>; or il est facile de prouver
+                que si l'on donne à <m>j</m> ses <m>n</m> valeurs successives, depuis 0
+                jusqu'à <m>n - 1</m>, la somme
+                <md>
+                    <mrow>\frac{1}{2}\cos.0\overline{\mu - \nu}\,q + \frac{1}{2}\cos.1.\overline{\mu - \nu}\,q + \frac{1}{2}\cos.2\overline{\mu - \nu}\,q</mrow>
+                    <mrow>\qquad + \frac{1}{2}\cos.3\overline{\mu - \nu}\,q + \ldots + \frac{1}{2}\cos.\left(\overline{n-1}.\overline{\mu - \nu}.q\right)</mrow>
+                </md>
+                <!-- page 316 (PDF 348) -->
+                aura une valeur nulle, et qu'il en sera de même de la suite.
+                <!-- As printed: the third term is cos. 0 (for 2), zoomed. -->
+                <md>
+                    <mrow>\frac{1}{2}\cos.0\overline{\mu + \nu}\,q + \frac{1}{2}\cos.1.\overline{\mu + \nu}\,q + \frac{1}{2}\cos.0\overline{\mu + \nu}\,q</mrow>
+                    <mrow>\qquad + \frac{1}{2}\cos.3\overline{\mu + \nu}\,q \ldots + \frac{1}{2}\cos.\left(\overline{n-1}.\overline{\mu + \nu}.q\right);</mrow>
+                </md>
+                En effet, en représentant l'arc <m>\overline{\mu - \nu}.q</m> par <m>\alpha</m>, qui est par
+                conséquent un multiple de <m>\frac{2\pi}{n}</m>, on aura la suite recurrente
+                <m>\cos.0\alpha, \cos.1\alpha, \cos.2\alpha \ldots \cos.\overline{n-1}\,\alpha</m>, dont la somme est
+                nulle. Pour le faire voir, on représentera cette somme par
+                <m>s</m>, et les deux termes de l'échelle de relation étant <m>2\cos.\alpha</m>
+                et <m>-1</m>, on multipliera successivement les deux membres
+                de l'équation
+                <!-- As printed: no term cos. 1 alpha. -->
+                <md>
+                    <mrow>s = \cos.0\alpha + \cos.2\alpha + \cos.3\alpha \ldots + \cos.\overline{n-1}\,\alpha</mrow>
+                </md>
+                par <m>-2\cos.\alpha</m> et par <m>+1</m>, puis ajoutant les trois équations,
+                on connaîtra que les termes intermédiaires se détruisent
+                d'eux-mêmes d'après la nature de la série recurrente.
+            </p>
+            <p>
+                Si l'on remarque maintenant que <m>n\alpha</m> étant un multiple
+                de la circonférence entière, les quantités <m>\cos.\overline{n-1}\,\alpha \ldots
+                \cos.\overline{n-2}\,\alpha \ldots \cos.\overline{n-3}\,\alpha \ldots</m> etc. sont respectivement les
+                mêmes que celles que l'on désignerait par <m>\cos.(-\alpha) \ldots
+                \cos.(-2\alpha) \ldots \cos.(-3\alpha) \ldots</m> on en conclura <m>2s - 2s\cos.\alpha = 0</m>;
+                ainsi la somme cherchée <m>s</m> doit en général être nulle.
+                On trouvera de même que la somme des termes dus au développement
+                de <m>\frac{1}{2}\cos.(j\overline{\mu + \nu}\,q)</m> est nulle. Il faut excepter
+                <!-- As printed: "1 - cos. alpha = 1". -->
+                le cas ou l'arc représenté par <m>\alpha</m> serait nul, on aurait alors
+                <m>1 - \cos.\alpha = 1</m>; c'est-à-dire, que les arcs <m>u</m> et <m>v</m> seraient les
+                <!-- page 317 (PDF 349) -->
+                mêmes. Dans ce cas, le terme <m>\frac{1}{2}\cos.j\overline{\mu + \nu}\,q</m> donne encore
+                un développement dont la somme est nulle<nbsp/>: mais la quantité
+                <m>\frac{1}{2}\cos.j\overline{\mu - \nu}\,q</m> fournit des termes égaux dont chacun
+                a pour valeur <m>\frac{1}{2}</m>; donc la somme des produits terme à
+                terme des deux premières séries est <m>\frac{1}{2}n</m>.
+            </p>
+            <p>
+                On trouvera de la même manière la valeur de la somme
+                des produits terme à terme des deux secondes séries, ou
+                <m>\sum(\cos.j\mu q.\cos.j\nu q)</m>; en effet, on substituera à<ellipsis/>
+                <m>\cos.j\mu q.\cos.j\nu q</m> la quantité <m>\frac{1}{2}\cos.j\overline{\mu - \nu}.q + \frac{1}{2}\cos.j\overline{\mu + \nu}\,q</m>
+                et l'on en conclura comme dans le cas précédent, que
+                <md>
+                    <mrow>\sum\frac{1}{2}\cos.j\overline{\mu + \nu}\,q</mrow>
+                </md>
+                <!-- As printed: "est que" (for "et que"). -->
+                est nulle, est que <m>\sum\frac{1}{2}\cos.j\overline{\mu - \nu}\,q</m> est nulle, excepté le cas
+                ou <m>\mu = \nu</m>. Il suit de là que la somme des produits terme à
+                terme des deux secondes séries ou <m>\sum\cos.j\mu q.\cos.j\nu q</m> est
+                toujours nulle, lorsque les arcs <m>u</m> et <m>v</m> sont différents, et
+                égale à <m>\frac{1}{2}n</m> lorsque <m>u = v</m>. Il ne faut plus que distinguer les
+                cas ou les arcs <m>\mu q</m> et <m>\nu q</m> sont tous les deux nuls, alors on a
+                0 pour la valeur de <m>\sum(\sin.j\mu q.\sin.j\nu q)</m>, qui désigne la
+                somme des deux produits terme à terme des deux premières
+                séries. Il n'en est pas de même de la somme <m>\sum(\cos.j\mu q.\cos j\nu q)</m>,
+                prise dans le cas ou <m>\mu q</m> et <m>\nu q</m> sont nuls; cette somme des
+                produits terme à terme des deux secondes séries est évidemment
+                égale à <m>n</m>. Quant à la somme des produits terme
+                à terme des deux séries
+                <!-- page 318 (PDF 350) -->
+                <md>
+                    <mrow>\sin.0u,\ \sin.u,\ \sin.2u,\ \sin.3u,\ \sin.4u \ldots \sin.\overline{n-1}.u</mrow>
+                    <mrow>\cos.0u,\ \cos.u,\ \cos.2u,\ \cos.3u,\ \cos.4u \ldots \cos.\overline{n-1}.u</mrow>
+                </md>
+                elle est nulle, dans tous les cas, ce qu'il est facile de reconnaître
+                par l'analyse précédente.
+            </p>
+        </subsection>
+
+        <!-- Original: 270. -->
+        <subsection xml:id="ch4-art-270">
+            <title/>
+            <p>
+                La comparaison de ces séries fournit donc les conséquences
+                suivantes. Si l'on partage la circonférence <m>2\pi</m> en un
+                nombre <m>n</m> de parties égales, que l'on prenne un arc <m>u</m> composé
+                d'un nombre entier <m>\mu</m> de ces parties, et que l'on marque
+                les extrémités des arcs <m>u, 2u, 3u, 4u \ldots \overline{n-1}\,u</m>, il résulte
+                des propriétés connues des quantités trigonométriques
+                que les quantités
+                <md>
+                    <mrow>\sin.0u,\ \sin.u,\ \sin.2u,\ \sin.3u \ldots \sin.\overline{n-1}.u,</mrow>
+                </md>
+                ou celles-ci, <m>\cos.0u, \cos.1u, \cos.2u, \cos.3u \ldots \cos.\overline{n-1}\,u</m>
+                forment une série recurrente périodique, composée de <m>n</m>
+                termes; si l'on compare une de ces deux séries correspondantes
+                à un arc <m>u</m> ou <m>\mu\frac{2\pi}{n}</m> à une série correspondante à un
+                autre arc <m>v</m> ou <m>\nu.\frac{2\pi}{n}</m> et qu'on multiplie terme à terme les deux
+                <!-- As printed: "deux" repeated across the line break. -->
+                deux séries comparées; la somme des produits sera nulle
+                lorsque les arcs <m>u</m> et <m>v</m> seront différents. Si les arcs <m>u</m> et <m>v</m>
+                sont égaux, la somme des produits est égale à <m>\frac{1}{2}n</m> lorsque
+                l'on compare deux séries de sinus, ou lorsque l'on compare
+                deux séries de cosinus; mais cette somme est nulle, si l'on
+                compare une série de sinus à une série de cosinus. Si l'on
+                suppose nuls les arcs <m>u</m> et <m>v</m>, il est manifeste que la somme
+                <!-- page 319 (PDF 351) -->
+                des produits terme à terme est nulle, toutes les fois que
+                l'une des deux séries est formée de sinus, et lorsqu'elles le
+                sont toutes les deux, mais la somme des produits est <m>n</m>, si
+                les deux séries composées sont formées de cosinus. En général,
+                la somme des produits terme à terme est égale à 0 ou
+                <m>\frac{1}{2}n</m> ou <m>n</m>; au reste, les formules connues conduiraient directement
+                aux mêmes résultats. On les présente ici comme des
+                conséquences évidentes des théorèmes élémentaires de la
+                trigonométrie.
+            </p>
+        </subsection>
+
+        <!-- Original: 271. -->
+        <subsection xml:id="ch4-art-271">
+            <title/>
+            <p>
+                Il est aisé d'effectuer au moyen de ces remarques l'élimination
+                des inconnues dans les équations précédentes. L'indéterminée
+                <m>A_1</m> disparaît d'elle-même comme ayant des coëfficients
+                nuls; pour trouver <m>B_1</m> on multipliera les deux membres
+                de chaque équation par le coëfficient de <m>B_1</m> dans cette même
+                équation, et l'on ajoutera toutes les équations ainsi multipliées,
+                on trouvera <m>a_1 + a_2 + a_3 + \ldots a_n = B_1</m>.
+            </p>
+            <p>
+                Pour déterminer <m>A_2</m> on multipliera les deux membres de
+                chaque équation par le coëfficient de <m>A_2</m> dans cette équation
+                et en désignant l'arc <m>\frac{2\pi}{n}</m> par <m>q</m>, on aura, après avoir ajouté
+                les équations
+                <md>
+                    <mrow>a_1\sin.0.q + a_2\sin.1.q + a_3\sin.2.q + \ldots a_n\sin.\overline{n-1}.q = \frac{1}{2}n.A_2.</mrow>
+                </md>
+                On aura pareillement pour déterminer <m>B_2</m>
+                <!-- As printed: cos. 3q in the third term; its subscript is faint (read a_3). -->
+                <md>
+                    <mrow>a_1\cos.0q + a_2\cos.1.q + a_3\cos.3q + \ldots a_n\cos.\overline{n-1}.q = \frac{1}{2}nB_2.</mrow>
+                </md>
+            </p>
+            <p>
+                En général, on trouvera chaque indéterminée en multipliant
+                les deux membres de chaque équation par le coëfficient
+                <!-- page 320 (PDF 352) -->
+                de l'indéterminée dans cette même équation, et en
+                ajoutant les produits. On parvient ainsi aux résultats suivants<nbsp/>:
+                <!-- As printed (zoomed): the line for A_3 has sin. 0.3 in its first term and cos. on the right; the lines -->
+                <!-- for B_3, A_4 and B_4 all have 0.3, 1.3, 2.3.  The label (M) stands at the right of "+ etc.". -->
+                <md>
+                    <mrow>nB_1 \amp = a_1 + a_2 + a_3 + \text{etc.} = \mathrm{S}a_i</mrow>
+                    <mrow>\frac{1}{2}nA_2 \amp = a_1\sin.0.\frac{2\pi}{n} + a_2\sin.1.\frac{2\pi}{n} + a_3\sin.2.\frac{2\pi}{n} + \text{etc.} = \mathrm{S}a_i\sin.(i - 1)1.\frac{2\pi}{n}</mrow>
+                    <mrow>\frac{1}{2}nB_2 \amp = a_1\cos.0.\frac{2\pi}{n} + a_2\cos.1.\frac{2\pi}{n} + a_3\cos.2.\frac{2\pi}{n} + \text{etc.} = \mathrm{S}a_i\cos.(i - 1)1.\frac{2\pi}{n}</mrow>
+                    <mrow>\frac{1}{2}nA_3 \amp = a_1\sin.0.3.\frac{2\pi}{n} + a_2\sin.1.2.\frac{2\pi}{n} + a_3\sin.2.2.\frac{2\pi}{n} + \text{etc.} = \mathrm{S}a_i\cos.(i - 1)2.\frac{2\pi}{n}</mrow>
+                    <mrow>\frac{1}{2}nB_3 \amp = a_1\cos.0.3.\frac{2\pi}{n} + a_2\cos.1.3.\frac{2\pi}{n} + a_3\cos.2.3.\frac{2\pi}{n} + \text{etc.} = \mathrm{S}a_i\cos.(i - 1)2.\frac{2\pi}{n}</mrow>
+                    <mrow>\frac{1}{2}nA_4 \amp = a_1\sin.0.3.\frac{2\pi}{n} + a_2\sin.1.3.\frac{2\pi}{n} + a_3\sin.2.3.\frac{2\pi}{n} + \text{etc.} = \mathrm{S}a_i\sin.(i - 1)3.\frac{2\pi}{n}</mrow>
+                    <mrow>\frac{1}{2}nB_4 \amp = a_1\cos.0.3.\frac{2\pi}{n} + a_2\cos.1.3.\frac{2\pi}{n} + a_3\cos.2.3.\frac{2\pi}{n} + \text{etc.} = \mathrm{S}a_i\cos.(i - 1)3.\frac{2\pi}{n}</mrow>
+                    <mrow xml:id="ch4-eq-M">\amp + \text{etc.} \tag{M}</mrow>
+                </md>
+            </p>
+            <p>
+                Il faut, pour trouver le développement indiqué par le signe
+                <m>\mathrm{S}</m>, donner à <m>i</m> ses <m>n</m> valeurs successives <m>1 \ldots 2 \ldots 3 \ldots 4 \ldots</m> etc.
+                et prendre la somme, on aura en général
+                <md>
+                    <mrow>\frac{1}{2}nA_j = \mathrm{S}a_i\sin.\left(\overline{i-1}.\overline{j-1}.\frac{2\pi}{n}\right)\text{ et }\frac{1}{2}nB_j = \mathrm{S}a_i\cos.\left(\overline{i-1}.\overline{j-1}.\frac{2\pi}{n}\right)</mrow>
+                </md>
+                Si l'on donne au nombre entier <m>j</m> toutes les valeurs successives
+                <m>1 \ldots 2 \ldots 3 \ldots 4 \ldots</m> etc. qu'il peut avoir, ces deux formules
+                fourniront les équations, et si l'on développe le terme
+                sous le signe <m>\mathrm{S}</m>, en donnant à <m>i</m> ses <m>n</m> valeurs <m>1 \ldots 2 \ldots 3 \ldots 4 \ldots</m> etc.
+                on aura les valeurs des inconnues <m>A_1B_1\, A_2B_2\, A_3B_3\, A_4B_4 \ldots</m> etc.,
+                et les <xref ref="ch4-eq-m" text="custom">équations (<m>m</m>)</xref> <xref ref="ch4-art-267" text="custom">art. 267</xref> seront entièrement résolues.
+            </p>
+        </subsection>
+
+        <!-- page 321 (PDF 353) -->
+        <!-- Original: 272. -->
+        <subsection xml:id="ch4-art-272">
+            <title/>
+            <p>
+                Il faut maintenant substituer les valeurs connues des
+                coëfficients <m>A_1B_1\, A_2B_2\, A_3B_3 \ldots</m> etc., dans les <xref ref="ch4-eq-mu" text="custom">équations (μ)</xref>,
+                <xref ref="ch4-art-266" text="custom">art. 266</xref>, et l'on trouvera les valeurs suivantes<nbsp/>:
+                <!-- The subscripts of alpha_3 and of N_0 in the lines for alpha_3 and alpha_n are faint (read 3 and 0). -->
+                <!-- As printed: "+ esc." at the end of the line for alpha_3; the second exponent of the line for alpha_j -->
+                <!-- stops at "t sin. V." at the margin, and that of alpha_n ends with q without subscript. -->
+                <md>
+                    <mrow>\alpha_1 = N_0 + N_1\varepsilon^{t\sin.\text{V}.q_1} + N_2\varepsilon^{t\sin.\text{V}.q_2} + \text{etc.}</mrow>
+                    <mrow>\alpha_2 = N_0 + (M_1\sin.q_1 + N_1\cos.q_1)\varepsilon^{t\sin.\text{V}.q_1} + (M_2\sin.q_2 + N_2\cos.q_2)\varepsilon^{t\sin.\text{V}.q_2} + \text{etc.}</mrow>
+                    <mrow>\alpha_3 = N_0 + (M_1\sin.2q_1 + N_1\cos.2q_1)\varepsilon^{t\sin.\text{V}.q_1} + (M_2\sin.2q_2 + N_2\cos.2q_2)\varepsilon^{t\sin.\text{V}.q_2} + \text{esc.}</mrow>
+                    <mrow>\vdots</mrow>
+                    <mrow>\alpha_j = N_0 + (M_1\sin.\overline{j-1}\,q_1 + N_1\cos.\overline{j-1}\,q_1)\varepsilon^{t\sin.\text{V}.q_1} + (M_2\sin.\overline{j-1}\,q_2 + N_2\cos.\overline{j-1}\,q_2)\varepsilon^{t\sin.\text{V}.}</mrow>
+                    <mrow>\qquad + \text{etc.}</mrow>
+                    <mrow>\vdots</mrow>
+                    <mrow>\alpha_n = N_0 + (M_1\sin.\overline{n-1}\,q_1 + N_1\cos.\overline{n-1}\,q_1)\varepsilon^{t\sin.\text{V}.q_1} + (M_2\sin.\overline{n-1}\,q_2 + N_2\cos.\overline{n-1}\,q_2)\varepsilon^{t\sin.\text{V}.q}</mrow>
+                    <mrow>\qquad + \text{etc.}</mrow>
+                </md>
+                dans ces équations
+                <!-- As printed (zoomed): 2/a in the second line, whose N has a faint subscript (read N_2), and M_3 there. -->
+                <md>
+                    <mrow>\varepsilon = e^{-2\frac{k}{m}},\quad q_1 = 1.\frac{2\pi}{n},\quad q_2 = 2.\frac{2\pi}{n},\quad q_3 = 3.\frac{2\pi}{n},\text{ etc.}</mrow>
+                    <mrow>N_0 = \frac{1}{n}\mathrm{S}a_i</mrow>
+                    <mrow>N_1 = \frac{2}{n}\mathrm{S}a_i\cos.\overline{i-1}\,q_1\qquad M_1 = \frac{2}{n}\mathrm{S}a_i\sin.\overline{i-1}\,q_1</mrow>
+                    <mrow>N_2 = \frac{2}{a}\mathrm{S}a_i\cos.\overline{i-1}\,q_2\qquad M_3 = \frac{2}{n}\mathrm{S}a_i\sin.\overline{i-1}\,q_2</mrow>
+                    <mrow>N_3 = \frac{2}{n}\mathrm{S}a_i\cos.\overline{i-1}\,q_3\qquad M_3 = \frac{2}{n}\mathrm{S}a_i\sin.\overline{i-1}\,q_3</mrow>
+                    <mrow>\text{etc.}\qquad\qquad\qquad \text{etc.}</mrow>
+                </md>
+            </p>
+        </subsection>
+
+        <!-- page 322 (PDF 354) -->
+        <!-- Original: 273. -->
+        <subsection xml:id="ch4-art-273">
+            <title/>
+            <p>
+                Les équations que l'on vient de rapporter, renferment la
+                solution complète de la question proposée; elle est représentée
+                par cette équation générale
+                <!-- The subscript of the alpha on the left is faint (read j). -->
+                <md>
+                    <mrow>\alpha_j = \frac{1}{n}\mathrm{S}a_i + \left(\frac{2}{n}\sin.\overline{j-1}\,\frac{2\pi}{n}\mathrm{S}a_i\sin.\overline{i-1}.\frac{2\pi}{n} + \frac{2}{n}\cos.\overline{j-1}\,\frac{2\pi}{n}\mathrm{S}a_i\cos.\overline{i-1}.\frac{2\pi}{n}\right)e^{-2\frac{k}{m}t\sin.\text{V}.1.\frac{2\pi}{n}}</mrow>
+                    <mrow>\qquad + \left(\frac{2}{n}\sin.\overline{j-1}.2.\frac{2\pi}{n}\mathrm{S}a_i\sin.\overline{i-1}.2.\frac{2\pi}{n} + \frac{2}{n}\cos.\overline{j-1}.2.\frac{2\pi}{n}\mathrm{S}a_i\cos.\overline{i-1}.2.\frac{2\pi}{n}\right)e^{-2\frac{k}{m}t\sin.\text{V}.2.\frac{2\pi}{n}}</mrow>
+                    <mrow xml:id="ch4-eq-epsilon-273">\qquad + \text{etc.} \tag{$\varepsilon$}</mrow>
+                </md>
+                dans laquelle il n'entre que des quantités connues, savoir<nbsp/>:
+                <m>a_1 \ldots a_2 \ldots a_3 \ldots a_4 \ldots a_n</m>, qui sont les températures initiales,
+                <m>K</m> mesure de la conducibilité, <m>m</m> valeur de la masse,
+                <m>n</m> nombre des masses échauffées, et <m>t</m> le temps écoulé.
+            </p>
+            <p>
+                Il résulte de toute l'analyse précédente que si plusieurs
+                corps égaux en nombre <m>n</m>, sont rangés circulairement, et
+                qu'ayant reçu des températures initiales quelconques, ils
+                viennent à se communiquer la chaleur comme on l'a supposé;
+                la masse de chaque corps étant désignée par <m>m</m>, le
+                temps par <m>t</m>, et par <m>k</m> un coëfficient constant, la température
+                variable de chacune des masses qui doit être une fonction
+                des quantités <m>t</m>, <m>m</m> et <m>k</m>, et de toutes les températures initiales,
+                est donnée par l'<xref ref="ch4-eq-epsilon-273" text="custom">équation générale (ε)</xref>. Il faut d'abord
+                mettre au lieu de <m>j</m> le numéro qui indique la place du corps
+                dont on veut connaître la température, savoir<nbsp/>: 1 pour le
+                premier corps, 2 pour le second, etc.; ensuite il restera la
+                lettre <m>i</m> qui entre sous le signe <m>\mathrm{S}</m>, on donnera à <m>i</m> ses <m>n</m> valeurs
+                successives <m>1 \ldots 2 \ldots 3 \ldots 4 \ldots</m> etc., et l'on prendra
+                la somme de tous les termes. Quant au nombre des termes
+                <!-- page 323 (PDF 355) -->
+                qui entrent dans cette équation, il doit y en avoir autant
+                que l'on trouve de sinus verses différents, lorsque la suite
+                des arcs est <m>0\frac{2\pi}{n} \ldots 1\frac{2\pi}{n} \ldots 3\frac{2\pi}{n}</m> etc., c'est-à-dire, que le
+                nombre <m>n</m> étant égal à <m>2\lambda + 1</m> ou à <m>2\lambda</m> selon qu'il est impair
+                ou pair, le nombre des termes qui entrent dans l'équation
+                générale est toujours <m>\lambda + 1</m>.
+            </p>
+        </subsection>
+
+        <!-- Original: 274. -->
+        <subsection xml:id="ch4-art-274">
+            <title/>
+            <p>
+                Pour donner un exemple de l'application de cette formule,
+                nous supposerons que la première masse est la seule que
+                l'on ait d'abord échauffée, en sorte que les températures initiales
+                <m>a_1 \ldots a_2 \ldots a_3 \ldots a_n</m> soient toutes nulles, excepté la
+                première, il est visible que la quantité de chaleur contenue
+                dans la première masse se distribuera successivement entre
+                toutes les autres. Or, la loi de cette communication de la
+                chaleur sera exprimée par l'équation suivante<nbsp/>:
+                <!-- The subscript of the alpha on the left is faint (read j), here and in the next display. -->
+                <md>
+                    <mrow>\alpha_j = \frac{1}{n}a_1 + \frac{2}{n}a_1\cos.\overline{j-1}\,\frac{2\pi}{n}e^{-2\frac{k}{m}t\sin.\text{V}.1.\frac{2\pi}{n}}</mrow>
+                    <mrow>\qquad + \frac{2}{n}a_1\cos.\overline{j-1}\,2.\frac{2\pi}{n}e^{-2\frac{k}{m}t\sin.\text{V}.2.\frac{2\pi}{n}}</mrow>
+                    <mrow>\qquad + \frac{2}{n}a_1\cos.\overline{j-1}.3\frac{2\pi}{n}e^{-2\frac{k}{m}t\sin.\text{V}.3.\frac{2\pi}{n}} + \text{etc.}</mrow>
+                </md>
+            </p>
+            <p>
+                Si la seconde masse était seule échauffée et que les températures
+                <m>a_1 \ldots a_3 \ldots a_4 \ldots a_n</m> fussent nulles, on aurait
+                <!-- The subscript of the first a is faint (read a_2). -->
+                <md>
+                    <mrow>\alpha_j = \frac{1}{n}a_2 + \frac{2}{n}a_2\left(\sin.\overline{j-1}\,\frac{2\pi}{n}.\sin.\frac{2\pi}{n} + \cos.\overline{j-1}\,\frac{2\pi}{n}.\cos.\frac{2\pi}{n}\right)e^{-2\frac{k}{m}t\sin.\text{V}.1.\frac{2\pi}{n}}</mrow>
+                    <mrow>\qquad + \frac{2}{n}a_2\left(\sin.\overline{j-1}.2.\frac{2\pi}{n}.\sin.2.\frac{2\pi}{n} + \cos.\overline{j-1}.2.\frac{2\pi}{n}.\cos.2.\frac{2\pi}{n}\right)e^{-2\frac{k}{m}t\sin.\text{V}.2.\frac{2\pi}{n}}</mrow>
+                </md>
+                <!-- page 324 (PDF 356) -->
+                et si l'on supposait que toutes les températures initiales
+                fussent nulles, excepté <m>a_1</m> et <m>a_2</m>, on trouverait pour la valeur
+                <!-- As printed: an italic a (a_j, for alpha_j). -->
+                de <m>a_j</m> la somme des valeurs trouvées dans chacune des
+                deux hypothèses précédentes. En général, il est facile de
+                conclure de l'<xref ref="ch4-eq-epsilon-273" text="custom">équation générale (ε)</xref> <xref ref="ch4-art-273" text="custom">art. 273</xref> que pour trouver
+                la loi suivant laquelle les quantités initiales de chaleur se
+                répartissent entre les masses, on peut considérer séparément
+                les cas ou les températures initiales seraient nulles,
+                excepté une seule. On supposera que la quantité de chaleur
+                contenue dans une des masses se communique à toutes les
+                autres, en regardant ces dernières comme affectées de températures
+                nulles, et ayant fait cette hypothèse pour chacune
+                des masses en particulier à raison de la chaleur initiale
+                qu'elle a reçue, on connaîtra quelle est, après un temps donné,
+                la température de chacun des corps en ajoutant toutes les
+                températures que ce même corps a dû recevoir dans chacune
+                des hypothèses précédentes.
+            </p>
+        </subsection>
+
+        <!-- Original: 275. -->
+        <subsection xml:id="ch4-art-275">
+            <title/>
+            <p>
+                Si dans l'<xref ref="ch4-eq-epsilon-273" text="custom">équation générale (ε)</xref> qui donne la valeur de <m>\alpha_j</m>,
+                on suppose que le temps a une valeur infinie, on trouvera
+                <m>\alpha_j = \frac{1}{n}\mathrm{S}a_i</m>, en sorte que chacune des masses aura acquis
+                la température moyenne; résultat qui est évident par lui-même.
+            </p>
+            <p>
+                A mesure que la valeur du temps augmente, le premier
+                terme <m>\frac{1}{n}\mathrm{S}(a_i)</m> devient de plus en plus grand par rapport
+                au suivant, ou à la somme des suivants. Il en est de même
+                du second par rapport aux termes qui le suivent; et, lorsque
+                le temps a acquis une valeur considérable, la valeur de
+                <!-- page 325 (PDF 357) -->
+                <m>\alpha_j</m> est représentée sans erreur sensible par l'équation suivante<nbsp/>:
+                <!-- As printed: S alpha_i (Greek alpha) in the second line. -->
+                <md>
+                    <mrow>\alpha_j = \frac{1}{n}\mathrm{S}a_i + \frac{2}{n}\left(\sin.\overline{j-1}\,\frac{2\pi}{n}.\mathrm{S}a_i\sin.\overline{i-1}\,\frac{2\pi}{n}\right.</mrow>
+                    <mrow>\qquad\left. + \cos.\overline{j-1}.\frac{2\pi}{n}\mathrm{S}\alpha_i\cos.\overline{i-1}.\frac{2\pi}{n}\right)e^{-2\frac{k}{m}t\sin.\text{V}.\frac{2\pi}{n}}.</mrow>
+                </md>
+                En désignant par <m>a</m> et <m>b</m> les coëfficients de <m>\sin.\left(\overline{j-1}\,\frac{2\pi}{n}\right)</m>
+                et de <m>\cos.\left(\overline{j-1}\,\frac{2\pi}{n}\right)</m>, et la fraction <m>e^{-2\frac{k}{m}t\sin.\text{V}.\frac{2\pi}{n}}</m> par <m>\omega</m> on
+                aura <m>\alpha_j = \frac{1}{n}\mathrm{S}a_i + \left(a\sin.\overline{j-1}\,\frac{2\pi}{n} + b\cos.\overline{j-1}\,\frac{2\pi}{n}\right)\omega^t</m>. Les
+                quantités <m>a</m> et <m>b</m> sont constantes, c'est-à-dire, indépendantes
+                du temps et de la lettre <m>j</m> qui indique le rang de la masse
+                dont la température variable est <m>\alpha_j</m>. Ces quantités sont les
+                mêmes pour toutes les masses. La différence de la température
+                variable <m>\alpha_j</m> à la température finale <m>\frac{1}{n}\mathrm{S}a_i</m> décroît donc
+                pour chacune des masses, proportionnellement aux puissances
+                successives de la fraction <m>\omega</m>. Chacun des corps tend
+                de plus en plus à acquérir la température finale <m>\frac{1}{n}\mathrm{S}(a_i)</m>, et
+                la différence entre cette dernière limite et la température
+                variable du même corps finit toujours par décroître comme
+                les puissances successives d'une fraction. Cette fraction est
+                la même, quel que soit le corps dont on considère les changements
+                de température, le coëfficient de <m>\omega^t</m> ou <m>a\sin.u_j +
+                b\cos.u_j</m>, en désignant par <m>u_j</m>
+                <!-- The denominator n of 2pi/n barely printed. -->
+                l'arc. <m>(j - 1)\frac{2\pi}{n}</m> peut être mis
+                sous cette forme <m>A\sin.(u_j + B)</m> en prenant <m>A</m> et <m>B</m>, tels que
+                l'on ait <m>a = A\cos.B</m> et <m>b = A\sin.B</m>. Si l'on voulait déterminer
+                le coëfficient de <m>\omega^t</m> qui se rapporte aux corps
+                <!-- page 326 (PDF 358) -->
+                suivants<nbsp/>: dont la température est <m>\alpha_{j+1} \ldots \alpha_{j+2} \ldots \alpha_{j+3} \ldots</m> Il
+                faudrait ajouter à <m>u_j</m> l'arc <m>\frac{2\pi}{n}</m> ou <m>2.\frac{2\pi}{n}</m>, ainsi de suite; c'est-à-dire,
+                que l'on a les équations
+                <md>
+                    <mrow>\alpha_j - \frac{1}{n}\mathrm{S}a_i \amp = A.\sin.(B + u_j)\omega^t + \text{etc.}</mrow>
+                    <mrow>\alpha_{j+1} - \frac{1}{n}\mathrm{S}a_i \amp = A.\sin.\left(B + u_j + 1.\frac{2\pi}{n}\right)\omega^t + \text{etc.}</mrow>
+                    <mrow>\alpha_{j+2} - \frac{1}{n}\mathrm{S}a_i \amp = A.\sin.\left(B + u_j + 2.\frac{2\pi}{n}\right)\omega^t + \text{etc.}</mrow>
+                    <mrow>\alpha_{j+3} - \frac{1}{n}\mathrm{S}a_i \amp = A.\sin.\left(B + u_j + 3.\frac{2\pi}{n}\right)\omega^t + \text{etc.}</mrow>
+                    <mrow>\amp \text{etc.}</mrow>
+                </md>
+            </p>
+        </subsection>
+
+        <!-- Original: 276. -->
+        <subsection xml:id="ch4-art-276">
+            <title/>
+            <p>
+                On voit, par ces équations, que les dernières différences
+                entre les températures actuelles et les températures finales,
+                sont représentées par les équations précédentes, en ne conservant
+                que le premier terme du second membre de chaque
+                équation. Ces dernières différences varient donc selon la loi
+                suivante<nbsp/>: si l'on ne considère qu'un seul corps, la différence
+                variable dont il s'agit, c'est-à-dire, l'excès de la température
+                actuelle du corps sur la température finale et commune,
+                diminue comme les puissances successives d'une fraction, le
+                temps augmentant par parties égales; et, si l'on compare pour
+                un même instant la température de tous les corps, la différence
+                dont il s'agit varie proportionnellement aux sinus
+                successifs de la circonférence divisée en parties égales. La
+                température d'un même corps, pris à divers instants successifs
+                égaux, est représentée par les ordonnées d'une logarithmique,
+                <!-- page 327 (PDF 359) -->
+                dont l'axe est divisé en parties égales, et la température
+                de chacun de ces corps, prise au même instant pour
+                tous, est représentée par les ordonnées du cercle dont la
+                circonférence est divisée en parties égales. Il est facile de
+                voir, comme on l'a remarqué plus haut, que si les températures
+                initiales sont telles, que les différences de ces températures
+                à la température moyenne ou finale soient proportionnelles
+                aux sinus successifs des arcs multiples, ces différences
+                diminueront toutes à-la-fois sans cesser d'être proportionnelles
+                aux mêmes sinus. Cette loi qui régnerait entre les
+                températures initiales ne serait point troublée par l'action
+                réciproque des corps, et se conserverait jusqu'à ce qu'ils
+                eussent tous acquis une température commune. La différence
+                diminuerait pour chaque corps comme les puissances
+                successives d'une même fraction. Telle est la loi la plus simple
+                à laquelle puisse être assujétie la communication de la
+                chaleur entre une suite de masses égales. Lorsque cette loi
+                est établie entre les températures initiales, elle se conserve
+                d'elle-même, et lorsqu'elle ne règne point entre les températures
+                initiales, c'est-à-dire lorsque les différences de ces températures
+                à la température moyenne ne sont pas proportionnelles
+                aux sinus successifs des arcs multiples, la loi dont
+                il s'agit tend toujours à s'établir, et le système des températures
+                variables finit bientôt par se confondre sensiblement
+                avec celui qui dépend des ordonnées du cercle et de celles
+                de la logarithmique.
+            </p>
+            <p>
+                Puisque les dernières différences entre l'excès de la température
+                d'un corps sur la température moyenne, sont proportionnelles
+                aux sinus de l'arc à l'extrémité duquel le corps
+                est placé, il s'ensuit que si l'on désigne deux corps placés
+                <!-- page 328 (PDF 360) -->
+                aux extrémités du même diamètre, la température du premier
+                surpassera la température moyenne et constante autant
+                que cette température constante surpassera celle du second
+                corps. C'est pourquoi, si l'on prend à chaque instant la
+                somme des températures de deux masses dont la situation
+                est opposée, on trouvera une somme constante et cette
+                somme aura la même valeur pour deux masses quelconques
+                placées aux extrémités d'un même diamètre.
+            </p>
+        </subsection>
+
+        <!-- Original: 277. -->
+        <subsection xml:id="ch4-art-277">
+            <title/>
+            <p>
+                Les formules qui représentent les températures variables
+                des masses disjointes s'appliquent facilement à la propagation
+                de la chaleur dans les corps continus. Pour en donner
+                un exemple remarquable, nous déterminerons le mouvement
+                de la chaleur dans une armille, au moyen de l'équation
+                générale qui a été rapportée précédemment.
+            </p>
+            <p>
+                On supposera que le nombre <m>n</m> des masses croît successivement,
+                et qu'en même temps la longueur de chaque masse
+                décroît dans le même rapport, afin que la longueur du
+                système ait une valeur constante égale à <m>2\pi</m>. Ainsi le nombre
+                <m>n</m> des masses sera successivement 2 ou 4, ou 8 ou 16, à
+                l'infini, et chacune des masses sera <m>\pi</m> ou <m>\frac{\pi}{2}</m> ou <m>\frac{\pi}{4}</m> ou <m>\frac{\pi}{8}</m>, etc. Il
+                est nécessaire de supposer aussi que la facilité avec laquelle
+                la chaleur se transmet, augmente dans le même rapport que
+                le nombre des masses <m>m</m>; ainsi la quantité que représente
+                <m>K</m> lorsqu'il n'y a que deux masses, devient double lorsqu'il
+                y en a quatre, quadruple s'il y en a huit, ainsi de suite. En
+                désignant par <m>g</m> cette quantité on voit que le nombre <m>K</m>
+                devra être successivement remplacé par <m>g</m>, <m>2g</m>, <m>4g</m>, etc. Si
+                l'on passe maintenant à la supposition du corps continu,
+                <!-- page 329 (PDF 361) -->
+                on écrira au lieu de <m>m</m>, valeur de chaque masse infiniment
+                petite, l'élément <m>dx</m>; au lieu du nombre <m>n</m> des masses on
+                mettra <m>\frac{2\pi}{dx}</m>, au lieu de <m>k</m> on mettra <m>g\frac{n}{2}</m> ou <m>\frac{\pi g}{dx}</m>.
+            </p>
+            <p>
+                Quant aux températures initiales <m>a_1, a_2, a_3, a_i, a_n</m>, elles
+                dépendent de la valeur de l'arc <m>x</m>, et, en considérant ces
+                températures comme les états successifs d'une même variable,
+                la valeur générale <m>a_i</m> représente une fonction arbitraire de <m>x</m>.
+                L'indice <m>i</m> sera alors remplacé par <m>\frac{x}{dx}</m>. A l'égard des quantités
+                <m>\alpha_1, \alpha_2, \alpha_3</m>, ces températures sont des variables qui
+                dépendent des deux quantités <m>x</m> et <m>t</m>. En désignant par <m>v</m>
+                cette variable on aura <m>v = \varphi(x, t)</m>. L'indice <m>j</m> qui marque
+                <!-- As printed: dx/x (where x/dx is meant). -->
+                la place que l'un des corps occupe sera remplacé par <m>\frac{dx}{x}</m>.
+                Ainsi pour appliquer l'analyse précédente au cas où l'on
+                aurait une infinité de tranches, formant un corps continu
+                dont la forme serait celle d'une armille, il faudra substituer
+                aux quantités <m>n, m, k, a_i, i, \alpha_j, j</m> celles qui leur correspondent,
+                savoir<nbsp/>: <m>\frac{2\pi}{dx}, dx, \frac{\pi g}{dx}, fx, \frac{x}{dx}, \varphi(x, t), \frac{x}{dx}</m>. On fera
+                ces substitutions dans l'<xref ref="ch4-eq-epsilon-273" text="custom">équation (ε)</xref> <xref ref="ch4-art-273" text="custom">art. 273</xref> et l'on écrira
+                <m>\frac{1}{2}dx^2</m> au lieu de <m>\sin.\text{V}dx</m>, et <m>i</m> et <m>j</m> au lieu de <m>i - 1</m> et <m>j - 1</m>.
+                Le premier terme <m>\frac{1}{n}\mathrm{S}a_i</m> devient la valeur de l'intégrale
+                <m>\frac{1}{\pi}\int fx\,dx</m> prise depuis <m>x = 0</m> jusqu'à <m>x = 2\pi</m>; la quantité
+                <m>\sin.(j - 1)\frac{2\pi}{n}</m> devient <m>\sin.j\,dx</m> ou <m>\sin.x</m>; la valeur de
+                <m>\cos.(j - 1)\frac{2\pi}{dx}</m> est <m>\cos.x</m>; celle de
+                <!-- As printed: an integral sign and an unclosed parenthesis. -->
+                <m>\frac{2}{n}\int(a_i\sin.(i - 1)\frac{2\pi}{n}</m> est
+                <m>\frac{2}{\pi}\int fx\sin.x\,dx</m>, l'intégrale étant prise depuis <m>x = 0</m> jusqu'à
+                <!-- page 330 (PDF 362) -->
+                <m>x = 2\pi</m>, et celle de <m>\frac{2}{\pi}\mathrm{S}a_i\cos.\left(\overline{i-1}\,\frac{2\pi}{n}\right)</m> est
+                <md>
+                    <mrow>\frac{2}{\pi}\int(fx\cos.x\,dx),</mrow>
+                </md>
+                l'intégrale étant prise entre les mêmes limites, on obtient
+                par ces substitutions l'équation
+                <md>
+                    <mrow>\varphi(x, t) = v = \frac{1}{2\pi}\mathrm{S}fx\,dx + \frac{1}{\pi}(\sin.x\mathrm{S}fx\sin.x\,dx + \cos.x\mathrm{S}fx\cos.x\,dx)e^{-g\pi t}</mrow>
+                    <mrow>\qquad + \frac{1}{\pi}(\sin.2x\mathrm{S}fx\sin.2x\,dx + \cos.2x\mathrm{S}fx\cos.2x\,dx)e^{-2^2g\pi t}</mrow>
+                    <mrow xml:id="ch4-eq-E-277">\qquad + \text{etc.} \tag{E}</mrow>
+                </md>
+                et représentant par <m>K</m> la quantité <m>g\pi</m>, on aura
+                <md>
+                    <mrow>\pi v = \frac{1}{2}\int fx\,dx + (\sin.x\int fx.\sin.x\,dx + \cos.x\int fx\cos.x\,dx)e^{-kt}</mrow>
+                    <mrow>\quad + (\sin.2x\int\varphi x\sin.2x\,dx + \cos.2x\int\varphi x\cos.2x\,dx)e^{-2^2kt}</mrow>
+                    <mrow>\quad + \text{etc.}</mrow>
+                </md>
+            </p>
+        </subsection>
+
+        <!-- Original: 278. -->
+        <subsection xml:id="ch4-art-278">
+            <title/>
+            <p>
+                Cette solution est la même que celle qui a été rapportée
+                dans la section précédente, <xref ref="ch4-eq-E" text="custom">pag. 272</xref>; elle donne lieu à
+                diverses remarques. 1<degree/> Il ne serait pas nécessaire de recourir
+                à l'analyse des équations aux différences partielles pour
+                obtenir l'équation générale qui exprime le mouvement de
+                la chaleur dans une armille. On pourrait résoudre la question
+                pour un nombre déterminé de corps, et supposer ensuite
+                ce nombre infini. Cette méthode de calcul a une clarté qui
+                lui est propre, et qui dirige les premières recherches. Il est
+                facile ensuite de passer à une méthode plus concise dont
+                la marche se trouve naturellement indiquée. On voit d'abord
+                <!-- page 331 (PDF 363) -->
+                que la distinction des valeurs particulières qui, satisfaisant
+                à l'équation aux différences partielles, composent la valeur
+                générale, dérive de la règle connue pour l'intégration des
+                équations différentielles linéaires dont les coëfficients sont
+                constants. Cette distinction est d'ailleurs fondée, comme on
+                l'a vu plus haut, sur les conditions physiques de la question;
+                2<degree/> Pour passer du cas des masses disjointes à celui d'un
+                corps continu, nous avons supposé que le coëfficient <m>K</m> augmentait
+                proportionnellement au nombre <m>n</m> des masses. Ce
+                changement continuel du nombre <m>K</m> est une suite de ce que
+                nous avons démontré précédemment, savoir que la quantité
+                de chaleur qui s'écoule entre deux tranches d'un même
+                prisme est proportionnelle à la valeur de <m>\frac{dv}{dx}</m>, <m>x</m> désignant l'abscisse
+                qui répond à la section, et <m>v</m> la température. Au reste
+                si l'on ne supposait point que le coëfficient <m>K</m> augmente
+                proportionnellement au nombre des masses, et que l'on
+                retînt une valeur constante pour ce coëfficient; on trouverait,
+                en faisant <m>n</m> infini, un résultat contraire à celui qu'on
+                observe dans les corps continus. La diffusion de la chaleur
+                serait infiniment lente, et de quelque manière que la masse
+                eût été échauffée, la température d'un point ne subirait
+                aucun changement sensible, pendant un temps déterminé,
+                ce qui est opposé aux faits. Toutes les fois que l'on a recours
+                à la considération d'un nombre infini de masses séparées
+                qui se transmettent la chaleur, et que l'on veut passer au
+                cas des corps continus; il faut attribuer au coëfficient <m>K</m>, qui
+                mesure la vîtesse de la transmission, une valeur proportionnelle
+                au nombre des masses infiniment petites qui composent
+                le corps donné.
+            </p>
+            <!-- page 332 (PDF 364) -->
+            <p>
+                3<degree/> Si dans la dernière équation que nous venons d'obtenir
+                pour exprimer la valeur de <m>v</m> ou <m>\varphi(x, t)</m>, on suppose
+                <m>t = 0</m>; il sera nécessaire que l'équation représente l'état
+                initial, on aura donc par cette voie l'équation (<m>p</m>)<!-- XREF: ch3, (p), art. 233 --> que nous
+                avons obtenue précédemment, pag. 256<!-- XREF: ch3, art. 233, page 256 (PDF 288), equation (p) -->, savoir<nbsp/>:
+                <md>
+                    <mrow>\pi fx = \frac{1}{2}\int fx\,dx\ \begin{array}{l} + \sin.x\int fx\sin.x\,dx + \sin.2x\int fx\sin.2x\,dx + \text{etc.}\\ + \cos.x\int fx\cos.x\,dx + \cos.2x\int fx\cos.2x\,dx + \text{etc.}\end{array}</mrow>
+                </md>
+                Ainsi ce théorême qui donne, entre des limites assignées,
+                le développement d'une fonction arbitraire en séries de
+                sinus ou de cosinus d'arcs multiples se déduit des règles
+                élémentaires du calcul. On trouve ici l'origine du procédé
+                que nous avons employé pour faire disparaître par des intégrations
+                successives tous les coëfficients, excepté un seul
+                dans l'équation
+                <md>
+                    <mrow>\varphi x = a\ \begin{array}{l} + a_1\sin.x + a_2\sin.2x + a_3\sin.3x + \text{etc.}\\ + b_1\cos.x + b_2\cos.2x + b_3\cos.3x + \text{etc.}\end{array}</mrow>
+                </md>
+                ces intégrations correspondent aux éliminations des diverses
+                inconnues dans les <xref ref="ch4-eq-m" text="custom">équations (<m>m</m>)</xref> <xref ref="ch4-eq-m" text="custom">p. 313</xref> et <xref ref="ch4-eq-M" text="custom">320</xref>, et l'on reconnaît
+                clairement par cette comparaison des deux méthodes
+                que l'<xref ref="ch4-eq-B-279" text="custom">équation (B) page 334</xref>, a lieu pour toutes les valeurs de
+                <m>x</m> comprises entre 0 et <m>2\pi</m>, sans que l'on soit fondé à l'appliquer
+                aux valeurs de <m>x</m> qui excèdent ces limites.
+            </p>
+        </subsection>
+
+        <!-- Original: 279. -->
+        <subsection xml:id="ch4-art-279">
+            <title/>
+            <p>
+                La fonction <m>\varphi(x, t)</m> qui satisfait à la question, et dont la
+                valeur est déterminée par l'<xref ref="ch4-eq-E-277" text="custom">équation (E) pag. 330</xref> peut être
+                exprimée comme il suit
+                <!-- page 333 (PDF 365) -->
+                <!-- The parentheses round x, t on the left of the first line are faint (the closing one barely visible). -->
+                <!-- As printed (zoomed at 600 dpi): "cos. 2" (for cos. alpha) in the first line after "ou". -->
+                <md>
+                    <mrow xml:id="ch4-eq-279-phi">2\pi\varphi(x, t) = \int d\alpha f\alpha + (2\sin.x\int d\alpha f\alpha\sin.\alpha + 2\cos.x\int d\alpha f\alpha\cos.\alpha)e^{-kt}</mrow>
+                    <mrow>\qquad + (2\sin.2x\int d\alpha f\alpha\sin.2\alpha + 2\cos.2x\int d\alpha f\alpha\cos.2\alpha)e^{-2^2kt}</mrow>
+                    <mrow>\qquad + (2\sin.3x\int d\alpha f\alpha\sin.3\alpha + 2\cos.3x\int d\alpha f\alpha\cos.3\alpha)e^{-3^2kt}</mrow>
+                    <mrow>\qquad + \text{etc.}</mrow>
+                    <mrow>\text{ou }2\pi\varphi(x, t) = \int d\alpha f\alpha\,\bigl(1 + (2\sin.x\sin.\alpha + 2\cos.x\cos.2)e^{-kt}</mrow>
+                    <mrow>\qquad + (2\sin.2x\sin.2\alpha + 2\cos.2x\cos.2\alpha)e^{-2^2kt}</mrow>
+                    <mrow>\qquad + (2\sin.3x\sin.3\alpha + 2\cos.3x\cos.3\alpha)e^{-3^2kt}</mrow>
+                    <mrow>\qquad + \text{etc.}\bigr)</mrow>
+                    <mrow>\qquad = \int d\alpha f\alpha\left(1 + 2\sum\cos.i(\alpha - x)e^{-i^2kt}\right)</mrow>
+                </md>
+                Le signe <m>\Sigma</m> affecte le nombre <m>i</m> et indique que la somme doit
+                être prise de <m>i = 1</m> à <m>i = \frac{1}{0}</m>. On peut aussi comprendre le
+                premier terme 1 sous ce signe <m>\Sigma</m>, et l'on a
+                <md>
+                    <mrow>2\pi\varphi(x, t) = \int d\alpha f\alpha\sum_{-\frac{1}{0}}^{+\frac{1}{0}}\cos.i(\alpha - x)e^{-i^2kt}</mrow>
+                </md>
+                Il faut alors donner à <m>i</m> toutes ses valeurs en nombres entiers
+                depuis <m>-\frac{1}{0}</m> jusqu'à <m>+\frac{1}{0}</m>; c'est ce que l'on a indiqué
+                en écrivant les limites <m>-\frac{1}{0}</m> et <m>+\frac{1}{0}</m> auprès du signe <m>\Sigma</m>, l'une
+                de ces valeurs de <m>i</m> est 0. Telle est l'expression la plus
+                concise de la solution. Pour développer le second membre
+                de l'équation, on supposera <m>i = 0</m> et ensuite <m>i = 1, 2, 3, 4</m>, etc.
+                et l'on doublera chaque résultat excepté le premier qui
+                <!-- page 334 (PDF 366) -->
+                répond à <m>i = 0</m>. Lorsque <m>t</m> est nul il est nécessaire que la
+                fonction <m>\varphi(x, t)</m> représente l'état initial dans lequel les températures
+                sont égales à <m>fx</m>, on aura donc l'équation identique
+                <md>
+                    <mrow xml:id="ch4-eq-B-279">fx = \frac{1}{2\pi}\int_0^{2\pi}d\alpha f\alpha\sum_{-\frac{1}{0}}^{+\frac{1}{0}}\cos.i(\alpha - x) \tag{B}</mrow>
+                </md>
+                On a joint aux signes <m>\int</m> et <m>\Sigma</m> les indices des limites entre
+                lesquelles l'intégrale et la somme doivent être prises. Ce
+                théorème a lieu généralement quelle que soit la forme de la
+                fonction <m>fx</m> dans l'intervalle de <m>x = 0</m> à <m>x = 2\pi</m>; il est le
+                même que celui qui est exprimé par les équations qui donnent
+                le développement de <m>Fx</m>, page 260<!-- XREF: ch3, art. 235, page 260 (PDF 292), the development of Fx in sines and cosines -->, et nous verrons
+                dans la suite que l'on peut démontrer immédiatement la
+                vérité de l'<xref ref="ch4-eq-B-279" text="custom">équation (B)</xref>, indépendamment des considérations
+                précédentes.
+            </p>
+        </subsection>
+
+        <!-- Original: 280. -->
+        <subsection xml:id="ch4-art-280">
+            <title/>
+            <p>
+                Il est facile de reconnaître que la question n'admet
+                aucune solution différente de celle que donne l'<xref ref="ch4-eq-E-277" text="custom">équation (E)
+                pag. 330</xref>. En effet la fonction <m>\varphi(x, t)</m> satisfait entièrement
+                à la question, et d'après la nature de l'équation différentielle
+                <m>\frac{dv}{dt} = k\frac{d^2v}{dx^2}</m>, aucune autre fonction ne peut jouir de
+                cette même propriété. Pour s'en convaincre il faut considérer
+                que le premier état du solide étant représenté par
+                une équation donnée <m>v_1 = fx</m>, la fluxion <m>\frac{dv_1}{dt}</m> est connue,
+                puisqu'elle équivaut à <m>k\frac{d^2fx}{dx^2}</m>. Ainsi en désignant par <m>v_2</m> ou
+                <m>v_1 + k\frac{dv_1}{dt}dt</m> la température au commencement du second
+                instant, on déduira la valeur de <m>v_2</m> de l'état initial et de
+                l'équation différentielle. On connaîtra donc de la même
+                <!-- page 335 (PDF 367) -->
+                manière les valeurs <m>v_3\, v_4\, v_5 \ldots v_n</m> de la température d'un
+                point quelconque du solide au commencement de chaque
+                instant. Or la fonction <m>\varphi(x, t)</m> satisfait à l'état initial, puisque
+                l'on a <m>\varphi(x, 0) = fx</m>. De plus elle satisfait aussi à l'équation
+                différentielle; par conséquent étant différentiée elle donnerait
+                pour <m>\frac{dv_1}{dt}, \frac{dv_2}{dt}, \frac{dv_3}{dt}</m>, etc. les mêmes valeurs que celles
+                qui résulteraient de l'application successive de cette équation
+                <!-- No display of this chapter is labelled (a); the label is kept as printed. -->
+                différentielle (<m>a</m>). Donc si dans la fonction <m>\varphi(x, t)</m> on donne
+                successivement à <m>t</m> les valeurs <m>0, \omega, 2\omega, 3\omega, 4\omega</m>, etc. <m>\omega</m> désignant
+                l'élément du temps; on trouvera les mêmes valeurs
+                <m>v_1\, v_2\, v_3\, v_4</m>, etc. que l'on aurait déduites de l'état initial et
+                de l'application continuelle de l'équation <m>\frac{dv}{dt} = k\frac{d^2v}{dx^2}</m>. Donc
+                toute fonction <m>\psi(x, t)</m> qui satisfait à l'équation différentielle
+                et à l'état initial se confond nécessairement avec la fonction
+                <m>\varphi(x, t)</m><nbsp/>: car ces fonctions donneront l'une et l'autre une
+                même fonction de <m>x</m>, si l'on y suppose successivement
+                <m>t = 0, \omega, 2\omega, 3\omega \ldots i\omega</m>, etc.
+            </p>
+            <p>
+                On voit par là qu'il ne peut y avoir qu'une seule solution
+                de la question, et que si l'on découvre d'une manière quelconque
+                une fonction <m>\psi(x, t)</m> qui satisfasse à l'équation différentielle
+                et à l'état initial, on est assuré qu'elle est la même
+                que la précédente donnée par l'<xref ref="ch4-eq-E-277" text="custom">équation (E)</xref>.
+            </p>
+        </subsection>
+
+        <!-- Original: 281. -->
+        <subsection xml:id="ch4-art-281">
+            <title/>
+            <p>
+                Cette même remarque s'applique à toutes les recherches
+                qui ont pour objet le mouvement varié de la chaleur; elle
+                suit évidemment de la forme même de l'équation générale.
+            </p>
+            <p>
+                C'est par la même raison que l'intégrale de l'équation
+                <!-- As printed: dt^2 in the second denominator (zoomed). -->
+                <m>\frac{dv}{dt} = k\frac{d^2v}{dt^2}</m> ne peut contenir qu'une seule fonction arbitraire
+                en <m>x</m>. En effet, lorsqu'une valeur de <m>v</m> est donnée en fonction
+                <!-- page 336 (PDF 368) -->
+                de <m>x</m> pour une certaine valeur du temps <m>t</m>, il est évident
+                que toutes les autres valeurs de <m>v</m> qui correspondent à un
+                temps quelconque sont déterminées. On peut donc choisir
+                arbitrairement la fonction de <m>x</m>, qui correspond à un certain
+                état, et la fonction de deux variables <m>x</m> et <m>t</m> se trouve alors
+                déterminée. Il n'en est pas de même de l'équation
+                <!-- FLAG y/gamma (conventions: not settled): the y of this display and of "en x et y" below read as the coordinate y; context settles it. -->
+                <md>
+                    <mrow>\frac{d^2v}{dx^2} + \frac{d^2v}{dy^2} = 0</mrow>
+                </md>
+                que nous avons employée dans le <xref ref="ch3" text="custom">chapitre précédent</xref>, et qui
+                convient au mouvement constant de la chaleur; son intégrale
+                contient deux fonctions arbitraires en <m>x</m> et <m>y</m><nbsp/>: mais on
+                peut ramener cette recherche à celle du mouvement varié,
+                en considérant l'état final et permanent comme dérivé de
+                ceux qui le précèdent, et par conséquent de l'état initial qui
+                est donné.
+            </p>
+            <p>
+                L'intégrale que nous avons donnée
+                <md>
+                    <mrow>\frac{1}{2\pi}\int d\alpha f\alpha\sum e^{-i^2kt}\cos.i(\alpha - x)</mrow>
+                </md>
+                contient une fonction arbitraire <m>fx</m>, et elle a la même
+                étendue que l'intégrale générale, qui ne contient aussi
+                qu'une fonction arbitraire en <m>x</m><nbsp/>: ou plutôt elle est cette intégrale
+                elle-même mise sous la forme qui convient à la question.
+                En effet l'équation <m>v_1 = fx</m> représentant l'état initial, et
+                <m>v = \varphi(x, t)</m>, représentant l'état variable qui lui succède;
+                on voit que d'après la forme même du solide échauffé la
+                valeur de <m>v</m> ne doit point changer lorsqu'on écrit, au lieu
+                de <m>x</m>, <m>x \pm i.2\pi</m>, <m>i</m> étant un nombre entier positif quelconque.
+                La fonction
+                <md>
+                    <mrow>\frac{1}{2\pi}\int d\alpha f\alpha\sum e^{-i^2kt}\cos.i(\alpha - x)</mrow>
+                </md>
+                <!-- page 337 (PDF 369) -->
+                remplit cette condition; elle représente aussi l'état initial
+                lorsqu'on suppose <m>t = 0</m>; car on a alors
+                <md>
+                    <mrow>fx = \frac{1}{2\pi}\int d\alpha f\alpha\sum\cos.i(\alpha - x)</mrow>
+                </md>
+                équation qui a été démontrée précédemment, pages 260<!-- XREF: ch3, art. 235, page 260 (PDF 292), the development of Fx in sines and cosines --> et <xref ref="ch4-eq-279-phi" text="custom">333</xref>
+                et qu'il est d'ailleurs facile de vérifier. Enfin la même fonction
+                satisfait à l'équation différentielle <m>\frac{dv}{dt} = K\frac{d^2v}{dx^2}</m>. Quelle
+                que soit la valeur du temps <m>t</m>, la température <m>v</m> est donnée
+                par une série très-convergente, et les différents termes représentent
+                tous les mouvements partiels qui se composent pour
+                former le mouvement total. A mesure que le temps augmente,
+                les états partiels de l'ordre le plus élevé s'altèrent rapidement,
+                et ne conservent aucune influence appréciable; ensorte que
+                le nombre des valeurs que l'on doit donner à l'exposant <m>i</m>
+                diminue de plus en plus. Après un certain temps le système
+                des températures est représenté sensiblement par les termes
+                que l'on trouve en donnant à <m>i</m> les valeurs <m>0</m>, <m>\pm 1</m> et <m>\pm 2</m> ou
+                seulement <m>0</m> et <m>\pm 1</m>, ou enfin par le premier de ces termes
+                qui est <m>\frac{1}{2\pi}\int d\alpha f\alpha</m>; il y a donc une relation manifeste entre
+                la forme de la solution et la marche du phénomène physique
+                que l'on a soumis à l'analyse.
+            </p>
+        </subsection>
+
+        <!-- Original: 282. -->
+        <subsection xml:id="ch4-art-282">
+            <title/>
+            <p>
+                Pour parvenir à cette solution on a considéré d'abord
+                les valeurs simples de la fonction <m>v</m> qui satisfont à l'équation
+                différentielle; on a formé ensuite une valeur qui
+                convient avec l'état initial, et qui a par conséquent toute la
+                généralité que la question comporte. On pourrait suivre une
+                marche différente et déduire la même solution d'une autre
+                <!-- page 338 (PDF 370) -->
+                expression de l'intégrale; car cette solution étant une fois
+                connue, on en transforme aisément les résultats. Si l'on
+                suppose que le diamètre de la section moyenne de l'anneau
+                devient de plus en plus grand à l'infini, la fonction <m>\varphi(x, t)</m>
+                reçoit, comme on le verra par la suite, une forme différente,
+                et se confond avec l'intégrale qui contient une seule fonction
+                arbitraire sous le signe d'intégrale définie. On pourrait aussi
+                appliquer cette dernière intégrale à la question actuelle;
+                mais, si l'on se bornait à cette application, on n'aurait qu'une
+                connaissance très-imparfaite du phénomène<nbsp/>: car les valeurs
+                des températures ne seraient pas exprimées par des
+                séries convergentes, et l'on ne distinguerait point les
+                états qui se succèdent à mesure que le temps augmente. Il
+                faudrait donc attribuer à la fonction qui représente l'état
+                initial la forme périodique que la question suppose; mais,
+                en modifiant ainsi cette intégrale, on n'aurait point d'autre
+                résultat que celui-ci
+                <md>
+                    <mrow>\varphi(x, t) = \frac{1}{2\pi}\int d\alpha f\alpha\sum e^{-i^2kt}\cos.i(\alpha - x).</mrow>
+                </md>
+            </p>
+            <p>
+                On passe aisément de cette dernière équation à l'intégrale
+                dont il s'agit, comme nous l'avons prouvé dans le Mémoire
+                qui a précédé cet ouvrage. Il n'est pas moins facile d'obtenir
+                l'équation en partant de l'intégrale elle-même. Ces transformations
+                rendent de plus en plus manifeste l'accord des
+                résultats du calcul; mais elles n'ajoutent rien à la théorie,
+                et ne constituent nullement une analyse différente.
+            </p>
+            <p>
+                On examinera dans un des chapitres suivants les différentes
+                formes que peut recevoir l'intégrale de l'équation
+                <!-- page 339 (PDF 371) -->
+                <m>\frac{dv}{dt} = K\frac{d^2v}{dx^2}</m>, les rapports qu'elles ont entre elles, et les cas
+                où elles doivent être employées.
+            </p>
+            <p>
+                Pour former celle qui exprime le mouvement de la chaleur
+                dans une armille, il était nécessaire de résoudre une fonction
+                arbitraire en une série de sinus et cosinus d'arcs multiples;
+                les nombres qui affectent la variable sous les signes sinus et
+                cosinus sont les nombres naturels 1, 2, 3, 4, etc. Dans la
+                question suivante, on réduit encore la fonction arbitraire
+                en une série de sinus; mais les coëfficients de la variable
+                sous le signe sinus ne sont plus les nombres 1, 2, 3, 4, etc.
+                ces coëfficients satisfont à une équation déterminée dont
+                toutes les racines sont irrationnelles et en nombre infini.
+            </p>
+            <!-- The chapter ends with a short rule; page 340 (PDF 372) begins chapter V. -->
+        </subsection>
+    </section>
 </chapter>

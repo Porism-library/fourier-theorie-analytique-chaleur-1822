@@ -1,0 +1,18 @@
+entry: ch4
+decisions:
+  - pdf_page: 317
+    pdf_pages: [317, 318, 319, 368]
+    where: "art. 249-250 (y, the temperature difference, beside z); art. 281, d²v/dx² + d²v/dy² = 0 and 'en x et y'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: convention
+    note: "Every occurrence is italic y by context (an unknown beside alpha, beta and z; a coordinate beside x), so no reading changed. conventions.md says y/gamma is not settled and each occurrence must be flagged, so a FLAG comment was added on each of the four pages."
+  - pdf_page: 345
+    where: "art. 267, system (m), last block (alpha_n), third term of both lines"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: added
+    note: "The page breaks off at 'A₃ sin. n−1' and 'B₃ sin. n−1', with '+ etc.' on the next line and no dots. Removed the added \\cdots. The existing comment already records the break."
+summary: "Both findings were right, and both were minor. The \\cdots added to system (m) on PDF 345 is removed. The y occurrences on PDF 317-319 and 368 are confirmed as y by context and now flagged, as conventions.md requires."
