@@ -146,7 +146,7 @@
                 <!-- The page sets the right-hand side on two lines, with phi(x/r) = centred between them and the label at right. -->
                 <!-- As printed: the first coefficient is a, without subscript. -->
                 <md>
-                    <mrow xml:id="ch4-eq-epsilon">\varphi\left(\frac{x}{r}\right) = \begin{array}{l} a\sin.\left(0\frac{x}{r}\right) + a_1\sin.\left(1\frac{x}{r}\right) + a_2\sin.\left(2\frac{x}{r}\right) + \text{etc.}\\ {}+ b_0\cos.\left(0\frac{x}{r}\right) + b_1\cos.\left(1\frac{x}{r}\right) + b_2\cos.\left(2\frac{x}{r}\right) + \text{etc.}\end{array} \tag{\varepsilon}</mrow>
+                    <mrow xml:id="ch4-eq-epsilon">\varphi\left(\frac{x}{r}\right) = \begin{array}{l} a\sin.\left(0\frac{x}{r}\right) + a_1\sin.\left(1\frac{x}{r}\right) + a_2\sin.\left(2\frac{x}{r}\right) + \text{etc.}\\ {}+ b_0\cos.\left(0\frac{x}{r}\right) + b_1\cos.\left(1\frac{x}{r}\right) + b_2\cos.\left(2\frac{x}{r}\right) + \text{etc.}\end{array} \tag{$\varepsilon$}</mrow>
                 </md>
                 Les nombres <m>a_0\, a_1\, a_2 \ldots\; b_0\, b_1\, b_2\ldots</m> sont regardés comme
                 connus et calculés d'avance. Il est visible que la valeur de
@@ -1604,7 +1604,7 @@
                     <mrow>\alpha_3 = \left(A_1\sin.2.0.\frac{2\pi}{n} + B_1\cos.2.0.\frac{2\pi}{\pi}\right)e^{-2\frac{k}{m}t\sin.\text{V}.0.\frac{2\pi}{n}}</mrow>
                     <mrow>\qquad + \left(A_2\sin.2.0.\frac{2\pi}{n} + B_2\cos.2.0.\frac{2\pi}{n}\right)e^{-2\frac{k}{m}t\sin.\text{V}.1.\frac{2\pi}{n}}</mrow>
                     <mrow>\qquad + \left(A_3\sin.2.2.\frac{2\pi}{n} + B_3\cos.2.2.\frac{2\pi}{n}\right)e^{-2\frac{k}{m}t\sin.\text{V}.2.\frac{2\pi}{n}}</mrow>
-                    <mrow xml:id="ch4-eq-mu">\qquad + \text{etc.} \tag{\mu}</mrow>
+                    <mrow xml:id="ch4-eq-mu">\qquad + \text{etc.} \tag{$\mu$}</mrow>
                 </md>
                 <!-- page 312 (PDF 344) -->
                 <!-- As on PDF 341: the exponents have a sign + where t is, and a small v. -->
@@ -1965,7 +1965,7 @@
                 <md>
                     <mrow>\alpha_j = \frac{1}{n}\mathrm{S}a_i + \left(\frac{2}{n}\sin.\overline{j-1}\,\frac{2\pi}{n}\mathrm{S}a_i\sin.\overline{i-1}.\frac{2\pi}{n} + \frac{2}{n}\cos.\overline{j-1}\,\frac{2\pi}{n}\mathrm{S}a_i\cos.\overline{i-1}.\frac{2\pi}{n}\right)e^{-2\frac{k}{m}t\sin.\text{V}.1.\frac{2\pi}{n}}</mrow>
                     <mrow>\qquad + \left(\frac{2}{n}\sin.\overline{j-1}.2.\frac{2\pi}{n}\mathrm{S}a_i\sin.\overline{i-1}.2.\frac{2\pi}{n} + \frac{2}{n}\cos.\overline{j-1}.2.\frac{2\pi}{n}\mathrm{S}a_i\cos.\overline{i-1}.2.\frac{2\pi}{n}\right)e^{-2\frac{k}{m}t\sin.\text{V}.2.\frac{2\pi}{n}}</mrow>
-                    <mrow xml:id="ch4-eq-epsilon-273">\qquad + \text{etc.} \tag{\varepsilon}</mrow>
+                    <mrow xml:id="ch4-eq-epsilon-273">\qquad + \text{etc.} \tag{$\varepsilon$}</mrow>
                 </md>
                 dans laquelle il n'entre que des quantités connues, savoir<nbsp/>:
                 <m>a_1 \ldots a_2 \ldots a_3 \ldots a_4 \ldots a_n</m>, qui sont les températures initiales,
