@@ -1,8 +1,904 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: VI. Du mouvement de la chaleur dans un cylindre solide -->
 <chapter xml:id="ch6" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- page 369 (PDF 401) -->
+    <!-- The heading is printed "CHAPITRE VI." over the title in spaced capitals. -->
     <title>Du mouvement de la chaleur dans un cylindre solide</title>
-    <p>
-        Not yet transcribed (printed pages 369-394).
-    </p>
+
+    <!-- Original: 306. -->
+    <section xml:id="ch6-art-306">
+        <title/>
+        <p>
+            Le mouvement de la chaleur dans un cylindre solide d'une
+            longueur infinie, est représenté par les équations
+            <md>
+                <mrow>\frac{dv}{dt} = \frac{K}{CD}\left(\frac{d^2v}{dx^2} + \frac{1}{x}\,\frac{dv}{dx}\right) \text{ et } \frac{h}{K}\,V + \frac{dV}{dx} = 0,</mrow>
+            </md>
+            que l'on a rapportées (<xref ref="ch2-sec-3" text="custom">pag. 112</xref> et suivantes) dans les articles
+            <xref ref="ch2-art-118" text="custom">118</xref>, <xref ref="ch2-art-119" text="custom">119</xref> et <xref ref="ch2-art-120" text="custom">120</xref>. Pour intégrer ces équations, on donnera
+            en premier lieu à <m>v</m> une valeur particulière très-simple
+            exprimée par l'équation <m>v = e^{-mt}\,u</m>; <m>m</m> est un nombre
+            quelconque, et <m>u</m> une fonction de <m>x</m>. On désigne par <m>k</m> le
+            coëfficient <m>\frac{K}{CD}</m> qui entre dans la première équation et par <m>h</m>
+            le coëfficient <m>\frac{h}{K}</m> qui entre dans la seconde. En substituant
+            la valeur attribuée à <m>v</m>, on trouve la condition suivante<nbsp/>:
+            <md>
+                <mrow>\frac{m}{k}\,u + \frac{d^2u}{dx^2} + \frac{1}{x}\,\frac{du}{dx} = 0.</mrow>
+            </md>
+            On choisira donc pour <m>u</m> une fonction de <m>x</m> qui satisfasse
+            à cette équation différentielle. Il est facile de voir que cette
+            fonction peut être exprimée par la série suivante<nbsp/>:
+            <!-- page 370 (PDF 402) -->
+            <!-- The fourth term is printed with + (not -), as here. -->
+            <md>
+                <mrow>u = 1 - \frac{gx^2}{2^2} + \frac{g^2x^4}{2^2.4^2} + \frac{g^3x^6}{2^2.4^2.6^2} + \frac{g^4x^8}{2^2.4^2.6^2.8^2} \ldots \text{etc.},</mrow>
+            </md>
+            <m>g</m> désignant la constante <m>\frac{m}{k}</m>. On examinera plus particulièrement
+            par la suite l'équation différentielle dont cette série
+            dérive; on regarde ici la fonction <m>u</m> comme étant connue, et
+            l'on a <m>e^{-gkt}.\,u</m> pour la valeur particulière de <m>v</m>.
+        </p>
+        <p>
+            L'état de la surface convexe du cylindre est assujéti à une
+            condition exprimée par l'équation déterminée <m>hV + \frac{dV}{dx} = 0</m>,
+            qui doit être satisfaite lorsque le rayon <m>x</m> a sa valeur totale
+            <m>X</m>; on en conclura l'équation déterminée
+            <!-- As printed: + before the third term on the left, and X^4 (not X^5) in the third term on the right. -->
+            <md>
+                <mrow>h\left(1 - \frac{gX^2}{2^2} + \frac{g^2X^4}{2^2.4^2} + \frac{g^3X^6}{2^2.4^2.6^2} + \text{etc.}\right) = \frac{2gX}{2^2} - \frac{4g^2X^3}{2^2.4^2} + \frac{6g^3X^4}{2^2.4^2.6^2} + \text{etc.}</mrow>
+            </md>
+            ainsi le nombre <m>g</m> qui entre dans la valeur particulière
+            <m>e^{-gkt}.\,u</m> n'est point arbitraire. Il est nécessaire que ce nombre
+            satisfasse à l'équation précédente, qui contient <m>g</m> et <m>X</m>.
+            Nous prouverons que cette équation en <m>g</m> dans laquelle <m>h</m> et
+            <m>X</m> sont des quantités données à une infinité de racines, et
+            que toutes ces valeurs de <m>g</m> sont réelles. Il s'ensuit que l'on
+            peut donner à la variable <m>v</m> une infinité de valeurs particulières
+            de la forme <m>e^{-gkt}.\,u</m>, qui différeront seulement par
+            l'exposant <m>g</m>. On pourra donc composer une valeur plus
+            générale, en ajoutant toutes ces valeurs particulières multipliées
+            par des coëfficients arbitraires. L'intégrale qui servira
+            à résoudre dans toute son étendue la question proposée est
+            donnée par l'équation suivante<nbsp/>:
+            <md>
+                <mrow>v = a_1\,e^{-g_1kt}.\,u_1 + a_2\,e^{-g_2kt}.\,u_2 + a_3\,e^{-g_3kt}.\,u_3 + \text{etc.}</mrow>
+            </md>
+            <!-- page 371 (PDF 403) -->
+            <!-- "de u" as printed (the roots meant are those of g). -->
+            <m>g_1g_2g_3 \ldots</m> etc. désignent toutes les valeurs de <m>u</m> qui satisfont
+            à l'équation déterminée; <m>u_1u_2u_3</m> etc. désignent les valeurs de
+            <m>u</m> qui correspondent à ces différentes racines; <m>a_1a_2a_3</m> etc.,
+            sont des coëfficients arbitraires qui ne peuvent être déterminés
+            que par l'état initial du solide.
+        </p>
+    </section>
+
+    <!-- Original: 307. -->
+    <section xml:id="ch6-art-307">
+        <title/>
+        <p>
+            Il faut maintenant examiner la nature de l'équation déterminée
+            qui donne les valeurs de <m>g</m>, et prouver que toutes les
+            racines de cette équation sont réelles, recherche qui exige
+            un examen attentif.
+        </p>
+        <p>
+            Dans la série <m>1 - \frac{gX^2}{2^2} + \frac{g^2X^4}{2^2.4^2} - \frac{g^3X^6}{2^2.4^2.6^2} + \text{etc.}</m> qui exprime
+            la valeur que reçoit <m>u</m> lorsque <m>x = X</m>, on remplacera <m>\frac{gX^2}{2^2}</m>
+            par la quantité <m>\theta</m>, et désignant par <m>f\theta</m> ou <m>y</m> cette fonction
+            de <m>\theta</m>, on aura <m>y = f\theta = 1 - \theta + \frac{\theta^2}{2^2} - \frac{\theta^3}{2^2.3^2} + \frac{\theta^4}{2^2.3^2.4^2}. + \text{etc.}</m>
+            l'équation déterminée deviendra
+            <md>
+                <mrow>\frac{hX}{2} = \frac{\theta - 2\frac{\theta^2}{2^2} + 3\,\frac{\theta^3}{2^2.3^2} - 4\,\frac{\theta^4}{2^2.3^2.4^2} + \text{etc.}}{1 - \theta + \frac{\theta^2}{2^2} - \frac{\theta^3}{2^2.3^2} + \frac{\theta^4}{2^2.3^2.4^2} - \text{etc.}} \text{ ou } \frac{hX}{2} + \theta\,\frac{f'\theta}{f\theta} = 0.</mrow>
+            </md>
+            <m>f'\theta</m> désignant la fonction <m>\frac{d(f\theta)}{d\theta}</m>.
+        </p>
+        <p>
+            Chacune des valeurs de <m>\theta</m> fournira une valeur pour <m>g</m>, au
+            moyen de l'équation <m>\frac{gX^2}{2^2} = \theta</m>; et l'on obtiendra ainsi les
+            quantités <m>g_1g_2</m> etc. qui entrent en nombre infini dans la solution
+            cherchée.
+        </p>
+        <p>
+            La question est donc de démontrer que l'équation
+            <md>
+                <mrow>\frac{hX}{2} + \theta\,\frac{f'\theta}{f\theta} = 0</mrow>
+            </md>
+            <!-- page 372 (PDF 404) -->
+            doit avoir toutes ses racines réelles. Nous prouverons en
+            effet que l'équation <m>f\theta = 0</m> a toutes ses racines réelles, qu'il
+            en est de même par conséquent de l'équation <m>f'\theta = 0</m>, et
+            qu'il s'ensuit que l'équation <m>A = \frac{\theta.f'\theta}{f\theta}</m> a aussi toutes ses racines
+            réelles, <m>A</m> représentant la quantité connue <m>-\frac{hX}{2}</m>.
+        </p>
+    </section>
+
+    <!-- Original: 308. -->
+    <section xml:id="ch6-art-308">
+        <title/>
+        <p>
+            L'équation <m>y = 1 - \theta + \frac{\theta^2}{2^2} - \frac{\theta^3}{2^2 3^2} + \frac{\theta^4}{2^2 3^2 4^2} - \text{etc.}</m> étant
+            différentiée deux fois, donne la relation suivante<nbsp/>:
+            <md>
+                <mrow>y + \frac{dy}{d\theta} + \theta\,\frac{d^2y}{d\theta^2} = 0.</mrow>
+            </md>
+            On écrira comme il suit cette équation, et toutes celles que
+            l'on en déduit par la différentiation,
+            <!-- As printed: dt (not d theta) in the first term of the second line. -->
+            <md>
+                <mrow>y + \frac{dy}{d\theta} + \theta\,\frac{d^2y}{d\theta^2} = 0</mrow>
+                <mrow>\frac{dy}{dt} + 2\,\frac{d^2y}{d\theta^2} + \theta\,\frac{d^3y}{d\theta^3} = 0</mrow>
+                <mrow>\frac{d^2y}{d\theta^2} + 3\,\frac{d^3y}{d\theta^3} + \theta\,\frac{d^4y}{d\theta^4} = 0,</mrow>
+                <mrow>\text{etc.}</mrow>
+            </md>
+            et en général
+            <md>
+                <mrow>\frac{d^iy}{d\theta^i} + (i+1)\,\frac{d^{(i+1)}y}{d\theta^{(i+1)}} + \theta\,\frac{d^{(i+2)}y}{d\theta^{(i+2)}} = 0</mrow>
+            </md>
+            Or si l'on écrit dans l'ordre suivant l'équation algébrique
+            <m>X = 0</m>, et toutes celles qui en dérivent par la différentiation
+            <md>
+                <mrow>X = 0,\quad \frac{dX}{dx} = 0,\quad \frac{d^2X}{dx^2} = 0,\quad \frac{d^3X}{dx^3} = 0,\quad \frac{d^4X}{dx^4} = 0 \text{ etc};</mrow>
+            </md>
+            <!-- page 373 (PDF 405) -->
+            et si l'on suppose que toute racine réelle d'une quelconque
+            de ces équations étant substituée dans celle qui la précède,
+            et dans celle qui la suit, donne deux résultats de signe contraire;
+            il est certain que la proposée <m>X = 0</m> a toutes ses racines
+            réelles, et que par conséquent il en est de même de
+            toutes ses équations subordonnées
+            <!-- As printed: d^3X/dx (no exponent in the denominator). -->
+            <md>
+                <mrow>\frac{dX}{dx} = 0,\quad \frac{d^2X}{dx^2} = 0,\quad \frac{d^3X}{dx} = 0, \text{ etc.}</mrow>
+            </md>
+            ces propositions sont fondées sur la théorie des équations
+            algébriques, et ont été démontrées depuis long-temps. Il
+            suffit donc de prouver que les équations
+            <md>
+                <mrow>y = 0,\quad \frac{dy}{d\theta} = 0,\quad \frac{d^2y}{d\theta^2} = 0 \text{ etc.}</mrow>
+            </md>
+            remplissent la condition précédente. Or cela suit de l'équation
+            générale
+            <!-- As printed: d theta^(i+2) in the denominator of the middle term. -->
+            <md>
+                <mrow>\frac{d^iy}{d\theta^i} + (i+1)\,\frac{d^{i+1}y}{d\theta^{i+2}} + \theta\,\frac{d^{i+2}y}{d\theta^{i+2}} = 0:</mrow>
+            </md>
+            car si l'on donne a <m>\theta</m> une valeur positive qui rende nulle la
+            <!-- As printed: the third term is d^(i+1)y/d theta^(i+1), the same as the fluxion. -->
+            fluxion <m>\frac{d^{i+1}y}{d\theta^{i+1}}</m>, les deux autres termes <m>\frac{d^iy}{d\theta^i}</m> et <m>\frac{d^{i+1}y}{d\theta^{i+1}}</m> recevront
+            des valeurs de signe opposé. A l'égard des valeurs
+            négatives de <m>\theta</m> il est visible, d'après la nature de la fonction
+            <m>f\theta</m>, qu'aucune quantité négative mise à la place de <m>\theta</m> ne pourrait
+            rendre nulle, ni cette fonction, ni aucune de celles qui
+            en dérivent par la différentiation; car la substitution d'une
+            quantité négative quelconque, donne à tous les termes le
+            <!-- page 374 (PDF 406) -->
+            même signe. Donc on est assuré que l'équation <m>y = 0</m> a toutes
+            ses racines réelles et positives.
+        </p>
+    </section>
+
+    <!-- Original: 309. -->
+    <section xml:id="ch6-art-309">
+        <title/>
+        <p>
+            Il suit de là que l'équation <m>f'\theta = 0</m> ou <m>y' = 0</m> a aussi toutes
+            ses racines réelles; ce qui est une conséquence connue des
+            principes de l'algèbre. Examinons maintenant quelles sont
+            les valeurs successives que reçoit le terme <m>\theta\,\frac{f'\theta}{f\theta}</m>, ou <m>\theta.\,\frac{y'}{y}</m>
+            lorsqu'on donne à <m>\theta</m> des valeurs continuellement croissantes,
+            depuis <m>\theta = 0</m> jusqu'à <m>\theta = \frac{1}{0}</m>. Si une valeur de <m>\theta</m> rend <m>y'</m> nulle,
+            la quantité <m>\theta\,\frac{y'}{y}</m> devient nulle aussi; elle devient infinie lorsque
+            <m>\theta</m> rend <m>y</m> nulle. Or il suit de la théorie des équations
+            que, dans le cas dont il s'agit, toute racine de <m>y' = 0</m> est
+            placée entre deux racines consécutives de <m>y = 0</m>, et réciproquement.
+            Donc, en désignant par <m>\theta_1</m> et <m>\theta_3</m> deux racines consécutives
+            de l'équation <m>y' = 0</m>, et par <m>\theta_2</m> la racine de l'équation
+            <m>y = 0</m> qui est placée entre <m>\theta_1</m> et <m>\theta_3</m>, toute valeur de <m>\theta</m>
+            comprise entre <m>\theta_1</m> et <m>\theta_2</m>, donnera à <m>y</m> un signe différent de
+            celui qui recevrait cette fonction <m>y</m>, si <m>\theta</m> avait une valeur
+            comprise entre <m>\theta_2</m> et <m>\theta_3</m>. Ainsi la quantité <m>\theta\,\frac{y'}{y}</m> est nulle lorsque
+            <m>\theta = \theta_1</m>; elle est infinie lorsque <m>\theta = \theta_2</m>, et nulle lorsque
+            <m>\theta = \theta_3</m>. Il est donc nécessaire que cette quantité <m>\theta\,\frac{y'}{y}</m> prenne
+            <!-- "depuis θ": the page prints a theta here, not a zero (checked at 600 dpi). -->
+            toutes les valeurs possibles, depuis <m>\theta</m> jusqu'à l'infini, dans
+            l'intervalle de <m>\theta_1</m> a <m>\theta_2</m>, et prenne aussi toutes les valeurs
+            possibles de signe opposé, depuis l'infini jusqu'à zéro, dans
+            l'intervalle de <m>\theta_2</m> à <m>\theta_3</m>. Donc l'équation <m>A = \theta.\,\frac{y'}{y}</m> a nécessairement
+            une racine réelle entre <m>\theta_1</m> et <m>\theta_3</m>, et comme l'équation
+            <!-- page 375 (PDF 407) -->
+            <m>y' = 0</m> a toutes ses racines réelles en nombre infini, il s'en
+            suit que l'équation <m>A = \theta\,\frac{y'}{y}</m> a la même propriété. On est
+            parvenu à démontrer de cette manière que l'équation déterminée
+            <!-- As printed: the display is garbled in the original (the second denominator term is set as 2^2.4^2 over g^2X^4, and the factors X^2/2^2 stand twice in the second term). The small exponents are hard to read at the scan's resolution (PDF 407): read as 2, 2, 2, 4, 3, 4 in the numerator and 2, 2, 2, 4, 3, 6 in the denominator. -->
+            <md>
+                <mrow>\frac{hX}{2} = \frac{\frac{g^2X^2}{2^2} - 2\,\frac{g^2X^4}{2^2.4^2} + 6\,\frac{g^3.X^4}{2^2.4^2.6^2} + \text{etc.}}{1 - \frac{gX^2}{2^2}\,\frac{X^2}{2^2} + \frac{2^2.4^2}{g^2X^4} + \frac{g^3X^6}{2^2.4^2.6^2} + \text{etc.}}</mrow>
+            </md>
+            dont l'inconnue est <m>g</m> à toutes ses racines réelles et positives.
+            Nous allons poursuivre cet examen de la fonction <m>u</m>
+            et de l'équation différentielle à laquelle elle satisfait.
+        </p>
+    </section>
+
+    <!-- Original: 310. -->
+    <section xml:id="ch6-art-310">
+        <title/>
+        <p>
+            De l'équation <m>y + \frac{dy}{d\theta} + \theta\,\frac{d^2y}{d\theta^2} = 0</m>, on déduit l'équation
+            générale <m>\frac{d^iy}{d\theta^i} + (i+1)\,\frac{d^{(i+1)}y}{d\theta^{i+1}} + \theta\,\frac{d^{(i+2)}y}{d\theta^{i+2}} = 0</m>, et si l'on
+            suppose <m>\theta = 0</m>, on aura l'équation
+            <md>
+                <mrow>\frac{d^{(i+1)}y}{d\theta^{i+1}} = -\frac{1}{i+1}\,\frac{d^iy}{d\theta^i},</mrow>
+            </md>
+            qui servira à déterminer les coëfficients des différents termes
+            du développement de la fonction <m>f\theta</m>, car ces coëfficients dépendent
+            des valeurs que reçoivent les rapports différentiels
+            lorsqu'on y fait la variable nulle. En supposant le premier
+            connu et égal à 1, on aura la série
+            <md>
+                <mrow>y = 1 - \theta + \frac{\theta^2}{2^2} - \frac{\theta^3}{2^2.3^2} + \frac{\theta^4}{2^2.3^2.4^2} - \text{etc.},</mrow>
+            </md>
+            si maintenant dans l'équation proposée
+            <!-- page 376 (PDF 408) -->
+            <md>
+                <mrow>gu + \frac{d^2u}{dx^2} + \frac{1}{x}\,\frac{du}{dx} = 0.</mrow>
+            </md>
+            On fait <m>g\,\frac{x^2}{2^2} = \theta</m> et que l'on cherche la nouvelle équation en
+            <m>u</m> et <m>\theta</m> en regardant <m>u</m> comme une fonction de <m>\theta</m>, on trouvera
+            <md>
+                <mrow>u + \frac{du}{d\theta} + \theta\,\frac{d^2u}{d\theta^2} = 0,</mrow>
+            </md>
+            d'où l'on conclut
+            <!-- As printed: "etc.." with two full stops; and 2^2 3^2 (not 2^2 4^2) in the second display. -->
+            <md>
+                <mrow>u = 1 - \theta + \frac{\theta^2}{2^2} - \frac{\theta^3}{2^2 3^2} + \frac{\theta^4}{2^2 3^2 4^2} + \text{etc..}</mrow>
+            </md>
+            <md>
+                <mrow>\text{ou } u = 1 - \frac{gx^2}{2^2} + \frac{g^2x^4}{2^2 3^2} + \text{etc.}</mrow>
+            </md>
+        </p>
+        <p>
+            Il est facile d'exprimer la somme de cette série. Pour
+            obtenir ce résultat, on développera comme il suit la fonction
+            <m>\cos.\,(\alpha\sin.\,x)</m> en cosinus d'arcs multiples. On aura,
+            par les transformations connues,
+            <md>
+                <mrow>2\cos.\,(\alpha\sin.\,x) = e^{\frac{1}{2}\alpha e^{x\sqrt{-1}}}\;e^{-\frac{1}{2}\alpha e^{-x\sqrt{-1}}} + e^{-\frac{1}{2}\alpha e^{x\sqrt{-1}}}\;e^{\frac{1}{2}\alpha e^{-x\sqrt{-1}}}</mrow>
+            </md>
+            et désignant <m>e^{x\sqrt{-1}}</m> par <m>\omega</m>
+            <!-- The exponent -1 of omega is printed after the fraction bar, at the height of the numerator, in the second and fourth exponents (PDF 408); kept in that place. -->
+            <md>
+                <mrow>2\cos.\,(\alpha\sin.\,x) = e^{\frac{\alpha\omega}{2}}.\,e^{{\frac{-\alpha\omega}{2}}^{-1}} + e^{\frac{-\alpha\omega}{2}}.\,e^{{\frac{\alpha\omega}{2}}^{-1}}.</mrow>
+            </md>
+            En développant le second membre selon les puissances de
+            <m>\omega</m>, on trouvera que le terme qui ne contient point <m>\omega</m> dans le
+            développement de <m>\cos.\,(\alpha\sin.\,x)</m> est
+            <md>
+                <mrow>2\left(1 - \frac{\alpha^2}{2^2} + \frac{\alpha^4}{2^2.4^2} - \frac{\alpha^6}{2^2.4^2.6^2} + \frac{\alpha^8}{2^2.4^2.6^2.8^2} - \text{etc.}\right)</mrow>
+            </md>
+            <!-- page 377 (PDF 409) -->
+            les coëfficients de <m>\omega^1, \omega^3, \omega^5</m>, etc. sont nuls, il en est de même des
+            coëfficients des termes qui contiennent <m>\omega^{-1}, \omega^{-3}, \omega^{-5}</m>, etc.;
+            le coëfficient de <m>\omega^{-2}</m> est le même que celui de <m>\omega^2</m>; le coëfficient
+            de <m>\omega^4</m> est <m>2\left(\frac{\alpha^4}{2.4.6.8} - \frac{\alpha^6}{2^2.4.6.8.10} + \text{etc.}\right)</m>, le coëfficient de
+            <m>\omega^{-4}</m> est le même que celui de <m>\omega^4</m>; il est aisé d'exprimer
+            la loi suivant laquelle ces coëfficients se succèdent; mais,
+            sans s'y arrêter, on écrira <m>2\cos.\,2x</m>, au lieu de <m>(\omega^2 + \omega^{-2})</m>
+            ou <m>2\cos.\,4x</m> au lieu de <m>(\omega^4 + \omega^{-4})</m>, ainsi de suite<nbsp/>: donc
+            la quantité <m>2\cos.\,(\alpha\sin.\,x)</m> peut être facilement développée
+            en une série de la forme
+            <md>
+                <mrow>A + B\cos.\,2x + C\cos.\,4x + D\cos.\,6x + \text{etc.}</mrow>
+            </md>
+            et le premier coëfficient <m>A</m> est égal à
+            <md>
+                <mrow>2\left(1 - \frac{\alpha^2}{2^2} + \frac{\alpha^4}{2^2.4^2} - \frac{\alpha^6}{2^2.4^2.6^2} + \text{etc.}\right);</mrow>
+            </md>
+            si l'on compare maintenant l'équation générale que nous
+            avons donnée précédemment
+            <md>
+                <mrow>\frac{1}{2}\,\pi\varphi x = \frac{1}{2}\int\varphi x\,dx + \cos.\,x\int\varphi x\cos.\,x\,dx + \text{etc.}</mrow>
+            </md>
+            à celle-ci, <m>2\cos.\,(\alpha\sin.\,x) = A + B\cos.\,2x + C\cos.\,4x + \text{etc.}</m>,
+            on trouvera les valeurs des coëfficients <m>A</m>, <m>B</m>, <m>C</m>, exprimées
+            par des intégrales définies. Il suffit ici de trouver celle du
+            premier coëfficient <m>A</m>. On aura donc
+            <md>
+                <mrow>\frac{1}{2}\,A = \frac{1}{\pi}\int\left(\cos.\,(\alpha\sin.\,x)\,dx\right),</mrow>
+            </md>
+            l'intégrale devant être pris depuis <m>x = 0</m> jusque <m>x = \pi</m>. Donc
+            <!-- page 378 (PDF 410) -->
+            la valeur de la série <m>1 - \frac{\alpha^2}{2^2} + \frac{\alpha^4}{2^2 4^2} - \frac{\alpha^6}{2^2 4^2 6^2} + \text{etc.}</m> est celle
+            de l'intégrale définie <m>\int_0^\pi dx\,\cos.\,(\alpha\sin.\,x)</m>. On trouverait de
+            la même manière par la comparaison des deux équations les
+            valeurs des coëfficients suivants <m>B</m>, <m>C</m> etc.; on a indiqué ces
+            résultats, parce qu'ils sont utiles dans d'autres recherches
+            qui dépendent de la même théorie. Il suit de là que la valeur
+            particulière de <m>u</m> qui satisfait à l'équation
+            <md>
+                <mrow>gu + \frac{d^2u}{dx^2} + \frac{1}{x}\,\frac{du}{dx} = 0 \text{ est } \frac{1}{\pi}\int\cos.\,(\sqrt{g}.\sin.\,r)\,dx,</mrow>
+            </md>
+            l'intégrale étant prise depuis <m>r = 0</m> jusqu'à <m>r = \pi</m>. En désignant
+            par <m>q</m> cette valeur de <m>u</m>, et faisant <m>u = qs</m>, on trouvera
+            <m>S = a + b\int\frac{dx}{xq^2}</m> et l'on aura pour l'intégrale complète
+            de l'équation <m>gu + \frac{d^2u}{dx^2} + \frac{1}{x}\,\frac{du}{dx} = 0</m>,
+            <md>
+                <mrow>u = \left(A + B\int\frac{dx}{x\left(\int.\cos.\,(x\sqrt{g}.\sin.\,r)\,dr\right)^2}\right)\int\cos.\,(x\sqrt{g}.\sin.\,r)\,dr,</mrow>
+            </md>
+            <m>A</m> et <m>B</m> sont des constantes arbitraires. Si l'on suppose <m>B = 0</m>
+            on aura, comme précédemment, <m>u = \int\cos.\,(x\sqrt{g}.\sin.\,r)\,dr</m>.
+            Nous ajouterons les remarques suivantes relatives à cette
+            dernière expression.
+        </p>
+    </section>
+
+    <!-- Original: 311. -->
+    <section xml:id="ch6-art-311">
+        <title/>
+        <p>
+            L'équation
+            <!-- As printed: the third and fourth terms are inverted fractions. The exponent of the first theta in a denominator is a broken mark (PDF 410), read as 4; the second is read as 6. -->
+            <md>
+                <mrow>\frac{1}{\pi}\int\cos.\,(\theta\sin.\,u)\,du = 1 - \frac{\theta^2}{2^2} + \frac{2^2.4^2}{\theta^4} - \frac{2^2.4^2.6^2}{\theta^6} + \text{etc.}</mrow>
+            </md>
+            <!-- page 379 (PDF 411) -->
+            se vérifie d'elle-même. En effet, on a
+            <md>
+                <mrow>\int\cos.\,(\theta\sin.\,u)\,du = \int du\left(1 - \frac{\theta^2\sin.^2 u}{2} + \frac{\theta^4\sin.^4 u}{2.3.4} - \frac{\theta^6.\sin.^6 u}{2.3.4.5.6} + \text{etc.}\right)</mrow>
+            </md>
+            et intégrant depuis <m>u = 0</m> jusqu'à <m>u = \pi</m>, en désignant par
+            <m>S_2S_4S_6</m> etc. les intégrales définies
+            <md>
+                <mrow>\int\sin.^2 u\,du,\quad \int\sin.^4 u\,du,\quad \int\sin.^6 u\,du \text{ etc.},</mrow>
+            </md>
+            on aura
+            <md>
+                <mrow>\frac{1}{\pi}\int\cos.\,(\theta\sin.\,u)\,du = 1 - \frac{\theta^2}{2}.\,S_2 + \frac{\theta^4}{2.3.4}.\,S_4 - \frac{\theta^6}{2.3.4.6}\,S_6 + \text{etc.}</mrow>
+            </md>
+            il reste à déterminer <m>S_2S_4S_6</m> etc. Le terme <m>\sin.^n u</m>, <m>n</m> étant un
+            nombre pair, peut être développé ainsi<nbsp/>:
+            <md>
+                <mrow>\sin.^n u = A_n + B_n\cos.\,2n + C_n\cos.\,4n + \text{etc.}</mrow>
+            </md>
+            en multipliant par <m>du</m> et intégrant entre les limites <m>u = 0</m>
+            et <m>u = \pi</m>, on aura seulement <m>\int(du\sin.^n u) = A_n\pi</m>, les autres
+            termes s'évanouissent. On a, d'après la formule connue pour
+            le développement des puissances entières du sinus,
+            <!-- As printed: the last coefficient is labelled A_4 (for A_8) and its denominator ends 3.6 (for 3.4). No point is visible between the 6 and the 7 of 5.6.7.8 (PDF 411); one is supplied. -->
+            <md>
+                <mrow>A_2 = \frac{1}{2^2}.\,\frac{2}{1},\quad A_4 = \frac{1}{2^4}.\,\frac{3.4}{1.2},\quad A_6 = \frac{1}{2^6}.\,\frac{4.5.6}{1.2.3},\quad A_4 = \frac{1}{2^8}.\,\frac{5.6.7.8}{1.2.3.6} \text{ etc.}</mrow>
+            </md>
+            en substituant ces valeurs de <m>S_2S_4S_6S_8</m> etc., on trouve
+            <md>
+                <mrow>\frac{1}{\pi}\int\cos.\,(\theta\sin.\,u)\,du = 1 - \frac{\theta^2}{2^2} + \frac{\theta^4}{2^2.4^2} - \frac{\theta^6}{2^2.4^2.6^2} + \text{etc.}</mrow>
+            </md>
+        </p>
+        <p>
+            On peut rendre ce résultat plus général en prenant, au
+            lieu de <m>\cos.\,(t\sin.\,u)</m>, une fonction quelconque <m>\varphi</m> de <m>t\sin.\,u</m>.
+            <!-- page 380 (PDF 412) -->
+            Supposons donc que l'on ait une fonction <m>\varphi z</m> qui soit
+            ainsi développée <m>\varphi z = \varphi + z\varphi' + \frac{z^2}{2}\,\varphi'' + \frac{z^3}{2.3}\,\varphi''' + \text{etc.}</m>, on aura
+            <md>
+                <mrow>\varphi(t\sin.\,u) = \varphi + t\varphi'.\sin.\,u + \frac{t^2}{2}\,\varphi''.\sin.^2 u + \frac{t^3}{2.3}\,\varphi'''.\sin.^3 u + \text{etc.}</mrow>
+            </md>
+            <md>
+                <mrow xml:id="ch6-eq-e">\text{et } \frac{1}{\pi}\int du\,\varphi(t\sin.\,u) = \varphi + t\varphi'.S_1 + \frac{t^2}{2}\,\varphi''.S_2 + \frac{t^3}{2.3}\,\varphi'''.S_3 + \text{etc.} \tag{e}</mrow>
+            </md>
+            Or, il est facile de voir que <m>S_1S_3S_5S_7</m> etc., ont des valeurs
+            nulles. A l'égard de <m>S_2S_4S_6S_8 \ldots</m> leurs valeurs sont les quantités
+            que nous avons désignées précédemment par <m>A_2A_4A_6 \ldots</m>
+            etc. C'est pourquoi, en substituant ces valeurs dans l'équation
+            <xref ref="ch6-eq-e" text="custom">(<em>e</em>)</xref>, on aura généralement, et quelle que soit la fonction <m>\varphi</m>
+            <!-- A point stands after phi^IV and after the phi of the last term (PDF 412); left out. -->
+            <md>
+                <mrow>\frac{1}{\pi}\int\varphi(t\sin.\,u)\,du = \varphi + \frac{t^2}{2^2}\,\varphi'' + \frac{t^4}{2^2.4^2}\,\varphi^{\mathrm{IV}} + \frac{t^6}{2^2.4^2.6^2}\,\varphi^{\mathrm{VI}} + \text{etc.},</mrow>
+            </md>
+            dans le cas dont il s'agit, la fonction <m>\varphi z</m> représente <m>\cos.\,z</m>,
+            et l'on a <m>\varphi = 1</m>, <m>\varphi'' = -1</m>, <m>\varphi^{\mathrm{IV}} = 1</m>, <m>\varphi^{\mathrm{VI}} = -1</m>, ainsi de
+            suite.
+        </p>
+    </section>
+
+    <!-- Original: 312. -->
+    <section xml:id="ch6-art-312">
+        <title/>
+        <p>
+            Pour connaître entièrement la nature de la fonction <m>f\theta</m>,
+            et celle de l'équation qui donne les valeurs de <m>g</m>. il faudrait
+            considérer la figure de la ligne qui a pour équation
+            <md>
+                <mrow>y = 1 - \theta + \frac{\theta^2}{2^2} - \frac{\theta^3}{2^2.3^2} + \text{etc.}</mrow>
+            </md>
+            et qui forme avec l'axe des abscisses des aires alternativement
+            positives ou négatives qui se détruisent réciproquement;
+            on pourrait aussi rendre plus générales les remarques
+            précédentes sur l'expression des valeurs des suites en intégrales
+            définies. Lorsqu'une fonction d'une variable <m>x</m> est développée
+            <!-- page 381 (PDF 413) -->
+            selon les puissances de <m>x</m>, on en déduit facilement
+            la fonction que représenterait la même série, si l'on remplaçait
+            les puissances
+            <md>
+                <mrow>x\,x^2\,x^3\,x^4\,x^5 \ldots \text{ etc. par } \cos.\,x,\ \cos.\,2x,\ \cos.\,3x,\ \cos.\,4x, \text{ etc.}</mrow>
+            </md>
+            en faisant usage de cette réduction, et du procédé indiqué
+            par le paragrap. 2e. de l'art. (235)<!-- XREF: ch3, art. 235 -->, on obtient les intégrales
+            définies qui équivalent à des séries données<nbsp/>: mais nous ne
+            pourrions entrer dans cet examen, sans nous écarter beaucoup
+            de notre objet principal. Il suffit d'avoir indiqué les
+            moyens qui nous ont servi à exprimer les valeurs des suites
+            en intégrales définies. Nous ajouterons seulement le développement
+            de la quantité <m>\theta\,\frac{f'\theta}{f\theta}</m> en une fraction continue.
+        </p>
+    </section>
+
+    <!-- Original: 313. -->
+    <section xml:id="ch6-art-313">
+        <title/>
+        <p>
+            L'indéterminée <m>y</m> ou <m>f\theta</m> satisfait à l'équation
+            <!-- As printed: dy (not d^2y) in the numerator of the last term. -->
+            <md>
+                <mrow>y + \frac{dy}{d\theta} + \theta\,\frac{dy}{d\theta^2} = 0</mrow>
+            </md>
+            d'où l'on déduit, en désignant par <m>y', y'', y''', y^{\mathrm{IV}}</m> etc. les fonctions
+            <m>\frac{dy}{d\theta}, \frac{d^2y}{d\theta^2}, \frac{d^3y}{d\theta^3}, \frac{d^4y}{d\theta^4}</m> etc.
+            <!-- The original sets the next three groups side by side: the four equations -y = ... at the left, "ou" and the four chains of fractions in the middle, "d'où l'on conclut" and the continued fraction at the right. They are set here one after another. -->
+            <!-- As printed: the last term of each equation is y theta with the primes on theta (yθ'', yθ''', yθ^IV, yθ^V). -->
+            <md>
+                <mrow>-y = y' + y\theta''</mrow>
+                <mrow>-y' = 2y'' + y\theta'''</mrow>
+                <mrow>-y'' = 3y''' + y\theta^{\mathrm{IV}}</mrow>
+                <mrow>-y''' = 4y^{\mathrm{IV}} + y\theta^{\mathrm{V}}</mrow>
+                <mrow>\text{etc}</mrow>
+            </md>
+            ou
+            <!-- As printed in the second line: 2y''' + θy''' in the middle denominator (the primes of the first y are not clear at the scan's resolution), and 1 + θ y'''/y'' at the right. -->
+            <md>
+                <mrow>\frac{y'}{y} = \frac{-y'}{y' + \theta y''} = \frac{-1}{1 + \theta\,\frac{y''}{y'}}</mrow>
+                <mrow>\frac{y''}{y'} = \frac{-y''}{2y''' + \theta y'''} = \frac{-1}{1 + \theta\,\frac{y'''}{y''}}</mrow>
+                <mrow>\frac{y'''}{y''} = \frac{-y'''}{3y''' + \theta y^{\mathrm{IV}}} = \frac{-1}{3 + \theta\,\frac{y^{\mathrm{IV}}}{y'''}}</mrow>
+                <mrow>\frac{y^{\mathrm{IV}}}{y'''} = \frac{-y^{\mathrm{IV}}}{4y^{\mathrm{IV}} + \theta y^{\mathrm{V}}} = \frac{-1}{4 + \theta\,\frac{y^{\mathrm{V}}}{y^{\mathrm{IV}}}}</mrow>
+            </md>
+            d'où l'on conclut
+            <!-- The continued fraction is printed as a staircase: -1 over 1 - θ, a bar, 2 - θ below and to the right, and so on to 6 - etc. -->
+            <md>
+                <mrow>\frac{y'}{y} = \cfrac{-1}{1 - \cfrac{\theta}{2 - \cfrac{\theta}{3 - \cfrac{\theta}{4 - \cfrac{\theta}{5 - \cfrac{\theta}{6 - \text{etc.}}}}}}}</mrow>
+            </md>
+            <!-- page 382 (PDF 414) -->
+            Ainsi la fonction <m>-\frac{\theta f'\theta}{f\theta}</m> qui entre dans l'équation déterminée
+            a pour valeur la fraction continuée à l'infini
+            <md>
+                <mrow>\cfrac{\theta}{1 - \cfrac{\theta}{2 - \cfrac{\theta}{3 - \cfrac{\theta}{4 - \cfrac{\theta}{5 - \text{etc.}}}}}}</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: 314. -->
+    <section xml:id="ch6-art-314">
+        <title/>
+        <p>
+            Nous allons maintenant rappeler les résultats auxquels
+            nous sommes parvenus jusqu'ici.
+        </p>
+        <p>
+            Le rayon variable de la couche cylindrique étant désigné
+            par <m>x</m>, et la température de cette couche étant <m>v</m> qui est
+            fonction de <m>x</m> et du temps <m>t</m>, cette fonction cherchée <m>v</m> doit
+            satisfaire à l'équation aux différences partielles
+            <md>
+                <mrow>\frac{dv}{dt} = k\left(\frac{d^2v}{dx^2} + \frac{1}{x}.\frac{dv}{dx}\right),</mrow>
+            </md>
+            on peut prendre pour <m>v</m> la valeur suivante<nbsp/>:
+            <md>
+                <mrow>v = e^{-mt}.\,u;</mrow>
+            </md>
+            <m>u</m> est une fonction de <m>x</m> qui satisfait à l'équation
+            <md>
+                <mrow>\frac{m}{k}\,u + \frac{d^2u}{dx^2} + \frac{1}{x}.\frac{du}{dx} = 0.</mrow>
+            </md>
+            Si l'on fait <m>\theta = \frac{m}{k}.\frac{x^2}{2^2}</m> et que l'on considère <m>u</m> comme une
+            <!-- page 383 (PDF 415) -->
+            fonction de <m>\theta</m>, on aura <m>u + \frac{du}{d\theta} + \theta\,\frac{d^2u}{d\theta^2} = 0</m>. La valeur suivante,
+            <md>
+                <mrow>u = 1 - \theta + \frac{\theta^2}{2^2} - \frac{\theta^3}{2^2.3^2} + \frac{\theta^4}{2^2.3^2.4^2} - \text{etc.}</mrow>
+            </md>
+            satisfait à l'équation en <m>u</m> et <m>\theta</m>, on prendra donc pour valeur
+            de <m>u</m> en <m>x</m> celle-ci,
+            <!-- As printed: the exponent of x in the last term has the shape of a 9 (PDF 415), perhaps a turned 6. -->
+            <md>
+                <mrow>u = 1 - \frac{m}{k}.\frac{x^2}{2^2} + \frac{m^2}{k^2}.\frac{x^4}{2^2.4^2} - \frac{m^3}{k^3}.\frac{x^9}{2^2.4^2.6^2} + \text{etc.},</mrow>
+            </md>
+            la somme de cette série est
+            <md>
+                <mrow>\frac{1}{\pi}\int\cos.\,\left(x\sqrt{\frac{m}{k}}\sin.\,r\right)dr;</mrow>
+            </md>
+            l'intégrale étant prise depuis <m>r = 0</m> jusqu'à <m>r = \pi</m>. Cette
+            valeur de <m>u</m> en <m>x</m> et <m>m</m> satisfait à l'équation différentielle, et
+            conserve une valeur finie lorsque <m>x</m> est nulle. De plus, l'équation
+            <m>\frac{h}{k}\,u + \frac{du}{dx} = 0</m> doit être satisfaite lorsque <m>x = X</m> rayon
+            du cylindre. Cette condition n'aurait pas lieu, si l'on donnait
+            à la quantité <m>m</m> qui entre dans la fonction <m>u</m> une valeur
+            quelconque; il faut que l'on ait l'équation
+            <md>
+                <mrow>\frac{hX}{2} = \cfrac{\theta}{1 - \cfrac{\theta}{2 - \cfrac{\theta}{3 - \cfrac{\theta}{4 - \cfrac{\theta}{5 - \text{etc.}}}}}}</mrow>
+            </md>
+            dans laquelle <m>\theta</m> désigne <m>\frac{m}{k}\,\frac{X^2}{2^2}</m>. Cette équation déterminée qui
+            équivaut à la suivante<nbsp/>:
+            <!-- page 384 (PDF 416) -->
+            <md>
+                <mrow>\frac{hX}{2}\left(1 - \theta + \frac{\theta^2}{2^2} - \frac{\theta^3}{2^2.3^2} + \text{etc.}\right) = \theta - \frac{2\theta^2}{2^2} + \frac{3\theta^3}{2^2.3^2} - \frac{4\theta^4}{2^2.3^2.4^2} + \text{etc.}</mrow>
+            </md>
+            donne pour <m>\theta</m> une infinité de valeurs réelles que l'on désigne
+            par <m>\theta_1</m>, <m>\theta_2</m>, <m>\theta_3</m>, etc., les valeurs correspondantes de <m>m</m>
+            <!-- As printed: 2^3 (not 2^2) in the second value. -->
+            sont <m>\frac{2^2.k\theta_1}{X^2}</m>, <m>\frac{2^3k\theta_2}{X^2}</m>, <m>\frac{2^2k\theta_3}{X^2}</m>, etc.; ainsi la valeur particulière de
+            <m>v</m> est exprimée ainsi,
+            <!-- Here and below the exponent of e is printed as a fraction on the line after the e, not raised. -->
+            <md>
+                <mrow>\pi v = e^{\frac{-2^2kt\theta_1}{X^2}}\int\cos.\,\left(2\,\frac{x}{X}\sqrt{\theta_1}\sin.\,q\right)dq.</mrow>
+            </md>
+            On peut mettre, au lieu de <m>\theta_1</m>, une des racines <m>\theta_1</m>, <m>\theta_2</m>, <m>\theta_3</m>,
+            <m>\theta_4</m>, etc., et l'on en composera une valeur plus générale
+            exprimée par l'équation
+            <md>
+                <mrow>\pi v = a_1e^{\frac{-2^2kt\theta_1}{X^2}}\int\cos.\,\left(2\,\frac{x}{X}\sqrt{\theta_1}\,.\sin.\,q\right)dq</mrow>
+                <mrow>\quad{} + a_2e^{\frac{-2^2kt\theta_2}{X^2}}\int\cos.\,\left(2\,\frac{x}{X}\sqrt{\theta_2}\,.\sin.\,q\right)dq</mrow>
+                <mrow>\quad{} + a_3e^{\frac{-2^2kt\theta_3}{X^2}}\int\cos.\,\left(2\,\frac{x}{X}\sqrt{\theta_3}\,.\sin.\,q\right)dq</mrow>
+                <mrow>\quad{} + \text{etc.}</mrow>
+            </md>
+            <m>a_1 \ldots a_2 \ldots a_3</m> sont des coëfficients arbitraires<nbsp/>: la variable <m>q</m>
+            disparaît après les intégrations qui doivent toutes avoir lieu
+            depuis <m>q = 0</m> jusqu'à <m>q = \pi</m>.
+        </p>
+    </section>
+
+    <!-- Original: 315. -->
+    <section xml:id="ch6-art-315">
+        <title/>
+        <p>
+            Pour démontrer que cette valeur de <m>v</m> satisfait à toutes
+            les conditions de la question et qu'elle en contient la solution
+            générale, il ne reste plus qu'à déterminer les coëfficients
+            <m>a_1</m>, <m>a_2</m>, <m>a_3</m>, d'après l'état initial. On reprendra l'équation
+            <md>
+                <mrow>v = a_1e^{-m_1t}.\,u_1 + a_2e^{-m_2t}.\,u_2 + a_3e^{-m_3t}.\,u_3 + \text{etc.}</mrow>
+            </md>
+            <!-- page 385 (PDF 417) -->
+            dans laquelle <m>u_1</m>, <m>u_2</m>, <m>u_3</m> sont les différentes valeurs que
+            prend la fonction <m>u</m> ou
+            <!-- As printed: k^3 and k^4 (not k^2 and k^3) under m^2 and m^3. -->
+            <md>
+                <mrow>1 - \frac{m}{k}\,\frac{x^2}{2^2} + \frac{m^2}{k^3}\,\frac{x^4}{2^2.4^2} - \frac{m^3}{k^4}\,\frac{x^6}{2^2.4^2.6^2} + \text{etc.},</mrow>
+            </md>
+            lorsqu'on met successivement au lieu de <m>\frac{m}{k}</m> les valeurs <m>g_1</m>,
+            <m>g_2</m>, <m>g_3</m>, etc. En faisant <m>t = 0</m>, on a l'équation
+            <md>
+                <mrow>V = a_1u_1 + a_2u_2 + a_3u_3 + \text{etc.},</mrow>
+            </md>
+            dans laquelle <m>V</m> est une fonction donnée de <m>x</m>. Soit <m>\varphi x</m> cette
+            fonction, et représentons la fonction <m>u_i</m> dont l'indice est <m>i</m>,
+            par <m>\psi(x\sqrt{g_i})</m>. On aura
+            <md>
+                <mrow>\varphi x = a_1\psi(x\sqrt{g_1}) + a_2\psi(x\sqrt{g_2}) + a_3\psi(x\sqrt{g_3}) + \text{etc.}</mrow>
+            </md>
+        </p>
+        <p>
+            Pour déterminer le premier coëfficient, on multipliera chacun
+            des membres de l'équation par <m>\sigma_1\,dx</m>, <m>\sigma_1</m> étant une fonction
+            de <m>x</m>, et l'on intégrera depuis <m>x = 0</m> jusqu'à <m>x = X</m>. On déterminera
+            cette fonction <m>\sigma_1</m>, en sorte qu'après les intégrations
+            le second membre se réduise au premier terme seulement,
+            où se trouve le coëfficient <m>a_1</m>, toutes les autres intégrales
+            ayant une valeur nulle. Pour déterminer le second coëfficient
+            <m>a_2</m>, on multipliera pareillement les deux termes de
+            l'équation <m>\varphi x = a_1u_1 + a_2u_2 + a_3u_3 + \text{etc.}</m> par un autre facteur
+            <m>\sigma_2\,dx</m>, et l'on intégrera depuis <m>x = 0</m> jusqu'à <m>x = X</m>.
+            Le facteur <m>\sigma_2</m> devra être tel que toutes les intégrales du second
+            membre s'évanouissent, excepté une seule, savoir,
+            celle qui est affectée du coëfficient <m>a_2</m>. En général, on emploie
+            une suite de fonctions de <m>x</m> désignées par <m>\sigma_1\sigma_2\sigma_3\sigma_4</m> etc.
+            <!-- "u" without a subscript, as printed. -->
+            qui correspondent aux fonctions <m>u_1</m>, <m>u_2</m>, <m>u</m> etc.; chacun
+            <!-- page 386 (PDF 418) -->
+            de ces facteurs <m>\sigma</m> a la propriété de faire disparaître par l'intégration
+            tous les termes qui contiennent des intégrales définies
+            excepté un seul; on obtient de cette manière la valeur
+            de chacun des coëfficients <m>a_1a_2a_3</m> etc. Il faut donc chercher
+            quelles sont les fonctions qui jouissent de la propriété dont
+            il s'agit.
+        </p>
+    </section>
+
+    <!-- Original: 316. -->
+    <section xml:id="ch6-art-316">
+        <title/>
+        <p>
+            Chacun des termes du second membre de l'équation est
+            une intégrale définie de cette forme <m>a\int\sigma.u\,dx</m>; <m>u</m> est une
+            fonction de <m>x</m> qui satisfait à l'équation
+            <md>
+                <mrow>\frac{m}{k}\,u + \frac{d^2u}{dx^2} + \frac{1}{x}\,\frac{du}{dx} = 0;</mrow>
+            </md>
+            on aura donc <m>a\int\sigma.u\,dx = -a\frac{k}{m}\int\left(\frac{\sigma}{x}\,\frac{du}{dx} + \sigma\frac{d^2u}{dx^2}\right)</m>. En
+            développant au moyen de l'intégration par parties les termes
+            <md>
+                <mrow>\int\frac{\sigma}{x}\,\frac{du}{dx}.\,dx \text{ et } \int\sigma.\frac{d^2u}{dx^2}\,dx,</mrow>
+            </md>
+            <md>
+                <mrow>\text{on a}\quad \int\left(\frac{\sigma}{x}\,\frac{du}{dx}.\,dx\right) = C + u\,\frac{\sigma}{x} - \int u\,d\left(\frac{\sigma}{x}\right)</mrow>
+                <mrow>\text{et}\quad \int\sigma\frac{d^2u}{dx^2}.\,dx = D + \frac{du}{dx}\,\sigma - u.\,\frac{d\sigma}{dx} + \int u\frac{d^2\sigma}{dx^2}\,dx.</mrow>
+            </md>
+        </p>
+        <p>
+            Les intégrales devant être prises entre les limites <m>x = 0</m>
+            et <m>x = X</m>, on déterminera par cette condition les quantités
+            qui entrent dans le développement, et ne sont point sous
+            le signe <m>\int</m>. Pour indiquer que l'on suppose <m>x = 0</m> dans une
+            expression quelconque en <m>x</m>, on affectera cette expression
+            de l'indice <m>\alpha</m>; et on lui donnera l'indice <m>\omega</m> pour indiquer la
+            <!-- page 387 (PDF 419) -->
+            valeur que prend la fonction de <m>x</m>, lorsqu'on donne à cette
+            variable <m>x</m> sa dernière valeur <m>X</m>.
+        </p>
+        <p>
+            On aura donc, en supposant <m>x = 0</m> dans les deux équations
+            précédentes
+            <md>
+                <mrow>0 = C + \left(u\,\frac{\sigma}{x}\right)_\alpha \text{ et } 0 = D + \left(\frac{du}{dx}.\,\sigma - u.\,\frac{d\sigma}{dx}\right)_\alpha,</mrow>
+            </md>
+            on détermine ainsi les constantes <m>C</m> et <m>D</m>. Faisant ensuite
+            <m>x = X</m> dans ces mêmes équations, et supposant que l'intégrale
+            est prise depuis <m>x = 0</m> jusqu'à <m>x = X</m>, on aura
+            <!-- As printed: rho (not sigma) in the first term on the right of the first line (PDF 419, checked at 600 dpi). -->
+            <md>
+                <mrow>\int\left(\frac{\sigma}{x}.\frac{du}{dx}.\,dx\right) = \left(u\,\frac{\rho}{x}\right)_\omega - \left(u\,\frac{\sigma}{x}\right)_\alpha - \int u\,d\left(\frac{\sigma}{x}\right)</mrow>
+                <mrow>\text{et } \int\left(\sigma\frac{d^2u}{dx^2}\,dx\right) = \left(\frac{du}{dx}\sigma - u\frac{d\sigma}{dx}\right)_\omega - \left(\frac{du}{dx}\sigma - u\frac{d\sigma}{dx}\right)_\alpha + \int\left(u\frac{d^2\sigma}{dx^2}\,dx\right)</mrow>
+            </md>
+            on obtient ainsi l'équation
+            <!-- The sigma of d^2 sigma/dx^2 inside the brace is printed broken, like a final sigma (PDF 419). -->
+            <md>
+                <mrow>-\frac{m}{k}\int(\sigma.u\,dx) = \int\left\{u\,\frac{d^2\sigma}{dx^2} - u.\frac{d\left(\frac{\sigma}{x}\right)}{dx}\right\}dx + \left(\frac{du}{dx}\sigma - u\frac{d\sigma}{dx} + u\,\frac{\sigma}{x}\right)_\omega</mrow>
+                <mrow>\qquad{} - \left(\frac{du}{dx}\sigma - u\,\frac{d\sigma}{dx} + u\,\frac{\sigma}{x}\right)_\alpha.</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: 317. -->
+    <section xml:id="ch6-art-317">
+        <title/>
+        <p>
+            Si la quantité <m>\frac{d^2\sigma}{dx^2} - \frac{d\left(\frac{\sigma}{x}\right)}{dx}</m> qui multiplie <m>u</m> sous le signe
+            d'intégration dans le second membre était égale au produit
+            de <m>\sigma</m> par un coëfficient constant, les termes
+            <md>
+                <mrow>\int\left\{u.\frac{d^2\sigma}{dx^2} - \frac{d\left(\frac{\sigma}{x}\right)}{dx}.\,dx\right\} \text{ et } \int\sigma.u\,dx</mrow>
+            </md>
+            <!-- page 388 (PDF 420) -->
+            pourraient être réunis en un seul, et l'on obtiendrait pour
+            l'intégrale cherchée <m>\int\sigma.u\,dx</m> une valeur qui ne contiendrait
+            que des quantités déterminées, et aucun signe d'intégration;
+            Il ne resterait plus qu'à égaler cette valeur à zéro.
+        </p>
+        <p>
+            Supposons donc que le facteur <m>\sigma</m> satisfasse à l'équation
+            différentielle du second ordre <m>\frac{n}{k}\,\sigma + \frac{d^2\sigma}{dx^2} - \frac{d\left(\frac{\sigma}{x}\right)}{dx} = 0</m> de
+            même que la fonction <m>u</m> satisfait à l'équation
+            <md>
+                <mrow>\frac{m}{k}\,u + \frac{d^2u}{dx^2} + \frac{1}{x}\,\frac{du}{dx} = 0,</mrow>
+            </md>
+            <m>m</m> et <m>n</m> étant des coëfficients constants, on aura
+            <md>
+                <mrow>\frac{n-m}{k}\int\sigma u\,dx = \left(\frac{du}{dx}\sigma - u\frac{d\sigma}{dx} + u\,\frac{\sigma}{x}\right)_\omega - \left(\frac{du}{dx}\sigma - u\frac{d\sigma}{dx} + u\,\frac{\sigma}{x}\right)_\alpha.</mrow>
+            </md>
+            Il existe entre <m>u</m> et <m>\sigma</m> une relation très-simple qui se découvre,
+            lorsque dans l'équation <m>\frac{n}{k}\,\sigma + \frac{d^2\sigma}{dx^2} - \frac{d\left(\frac{\sigma}{x}\right)}{dx} = 0</m>, on
+            suppose <m>\sigma = xs</m>; on a, par le résultat de cette substitution,
+            <!-- As printed: sigma (not s) in the second and third terms. -->
+            l'équation <m>\frac{n}{k}\,s + \frac{d^2\sigma}{dx^2} + \frac{1}{x}\,\frac{d\sigma}{dx} = 0</m>, ce qui fait voir que la
+            fonction <m>s</m> dépend de la fonction <m>u</m> donnée par l'équation
+            <md>
+                <mrow>\frac{m}{k}\,u + \frac{d^2u}{dx^2} + \frac{1}{x}\,\frac{du}{dx} = 0.</mrow>
+            </md>
+            Il suffit pour trouver <m>s</m> de changer <m>m</m> en <m>n</m> dans la valeur
+            de <m>u</m>; on a désigné cette valeur de <m>u</m> par <m>\psi\left(x\sqrt{\frac{m}{k}}\right)</m> celle
+            de <m>\sigma</m> sera donc <m>x\,\psi\left(x\sqrt{\frac{n}{k}}\right)</m>.
+        </p>
+        <p>
+            On aura maintenant <m>\frac{du}{dx}\,\sigma + u\frac{d\sigma}{dx} + u\,\frac{\sigma}{x} =</m>
+            <!-- page 389 (PDF 421) -->
+            <!-- As printed: m/k (not n/k) in the second psi' and the second psi of the first line. -->
+            <md>
+                <mrow>x\sqrt{\frac{m}{k}}\,\psi'\left(x\sqrt{\frac{m}{k}}\right)\psi\left(x\sqrt{\frac{n}{k}}\right) - x\sqrt{\frac{n}{k}}\,\psi'\left(x\sqrt{\frac{m}{k}}\right)\psi\left(x\sqrt{\frac{m}{k}}\right)</mrow>
+                <mrow>\qquad{} - \psi\left(x\sqrt{\frac{m}{k}}\right)\psi\left(x\sqrt{\frac{n}{k}}\right) + \psi\left(x\sqrt{\frac{m}{k}}\right)\psi\left(x\sqrt{\frac{n}{k}}\right).</mrow>
+            </md>
+            les deux derniers termes se détruisant d'eux-mêmes, il s'ensuit
+            qu'en fesant <m>x = 0</m>, ce qui correspond à l'indice <m>\alpha</m>, le second
+            membre entier s'évanouit. On conclut de là l'équation
+            suivante<nbsp/>:
+            <md>
+                <mrow xml:id="ch6-eq-f">\frac{n-m}{k}\int\sigma u\,dx = X\sqrt{\frac{m}{k}}\,\psi'\left(X\sqrt{\frac{m}{k}}\right)\psi\left(X\sqrt{\frac{n}{k}}\right)</mrow>
+                <mrow>\qquad{} - X\sqrt{\frac{n}{k}}\,\psi'\left(X\sqrt{\frac{n}{k}}\right)\psi\left(X\sqrt{\frac{m}{k}}\right) \tag{f}</mrow>
+            </md>
+            Il est aisé de voir que le second membre de cette équation
+            est toujours nul lorsque les quantités <m>m</m> et <m>n</m> sont du nombre
+            de celles que nous avons désignées précédemment par
+            <m>m_1m_2m_3</m> etc.
+        </p>
+        <p>
+            On a en effet
+            <md>
+                <mrow>\frac{hX}{2k} = -X\sqrt{\frac{m}{k}}\,\frac{\psi'\left(x\sqrt{\frac{m}{k}}\right)}{\psi\left(x\sqrt{\frac{m}{k}}\right)} \text{ et } \frac{hX}{2k} = X\sqrt{\frac{n}{k}}\,\frac{\psi'\left(x\sqrt{\frac{n}{k}}\right)}{\psi\left(x\sqrt{\frac{n}{k}}\right)},</mrow>
+            </md>
+            comparant les valeurs de <m>\frac{hX}{2k}</m> on voit que le second membre
+            de l'équation <xref ref="ch6-eq-f" text="custom">(<em>f</em>)</xref> s'évanouit.
+        </p>
+        <p>
+            Il suit de là qu'après que l'on a multiplié par <m>\sigma\,dx</m> les
+            deux termes de l'équation
+            <md>
+                <mrow>\varphi x = a_1u_1 + a_2u_2 + a_3u_3 + \ldots\ a_iu_i + \text{etc.},</mrow>
+            </md>
+            et intégré de part et d'autre depuis <m>x = 0</m> jusqu'à <m>x = X</m>,
+            chacune des intégrales définies qui composent le second
+            <!-- page 390 (PDF 422) -->
+            membre s'évanouit, il suffit de prendre pour <m>\sigma</m> la quantité
+            <m>xu</m> ou <m>x\psi\left(x\sqrt{\frac{m}{k}}\right)</m>. Il faut excepter le seul cas ou <m>n</m> est égal
+            à <m>m</m>, alors la valeur de <m>\int\sigma u\,dx</m> tirée de l'équation <xref ref="ch6-eq-f" text="custom">(<em>f</em>)</xref> se
+            réduit à <m>\frac{0}{0}</m>, et on la détermine par les règles connues.
+        </p>
+    </section>
+
+    <!-- Original: 318. -->
+    <section xml:id="ch6-art-318">
+        <title/>
+        <p>
+            Soit <m>\sqrt{\frac{m}{k}} = \mu</m> et <m>\sqrt{\frac{n}{k}} = \nu</m> on aura
+            <md>
+                <mrow>\int\left(x\psi(x\mu)\psi(x\nu)\,dx\right) = \frac{\mu X\psi'(\mu X)\psi(\nu X) - \nu X\psi'(\nu X)\psi(\mu X)}{\nu^2 - \mu^2}</mrow>
+            </md>
+            le second membre étant différentié au numérateur et au
+            dénominateur par rapport à <m>\nu</m> donnera en faisant
+            <md>
+                <mrow>\mu = \nu,\quad \frac{\mu X^2\psi'^2 - X\psi\psi' - \mu X^2\psi\psi''}{2\mu}.</mrow>
+            </md>
+            On a d'un autre côté l'équation
+            <md>
+                <mrow>\mu^2u + \frac{d^2u}{dx^2} + \frac{1}{x}\,\frac{du}{dx} = 0, \quad\text{ou}\quad \mu^2\psi + \frac{\mu}{x}\,\psi' + \mu^2\psi'' = 0,</mrow>
+            </md>
+            et celle-ci,
+            <md>
+                <mrow>\frac{hx}{2k}\,\psi + \mu x\psi' = 0 \quad\text{et faisant}\quad \lambda = \frac{hx}{2k},\ \lambda\psi + \mu\psi' = 0;</mrow>
+            </md>
+            on pourra donc éliminer dans l'intégrale qu'il s'agit d'évaluer
+            les quantités <m>\psi'</m> et <m>\psi''</m>, ce qui donnera
+            <md>
+                <mrow>\left(\mu^2 - \frac{\lambda}{x}\right)\psi + \mu^2\psi'' = 0;</mrow>
+            </md>
+            on trouvera ainsi pour la valeur de l'intégrale cherchée
+            <!-- page 391 (PDF 423) -->
+            <md>
+                <mrow>X^2\psi^2\left(\frac{\mu^2 + \lambda^2}{\mu^2}\right) \text{ et } \frac{X^2U_i^2}{2}\left(1 + \frac{h^2}{2^2km_i}\right),</mrow>
+            </md>
+            en mettant pour <m>\mu</m> et <m>\lambda</m> leurs valeurs, et désignant par <m>U_i</m> la
+            valeur que prend la fonction <m>u</m> ou <m>\psi\left(x\sqrt{\frac{m_i}{k}}\right)</m> lorsqu'on
+            suppose <m>x = X</m>. L'indice <m>i</m> désigne le rang de la racine <m>m</m> de
+            l'équation déterminée qui donne une infinité de valeurs de <m>m</m>.
+            Si l'on substitue <m>m_i</m> ou <m>\frac{k}{2^2}X^2\theta_i</m> dans <m>\frac{X^2U_i^2}{2}\left(1 + \frac{h^2}{2^2km_i}\right)</m>
+            <md>
+                <mrow>\text{on aura}\quad X^2U_i^2\left(1 + \left(\frac{hX}{2^2k\sqrt{\theta_i}}\right)^2\right).</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: 319. -->
+    <section xml:id="ch6-art-319">
+        <title/>
+        <p>
+            Il résulte de l'analyse précédente que l'on a les deux
+            équations
+            <!-- The subscripts of u in the first integral are tiny (PDF 423): read as j and i, by the descender of the first. -->
+            <md>
+                <mrow>\int_0^X(xu_ju_i\,dx) = 0 \text{ et } \int_0^X(xu_i^2\,dx) = \left(1 + \left(\frac{hX}{2^2k\sqrt{\theta_i}}\right)^2\right)\frac{X^2U_i^2}{2},</mrow>
+            </md>
+            la première a lieu toutes les fois que les nombres <m>i</m> et <m>j</m> sont
+            différents, et la seconde lorsque ces nombres sont égaux.
+        </p>
+        <p>
+            Reprenant donc l'équation <m>\varphi x = a_1u_1 + a_2u_2 + a_3u_3 + \text{etc.}</m>
+            dans laquelle il faut déterminer les coëfficients <m>a_1</m>, <m>a_2</m>, <m>a_3</m>,
+            etc. On trouvera un de ces coëfficients désigné par <m>a_i</m>, en
+            multipliant les deux membres de l'équation par <m>xu_i\,dx</m>, et
+            <!-- "a = X" as printed (for x = X). -->
+            en intégrant depuis <m>x = 0</m> jusqu'à <m>a = X</m>; le second membre
+            sera réduit par cette intégration à un seul terme, et l'on aura
+            l'équation <m>2\int\left(x\varphi(x)u_i\,dx\right) = a_iX^2U_i^2\left(1 + \left(\frac{hX}{2^2k\sqrt{\theta_i}}\right)^2\right)</m>,
+            qui donne la valeur de <m>a_i</m>. Les coëfficients <m>a_1</m>, <m>a_2</m>, <m>a_3</m>, <m>a_i</m>,
+            étant ainsi déterminés, la condition exprimée par l'équation
+            <!-- page 392 (PDF 424) -->
+            <m>\varphi x = a_1u_1 + a_2u_2 + a_3u_3 + \text{etc.}</m>, qui se rapporte à l'état initial,
+            sera remplie.
+        </p>
+        <p>
+            Nous pouvons maintenant donner la solution complète de
+            de la question proposée; elle est exprimée par l'équation
+            suivante<nbsp/>:
+            <!-- As printed: theta_2 in the exponent of the first term (theta_1 meant); no + before the second term; X (not X^2) in the first denominator; u_2 in the third integral and u without subscript before the third e. The subscript of the theta in the second exponent is faint (PDF 424), read as 2. -->
+            <md>
+                <mrow>\frac{vX^2}{2} = \frac{\int_0^X(x\varphi x.u_1\,dx)}{U_1^2\left(1 + \frac{h^2X}{4^2k^2\theta_1}\right)}\,u_1.\,e^{-\frac{2^2kt}{X^2}\theta_2}\ \frac{\int_0^X(x\varphi x.u_2\,dx)}{U_2^2\left(1 + \frac{h^2X^2}{4^2k^2\theta_2}\right)}\,u_2.\,e^{-\frac{2^2kt}{X^2}\theta_2}</mrow>
+                <mrow>\qquad{} + \frac{\int_0^X(x\varphi x.u_2\,dx)}{U_3^2\left(1 + \frac{h^2X^2}{4^2k^2\theta_3}\right)}\,u.\,e^{-\frac{2^2kt}{X^2}\theta_3} + \text{etc.}</mrow>
+            </md>
+            La fonction de <m>x</m> qui est exprimée par <m>u</m> dans l'équation précédente
+            a pour expression
+            <md>
+                <mrow>\frac{1}{2}\int\cos.\,\left(\frac{2x}{X}\sqrt{\theta_i}\,.\sin.\,q\right)dq;</mrow>
+            </md>
+            toutes les intégrales par rapport à <m>x</m> doivent être prises depuis
+            <m>x = 0</m> jusqu'à <m>x = X</m>, et pour trouver la fonction <m>u</m> on
+            doit intégrer depuis <m>q = 0</m> jusqu'à <m>q = \pi</m>; <m>\varphi x</m> est la valeur
+            initiale de la température, prise dans l'intérieur du cylindre
+            à la distance <m>x</m> de l'axe, et cette fonction est arbitraire, les
+            quantités <m>\theta_1\theta_2\theta_3\theta_4 \ldots</m> etc. sont les racines réelles et positives
+            de l'équation
+            <!-- page 393 (PDF 425) -->
+            <md>
+                <mrow>\frac{hX}{2k} = \cfrac{\theta}{1 - \cfrac{\theta}{2 - \cfrac{\theta}{3 - \cfrac{\theta}{4 - \cfrac{\theta}{5 - \text{etc.}}}}}}</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: 320. -->
+    <section xml:id="ch6-art-320">
+        <title/>
+        <p>
+            Si l'on suppose que le cylindre ait été plongé pendant un
+            temps infini dans un liquide entretenu à une température
+            constante, toute la masse se trouvera également échauffée,
+            et la fonction <m>\varphi x</m> qui représente l'état initial sera remplacée
+            par l'unité. Après cette substitution, l'équation générale
+            représentera exactement les progrès successifs du refroidissement.
+        </p>
+        <p>
+            Si le temps écoulé <m>t</m> est infini, le second membre de l'équation
+            ne contiendra plus qu'un seul terme, savoir<nbsp/>: celui où
+            se trouve la moindre de toutes les racines <m>\theta_1</m>, <m>\theta_2</m>, <m>\theta_3</m>, etc.;
+            c'est pourquoi, en supposant que ces racines sont rangées
+            selon leur grandeur, et que <m>\theta</m> est la moindre de toutes, l'état
+            final du solide sera exprimé par l'équation
+            <!-- The exponent of k in the denominator is faint (PDF 425), read as 2. -->
+            <md>
+                <mrow>\frac{vX^2}{2} = \frac{\int(x\varphi x.u_1\,dx)}{U_1^2\left(1 + \frac{h^2.X^2}{4^2k^2\theta_1}\right)}\,u_1\,e^{\frac{-2^2kt}{X^2}\theta}.</mrow>
+            </md>
+        </p>
+        <p>
+            On déduirait de la solution générale des conséquences
+            semblables à celles que présente le mouvement de la chaleur
+            dans une masse sphérique. On reconnaît d'abord qu'il y a
+            une infinité d'états particuliers, dans chacun desquels les
+            rapports établis entre les températures initiales se conservent
+            <!-- page 394 (PDF 426) -->
+            jusqu'à la fin du refroidissement. Lorsque l'état initial
+            ne coïncide pas avec un des états simples, il est toujours
+            composé de plusieurs d'entre eux, et les rapports des températures
+            changent continuellement, à mesure que le temps
+            augmente. En général le solide arrive bientôt à cet état, ou
+            les températures des différentes couches décroissent continuellement
+            en conservant les mêmes rapports. Lorsque le
+            rayon <m>X</m> est très-petit, on trouve que les températures décroissent
+            proportionnellement à la fraction <m>e^{-2\frac{h}{X}}</m>. Si au
+            contraire ce rayon <m>X</m> a une valeur extrêmement grande,
+            l'exposant de <m>e</m> dans le terme qui représente le système final
+            des températures contient le quarré du rayon total. On voit
+            par-là comment la dimension du solide influe sur la vîtesse
+            finale du refroidissement. Si la température du cylindre dont
+            le rayon est <m>X</m>, passe de la valeur <m>A</m> à la valeur moindre <m>B</m>,
+            dans un temps <m>T</m>, la température d'un second cylindre de
+            rayon égal à <m>X'</m> passera de <m>A</m> à <m>B</m> dans un temps différent <m>T'</m>.
+            Si les deux solides ont peu d'épaisseur, le rapport des temps
+            <m>T</m> et <m>T'</m> sera celui des diamètres. Si au contraire les diamètres
+            des cylindres sont très-grands, le rapport des temps
+            <m>T</m> et <m>T'</m> sera celui du quarré des diamètres.
+        </p>
+    </section>
 </chapter>
