@@ -322,7 +322,8 @@
             <m>\varepsilon_1\,\varepsilon_2\,\varepsilon_3</m> etc.,
             <md>
                 <!-- As printed, read at 800 dpi: the exponents print epsilon_1 and epsilon_2 over a^2 with no square visible; the third exponent prints epsilon_2 with a raised mark (read as the square) and, after t, a small epsilon_3; the second bracket has "sin" without its period; the third numerator "sin. 2 epsilon" has no subscript. Readings of these exponents to be checked by a reviewer. -->
-                <mrow>2\sqrt[3]{V} = \left(\frac{\sin.\,\varepsilon_1}{\varepsilon_1}\right)^2.\frac{e^{-k\frac{\varepsilon_1}{a^2}t}}{1 + \frac{\sin.\,2\varepsilon_1}{2\varepsilon_1}} + \left(\frac{\sin\varepsilon_2}{\varepsilon_2}\right)^2.\frac{e^{-k\frac{\varepsilon_2}{a^2}t}}{1 + \frac{\sin.\,2\varepsilon_2}{2\varepsilon_2}}</mrow>
+                <!-- As printed: the denominator of the second term reads 2 epsilon_3 (the subscript descends like the old-style 3 of the third term), a misprint for 2 epsilon_2. -->
+                <mrow>2\sqrt[3]{V} = \left(\frac{\sin.\,\varepsilon_1}{\varepsilon_1}\right)^2.\frac{e^{-k\frac{\varepsilon_1}{a^2}t}}{1 + \frac{\sin.\,2\varepsilon_1}{2\varepsilon_1}} + \left(\frac{\sin\varepsilon_2}{\varepsilon_2}\right)^2.\frac{e^{-k\frac{\varepsilon_2}{a^2}t}}{1 + \frac{\sin.\,2\varepsilon_2}{2\varepsilon_3}}</mrow>
                 <mrow>+ \left(\frac{\sin.\,\varepsilon_3}{\varepsilon_3}\right)^2\frac{e^{-k\frac{\varepsilon_2^2}{a^2}t\varepsilon_3}}{1 + \frac{\sin.\,2\varepsilon}{2\varepsilon_3}} + \text{etc.}</mrow>
             </md>
             <m>\varepsilon_1</m> est entre <m>0</m> et <m>\frac{1}{2}\pi</m>, <m>\varepsilon_2</m> est entre <m>\pi</m> et <m>\frac{3}{2}\pi</m>, <m>\varepsilon_3</m> entre <m>2\pi</m> et <m>\frac{5}{2}\pi</m>,
@@ -419,7 +420,7 @@
         </p>
         <p>
             Ainsi le cube et la sphère inscrite se refroidissent également
-            vite lorsqu'ils ont une petite dimension; et dans ce cas
+            vîte lorsqu'ils ont une petite dimension; et dans ce cas
             la durée du refroidissement est pour l'un et l'autre corps
             proportionnelle à l'épaisseur. Si le cube et la sphère inscrite
             ont une grande dimension, la durée du refroidissement final

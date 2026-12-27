@@ -1,0 +1,17 @@
+entry: ch8
+decisions:
+  - pdf_page: 451
+    where: "art. 339, display for 2∛V, denominator of the second term"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "Zoomed at 300 dpi: the lower subscript of the second denominator descends below the line like the old-style 3 of the third term, while the 2 in sin.2ε₂ above it does not. The page prints 2ε₃, a misprint for 2ε₂. It is now kept as printed, with a comment."
+  - pdf_page: 454
+    where: "art. 340, last paragraph: \"également vîte\""
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "The zoom clearly shows a circumflex: 'vîte'. The old spelling is restored."
+summary: "Both findings were confirmed on the scan and fixed: on p. 451 the misprinted denominator 2ε₃ is now kept as printed, with a comment, and on p. 454 the old spelling 'vîte' is restored. No other errors were found."
