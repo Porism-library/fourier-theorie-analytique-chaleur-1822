@@ -518,7 +518,7 @@
                 à <m>q</m> de <m>q = 0</m> à <m>q = \frac{1}{0}</m>. Donc
                 <md>
                     <!-- Original: (α) -->
-                    <mrow xml:id="ch9-eq-alpha-353">v = \frac{2}{\pi}e^{-ht}\int dq\,e^{-kq^2t}\sin.qx\int dx\,Fx\sin.qx \tag{\alpha}</mrow>
+                    <mrow xml:id="ch9-eq-alpha-353">v = \frac{2}{\pi}e^{-ht}\int dq\,e^{-kq^2t}\sin.qx\int dx\,Fx\sin.qx \tag{$\alpha$}</mrow>
                 </md>
                 l'intégrale, par rapport à <m>x</m>, doit être prise de <m>x = 0</m> à
                 <m>x = \frac{1}{0}</m>, ce qui donne une fonction de <m>q</m>; et la seconde intégrale
@@ -838,7 +838,7 @@
                 <!-- page 446 (PDF 478) -->
                 <md>
                     <!-- Original: (ε) -->
-                    <mrow xml:id="ch9-eq-epsilon-359">\frac{1}{2}\pi Fx = \int_0^\infty dq\cos.qx\int_0^\infty dx\,Fx\cos.qx \tag{\varepsilon}</mrow>
+                    <mrow xml:id="ch9-eq-epsilon-359">\frac{1}{2}\pi Fx = \int_0^\infty dq\cos.qx\int_0^\infty dx\,Fx\cos.qx \tag{$\varepsilon$}</mrow>
                 </md>
                 qui est analogue à la précédente.
             </p>
@@ -2696,11 +2696,11 @@
                 <!-- page 501 (PDF 533) -->
                 <md>
                     <!-- Original: (δ) -->
-                    <mrow xml:id="ch9-eq-delta-389">V = \frac{bf}{\sqrt{2}\sqrt{\pi}}\,\frac{e^{-x\sqrt{\frac{2H}{Kg}}}}{\sqrt{x}}\cdot\left(\frac{2H}{Kg}\right)^{\frac{1}{4}} \tag{\delta}</mrow>
+                    <mrow xml:id="ch9-eq-delta-389">V = \frac{bf}{\sqrt{2}\sqrt{\pi}}\,\frac{e^{-x\sqrt{\frac{2H}{Kg}}}}{\sqrt{x}}\cdot\left(\frac{2H}{Kg}\right)^{\frac{1}{4}} \tag{$\delta$}</mrow>
                 </md>
                 <md>
                     <!-- Original: (γ). The superscript of the 2 in the second form is faint, a single small figure like a 3 (PDF 533, zoomed at 500 dpi). -->
-                    <mrow xml:id="ch9-eq-gamma-389">\frac{K}{C.D}\theta = \frac{x}{2\sqrt{\frac{2H}{Kg}}} \quad\text{ou}\quad \theta = \frac{C.D.\sqrt{g}}{2^3\sqrt{H}.\sqrt{K}}.x. \tag{\gamma}</mrow>
+                    <mrow xml:id="ch9-eq-gamma-389">\frac{K}{C.D}\theta = \frac{x}{2\sqrt{\frac{2H}{Kg}}} \quad\text{ou}\quad \theta = \frac{C.D.\sqrt{g}}{2^3\sqrt{H}.\sqrt{K}}.x. \tag{$\gamma$}</mrow>
                 </md>
             </p>
         </subsection>
@@ -2899,7 +2899,7 @@
                 <md>
                     <!-- Original: (α). The left end of the line runs into the margin of the scan; "dv/dt" read. -->
                     <!-- No sign stands between the two fractions in the braces (the second numerator is −3). -->
-                    <mrow xml:id="ch9-eq-alpha-393">\frac{dv}{dt} = \left\{\frac{r^2}{4\left(\frac{K}{C.D}t\right)^2}\,\frac{-3}{2\frac{K}{C.D}t}\right\}\int da\int db\int dc\,\frac{e^{-\left((a - x)^2 + (b - y)^2 + (c - z)^2\right)\frac{1}{4\frac{K}{C.D}t}}}{2^3\pi^{\frac{3}{2}}\left(\frac{K}{C.D}\right)^{\frac{3}{2}}}f(a, b, c). \tag{\alpha}</mrow>
+                    <mrow xml:id="ch9-eq-alpha-393">\frac{dv}{dt} = \left\{\frac{r^2}{4\left(\frac{K}{C.D}t\right)^2}\,\frac{-3}{2\frac{K}{C.D}t}\right\}\int da\int db\int dc\,\frac{e^{-\left((a - x)^2 + (b - y)^2 + (c - z)^2\right)\frac{1}{4\frac{K}{C.D}t}}}{2^3\pi^{\frac{3}{2}}\left(\frac{K}{C.D}\right)^{\frac{3}{2}}}f(a, b, c). \tag{$\alpha$}</mrow>
                 </md>
             </p>
         </subsection>
@@ -3036,7 +3036,7 @@
                 d'un anneau solide:
                 <md>
                     <!-- Original: (α) -->
-                    <mrow xml:id="ch9-eq-alpha-396">v = \frac{1}{2\pi R}\sum\int d\alpha.F\alpha\,e^{-i^2.\frac{t}{R^2}}\cos.\left(i.\frac{x - \alpha}{R}\right). \tag{\alpha}</mrow>
+                    <mrow xml:id="ch9-eq-alpha-396">v = \frac{1}{2\pi R}\sum\int d\alpha.F\alpha\,e^{-i^2.\frac{t}{R^2}}\cos.\left(i.\frac{x - \alpha}{R}\right). \tag{$\alpha$}</mrow>
                 </md>
                 <m>R</m> est le rayon de la circonférence moyenne de l'armille;
                 l'intégrale <m>\int</m>, par rapport à <m>\alpha</m>, doit être prise depuis <m>\alpha = 0</m>
@@ -3092,7 +3092,7 @@
                 intégrale définie; et l'on a
                 <md>
                     <!-- Original: (β) -->
-                    <mrow xml:id="ch9-eq-beta-397">v = \frac{1}{2\pi}\int_{-\infty}^{+\infty} d\alpha\,F\alpha\int_{-\infty}^{+\infty} dq\,e^{-q^2t}.\cos.(qx - q\alpha). \tag{\beta}</mrow>
+                    <mrow xml:id="ch9-eq-beta-397">v = \frac{1}{2\pi}\int_{-\infty}^{+\infty} d\alpha\,F\alpha\int_{-\infty}^{+\infty} dq\,e^{-q^2t}.\cos.(qx - q\alpha). \tag{$\beta$}</mrow>
                 </md>
                 Cette équation est une seconde forme de l'intégrale de
                 l'équation <xref ref="ch9-eq-a-396" text="custom">(<m>a</m>)</xref>; elle exprime le mouvement linéaire de la
@@ -3122,13 +3122,13 @@
                 donc l'intégrale <xref ref="ch9-eq-beta-397" text="custom">(<m>\beta</m>)</xref> de l'article précédent devient
                 <md>
                     <!-- Original: (γ) -->
-                    <mrow xml:id="ch9-eq-gamma-398">v = \int_{-\infty}^{+\infty}\frac{d\alpha.F\alpha}{2\sqrt{\pi}\sqrt{t}}.e^{-\left(\frac{\alpha - x}{2\sqrt{t}}\right)^2}. \tag{\gamma}</mrow>
+                    <mrow xml:id="ch9-eq-gamma-398">v = \int_{-\infty}^{+\infty}\frac{d\alpha.F\alpha}{2\sqrt{\pi}\sqrt{t}}.e^{-\left(\frac{\alpha - x}{2\sqrt{t}}\right)^2}. \tag{$\gamma$}</mrow>
                 </md>
                 Si l'on emploie au lieu de <m>\alpha</m> une autre indéterminée <m>\beta</m>, en
                 faisant <m>\frac{x - \alpha}{2\sqrt{t}} = \beta</m>, on trouve
                 <md>
                     <!-- Original: (δ). "e^(−β)", with a gap after β, and "F(α + 2β√t", so printed (PDF 545, zoomed). -->
-                    <mrow xml:id="ch9-eq-delta-398">v = \frac{1}{\sqrt{\pi}}\int d\beta\,e^{-\beta}.F(\alpha + 2\beta\sqrt{t}). \tag{\delta}</mrow>
+                    <mrow xml:id="ch9-eq-delta-398">v = \frac{1}{\sqrt{\pi}}\int d\beta\,e^{-\beta}.F(\alpha + 2\beta\sqrt{t}). \tag{$\delta$}</mrow>
                 </md>
                 Cette forme <xref ref="ch9-eq-delta-398" text="custom">(<m>\delta</m>)</xref> de l'intégrale de l'équation <xref ref="ch9-eq-a-396" text="custom">(<m>a</m>)</xref> a été donnée
                 par M. Laplace, dans le tome VIII des <pubtitle>Mémoires de l'Ecole
@@ -3601,7 +3601,7 @@
                 On en conclut, pour l'intégrale générale de la proposée <xref ref="ch9-eq-f-403" text="custom">(<m>f</m>)</xref>,
                 <md>
                     <!-- Original: (φ). "cos. px − pα)", without the opening parenthesis, so printed (PDF 557). -->
-                    <mrow xml:id="ch9-eq-phi-404">v = \frac{1}{2\pi}\int_{-\infty}^{+\infty} d\alpha\,f\alpha\int_{-\infty}^{+\infty} dp\,e.^{-t(ap^2 + bp^4 + cp^6 + \text{etc.})}\cos.px - p\alpha). \tag{\varphi}</mrow>
+                    <mrow xml:id="ch9-eq-phi-404">v = \frac{1}{2\pi}\int_{-\infty}^{+\infty} d\alpha\,f\alpha\int_{-\infty}^{+\infty} dp\,e.^{-t(ap^2 + bp^4 + cp^6 + \text{etc.})}\cos.px - p\alpha). \tag{$\varphi$}</mrow>
                 </md>
             </p>
         </subsection>
@@ -3780,7 +3780,7 @@
                 On en conclut
                 <md>
                     <!-- Original: (δ) -->
-                    <mrow xml:id="ch9-eq-delta-406">u = \frac{1}{2\sqrt{\pi}}\cdot\sqrt{t}\int d\alpha\,\varphi\alpha\sin.\left(\frac{1}{4}\pi + \frac{(x - \alpha)^2}{4t}\right). \tag{\delta}</mrow>
+                    <mrow xml:id="ch9-eq-delta-406">u = \frac{1}{2\sqrt{\pi}}\cdot\sqrt{t}\int d\alpha\,\varphi\alpha\sin.\left(\frac{1}{4}\pi + \frac{(x - \alpha)^2}{4t}\right). \tag{$\delta$}</mrow>
                 </md>
                 Désignant <m>\frac{\alpha - x}{2\sqrt{t}}</m> par une autre indéterminée <m>\mu</m>, on aura
                 <md>
@@ -3795,7 +3795,7 @@
                 on aura
                 <md>
                     <!-- Original: (δ'). "φ(α + 2μ√t)", with α, so printed (PDF 562). -->
-                    <mrow xml:id="ch9-eq-delta-prime-406">u = \frac{1}{\sqrt{2\pi}}\int_{-\infty}^{+\infty} d\mu\,(\sin.\mu^2 + \cos.\mu^2)\varphi(\alpha + 2\mu\sqrt{t}). \tag{\delta'}</mrow>
+                    <mrow xml:id="ch9-eq-delta-prime-406">u = \frac{1}{\sqrt{2\pi}}\int_{-\infty}^{+\infty} d\mu\,(\sin.\mu^2 + \cos.\mu^2)\varphi(\alpha + 2\mu\sqrt{t}). \tag{$\delta'$}</mrow>
                 </md>
             </p>
             <p>
@@ -4354,7 +4354,7 @@
                     <!-- the second "2q² t−α" a bar over t − α (PDF 576, zoomed). -->
                     <mrow>v = \frac{2}{\pi}\int da\,fa\int dq.q\left\{\cos.\left(2q^2t - \alpha\right)\left(e^{qx} + e^{-qx}\right)\cos.qx\right.</mrow>
                     <!-- Original: (ββ) -->
-                    <mrow xml:id="ch9-eq-beta-beta-413">\qquad\left. - \sin.\left(2q^2\overline{t - \alpha}\right)\left(e^{qx} - e^{-qx}\right)\sin.qx\right\} + W. \tag{\beta\beta}</mrow>
+                    <mrow xml:id="ch9-eq-beta-beta-413">\qquad\left. - \sin.\left(2q^2\overline{t - \alpha}\right)\left(e^{qx} - e^{-qx}\right)\sin.qx\right\} + W. \tag{$\beta\beta$}</mrow>
                 </md>
                 Le terme <m>W</m> est la seconde partie de l'intégrale; on le
                 forme en intégrant la première partie par rapport à <m>x</m>, depuis
@@ -5251,7 +5251,7 @@
                 on en conclut l'équation identique (<m>\varepsilon</m>):
                 <md>
                     <!-- Original: (ε) -->
-                    <mrow xml:id="ch9-eq-epsilon-424">xFx = \sum\sin.(\mu_ix)\frac{\int_0^X\left(d\alpha.\alpha F\alpha.\sin.(\mu_i\alpha)\right)}{\int_0^X\left(d\beta.\sin.(\mu_i\beta)\sin.(\mu_i\beta)\right)}. \tag{\varepsilon}</mrow>
+                    <mrow xml:id="ch9-eq-epsilon-424">xFx = \sum\sin.(\mu_ix)\frac{\int_0^X\left(d\alpha.\alpha F\alpha.\sin.(\mu_i\alpha)\right)}{\int_0^X\left(d\beta.\sin.(\mu_i\beta)\sin.(\mu_i\beta)\right)}. \tag{$\varepsilon$}</mrow>
                 </md>
                 <!-- page 569 (PDF 601) -->
                 Il faut dans le second membre donner à <m>i</m> toutes ses valeurs,
