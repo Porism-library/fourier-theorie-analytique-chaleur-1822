@@ -1,0 +1,25 @@
+entry: ch1
+decisions:
+  - pdf_page: 76
+    where: "art. 63, 'à la fin du second instant gα'', gβ'', gγ'', gδ'', etc'"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: misread
+    note: "Settled on the full-size photograph, not by the sense. Zoom p76-gdelta-tight shows two separate prime strokes after the δ at the start of the line 'gδ'', etc., ainsi de suite'. They match the double primes of gβ'' and gγ'' on the line above (p76-second-instant-primes), and not the single stroke of δ' in 'δ', etc. qu'à la' (p76-delta-single-ex) or of gδ' (p76-gdelta2). The page prints gδ'', as the file has it. At 150 dpi the two strokes had run together."
+  - pdf_page: 97
+    where: "art. 76, first sentence, 'deux con-/tantes arbitraires'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "The page prints 'con-/tantes' (the s is missing). It is now kept as 'contantes' with a 'so printed' comment. The earlier reading footnote ch1-reading-1 (the + sign in the first exponent) is a different question and was left as it was."
+  - pdf_page: 118
+    pdf_pages: [118, 124]
+    where: "art. 87, 'et w la température de μ'; also art. 98 (PDF 124-125)"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "On PDF 124 the temperature of μ is an italic w, hooked at the top left like the book's italic v. It is plainly different from the round upright ω of 'dont la surface est ω' on the same page, so the file's w is right. new rule: conventions.md 'ω / w' now covers both letters (ref. PDF 124). Only conventions.md was changed; the entry file was not."
+summary: "One real error fixed: the misprint 'contantes' (PDF 97) had been silently corrected and is now kept as printed. The w/ω finding was rejected because the page prints italic w, and that rule is now in conventions.md. The suspected single prime on gδ'' (PDF 76) was rejected: the full-size photograph shows a clear double prime, as transcribed."
