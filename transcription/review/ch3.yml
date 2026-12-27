@@ -1,0 +1,59 @@
+entry: ch3
+decisions:
+  - pdf_page: 199
+    where: "art. 170, \"et se meut perpendiculairement\""
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: misread
+    note: "the page prints \"se meut\" (from mouvoir), which is correct French; not OCR damage for \"ment\""
+  - pdf_page: 247
+    where: "art. 208, equations (d), third row, second equation"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "the page prints B₃ — 4 B₄ — C₄ with a dash for =; now kept as printed with a comment"
+  - pdf_page: 253
+    where: "art. 212, first display, fourth line (4d …)"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "the subscripts of Q (and S) in the fourth line are broken and look rather like 3 at 300 dpi; the line needs 4, so 4 is kept, now with a comment saying what the page shows"
+  - pdf_page: 256
+    where: "art. 214, system of equations, second line (… = B)"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "the exponent of 5 is a broken glyph like an ε, not a readable digit; 3, which the run needs, is kept, now with a comment saying what the page shows"
+  - pdf_page: 259
+    where: "art. 216, line before the display C − x²/4 = cos. x − …"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "the page prints \"ou aura\" (misprint for \"on aura\"); kept as printed with a comment"
+  - pdf_page: 260
+    where: "art. 216, last display, left-hand side"
+    reviewers: [claude]
+    severity: meaning
+    verdict: fixed
+    cause: mended
+    note: "the exponent is a round, closed 8, unlike the flat-topped 3 of x³ in the display above on the same page; misprint x⁸ now kept as printed with a comment"
+  - pdf_page: 265
+    where: "art. 219, display ± (φπ − φ''π.1/n² + … + φ^viii π.1/n^8 + etc.)"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "the last exponent is clearly a flat-topped 3, not faint; the old comment read 8 (what the series needs). Now n³ is kept as printed and the comment says so"
+  - pdf_page: 291
+    where: "art. 235, 2°: γ in the series α + β cos. x + γ cos. 2x + … and the two series after it"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: convention
+    note: "γ is certain (upright, in the run α, β, γ, δ, ε), but the conventions ask for every y/γ to be flagged until the rule is settled; added one comment covering the three occurrences"
+summary: "Of eight findings, seven were real, all on PDF 247–291. Four were misprints that had been silently corrected and are now kept as printed with comments: the dash for = (247), ou aura (259), x⁸ (260) and n³ (265); the last of these came from a wrong old comment. Two broken glyphs (253, 256) now have comments, and the three γ (291) have the y/γ flag. The checks' \"meut\" is correct French and was rejected."
