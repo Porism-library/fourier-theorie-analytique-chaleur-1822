@@ -2,7 +2,486 @@
 <!-- Original: VIII. Du mouvement de la chaleur dans un cube solide -->
 <chapter xml:id="ch8" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Du mouvement de la chaleur dans un cube solide</title>
-    <p>
-        Not yet transcribed (printed pages 411-424).
-    </p>
+    <!-- page 411 (PDF 443) -->
+    <!-- The page opens with a row of type ornaments, "CHAPITRE VIII." and the title in spaced small capitals. -->
+
+    <!-- Original: 333. -->
+    <section xml:id="ch8-art-333">
+        <title/>
+        <p>
+            Il nous reste encore à faire usage de l'équation
+            <md>
+                <!-- Original: (a) -->
+                <mrow xml:id="ch8-eq-a">\frac{dv}{dt} = \frac{K}{C.D}\left(\frac{d^2v}{dx^2} + \frac{d^2v}{dy^2} + \frac{d^2v}{dz^2}\right) \tag{a}</mrow>
+            </md>
+            qui représente le mouvement de la chaleur dans un solide
+            de forme cubique exposé à l'action de l'air. (section IV du
+            chapitre II, <xref ref="ch2-sec-5" text="custom">page 119</xref>)<!-- Page reference: ch2, page 119 (PDF 151); the text prints "section IV", which in ch2 is the infinite prism (ch2-sec-4); page 119 begins Section V, "Équations du mouvement varié de la chaleur dans un cube solide" (ch2-sec-5), so the page reference is linked there. -->
+            On choisira en premier lieu pour <m>v</m>
+            la valeur très-simple <m>e^{-mt}\cos.\,nx\,\cos.\,py\,\cos.\,qz</m>; et en
+            substituant dans la proposée, on aura l'équation de condition
+            <m>m = k(n^2 + p^2 + q^2)</m>, la lettre <m>k</m> désignant le coëfficient
+            <m>\frac{K}{C.D}</m>. Il suit de là que si l'on met au lieu de <m>n, p, q</m> des
+            quantités quelconques, et si l'on prend pour <m>m</m> la quantité
+            <m>k(n^2 + p^2 + q^2)</m>, la valeur précédente de <m>v</m> satisfera toujours
+            à l'équation aux différences partielles. On aura donc l'équation
+            <m>v = e^{-k(n^2 + p^2 + q^2)t}.\cos.\,nx\,\cos.\,py\,\cos.\,qz</m>. L'état
+            de la question exige aussi que si <m>x</m> change de signe, et si <m>y</m>
+            et <m>z</m> demeurent les mêmes, la fonction ne change point; et
+            que cela ait aussi lieu par rapport à <m>y</m> et par rapport à <m>z</m><nbsp/>:
+            or la valeur de <m>v</m> satisfait évidemment à ces conditions.
+        </p>
+    </section>
+
+    <!-- page 412 (PDF 444) -->
+    <!-- Original: 334. -->
+    <section xml:id="ch8-art-334">
+        <title/>
+        <p>
+            Pour exprimer l'état de la surface, on emploiera les
+            équations suivantes<nbsp/>:
+            <md>
+                <mrow>\pm K\frac{dv}{dx} + hv = 0,</mrow>
+                <mrow>\pm K\frac{dv}{dy} + hv = 0,</mrow>
+                <!-- Original: (b), printed at the right of the third line -->
+                <mrow xml:id="ch8-eq-b">\pm K\frac{dv}{dz} + hv = 0. \tag{b}</mrow>
+            </md>
+        </p>
+        <p>
+            Elles doivent être satisfaites lorsque l'on a <m>x = \pm a</m>, ou
+            <m>y = \pm a</m>, ou <m>z = \pm a</m>. On prend le centre du cube pour
+            l'origine des coordonnées; et le côté est désigné par <m>a</m>.
+        </p>
+        <p>
+            La première des équations <xref ref="ch8-eq-b" text="custom">(<m>b</m>)</xref> donne
+            <md>
+                <!-- As printed: k over K in the first line (h over K in the next); "cos py" without its period; the factor e^{-mt} only on the first term. -->
+                <mrow>\mp e^{-mt} n\sin.\,nx\,\cos.\,py\,\cos.\,qz + \frac{k}{K}\cos.\,nx\,\cos py\,\cos.\,qz = 0,</mrow>
+                <mrow>\text{ou }\mp n\,\text{tang.}\,nx + \frac{h}{K} = 0,</mrow>
+            </md>
+            équation qui doit avoir lieu lorsque <m>x = \pm a</m>.
+        </p>
+        <p>
+            Il en résulte que l'on ne peut pas prendre pour <m>n</m> une
+            valeur quelconque, mais que cette quantité doit satisfaire à
+            la condition <m>na\,\text{tang.}\,na = \frac{h}{K}\,a</m>. Il faut donc résoudre l'équation
+            déterminée <m>\varepsilon\,\text{tang.}\,\varepsilon = \frac{h}{K}\,a</m>, ce qui donnera la valeur
+            de <m>\varepsilon</m>, et l'on prendra <m>n = \frac{\varepsilon}{a}</m>. Or l'équation en <m>\varepsilon</m> a une
+            infinité de racines réelles; donc on pourra trouver pour <m>n</m>
+            une infinité de valeurs différentes. On connaîtra de la même
+            manière les valeurs que l'on peut donner à <m>p</m> et à <m>q</m>; elles
+            sont toutes représentées par la construction que l'on a employée
+            <!-- page 413 (PDF 445) -->
+            <!-- "employée": the accent of the second e is not visible on the page (worn). -->
+            dans la question précédente, art. (321)<!-- XREF: ch7, art. 321 -->. Nous désignerons
+            ces racines par <m>n_1\,n_2\,n_3\,n_4</m> etc. Ainsi l'on pourra
+            donner à <m>v</m> la valeur particulière exprimée par l'équation
+            <md>
+                <mrow>v = e^{-kt(n^2 + p^2 + q^2)}\cos.\,nx.\cos.\,py.\cos.\,qz,</mrow>
+            </md>
+            pourvu que l'on mette au lieu de <m>n</m>, une des racines <m>n_1, n_2</m>,
+            <m>n_3\,n_4</m> etc., et qu'il en soit de même de <m>p</m> et de <m>q</m>.
+        </p>
+    </section>
+
+    <!-- Original: 335. -->
+    <section xml:id="ch8-art-335">
+        <title/>
+        <p>
+            On peut former ainsi une infinité de valeurs particulières
+            de <m>v</m>, et il est visible que la somme de plusieurs de ces valeurs
+            satisfera aussi à l'équation différentielle <xref ref="ch8-eq-a" text="custom">(<m>a</m>)</xref> et aux
+            équations déterminées <xref ref="ch8-eq-b" text="custom">(<m>b</m>)</xref>. Pour donner à <m>v</m> la forme générale
+            que la question exige, on réunira un nombre indéfini
+            de termes semblables à celui-ci<nbsp/>:
+            <md>
+                <mrow>a e^{-kt(n^2 + p^2 + q^2)}.\cos.\,nx\,\cos.\,py\,\cos.\,qz.</mrow>
+            </md>
+        </p>
+        <p>
+            Nous exprimerons cette valeur de <m>v</m> par l'équation suivante<nbsp/>:
+            <md>
+                <!-- As printed: the second and third coefficients of the first line are a with no subscript (no trace of one on the page); the first exponent of the third line has the superscript 3, not 2 (zoomed at 800 dpi, compared with the 2 of the first line); the last exponent of the third line has no subscript on n, the space for it empty. -->
+                <mrow>v = \Bigl(a_1\cos.\,n_1x\,e^{-kn_1^2t} + a\cos.\,n_2x\,e^{-kn_2^2t} + a\cos.\,n_3x\,e^{-kn_3^2t} + \text{etc.}\Bigr)</mrow>
+                <mrow>\Bigl(\cos.\,n_1y\,e^{-kn_1^2t} + \cos.\,n_2y\,e^{-kn_2^2t} + \cos.\,n_3y\,e^{-kn_3^2t} + \text{etc.}\Bigr)</mrow>
+                <mrow>\Bigl(\cos.\,n_1z\,e^{-kn_1^3t} + \cos.\,n_2z\,e^{-kn_2^2t} + \cos.\,n_3z\,e^{-kn^2t} + \text{etc.}\Bigr).</mrow>
+            </md>
+        </p>
+        <p>
+            Le second membre doit se former du produit des trois
+            facteurs écrits dans les trois lignes horizontales, et les quantités
+            <m>a_1\,a_2\,a_3</m> etc. sont des coëfficients inconnus. Or, selon
+            l'hypothèse, si l'on fait <m>t = 0</m>, la température doit être la
+            <!-- page 414 (PDF 446) -->
+            même pour tous les points du cube. Il faut donc déterminer
+            <m>a_1\,a_2\,a_3</m> etc., en sorte que la valeur de <m>v</m> soit constante,
+            quelles que soient celles de <m>x</m> de <m>y</m> et de <m>z</m>, pourvu
+            que chacune de ces valeurs soit comprise entre <m>a</m> et <m>-a</m>.
+            Désignant par <m>1</m> la température initiale commune à tous les
+            points du solide, on posera l'équation
+            <md>
+                <mrow>1 = a_1\cos.\,n_1x + a_2\cos.\,n_2x + a_3\cos.\,n_3x + \text{etc.}</mrow>
+            </md>
+            dans laquelle il s'agit de déterminer <m>a_1\,a_2\,a_3</m> etc. Après avoir
+            multiplié chaque membre par <m>\cos.\,n_ix</m>, on intégrera depuis
+            <m>x = 0</m> jusqu'à <m>x = a</m><nbsp/>: or, il résulte de l'analyse employée
+            précédemment art. (325)<!-- XREF: ch7, art. 325 -->, que l'on a l'équation
+            <md>
+                <!-- As printed: the factor 1/2 stands only in the first denominator; the first numerator has no point between a and cos. Printed on one line, broken here after the second term. -->
+                <mrow>1 = \frac{\sin.\,n_1a\,\cos.\,n_1x}{\frac{1}{2}n_1a\left(1 + \frac{\sin.\,2n_1a}{2n_1a}\right)} + \frac{\sin.\,n_2a\,.\cos.\,n_2x}{n_2a\left(1 + \frac{\sin.\,2n_2a}{2n_2a}\right)}</mrow>
+                <mrow>+ \frac{\sin.\,n_3a\,.\cos.\,n_3x}{n_3a\left(1 + \frac{\sin.\,2n_3a}{2n_3a}\right)} + \text{etc.}</mrow>
+            </md>
+            désignant par <m>\mu_i</m> la quantité <m>\frac{1}{2}\left(1 + \frac{\sin.\,2n_ia}{2n_ia}\right)</m>, on aura
+            <md>
+                <!-- As printed: "cos. n x_2" in the second term, the subscript under x. -->
+                <mrow>1 = \frac{\sin.\,n_1a}{n_1a\mu_1}\cos.\,n_1x + \frac{\sin.\,n_2a}{n_2a\mu_2}\cos.\,nx_2 + \frac{\sin.\,n_3a}{n_3a\mu_3}\cos.\,n_3x + \text{etc.}</mrow>
+            </md>
+            cette équation aura toujours lieu lorsque l'on donnera à <m>x</m>
+            une valeur comprise entre <m>a</m> et <m>-a</m>.
+        </p>
+        <p>
+            On peut en conclure l'expression générale de <m>v</m>, elle est
+            donnée par l'équation suivante<nbsp/>:
+            <!-- page 415 (PDF 447) -->
+            <md>
+                <!-- As printed: each denominator ends with a second factor a (n_1 a mu_1 a); the second exponent of the third factor has no subscript on n, the space for it empty. -->
+                <mrow>v = \Bigl(\frac{\sin.\,n_1a}{n_1a\mu_1a}\cos.\,n_1x\,e^{-kn_1^2t} + \frac{\sin.\,n_2a}{n_2a\mu_2a}\cos.\,n_2x\,e^{-kn_2^2t}</mrow>
+                <mrow>+ \frac{\sin.\,n_3a}{n_3a\mu_3a}\cos.\,n_3x\,e^{-kn_3^2t} + \text{etc.}\Bigr)</mrow>
+                <mrow>\Bigl(\frac{\sin.\,n_1a}{n_1a\mu_1a}\cos.\,n_1y\,e^{-kn_1^2t} + \frac{\sin.\,n_2a}{n_2a\mu_2a}\cos.\,n_2y\,e^{-kn_2^2t}</mrow>
+                <mrow>+ \frac{\sin.\,n_3a}{n_3a\mu_3a}\cos.\,n_3y\,e^{-kn_3^2t} + \text{etc.}\Bigr)</mrow>
+                <mrow>\Bigl(\frac{\sin.\,n_1a}{n_1a\mu_1a}\cos.\,n_1z\,e^{-kn_1^2t} + \frac{\sin.\,n_2a}{n_2a\mu_2a}\cos.\,n_2z\,e^{-kn^2t}</mrow>
+                <mrow>+ \frac{\sin.\,n_3a}{n_3a\mu_3a}\cos.\,n_3z\,e^{-kn_3^2t} + \text{etc.}\Bigr).</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: 336. -->
+    <section xml:id="ch8-art-336">
+        <title/>
+        <p>
+            L'expression de <m>v</m> est donc formée du produit de trois
+            fonctions semblables, l'une de <m>x</m>, l'autre de <m>y</m> et la troisième
+            de <m>z</m>, ce qu'il est facile de vérifier immédiatement.
+        </p>
+        <p>
+            En effet, si dans l'équation
+            <md>
+                <mrow>\frac{dv}{dt} = k\left(\frac{d^2v}{dx^2} + \frac{d^2v}{dy^2} + \frac{d^2v}{dz^2}\right),</mrow>
+            </md>
+            l'on suppose <m>v = XYZ</m>; en dénotant par <m>X</m> une fonction de
+            <m>x</m> et <m>t</m>, par <m>Y</m> une fonction de <m>y</m> et <m>t</m>, et par <m>Z</m> une fonction
+            de <m>z</m> et <m>t</m>, on aura
+            <md>
+                <mrow>XY\frac{dZ}{dt} + XZ\frac{dY}{dt} + Y.Z.\frac{dX}{dt} = k\left(X.Y.\frac{d^2Z}{dz^2} + XZ.\frac{d^2Y}{dy^2} + Y.Z.\frac{d^2X}{dx^2}\right);</mrow>
+            </md>
+            on prendra les trois équations séparées
+            <md>
+                <!-- A stray mark like an apostrophe stands before the second and third k; not transcribed. -->
+                <mrow>\frac{dZ}{dt} = k\frac{d^2Z}{dz^2},\quad \frac{dY}{dt} = k\frac{d^2Y}{dy^2},\quad \frac{dX}{dt} = k\frac{d^2X}{dx^2}.</mrow>
+            </md>
+            <!-- page 416 (PDF 448) -->
+            On doit avoir aussi pour la condition relative à la surface
+            <md>
+                <!-- As printed: k over K in the first two equations, h over K in the third. -->
+                <mrow>\frac{dV}{dx} + \frac{k}{K}V = 0,\quad \frac{dV}{dy} + \frac{k}{K}V = 0,\quad \frac{dV}{dz} + \frac{h}{K}V = 0,</mrow>
+            </md>
+            d'où l'on déduit
+            <md>
+                <mrow>\frac{dX}{dx} + \frac{h}{K}X = 0,\quad \frac{dY}{dy} + \frac{h}{K}Y = 0,\quad \frac{dZ}{dz} + \frac{h}{K}Z = 0.</mrow>
+            </md>
+        </p>
+        <p>
+            Il suit de là que pour résoudre complètement la question
+            il suffit de prendre l'équation <m>\frac{du}{dt} = k\frac{d^2u}{dx^2}</m><!-- A stray mark like an apostrophe stands before k; not transcribed. --> et d'y ajouter l'équation
+            de condition <m>\frac{du}{dx} + \frac{h}{K}\,u = 0</m> qui doit avoir lieu, lorsque
+            <m>x = a</m>. On mettra ensuite à la place de <m>x</m>, ou <m>y</m> ou <m>z</m> et
+            l'on aura les trois fonctions <m>X, Y, Z</m>, dont le produit est la
+            valeur générale de <m>v</m>.
+        </p>
+        <p>
+            Ainsi la question proposée est résolue comme il suit<nbsp/>:
+            <md>
+                <mrow>v = \varphi(x, t).\varphi(y, t).\varphi(z, t)</mrow>
+            </md>
+            <md>
+                <!-- A stray mark like an apostrophe stands before each k of the exponents; not transcribed. -->
+                <mrow>\varphi(x, t) = \frac{\sin.\,n_1a}{n_1a\mu_1}\cos.\,n_1x\,e^{-kn_1^2t} + \frac{\sin.\,n_2a}{n_2a\mu_2}\cos.\,n_2x\,e^{-kn_2^2t}</mrow>
+                <mrow>+ \frac{\sin.\,n_3a}{n_3a\mu_3}\cos.\,n_3x\,e^{-kn_3^2t} + \text{etc.}</mrow>
+            </md>
+            <!-- The first comma after n_1 looks like a semicolon (a speck); read as a comma. -->
+            <m>n_1, n_2, n_3</m> etc., sont donnés par l'équation suivante<nbsp/>:
+            <md>
+                <mrow>\varepsilon\,\text{tang.}\,\varepsilon = \frac{ha}{K},</mrow>
+            </md>
+            dans laquelle <m>\varepsilon</m> représente <m>na</m>; la valeur de <m>\mu_i</m> est
+            <md>
+                <mrow>\frac{1}{2}\left(1 + \frac{\sin.\,2n_ia}{2n_ia}\right).</mrow>
+            </md>
+            On trouve de la même manière les fonctions <m>\varphi(y, t), \varphi(z, t)</m>.
+        </p>
+    </section>
+
+    <!-- page 417 (PDF 449) -->
+    <!-- Original: 337. -->
+    <section xml:id="ch8-art-337">
+        <title/>
+        <p>
+            On peut se convaincre que cette valeur de <m>v</m> résoud la
+            question dans toute son étendue, et que l'intégrale complète
+            de l'équation aux différences partielles <xref ref="ch8-eq-a" text="custom">(<m>a</m>)</xref> doit nécessairement
+            prendre cette forme pour exprimer les températures
+            variables du solide.
+        </p>
+        <p>
+            En effet, l'expression de <m>v</m> satisfait à l'équation <xref ref="ch8-eq-a" text="custom">(<m>a</m>)</xref> et aux
+            conditions relatives à la surface. Donc les variations des
+            températures qui résultent dans un instant de l'action des
+            molécules et de l'action de l'air sur la surface, sont celles que
+            l'on trouverait en differentiant la valeur de <m>v</m> par rapport à
+            <m>t</m>. Il s'ensuit que si, au commencement d'un instant, la fonction
+            <m>v</m> représente le système des températures, elle représentera
+            encore celles qui ont lieu au commencement de l'instant
+            suivant, et l'on prouve de même que l'état variable du
+            solide sera toujours exprimé par la fonction <m>v</m>, dans laquelle
+            on augmentera continuellement la valeur de <m>t</m>. Or cette
+            même fonction convient à l'état initial<nbsp/>: donc elle représentera
+            tous les états ultérieurs du solide. Ainsi on est assuré
+            que toute solution qui donnerait pour <m>v</m> une fonction différente
+            de la précédente, serait erronée.
+        </p>
+    </section>
+
+    <!-- Original: 338. -->
+    <section xml:id="ch8-art-338">
+        <title/>
+        <p>
+            Si l'on suppose que le temps écoulé <m>t</m> est devenu très-grand,
+            on n'aura plus à considérer que le premier terme de
+            l'expression de <m>v</m>; car les valeurs <m>n_1\,n_2\,n_3</m> etc. sont rangées par
+            ordre en commençant par la plus petite. Ce terme est donné
+            par l'équation
+            <md>
+                <!-- As printed: the third n has no subscript, the space for it empty. -->
+                <mrow>v = \left(\frac{\sin.\,n_1a}{n_1a\mu_1}\right)^3\cos.\,n_1x\;\cos.\,n_1y\;\cos.\,nz\,e^{-3kn_1^2t},</mrow>
+            </md>
+            voilà donc l'état principal vers lequel le système des températures
+            <!-- page 418 (PDF 450) -->
+            tend continuellement, et avec lequel il coïncide sans
+            erreur sensible après une certaine valeur de <m>t</m>. Dans cet état
+            la température de chacun des points décroît proportionnellement
+            aux puissances de la fraction <m>e^{-3kn_1^2}</m>; alors les états
+            successifs sont tous semblables, ou plutôt ils ne différent
+            que par la quantité des températures qui diminuent toutes
+            <!-- "comme les termes": the tightly set line shows letters that look like "ccmme les ternes" (worn type); read as the words. -->
+            comme les termes d'une progression géométrique, en conservant
+            leurs rapports. On trouvera facilement, au moyen de l'équation
+            précédente, la loi suivant laquelle les températures décroissent
+            d'un point à l'autre dans le sens des diagonales ou des
+            arêtes du cube, ou enfin d'une ligne donnée de position.
+            On reconnaîtra aussi quelle est la nature des surfaces qui
+            déterminent les couches de même température. On voit que
+            dans l'état extrême et régulier que nous considérons ici, les
+            points d'une même couche conservent toujours la même température,
+            ce qui n'avait point lieu dans l'état initial et dans
+            ceux qui lui succèdent immédiatement. Pendant la durée
+            infinie de ce dernier état la masse se divise en une infinité
+            de couches dont tous les points ont une température commune.
+        </p>
+    </section>
+
+    <!-- Original: 339. -->
+    <section xml:id="ch8-art-339">
+        <title/>
+        <p>
+            Il est facile de déterminer pour un instant donné la température
+            moyenne de la masse, c'est-à-dire, de celle que l'on
+            obtiendrait en prenant la somme des produits du volume de
+            chaque molécule par sa température, et en divisant cette
+            somme par le volume entier. On formera ainsi l'expression
+            <m>\int\frac{v\,dx.dy.dz}{2^3a^3}</m>, qui est celle de la température moyenne <m>V</m>.
+            <!-- "rapport a": printed without the grave accent. -->
+            L'intégrale doit être prise successivement par rapport a
+            <m>x</m>, à <m>y</m> et à <m>z</m>, entre les limites <m>a</m> et <m>-a</m>; <m>v</m> étant égal au
+            produit <m>X.Y.Z</m>, on aura
+            <!-- page 419 (PDF 451) -->
+            <md>
+                <mrow>V = \int X\,dx\int Y\,dy\int Z\,dz,</mrow>
+            </md>
+            ainsi la température moyenne est <m>\left(\int\frac{X\,dx}{2a}\right)^3</m>, car les trois
+            intégrales totales ont une valeur commune, donc
+            <md>
+                <mrow>\sqrt[3]{V} = \left(\frac{\sin.\,n_1a}{n_1a}\right)^2.\frac{1}{\mu_1}.e^{-kn_1^2t} + \left(\frac{\sin.\,n_2a}{n_2a}\right)^2.\frac{1}{\mu_2}.e^{-kn_2^2t}</mrow>
+                <mrow>+ \left(\frac{\sin.\,n_3a}{n_3a}\right)^2\frac{1}{\mu_3}.e^{-kn_3^2t} + \text{etc}</mrow>
+            </md>
+        </p>
+        <p>
+            <!-- As printed: the denominator of h a is V (zoomed at 650 dpi: a V, with no upright stem of a K), and the sign inside the bracket for mu is a minus. -->
+            La quantité <m>na</m> équivaut à <m>\varepsilon</m> qui est une racine de l'équation
+            <m>\varepsilon\,\text{tang.}\,\varepsilon = \frac{ha}{V}</m> et <m>\mu</m> est égale à <m>\frac{1}{2}\left(1 - \frac{\sin.\,2\varepsilon}{2\varepsilon}\right)</m>. On a donc,
+            en désignant les différentes racines de cette équation par
+            <m>\varepsilon_1\,\varepsilon_2\,\varepsilon_3</m> etc.,
+            <md>
+                <!-- As printed, read at 800 dpi: the exponents print epsilon_1 and epsilon_2 over a^2 with no square visible; the third exponent prints epsilon_2 with a raised mark (read as the square) and, after t, a small epsilon_3; the second bracket has "sin" without its period; the third numerator "sin. 2 epsilon" has no subscript. Readings of these exponents to be checked by a reviewer. -->
+                <mrow>2\sqrt[3]{V} = \left(\frac{\sin.\,\varepsilon_1}{\varepsilon_1}\right)^2.\frac{e^{-k\frac{\varepsilon_1}{a^2}t}}{1 + \frac{\sin.\,2\varepsilon_1}{2\varepsilon_1}} + \left(\frac{\sin\varepsilon_2}{\varepsilon_2}\right)^2.\frac{e^{-k\frac{\varepsilon_2}{a^2}t}}{1 + \frac{\sin.\,2\varepsilon_2}{2\varepsilon_2}}</mrow>
+                <mrow>+ \left(\frac{\sin.\,\varepsilon_3}{\varepsilon_3}\right)^2\frac{e^{-k\frac{\varepsilon_2^2}{a^2}t\varepsilon_3}}{1 + \frac{\sin.\,2\varepsilon}{2\varepsilon_3}} + \text{etc.}</mrow>
+            </md>
+            <m>\varepsilon_1</m> est entre <m>0</m> et <m>\frac{1}{2}\pi</m>, <m>\varepsilon_2</m> est entre <m>\pi</m> et <m>\frac{3}{2}\pi</m>, <m>\varepsilon_3</m> entre <m>2\pi</m> et <m>\frac{5}{2}\pi</m>,
+            les moindres limites <m>\pi, 2\pi, 3\pi</m> etc., approchent de plus en
+            plus des racines <m>\varepsilon_2, \varepsilon_3, \varepsilon_4</m> etc., et finissent par se confondre
+            avec elles lorsque l'indice <m>i</m> est très-grand. Les arcs doubles
+            <m>2\varepsilon_1, 2\varepsilon_2, 2\varepsilon_3</m> etc. sont compris entre <m>0</m> et <m>\pi</m>, entre <m>2\pi</m> et <m>3\pi</m>,
+            entre <m>4\pi</m> et <m>5\pi</m>; c'est pourquoi les sinus de ces arcs sont
+            tous positifs<nbsp/>: les quantités <m>1 + \frac{\sin.\,2\varepsilon_1}{2\varepsilon_1}</m>, <m>1 + \frac{\sin.\,2\varepsilon_2}{2\varepsilon_2}</m>, etc.,
+            sont positives et comprises entre <m>1</m> et <m>2</m>. Il suit de là que
+            <!-- page 420 (PDF 452) -->
+            tous les termes qui entrent dans la valeur de <m>\sqrt[3]{v}</m> sont positifs.
+        </p>
+    </section>
+
+    <!-- Original: 340. -->
+    <section xml:id="ch8-art-340">
+        <title/>
+        <p>
+            Proposons nous maintenant de comparer la vitesse du
+            refroidissement dans le cube, à celle que l'on a trouvée pour
+            une masse sphérique. On a vu que pour l'un et l'autre de
+            ces corps, le système des températures converge vers un
+            état durable qu'il atteint sensiblement après un certain temps;
+            alors les températures des différents points du cube diminuent
+            toutes ensemble en conservant les mêmes rapports,
+            et celles d'un seul de ces points décroissent comme les termes
+            d'une progression géométrique dont la raison n'est pas la
+            même dans les deux corps. Il résulte des deux solutions que
+            pour la sphère la raison est <m>e^{-kn^2}</m> et pour le cube <m>e^{-3\frac{\varepsilon^2}{a^2}k}</m>.
+            La quantité <m>n</m> est donnée par l'équation
+            <md>
+                <mrow>na\frac{\cos.\,na}{\sin.\,na} = 1 - \frac{h}{K}\,a,</mrow>
+            </md>
+            <m>a</m> étant le demi-diamètre de la sphère, et la quantité <m>\varepsilon</m> est
+            donnée par l'équation <m>\varepsilon\,\text{tang.}\,\varepsilon = \frac{h}{K}\,a</m>, <m>a</m> étant le demi-côté
+            du cube.
+        </p>
+        <p>
+            Cela posé, on considérera deux cas différents; celui où le
+            rayon de la sphère et le demi-côté du cube, sont l'un et l'autre
+            égaux à <m>a</m>, quantité très-petite; et celui où la valeur de <m>a</m> est
+            très-grande. Supposons d'abord que les deux corps ont une
+            petite dimension; <m>\frac{ha}{K}</m> ayant une très-petite valeur, il en sera
+            de même de <m>\varepsilon</m>, on aura donc <m>\frac{ha}{K} = \varepsilon^2</m>, donc la fraction
+            <!-- page 421 (PDF 453) -->
+            <md>
+                <!-- As printed: no t in the exponent on the right; a faint mark after it, read as the colon of the sentence. -->
+                <mrow>e^{-3\frac{\varepsilon^2}{a^2}k}\quad\text{est égale à}\quad e^{-\frac{3h}{a}}:</mrow>
+            </md>
+            ainsi les dernières températures que l'on observe, ont une
+            expression de cette forme <m>A\,e^{-3\frac{h}{a}t}</m>. Si maintenant dans
+            l'équation <m>\frac{na.\cos.\,na}{\sin.\,na} = 1 - \frac{h}{K}\,a</m>, on suppose que le second
+            membre diffère très-peu de l'unité, on trouve <m>\frac{h}{K} = \frac{n^2.a}{3}</m>, donc
+            la franction <m>e^{-kn^2}</m> est <m>e^{-3\frac{h}{a}}</m>.
+        </p>
+        <p>
+            On conclut de là que si le rayon de la sphère est très-petit,
+            les vitesses finales du refroidissement dans ce solide et
+            dans le cube circonscrit sont égales, et qu'elles sont l'une et
+            l'autre en raison inverse du rayon; c'est-à-dire que si la température
+            d'un cube dont le demi-côté est <m>a</m>, passe de la valeur
+            <m>A</m> à la valeur <m>B</m> dans le temps <m>t</m>, une sphère dont le
+            demi-diamètre est <m>a</m>, passera aussi dans le même temps de
+            la température <m>A</m> à la température <m>B</m>. Si la quantité <m>a</m> venait
+            à changer pour l'un et l'autre corps, et devenait <m>a'</m> le temps
+            nécessaire pour passer de <m>A</m> à <m>B</m> aurait une autre valeur <m>t'</m>,
+            et le rapport des temps <m>t</m> et <m>t'</m> serait celui des demi-côtés
+            <m>a</m> et <m>a'</m>. Il n'en est pas de même lorsque le rayon <m>a</m> est extrêmement
+            grand<nbsp/>: car <m>\varepsilon</m> équivaut alors à <m>\frac{1}{2}\pi</m>, et les valeurs de
+            <m>na</m> sont les quantités <m>\pi, 2\pi, 3\pi, 4\pi</m>, etc.
+        </p>
+        <p>
+            On trouvera donc facilement dans ce cas les valeurs des
+            fractions
+            <md>
+                <!-- As printed: pi without a square in the last exponent (zoomed at 800 dpi). -->
+                <mrow>e^{-3\frac{\varepsilon^2}{a^2}k};\ e^{-kn^2};\quad\text{ces valeurs sont } e^{-\frac{3k\pi^2}{4a^2}}\text{ et } e^{-\frac{k\pi}{a^2}}.</mrow>
+            </md>
+            <!-- page 422 (PDF 454) -->
+            On tire de là ces deux conséquences remarquables<nbsp/>: 1<degree/> si les
+            deux cubes ont de grandes dimensions, et que <m>a</m> et <m>a'</m> soient
+            leurs demi-côtés; si le premier emploie le temps <m>t</m> pour
+            passer de la température <m>A</m> à la température <m>B</m>, et le second
+            le temps <m>t'</m> pour ce même intervalle; les temps <m>t</m> et <m>t'</m> seront
+            proportionnels aux quarrés <m>a^2</m> et <m>a'^2</m> des demi-côtés. On a
+            trouvé un résultat semblable pour les sphères de grande
+            dimension. 2<degree/> si un cube a pour demi-côté une longueur
+            considérable <m>a</m>, et qu'une sphère ait la même quantité <m>a</m> pour
+            rayon, et que pendant le temps <m>t</m> la température du cube
+            s'abaisse de <m>A</m> à <m>B</m>, il s'écoulera un temps différent <m>t'</m> pendant
+            que la température de la sphère s'abaissera de <m>A</m> à <m>B</m>, et
+            les temps <m>t</m> et <m>t'</m> seront dans le rapport de 4 à 3.
+        </p>
+        <p>
+            Ainsi le cube et la sphère inscrite se refroidissent également
+            vite lorsqu'ils ont une petite dimension; et dans ce cas
+            la durée du refroidissement est pour l'un et l'autre corps
+            proportionnelle à l'épaisseur. Si le cube et la sphère inscrite
+            ont une grande dimension, la durée du refroidissement final
+            n'est pas la même pour les deux solides. Cette durée est plus
+            grande pour le cube que pour la sphère, dans la raison de
+            4 à 3, et pour chacun des deux corps en particulier la durée
+            du refroidissement augmente comme le carré du diamètre.
+        </p>
+    </section>
+
+    <!-- Original: 341. -->
+    <section xml:id="ch8-art-341">
+        <title/>
+        <p>
+            On a supposé que le corps se refroidit librement dans l'air
+            atmosphérique dont la chaleur est constante. On pourrait
+            assujétir la surface à une autre condition, et concevoir, par
+            exemple, que tous ses points conservent, en vertu d'une cause
+            extérieure, la température fixe <m>0</m>. Les quantités <m>n, p, q</m>, qui entrent
+            dans la valeur de <m>v</m> sous le signe cosinus, doivent être telles
+            <!-- page 423 (PDF 455) -->
+            dans ce cas, que <m>nx</m> devienne nulle, lorsque <m>x</m> reçoit sa valeur
+            complète <m>a</m>, et qu'il en soit de même de <m>py</m> et de <m>qz</m>.
+            <!-- c is set in roman type where it stands in formulas (1/2 c, 1/4 c) and in italic in "c étant"; written c throughout. -->
+            Si le côté du cube <m>2a</m> est représenté par <m>\frac{1}{2}c</m>, <m>c</m> étant la longueur
+            de la circonférence dont le rayon est <m>1</m>;<ellipsis/> on pourra
+            exprimer une valeur particulière de <m>v</m> par l'équation suivante,
+            qui satisfait en même temps à l'équation générale du
+            mouvement de la chaleur et à l'état de la surface,
+            <md>
+                <!-- UNREADABLE: PDF page 455, an ink blot covers the place after C.D in the exponent; t supplied, as the sentence that follows ("quel que soit le temps t") requires. -->
+                <mrow>v = e^{-3\frac{K}{C.D}t}.\cos.\,x\,\cos.\,y\,\cos.\,z.</mrow>
+            </md>
+            Cette fonction est nulle, quel que soit le temps <m>t</m>, lorsque <m>x</m>
+            ou <m>y</m> ou <m>z</m> reçoivent leurs valeurs extrêmes <m>+\frac{1}{4}c</m> ou <m>-\frac{1}{4}c</m><nbsp/>:
+            mais l'expression de la température ne peut avoir cette forme
+            simple qu'après qu'il s'est écoulé un temps considérable, à
+            moins que l'état initial donné ne soit lui-même représenté
+            par la fonction <m>\cos.\,x.\cos.\,y.\cos.\,z</m>. C'est ce que l'on a supposé
+            dans la sect. <xref ref="ch1-sec-8" text="custom">VIII</xref> du chap. <xref ref="ch1" text="custom">I</xref>, art. <xref ref="ch1-art-100" text="custom">100</xref>, <xref ref="ch1-art-100" text="custom">p. 95</xref>. L'analyse
+            précédente démontre la vérité de l'équation employée dans
+            l'article que l'on vient de citer. Il faut remarquer que le nombre
+            désigné par <m>\pi</m> dans cet article, est le même que <m>c</m><nbsp/>: il équivaut
+            à la circonférence entière, et non à la demi-circonférence.
+        </p>
+        <p>
+            On a traité jusqu'ici les questions fondamentales de la
+            théorie de la chaleur, et considéré l'action de cet élément
+            dans les corps principaux. L'ordre et l'espèce des questions
+            ont été tellement choisis, que chacune d'elles présentât une
+            difficulté nouvelle et d'un degré plus élevé. On a omis à dessein
+            les questions intermédiaires qui sont en trop grand
+            <!-- page 424 (PDF 456) -->
+            nombre, telles que la question du mouvement linéaire de la
+            chaleur dans un prisme dont les extrémités seraient retenues
+            à des températures fixes, ou exposées à l'air atmosphérique.
+            On pourrait généraliser l'expression du mouvement varié de
+            la chaleur dans le cube ou le prisme rectangulaire qui se
+            refroidit dans un milieu aériforme, et supposer un état initial
+            quelconque; ces recherches n'exigent point d'autres
+            principes que ceux qui sont expliqués dans cet ouvrage.
+        </p>
+        <!-- The chapter ends with a short rule. -->
+    </section>
 </chapter>
