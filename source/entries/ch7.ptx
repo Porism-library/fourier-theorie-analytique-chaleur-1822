@@ -2,7 +2,620 @@
 <!-- Original: VII. Propagation de la chaleur dans un prisme rectangulaire -->
 <chapter xml:id="ch7" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Propagation de la chaleur dans un prisme rectangulaire</title>
-    <p>
-        Not yet transcribed (printed pages 395-410).
-    </p>
+    <!-- page 395 (PDF 427) -->
+    <!-- The page opens with "CHAPITRE VII." over the title in spaced small capitals. -->
+
+    <!-- Original: 321. -->
+    <section xml:id="ch7-art-321">
+        <title/>
+        <p>
+            L'équation <m>\frac{d^2v}{dx^2} + \frac{d^2v}{dy^2} + \frac{d^2v}{dz^2} = 0</m> que nous avons rapportée
+            dans la <xref ref="ch2-sec-4" text="custom">section IV du chapitre II</xref>, <xref ref="ch2-art-125" text="custom">page 119</xref>, exprime le
+            mouvement uniforme de la chaleur dans l'intérieur d'un
+            prisme d'une longueur infinie, assujétie par son extrémité à
+            une température constante, et dont on suppose les températures
+            initiales nulles. Pour intégrer cette équation, on
+            cherchera en premier lieu une valeur particulière de <m>v</m>, en
+            remarquant que cette fonction <m>v</m> doit demeurer la même,
+            lorsque <m>y</m> change de signe, ou lorsque <m>z</m> change de signe;
+            et qu'elle doit prendre une valeur infiniment petite, lorsque
+            la distance <m>x</m> est infiniment grande. D'après cela il est facile
+            de voir que l'on peut choisir pour valeur particulière de <m>v</m>
+            la fonction <m>ae^{-mx}.\cos.\,ny\cos.\,pz</m>; et faisant la substitution
+            on trouve <m>m^2 - n^2 - p^2 = 0</m>. Mettant donc pour <m>n</m> et <m>p</m> des
+            quantités quelconques, on aura <m>m = \sqrt{n^2+p^2}</m>. La valeur de
+            <m>v</m> doit aussi satisfaire à l'équation déterminée
+            <md>
+                <mrow>\frac{h}{k}\,v + \frac{dv}{dy} = 0,</mrow>
+            </md>
+            lorsque <m>y = l</m> ou <m>-l</m>, et à l'équation <m>\frac{h}{k}\,v + \frac{dv}{dy} = 0</m>, lorsque
+            <!-- As printed: dv/dy in this second condition, which concerns z (zoomed, PDF 427). -->
+            <!-- page 396 (PDF 428) -->
+            <m>z = l</m> ou <m>-l</m>, <xref ref="ch2-sec-4" text="custom">section IV du chapitre II</xref>, <xref ref="ch2-art-125" text="custom">article 125</xref>. Si
+            l'on donne à <m>v</m> la valeur précédente, on aura
+            <md>
+                <mrow>-n\sin.\,ny + \frac{h}{k}\cos.\,ny = 0 \quad\text{et}\quad -p\sin.\,pz + \frac{h}{k}\cos.\,pz = 0,</mrow>
+            </md>
+            ou
+            <md>
+                <mrow>\frac{hl}{k} = pl\tang.\,pl,\quad \frac{hl}{k} = nl\tang.\,nl,</mrow>
+            </md>
+            on voit par-là que si l'on trouvait un arc <m>\varepsilon</m> tel que <m>\varepsilon\tang.\,\varepsilon</m>
+            équivalût à la quantité toute connue <m>\frac{h}{k}\,l</m>, on prendrait pour
+            <m>n</m> ou pour <m>p</m> la quantité <m>\frac{\varepsilon}{l}</m>. Or, il est facile de reconnaître
+            qu'il y a une infinité d'arcs qui, multipliés respectivement
+            par leur tangente donnent un même produit déterminé
+            <m>\frac{hl}{k}</m>, d'où il suit que l'on peut trouver pour <m>n</m> ou pour <m>p</m> une
+            infinité de valeurs différentes.
+        </p>
+    </section>
+
+    <!-- Original: 322. -->
+    <section xml:id="ch7-art-322">
+        <title/>
+        <p>
+            <!-- The three epsilons are printed without commas between them, here and below. -->
+            Si l'on désigne par <m>\varepsilon_1\;\varepsilon_2\;\varepsilon_3</m> etc. les arcs en nombre infini
+            qui satisfont à l'équation déterminée <m>\varepsilon\tang.\,\varepsilon = \frac{hl}{k}</m>, on
+            pourra prendre pour <m>n</m> un quelconque de ces arcs divisé
+            par <m>l</m>. Il en sera de même de la quantité <m>p</m>; il faudra ensuite
+            prendre <m>m^2 = n^2 + p^2</m>. Si l'on donnait à <m>n</m> et à <m>p</m> d'autres
+            valeurs, on satisferait à l'équation différentielle; mais non
+            pas à la condition relative à la surface. On peut donc trouver
+            de cette manière une infinité de valeurs particulières de <m>v</m>,
+            et comme la somme de plusieurs quelconques de ces valeurs
+            satisfait encore à l'équation, on pourra former une valeur
+            plus générale de <m>v</m>.
+        </p>
+        <p>
+            On prendra successivement pour <m>n</m> et pour <m>p</m> toutes les
+            <!-- page 397 (PDF 429) -->
+            valeurs possibles qui sont <m>\frac{\varepsilon_1}{l}</m>, <m>\frac{\varepsilon_2}{l}</m>, <m>\frac{\varepsilon_3}{l}</m> etc. Désignant par <m>a_1\,a_2\,a_3</m>
+            etc., <m>b_1\,b_2\,b_3</m> etc. des coëfficients constants, on exprimera
+            la valeur de <m>v</m> par l'équation suivante<nbsp/>:
+            <!-- As printed: "cos. n y" without subscript in the first term (zoomed at 600 dpi). -->
+            <!-- Several subscripts of n in the right half are worn (PDF 429); read n_2 y, n_1 z / n_2 y, n_2 z / n_2 y, n_3 z by the pattern. -->
+            <md>
+                <mrow>v = \left(a_1e^{-x\sqrt{n_1^2+n_1^2}}.\cos.\,ny + a_2e^{-x\sqrt{n_2^2+n_1^2}}.\cos.\,n_2y + \text{etc.}\right)b_1\cos.\,n_1z</mrow>
+                <mrow>+ \left(a_1e^{-x\sqrt{n_1^2+n_2^2}}.\cos.\,n_1y + a_2e^{-x\sqrt{n_2^2+n_2^2}}.\cos.\,n_2y + \text{etc.}\right)b_2\cos.\,n_2z</mrow>
+                <mrow>+ \left(a_1e^{-x\sqrt{n_1^2+n_3^2}}.\cos.\,n_1y + a_2e^{-x\sqrt{n_2^2+n_3^2}}.\cos.\,n_2y + \text{etc.}\right)b_3\cos.\,n_3z</mrow>
+                <mrow>+ \text{etc.}</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: 323. -->
+    <section xml:id="ch7-art-323">
+        <title/>
+        <p>
+            Si l'on suppose maintenant la distance <m>x</m> nulle, il faudra
+            que chaque point de la section A conserve une température
+            constante. Il est donc nécessaire qu'en faisant <m>x = 0</m>, la valeur
+            de <m>v</m> soit toujours la même, quelque valeur que onl'
+            <!-- As printed: "que onl' puisse" (zoomed at 600 dpi). -->
+            puisse donner à <m>y</m>, ou à <m>z</m>; pourvu que ces valeurs soient
+            comprises entre <m>0</m> et <m>l</m>. Or en faisant <m>l = 0</m>, on trouve
+            <!-- As printed: "l = 0" (zoomed), where x is meant. -->
+            <md>
+                <mrow>v = (a_1\cos.\,n_1y + a_2\cos.\,n_2y + a_3\cos.\,n_3y + \text{etc.})</mrow>
+                <mrow>(b_1\cos.\,n_1z + b_2\cos.\,n_2z + b_3\cos.\,n_3z + \text{etc.}).</mrow>
+            </md>
+            En désignant par 1 la température constante de l'extrémité
+            A, on prendra les deux équations
+            <md>
+                <mrow>1 = a_1\cos.\,n_1y + a_2\cos.\,n_2y + a_3\cos.\,n_3y + \text{etc.}</mrow>
+                <mrow>1 = b_1\cos.\,n_1y + b_2\cos.\,n_2y + b_3\cos.\,n_3y + \text{etc.}</mrow>
+            </md>
+            Il suffit donc de déterminer les coëfficients <m>a_1\,a_2\,a_3\,a_4</m> etc.,
+            dont le nombre est infini, en sorte que le second membre
+            de l'équation soit toujours égal à l'unité. On a résolu
+            <!-- page 398 (PDF 430) -->
+            précédemment cette question dans le cas où les nombres
+            <m>n_1</m>, <m>n_2</m>, <m>n_3</m>, etc. forment la série des nombres impairs,
+            section II du chapitre III, page 175<!-- XREF: ch3, section II, page 175 (PDF 207), the determination of the coefficients when n_1, n_2, n_3 are the odd numbers -->. Ici les quantités
+            <m>n_1</m>, <m>n_2</m>, <m>n_3</m>, etc. sont des irrationnelles données par une
+            équation d'un degré infiniment élevé.
+        </p>
+    </section>
+
+    <!-- Original: 241. (as printed: the sequence wants 324) -->
+    <section xml:id="ch7-art-241">
+        <title/>
+        <p>
+            Posant l'équation
+            <md>
+                <mrow>1 = a_1\cos.\,n_1y + a_2\cos.\,n_2y + a_3\cos.\,n_3y + \text{etc.},</mrow>
+            </md>
+            on multipliera les deux membres de l'équation par <m>\cos.(n_1y)\,dy</m>,
+            et l'on prendra l'intégrale depuis <m>y = 0</m> jusqu'à <m>y = l</m>.
+            On déterminera ainsi le premier coëfficient <m>a_1</m>. On suivra un
+            procédé semblable pour déterminer les coëfficients suivants.
+            En général, si l'on multiplie les deux membres de l'équation
+            par <m>\cos.\,\nu y</m>, et que l'on intègre, on aura pour un seul terme
+            du second membre qui serait représenté par <m>a\cos.\,ny</m>
+            l'intégrale,
+            <md>
+                <mrow>a\int(\cos.\,ny.\cos.\,\nu y\,dy) \quad\text{ou}\quad \frac{1}{2}\,a\int\cos.\,\overline{n-\nu}.y\,dy + \frac{1}{2}\,a\int\cos.\,\overline{n+\nu}\,y\,dy</mrow>
+                <mrow>\text{ou}\quad \frac{a}{2}\left(\frac{1}{n-\nu}.\sin.\,\overline{n-\nu}.y + \frac{1}{n+\nu}\sin.\,\overline{n+\nu}.y\right),\quad\text{et faisant } y = l,</mrow>
+                <mrow>\frac{a}{2}\left(\frac{\overline{n+\nu}.\sin.\,\overline{n-\nu}.l + \overline{n-\nu}.\sin.\,\overline{n+\nu}.l}{n^2-\nu^2}\right).</mrow>
+            </md>
+        </p>
+        <p>
+            Or, une valeur quelconque de <m>n</m> satisfait à l'équation
+            <m>n\tang.\,nl = \frac{h}{k}</m>, il en est de même de <m>\nu</m>, on aura donc
+            <md>
+                <mrow>n\tang.\,nl = \nu\tang.\,\nu l;</mrow>
+            </md>
+            ou
+            <md>
+                <mrow>n\sin.\,nl\cos.\,\nu l - \nu\sin.\,\nu l\cos.\,nl = 0.</mrow>
+            </md>
+            <!-- page 399 (PDF 431) -->
+            Ainsi l'intégrale précédente qui se réduit à
+            <md>
+                <mrow>\frac{a}{n^2-\nu^2}\,(n\sin.\,nl\cos.\,\nu l - \nu\cos.\,nl\sin.\,\nu l) \text{ est nulle.}</mrow>
+            </md>
+        </p>
+        <p>
+            Il faut excepter le seul cas ou <m>n = \nu</m>. En reprenant alors
+            l'intégrale <m>\frac{a}{2}\left(\frac{\sin.\,\overline{n-\nu}.l}{n-\nu} + \frac{\sin.\,\overline{n+\nu}.l}{n+\nu}\right)</m>, on voit que si l'on a <m>n = \nu</m>,
+            elle équivaut à la quantité <m>\frac{1}{2}\,a\left(l + \frac{\sin.\,2nl}{2n}\right)</m>.
+        </p>
+        <p>
+            Il résulte de là que si dans l'équation
+            <md>
+                <mrow>1 = a_1\cos.\,n_1y + a_2\cos.\,n_2y + a_3\cos.\,n_3y + \text{etc.}</mrow>
+            </md>
+            on veut déterminer le coëfficient d'un terme du second membre
+            désigné par <m>a\cos.\,ny</m>, il faut multiplier les deux membres
+            par <m>\cos.\,ny.dy</m>, et intégrer depuis <m>y = 0</m> jusqu'à <m>y = l</m>. On
+            aura pour résultat l'équation
+            <md>
+                <mrow>\int_0^l\cos.\,ny\,dy = \frac{1}{2}\,a\left(l + \frac{\sin.\,2nl}{2n}\right) = \frac{1}{n}\sin.\,nl,</mrow>
+            </md>
+            d'où l'on tire <m>\frac{\sin.\,nl}{2nl + \sin.\,2nl} = \frac{1}{4}\,a</m>. On déterminera de cette
+            manière les coëfficients <m>a_1</m>, <m>a_2</m>, <m>a_3</m>, <m>a_4</m>, etc.; il en sera de
+            même des coëfficients <m>b_1\,b_2\,b_3\,b_4</m>, etc., qui seront respectivement
+            les mêmes que les précédents.
+        </p>
+    </section>
+
+    <!-- Original: 325. -->
+    <section xml:id="ch7-art-325">
+        <title/>
+        <p>
+            Il est aisé maintenant de former la valeur générale de <m>v</m>;
+            1<degree/> elle satisfera à l'équation <m>\frac{d^2v}{dx^2} + \frac{d^2v}{dy^2} + \frac{d^2v}{dz^2} = 0</m>; 2<degree/> elle satisfera
+            aux deux conditions <m>k\frac{dv}{dy} + hv = 0</m> et <m>k\frac{dv}{dz} + hv = 0</m>;
+            3<degree/> elle donnera une valeur constante pour <m>v</m>, lorsqu'on fera
+            <!-- page 400 (PDF 432) -->
+            <m>x = 0</m>, quelles que soient d'ailleurs les valeurs de <m>y</m> et de <m>z</m>,
+            comprises entre <m>0</m> et <m>l</m>; donc elle résoudra dans toute son
+            étendue la question proposée.
+        </p>
+        <p>
+            On est parvenu ainsi à l'équation
+            <md>
+                <mrow>\frac{1}{4} = \frac{\sin.\,n_1l\cos.\,n_1y}{2n_1l + \sin.\,2n_1l} + \frac{\sin.\,n_2l.\cos.\,n_2y}{2n_2l + \sin.\,2n_2l} + \frac{\sin.\,n_3l.\cos.\,n_3y}{2n_3l + \sin.\,2n_3l} + \text{etc.}</mrow>
+            </md>
+            ou désignant par <m>\varepsilon_1\;\varepsilon_2\;\varepsilon_3</m> etc. les arcs <m>n_1l</m>, <m>n_2l</m>, <m>n_3l</m>, etc.
+            <!-- As printed (zoomed at 600 dpi): cos. ε/l without y in each numerator, and 2ε_1 in the second denominator. -->
+            <md>
+                <mrow>\frac{1}{4} = \frac{\sin.\,\varepsilon_1\cos.\,\frac{\varepsilon_1}{l}}{2\varepsilon_1 + \sin.\,2\varepsilon_1} + \frac{\sin.\,\varepsilon_2\cos.\,\frac{\varepsilon_2}{l}}{2\varepsilon_1 + \sin.\,2\varepsilon_2} + \frac{\sin.\,\varepsilon_3\cos.\,\frac{\varepsilon_3}{l}}{2\varepsilon_3 + \sin.\,2\varepsilon_3} + \text{etc.},</mrow>
+            </md>
+            équation qui a lieu pour toutes les valeurs de <m>y</m> comprises
+            entre <m>0</m> et <m>l</m>, et par conséquent pour toutes celles qui sont
+            comprises entre <m>0</m> et <m>-l</m>.
+        </p>
+        <p>
+            En substituant les valeurs connues de <m>a_1\,b_1\;a_2\,b_2\;a_3\,b_3</m> etc.
+            dans la valeur générale de <m>v</m>, on aura l'équation suivante,
+            qui contient la solution complète de la question proposée,
+            <md>
+                <mrow>\frac{v}{4\cdot 4} = \frac{\sin.\,n_1l\cos.\,n_1z}{2n_1l + \sin.\,2n_1l}\left(\frac{\sin.\,n_1l\cos.\,n_1y}{2n_1l + \sin.\,2n_1l}\,e^{-x\sqrt{n_1^2+n_1^2}} + \text{etc.}\right)</mrow>
+                <mrow>+ \frac{\sin.\,n_2l\cos.\,n_2z}{2n_2l + \sin.\,2n_2l}\left(\frac{\sin.\,n_1l\cos.\,n_1y}{2n_1l + \sin.\,2n_1l}\,e^{-x\sqrt{n_2^2+n_1^2}} + \text{etc.}\right)</mrow>
+                <mrow>+ \frac{\sin.\,n_3l\cos.\,n_3z}{2n_3l + \sin.\,2n_3l}\left(\frac{\sin.\,n_1l.\cos.\,n_1y}{2n_1l + \sin.\,2n_1l}\,e^{-x\sqrt{n_3^2+n_1^2}} + \text{etc.}\right)</mrow>
+                <!-- Original: (E) -->
+                <mrow xml:id="ch7-eq-E">+ \text{etc.} \tag{E}</mrow>
+            </md>
+        </p>
+        <p>
+            Les quantités désignées par <m>n_1</m>, <m>n_2</m>, <m>n_3</m> etc. sont en nombre
+            infini, et respectivement égales aux quantités
+            <md>
+                <mrow>\frac{\varepsilon_1}{l},\ \frac{\varepsilon_2}{l},\ \frac{\varepsilon_3}{l},\ \frac{\varepsilon_4}{l},\ \text{etc.}</mrow>
+            </md>
+            <!-- page 401 (PDF 433) -->
+            les arcs <m>\varepsilon_1</m>, <m>\varepsilon_2</m>, <m>\varepsilon_3</m>, <m>\varepsilon_4</m> etc. sont les racines de l'équation
+            déterminée <m>\varepsilon\tang.\,\varepsilon = \frac{hl}{k}</m>.
+        </p>
+    </section>
+
+    <!-- Original: 326. -->
+    <section xml:id="ch7-art-326">
+        <title/>
+        <p>
+            La solution exprimée par l'équation précédente <xref ref="ch7-eq-E" text="custom">E</xref> est la
+            seule qui convienne à la question; elle représente l'intégrale
+            générale de l'équation <m>\frac{d^2v}{dx^2} + \frac{d^2v}{dy^2} + \frac{d^2v}{dz^2} = 0</m>, dans laquelle
+            on aurait déterminé les fonctions arbitraires d'après les conditions
+            données. Il est facile de reconnaître qu'il ne peut y
+            avoir aucune solution différente. En effet, désignons par
+            <m>\psi(x,y,z)</m> la valeur de <m>v</m> déduite de l'équation <xref ref="ch7-eq-E" text="custom">(E)</xref>, il est
+            évident que si l'on donnait au solide des températures
+            initiales exprimées par <m>\psi(x,y,z)</m>, il ne pourrait survenir
+            aucun changement dans le système des températures, pourvu
+            que la section à l'origine fût retenue à la température constante
+            1<nbsp/>: car l'équation <m>\frac{d^2v}{dx^2} + \frac{d^2v}{dy^2} + \frac{d^2v}{dz^2} = 0</m> étant satisfaite,
+            la variation instantanée de la température est nécessairement
+            nulle. Il n'en sera pas de même, si après avoir donné à
+            chaque point intérieur du solide dont les coordonnées sont
+            <m>x, y, z</m> la température initiale <m>\psi(x,y,z)</m>, on donnait à tous
+            les points de la section à l'origine la température constante
+            0. On voit clairement, et sans aucun calcul, que dans ce dernier
+            cas l'état du solide changerait continuellement, et que
+            la chaleur primitive qu'il renferme se dissiperait peu-à-peu
+            dans l'air, et dans la masse froide qui maintient l'extrémité
+            à la température 0. Ce résultat dépend de la forme de la
+            fonction <m>\psi(x,y,z)</m>, qui devient nulle lorsque <m>x</m> a une valeur
+            infinie comme la question le suppose.
+        </p>
+        <p>
+            <!-- A speck over the i of "aurait" (PDF 433) looks like a circumflex; read "aurait". -->
+            Un effet semblable aurait lieu si les températures initiales,
+            <!-- page 402 (PDF 434) -->
+            au lieu d'être <m>+\psi(x,y,z)</m>, étaient <m>-\psi(x,y,z)</m> pour tous
+            les points intérieurs du prisme; pourvu que la section à
+            l'origine fût toujours retenue à la température 0. Dans l'un
+            et l'autre cas, les températures initiales se rapprocheraient
+            continuellement de la température constante du milieu qui
+            est zéro; et les températures finales seraient toutes nulles.
+        </p>
+    </section>
+
+    <!-- Original: 327. -->
+    <section xml:id="ch7-art-327">
+        <title/>
+        <p>
+            Ces principes étant posés, considérons le mouvement de
+            la chaleur dans deux prismes parfaitement égaux à celui qui
+            est l'objet de la question. Pour le premier solide, nous supposons
+            que les températures initiales sont <m>+\psi(x,y,z)</m>, et
+            que l'origine A conserve la température fixe 1. Pour le second
+            solide, nous supposons que les températures initiales
+            sont <m>-\psi(x,y,z)</m>, et qu'à l'origine A tous les points de la
+            section sont retenus à la température 0. Il est manifeste que
+            dans le premier prisme le système des températures ne peut
+            point changer, et que dans le second ce système varie continuellement
+            jusqu'à ce que toutes les températures deviennent
+            nulles.
+        </p>
+        <p>
+            Si maintenant on fait coïncider dans le même solide ces
+            deux états différents; le mouvement de la chaleur s'opérera
+            librement, comme si chaque système existait seul. Dans
+            l'état initial formé des deux systèmes réunis, chaque point
+            du solide aura une température nulle, excepté les points de
+            la section A dont la température sera 1, ce qui est conforme
+            à l'hypothèse. Ensuite les températures du second système
+            changeront de plus en plus, et s'évanouiront entièrement,
+            pendant que celles du premier se conserveront sans aucun
+            changement. Donc, après un temps infini, le système permanent
+            des températures sera celui que représente l'équation
+            <!-- page 403 (PDF 435) -->
+            <xref ref="ch7-eq-E" text="custom">(E)</xref>, ou <m>v = \psi(x,y,z)</m>. Il faut remarquer que cette conséquence
+            dépend de la condition relative à l'état initial; on la
+            déduira toutes les fois que la chaleur initiale contenue dans
+            le prisme est tellement distribuée, qu'elle s'évanouirait entièrement,
+            si l'on retenait l'extrémité A la température 0.
+        </p>
+    </section>
+
+    <!-- Original: 328. -->
+    <section xml:id="ch7-art-328">
+        <title/>
+        <p>
+            <!-- The second e of "précédente" is broken in the print (PDF 435); read "précédente". -->
+            Nous ajouterons diverses remarques à la solution précédente;
+            1<degree/> il est facile de connaître la nature de l'équation
+            <m>\varepsilon\tang.\,\varepsilon = \frac{hl}{k}</m>, il suffit de supposer (voyez <xref ref="ch7-figure-15" text="custom">fig. 15</xref>) que l'on
+            ait construit la courbe <m>u = \varepsilon\tang.\,\varepsilon</m>, l'arc <m>\varepsilon</m> étant pris pour
+            abscisse, et <m>u</m> pour ordonnée. Cette ligne est composée de
+            branches asymptotiques. Les abscisses qui correspondent
+            aux asymptotes, sont <m>\frac{1}{2}\,\pi</m>, <m>\frac{3}{2}\,\pi</m>, <m>\frac{5}{2}\,\pi</m>, <m>\frac{7}{2}\,\pi</m> etc.<nbsp/>: celles qui correspondent
+            aux points d'intersection sont<nbsp/>: <m>1\,\pi</m>, <m>2\,\pi</m>, <m>3\,\pi</m>, etc.
+            Si maintenant on élève à l'origine une ordonnée égale à la
+            quantité connue <m>\frac{hl}{k}</m>, et que par son extrémité on mène une
+            parallèle à l'axe des abscisses, les points d'intersection donneront
+            les racines de l'équation proposée <m>\varepsilon\tang.\,\varepsilon = \frac{hl}{k}</m>. La
+            construction indique les limites entre lesquelles chaque racine
+            est placée. Nous ne nous arrêterons point aux procédés
+            de calcul qu'il faut employer pour déterminer les valeurs
+            des racines. Les recherches de ce genre ne présentent aucune
+            difficulté.
+        </p>
+        <figure xml:id="ch7-figure-15">
+            <!-- Original: Fig. 15, Plate II (PDF 675), at the end of the volume -->
+            <caption/>
+            <image source="ch7-figure-15" width="80%">
+                <description>
+                    <p>
+                        The construction of the roots of <m>\varepsilon\tang.\,\varepsilon = \frac{hl}{k}</m>: the branches
+                        of the curve <m>u = \varepsilon\tang.\,\varepsilon</m>, each rising steeply between vertical
+                        asymptotes, crossed by two horizontal lines. The plate is very faint in the scan: the label
+                        <q>Fig. 15</q> at the upper left, the two horizontal lines with small tick marks, faint vertical
+                        strokes, and a few small figures under the lower line can be made out; the lettering cannot be read.
+                    </p>
+                </description>
+            </image>
+        </figure>
+    </section>
+
+    <!-- Original: 329. -->
+    <section xml:id="ch7-art-329">
+        <title/>
+        <p>
+            2<degree/> On conclut facilement de l'équation générale <xref ref="ch7-eq-E" text="custom">(E)</xref>, que
+            plus la valeur de <m>x</m> devient grande, plus le terme de la valeur
+            de <m>v</m>, dans lequel se trouve la fraction <m>e^{-x\sqrt{n_1^2+n_1^2}}</m>,
+            <!-- page 404 (PDF 436) -->
+            devient grand par rapport à chacun des suivants. En effet,
+            <m>n_1\,n_2\,n_3\,n_4</m> etc. étant des quantités positives croissantes,
+            la fraction <m>e^{-x\sqrt{2n_1^2}}</m> est la plus grande de toutes les fractions
+            analogues qui entrent dans les termes subséquents.
+        </p>
+        <p>
+            Supposons maintenant que l'on puisse observer la température
+            d'un point de l'axe du prisme situé à une distance <m>x</m>
+            extrêmement grande, et la température d'un point de cet
+            axe situé à la distance <m>x + 1</m>, 1 étant l'unité de mesure; on
+            aura alors <m>y = 0</m>, <m>z = 0</m>, et le rapport de la seconde température
+            à la première sera sensiblement égal à la fraction
+            <!-- As printed (zoomed at 600 dpi): the x in the exponent of this ratio and of the next one. -->
+            <m>e^{-x\sqrt{2n_1^2}}</m>. Cette valeur du rapport des températures des
+            deux points de l'axe est d'autant plus exacte, que la distance
+            <m>x</m> est plus grande.
+        </p>
+        <p>
+            Il suit de là que si l'on marquait sur l'axe des points dont
+            chacun fût distant du précédent de l'unité de mesure, le
+            rapport de la température d'un point à celle du point qui
+            précède, convergerait continuellement vers la fraction
+            <m>e^{-x\sqrt{2n_1^2}}</m>; ainsi les températures des points placés à distances
+            égales finissent par décroître en progression géométrique.
+            Cette loi aura toujours lieu, quelle que soit l'épaisseur
+            de la barre, pourvu que l'on considère des points situés à
+            une grande distance du foyer de chaleur.
+        </p>
+        <p>
+            Il est facile de voir, au moyen de la construction, que si
+            la quantité appelée <m>l</m> qui est la demi-épaisseur du prisme,
+            est fort petite, <m>n_1</m> a une valeur beaucoup plus petite que <m>n_2</m>,
+            ou <m>n_3</m> etc.; il en résulte que la première fraction <m>e^{-x\sqrt{2n_1^2}}</m>
+            est beaucoup plus grande qu'aucune des fractions analogues.
+            Ainsi, dans le cas où l'épaisseur de la barre est très-petite,
+            <!-- page 405 (PDF 437) -->
+            il n'est pas nécessaire de s'éloigner de la source de la chaleur
+            pour que les températures des points également distants
+            décroissent en progression géométrique. Cette loi règne alors
+            dans toute l'étendue de la barre.
+        </p>
+    </section>
+
+    <!-- Original: 330. -->
+    <section xml:id="ch7-art-330">
+        <title/>
+        <p>
+            Si la demi-épaisseur <m>l</m> est une très-petite quantité, la valeur
+            générale de <m>v</m> se réduit au premier terme qui contient
+            <m>e^{-x\sqrt{2n_1^2}}</m>. Ainsi la fonction <m>v</m> qui exprime la température
+            <!-- The mark after x is faint and reads like a period (PDF 437); read as a comma. -->
+            d'un point dont les coordonnées sont <m>x</m>, <m>y</m> et <m>z</m>, est donnée
+            dans ce cas par l'équation
+            <!-- The radicand of the exponent is faint (PDF 437); read 2n^2. -->
+            <md>
+                <mrow>v = \left(\frac{4.\sin.\,nl}{2nl + \sin.\,2nl}\right)^2.\cos.\,ny.\cos.\,nz\,e^{-x\sqrt{2n^2}},</mrow>
+            </md>
+            l'arc <m>\varepsilon</m> ou <m>nl</m> devient extrêmement petit, comme on le voit
+            par la construction. L'équation <m>\varepsilon\tang.\,\varepsilon = \frac{h}{k}\,l</m> se réduit alors
+            à <m>\varepsilon^2 = \frac{h}{k}\,l</m>; la première valeur de <m>\varepsilon</m> ou <m>\varepsilon_1</m> est <m>\sqrt{\frac{hl}{k}}</m>; à l'inspection
+            de la figure, on connaît les valeurs des autres racines,
+            en sorte que les quantités <m>\varepsilon_1\;\varepsilon_2\;\varepsilon_3\;\varepsilon_4\;\varepsilon_5</m> etc. sont les suivantes
+            <m>\sqrt{\frac{hl}{k}}, \pi, 2\pi, 3\pi, 4\pi</m>, etc. Les valeurs de <m>n_1\,n_2\,n_3\,n_4\,n_5</m> etc.
+            sont donc <m>\frac{1}{\sqrt{l}}\sqrt{\frac{h}{k}}, \frac{\pi}{l}, \frac{2\pi}{l}, \frac{3\pi}{l}</m>, etc.; on en conclut comme
+            on l'a dit plus haut, que si <m>l</m> est une très-petite quantité, la
+            première valeur <m>n</m> est incomparablement plus grande que
+            toutes les autres, et que l'on doit omettre dans la valeur
+            générale de <m>v</m>, tous les termes qui suivent le premier. Si
+            maintenant on substitue dans ce premier terme la valeur
+            trouvée pour <m>n</m>, en remarquant que l'arc <m>nl</m> et l'arc <m>2nl</m>
+            sont égaux à leurs sinus, on aura
+            <!-- page 406 (PDF 438) -->
+            <md>
+                <mrow>v = \cos.\left(\sqrt{\frac{hl}{k}}\cdot\frac{y}{l}\right)\cos.\left(\sqrt{\frac{hl}{k}}\cdot\frac{z}{l}\right)e^{-x\sqrt{\frac{2h}{kl}}},</mrow>
+            </md>
+            le facteur <m>\sqrt{\frac{hl}{k}}</m> qui entre sous le signe cosinus étant très-petit,
+            il s'ensuit que la température varie très-peu, pour
+            les différents points d'une même section, lorsque la demi-épaisseur
+            <m>l</m> est très-petite. Ce résultat est pour ainsi dire
+            évident de lui-même<nbsp/>: mais il est utile de remarquer comment
+            il est expliqué par le calcul. La solution générale se réduit
+            en effet à un seul terme, à raison de la ténuité de la barre,
+            et l'on a en remplaçant par l'unité les cosinus d'arcs extrêmement
+            petits <m>v = e^{-x\sqrt{\frac{2h}{kl}}}</m>, équation qui exprime dans
+            le cas dont il s'agit les températures stationnaires.
+        </p>
+        <p>
+            On avait trouvé cette même équation précédemment,
+            <xref ref="ch1-art-76" text="custom">article 76</xref>, <xref ref="ch1-art-76" text="custom">page 65</xref>; on l'obtient ici par une analyse entièrement
+            différente.
+        </p>
+    </section>
+
+    <!-- Original: 331. -->
+    <section xml:id="ch7-art-331">
+        <title/>
+        <p>
+            La solution précédente fait connaître en quoi consiste le
+            mouvement de la chaleur dans l'intérieur du solide. Il est
+            facile de voir que lorsque le prisme a acquis, dans tous ses
+            points, les températures stationnaires que nous considérons,
+            il existe dans chaque section perpendiculaire à l'axe, un flux
+            constant de chaleur qui se porte vers l'extrémité non échauffée.
+            Pour déterminer la quantité de ce flux qui répond à une
+            abscisse <m>x</m>. Il faut considérer que celle qui traverse pendant
+            l'unité de temps, un élément de la section, est égale au produit
+            du coëfficient <m>k</m>, de l'aire <m>dy\,dz</m>, de l'élément <m>dt</m>, et du
+            rapport <m>\frac{dv}{dx}</m> pris avec un signe contraire. Il faudra donc prendre
+            <!-- page 407 (PDF 439) -->
+            l'intégrale <m>-k\int dy\int dz\,\frac{dv}{dx}</m>, depuis <m>x = 0</m> jusqu'à
+            <!-- As printed: x (not z) in these two limits (zoomed). -->
+            <m>x = l</m>, demi-épaisseur de la barre, et ensuite depuis <m>y = 0</m>
+            jusqu'à <m>y = l</m>. On aura ainsi la quatrième partie du flux
+            total.
+        </p>
+        <p>
+            Le résultat de ce calcul fait connaître la loi suivant laquelle
+            décroît la quantité qui traverse une section du prisme; et l'on
+            voit que les parties éloignées reçoivent très-peu de chaleur
+            du foyer, parce que celle qui en émane immédiatement, se
+            détourne en partie vers la surface, pour se dissiper dans
+            l'air. Celle qui traverse une section quelconque du prisme,
+            forme, si l'on peut parler ainsi, une nappe de chaleur
+            dont la densité varie d'un point de la section à l'autre.
+            Elle est continuellement employée à remplacer la chaleur
+            qui s'échappe par la surface, dans toute l'extrémité du prisme
+            située à la droite de la section<nbsp/>: il est donc nécessaire que
+            toute la chaleur qui sort pendant un certain temps de cette
+            partie du prisme, soit exactement compensée par celle qui y
+            pénètre en vertu de la conducibilité intérieure du solide.
+        </p>
+    </section>
+
+    <!-- Original: 332. -->
+    <section xml:id="ch7-art-332">
+        <title/>
+        <p>
+            Pour vérifier ce résultat, il faut calculer le produit du flux
+            établi à la surface. L'élément de la surface est <m>dx\,dy</m>, et <m>v</m>
+            étant sa température <m>hv\,dx\,dy</m> est la quantité de chaleur
+            qui sort de cet élément pendant l'unité de temps. Donc l'intégrale
+            <m>h\int dx\int dy.v</m> exprime la chaleur totale émanée
+            d'une portion finie de la surface. Il faut maintenant employer
+            la valeur connue de <m>v</m> en <m>y</m>, en supposant <m>z = l</m>, puis
+            intégrer une fois depuis <m>y = 0</m> jusqu'à <m>y = l</m>, et une seconde
+            fois depuis <m>x = x</m> jusqu'à <m>x = \frac{1}{0}</m>. On trouvera ainsi la moitié
+            <!-- page 408 (PDF 440) -->
+            de la chaleur qui sort de la surface supérieure du prisme; et
+            prenant quatre fois le résultat, on aura la chaleur perdue
+            <!-- Specks over the e's of "supérieure", "et", "inférieure" (PDF 440); read without accents. -->
+            par les surfaces supérieure et inférieure.
+        </p>
+        <p>
+            Si l'on se sert maintenant de l'expression <m>h\int dx\int dz.v</m>,
+            que l'on donne à <m>y</m> dans <m>v</m> sa valeur <m>l</m>, et que l'on intègre
+            une fois depuis <m>z = 0</m> jusqu'à <m>z = l</m>, et une seconde fois depuis
+            <m>x = 0</m> jusqu'à <m>x = \frac{1}{0}</m>; on aura la quatrième partie de la
+            chaleur qui s'échappe par les surfaces latérales.
+        </p>
+        <p>
+            L'intégrale <m>h\int dx\int dy\,v</m>, étant prise entre les limites
+            désignées donne
+            <md>
+                <mrow>\frac{ha}{m\sqrt{m^2+n^2}}.\sin\,ml\cos.\,nl\,e^{-x\sqrt{m^2+n^2}}</mrow>
+            </md>
+            et l'intégrale <m>h\int dx\int dz.v</m> donne
+            <md>
+                <mrow>\frac{ha}{n\sqrt{m^2+n^2}}\cos.\,ml\sin.\,nl\,e^{-x\sqrt{m^2+n^2}}</mrow>
+            </md>
+            Donc la quantité de chaleur que le prisme perd à sa surface,
+            dans toute la partie située à la droite de la section dont
+            l'abscisse est <m>x</m>, se compose de tous les termes analogues à
+            celui-ci
+            <md>
+                <mrow>\frac{4h.a}{\sqrt{m^2+n^2}}\,e^{-x\sqrt{m^2+n^2}}\left\{\frac{1}{m}\sin.\,ml\cos.\,nl + \frac{1}{n}\cos.\,ml.\sin.\,nl\right\}.</mrow>
+            </md>
+        </p>
+        <p>
+            D'un autre côté la quantité de chaleur qui pénètre pendant
+            le même temps à travers la section dont l'abscisse est <m>x</m>,
+            se compose des termes analogues à celui-ci<nbsp/>:
+            <md>
+                <mrow>\frac{4ka\sqrt{m^2+n^2}}{m.n}\,e^{-x\sqrt{m^2+n^2}}.\sin.\,ml.\sin.\,nl;</mrow>
+            </md>
+            il est donc nécessaire que l'on ait l'équation
+            <!-- page 409 (PDF 441) -->
+            <md>
+                <mrow>\frac{k\sqrt{m^2+n^2}}{m.n}.\sin.\,ml.\sin.\,nl = \frac{h}{m\sqrt{m^2+n^2}}.\sin.\,ml.\cos.\,nl</mrow>
+                <mrow>+ \frac{h}{n\sqrt{m^2+n^2}}.\cos.\,ml.\sin.\,nl,</mrow>
+            </md>
+            ou
+            <md>
+                <mrow>k(m^2+n^2)\sin.\,ml\sin.\,nl = hm\cos.\,ml\sin.\,nl</mrow>
+                <mrow>+ hn\sin.\,ml\cos.\,nl:</mrow>
+            </md>
+            <!-- As printed (zoomed at 600 dpi): capital K; the extra factor m before the fraction; h over h. -->
+            or on a séparément <m>Km^2\sin.\,ml\sin.\,nl = hm\cos.\,ml\sin.\,nl</m>.
+            ou <m>m\frac{m\sin.\,ml}{\cos.\,ml} = \frac{h}{h}</m>; on a aussi
+            <md>
+                <mrow>kn^2\sin.\,nl,\ \sin.\,ml = hn\cos.\,nl\sin.\,ml.</mrow>
+            </md>
+            ou
+            <md>
+                <mrow>\frac{n.\sin.\,nl}{\cos.\,nl} = \frac{h}{k},</mrow>
+            </md>
+            donc l'équation est satisfaite. Cette compensation qui s'établit
+            sans cesse entre la chaleur dissipée et la chaleur transmise,
+            est une conséquence manifeste de l'hypothèse; et le
+            calcul reproduit ici la condition qui avait d'abord été exprimée;
+            mais il était utile de remarquer cette conformité
+            dans une matière nouvelle, qui n'avait point encore été soumise
+            à l'analyse.
+        </p>
+    </section>
+
+    <!-- Original: 332. (printed a second time; the sequence wants 333) -->
+    <section xml:id="ch7-art-332-2">
+        <title/>
+        <p>
+            Supposons que le demi-côté <m>l</m> du quarré qui sert de base
+            au prisme, soit une ligne extrêmement grande, et que l'on
+            veuille connaître la loi suivant laquelle les températures décroissent
+            pour les différents points de l'axe; on donnera à <m>x</m>
+            <!-- As printed: "à x et à z" (zoomed), where y and z are meant. -->
+            et à <m>z</m> des valeurs nulles dans l'équation générale, et à <m>l</m> une
+            valeur extrêmement grande. Or la construction fait connaître
+            dans ce cas que la première valeur de <m>\varepsilon</m> est <m>\frac{\pi}{2}</m>, la seconde
+            <m>3\,\frac{\pi}{2}</m>, la troisième <m>5\,\frac{\pi}{2}</m> etc. On fera ces substitutions dans l'équation
+            <!-- page 410 (PDF 442) -->
+            générale, et l'on remplacera <m>n_1l</m>, <m>n_2l</m>, <m>n_3l</m>, <m>n_4l</m>, etc. par
+            leurs valeurs <m>\frac{\pi}{2}</m>, <m>\frac{3\pi}{2}</m>, <m>\frac{5\pi}{2}</m>, <m>\frac{7\pi}{2}</m>, et l'on mettra aussi la fraction
+            <!-- As printed: x/2 in the exponent (zoomed at 600 dpi). -->
+            <m>\alpha</m> au lieu de <m>e^{-\frac{x}{2}.\frac{\pi}{2}}</m>. On trouve alors
+            <!-- As printed: 3^2 + 2^2 under the second radical of the second line (zoomed at 600 dpi). -->
+            <!-- UNREADABLE: PDF page 442, fourth line of the display: the base under the radical is almost gone; 7^2 supplied, as the factor 1/7 and the series require. -->
+            <md>
+                <mrow>v\left(\frac{\pi}{4}\right)^2 = 1\left(\alpha^{\sqrt{1^2+1^2}} - \frac{1}{3}\,\alpha^{\sqrt{1^2+3^2}} + \frac{1}{5}\,\alpha^{\sqrt{1^2+5^2}} - \text{etc.}\right)</mrow>
+                <mrow>- \frac{1}{3}\left(\alpha^{\sqrt{3^2+1^2}} - \frac{1}{3}\,\alpha^{\sqrt{3^2+2^2}} + \text{etc.}\right)</mrow>
+                <mrow>+ \frac{1}{5}\left(\alpha^{\sqrt{5^2+1^2}} - \text{etc.}\right)</mrow>
+                <mrow>- \frac{1}{7}\left(\alpha^{\sqrt{7^2+1^2}} - \text{etc.}\right)</mrow>
+                <mrow>+ \text{etc.}</mrow>
+            </md>
+        </p>
+        <p>
+            On voit par ce résultat que la température des différents
+            points de l'axe décroît rapidement à mesure qu'on s'éloigne
+            de l'origine. Si donc on plaçait sur un support échauffé et
+            maintenu à une température permanente, un prisme d'une
+            hauteur infinie, ayant pour base un carré dont le demi-côté
+            <m>l</m> est très-grand; la chaleur se propagerait dans l'intérieur
+            du prisme, et se dissiperait par la surface dans l'air environnant
+            qu'on suppose à la température 0. Lorsque le solide
+            serait parvenu à un état fixe, les points de l'axe auraient des
+            températures très-inégales, et à une hauteur équivalente à la
+            moitié du côté de la base, la température du point le plus
+            échauffé serait moindre que la cinquième partie de la température
+            de la base.
+        </p>
+    </section>
 </chapter>
