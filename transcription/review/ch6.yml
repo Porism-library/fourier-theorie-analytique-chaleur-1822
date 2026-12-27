@@ -1,0 +1,33 @@
+entry: ch6
+decisions:
+  - pdf_page: 410
+    where: "§ 311, first display, denominator of the fourth term on the right"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: glyph
+    glyphs: ["6", "5"]
+    note: "At the largest zoom the exponent of θ is flat-topped like a 5, unlike the curled old-style 6 in the numerator above it. It is now transcribed θ^5 as printed (for θ^6, in a display already garbled by inverted fractions), and the comment says so."
+  - pdf_page: 411
+    where: "§ 311, display of A_2, A_4, A_6, A_4 (last fraction)"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "The page prints 5.6 7.8 with a space and no point between 6 and 7. The point the transcription supplied is replaced by a space (5.6\\;7.8), and the comment is updated."
+  - pdf_page: 412
+    where: "§ 311, display 1/π ∫φ(t sin. u) du = φ + ..."
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: dropped
+    note: "Clearly printed points after φ^IV and after the φ of the last term (φ·^VI) had been left out. They are restored as printed."
+  - pdf_page: 423
+    where: "§ 318, 'Si l'on substitue m_i ou k/2² X²θ_i dans X²U_i²/2 (1 + h²/2²km_i)'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: glyph
+    glyphs: ["2", "4"]
+    note: "Up close the exponent differs plainly from the ² glyphs in X²U_i² beside it and in the top display; it has the book's old-style 4. It is now transcribed 2^4 k m_i as printed, with a comment noting that the display above has 2^2."
+summary: "I settled all four findings on the scan and fixed all four. The supplied point on PDF 411 is now the printed gap, the two printed points on PDF 412 are restored, and the two superscript misprints are now transcribed as printed with comments: θ^5 on PDF 410 and 2^4 on PDF 423."
