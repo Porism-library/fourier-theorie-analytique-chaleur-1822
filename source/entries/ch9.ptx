@@ -227,7 +227,8 @@
                 <m>q_1, q_2, q_3, q_4\ldots</m> etc., ou ce qui est la même chose <m>dq, 2dq,
                 3dq, 4dq\ldots</m> etc. Soit <m>q_i</m> une valeur quelconque de la
                 variable <m>q</m>, et <m>q_j</m> une autre valeur qui est celle que l'on a
-                prise pour <m>r</m>; on aura <m>r = q_j\,dq</m> et <m>q = q_i\,dq</m>. On considérera
+                <!-- "r = q'_j dq": the page prints a prime on q here (misprint, kept as printed; PDF 462, zoomed). -->
+                prise pour <m>r</m>; on aura <m>r = q'_j\,dq</m> et <m>q = q_i\,dq</m>. On considérera
                 ensuite le nombre infini <m>n</m> comme exprimant combien l'unité
                 de longueur contient de fois l'élément <m>dq</m>, en sorte que
                 l'on aura <m>n = \frac{1}{dq}</m>. En procédant à l'intégration, on reconnaîtra
@@ -2855,8 +2856,8 @@
                 en désignant par <m>P</m> le produit des trois fonctions semblables,
                 on aura ensuite
                 <md>
-                    <!-- Original: (e) -->
-                    <mrow xml:id="ch9-eq-e-392">\frac{dv}{dt} = -\frac{3}{2}\cdot\frac{1}{t}v + \int da\int db\int dc\left(\frac{(a - x)^2 + (b - y)^2 + (c - z)^2}{4t^2}\right)P.f(a, b, c). \tag{e}</mrow>
+                    <!-- Original: (e). "(h - y)^2" in the numerator, a misprint for (b - y)^2, kept as printed (PDF 537, zoomed). -->
+                    <mrow xml:id="ch9-eq-e-392">\frac{dv}{dt} = -\frac{3}{2}\cdot\frac{1}{t}v + \int da\int db\int dc\left(\frac{(a - x)^2 + (h - y)^2 + (c - z)^2}{4t^2}\right)P.f(a, b, c). \tag{e}</mrow>
                 </md>
             </p>
         </subsection>
@@ -5527,8 +5528,8 @@
                 a, pour exprimer la température <m>v</m>, qui est une fonction
                 de <m>x</m> et <m>t</m>, l'équation
                 <md>
-                    <!-- Original: (E). "sin.(μ₁α)" in the numerator and "sin.(μ_β)" with a faint subscript in the -->
-                    <!-- denominator (PDF 608, zoomed); read μ_i as in the rest of the display. -->
+                    <!-- Original: (E). The full-size photograph (PDF 608) shows an italic i under μ in the numerator -->
+                    <!-- and in both factors of the denominator (the first faint and set low): μ_i throughout. -->
                     <mrow xml:id="ch9-eq-E-426">xv = \sum\sin.(\mu_ix)e^{-K\mu_i^2t}\frac{\int_0^X\left(d\alpha\sin.(\mu_i\alpha)\alpha F\alpha\right.}{\int_0^X d\beta\sin.(\mu_i\beta).\sin.(\mu_i\beta)}. \tag{E}</mrow>
                 </md>
                 <!-- page 577 (PDF 609) -->
