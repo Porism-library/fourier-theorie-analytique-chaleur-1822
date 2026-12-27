@@ -1,0 +1,4 @@
+# Which catalog record this repository belongs to.  Written by the catalog; do not edit by hand.
+catalog: porism-library/porism-catalog
+book_id: fourier-theorie-analytique-chaleur-1822
+scan: {provider: internet-archive, provider_id: "thorieanalytiq00four", sha256: 0b14e040101e2fcc47400440527e92b816c41edc007bda8c6bc5587dbd12d81d}
