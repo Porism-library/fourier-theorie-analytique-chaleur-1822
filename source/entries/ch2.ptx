@@ -2,7 +2,2553 @@
 <!-- Original: II. Équations du mouvement de la chaleur -->
 <chapter xml:id="ch2" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Équations du mouvement de la chaleur</title>
-    <p>
-        Not yet transcribed (printed pages 99-158).
-    </p>
+    <!-- page 99 (PDF 131) -->
+    <!-- The page opens with "CHAPITRE II." over the title in spaced small capitals. -->
+
+    <!-- Original: SECTION PREMIÈRE. -->
+    <section xml:id="ch2-sec-1">
+        <title>Équation du mouvement varié de la chaleur dans une armille</title>
+
+        <!-- Original: 101. -->
+        <subsection xml:id="ch2-art-101">
+            <title/>
+            <p>
+                On pourrait former les équations générales qui représentent
+                le mouvement de la chaleur dans les corps solides d'une
+                figure quelconque, et les appliquer aux cas particuliers. Mais
+                cette méthode entraîne quelquefois des calculs assez compliqués
+                que l'on peut facilement éviter. Il y a plusieurs de ces
+                questions qu'il est préférable de traiter d'une manière spéciale,
+                en exprimant les conditions qui leur sont propres;
+                nous allons suivre cette marche et examiner séparément les
+                questions que l'on a énoncées dans la première section de
+                l'introduction; nous nous bornerons d'abord à former les
+                équations différentielles, et nous en donnerons les intégrales
+                dans les chapitres suivants.
+            </p>
+        </subsection>
+
+        <!-- Original: 102. -->
+        <subsection xml:id="ch2-art-102">
+            <title/>
+            <p>
+                On a déja considéré le mouvement uniforme de la chaleur
+                dans une barre prismatique d'une petite épaisseur et dont
+                l'extrémité est plongée dans une source constante de chaleur.
+                Ce premier cas ne présentait aucune difficulté, parce qu'il
+                ne se rapporte qu'à l'état permanent des températures, et
+                <!-- page 100 (PDF 132) -->
+                que l'équation qui l'exprime s'intègre facilement. La question
+                suivante exige un examen plus approfondi; elle a pour objet
+                de déterminer l'état variable d'un anneau solide dont les
+                différents points ont reçu des températures initiales entièrement
+                arbitraires.
+            </p>
+            <p>
+                L'anneau solide ou armille est engendré par la révolution
+                d'une section rectangulaire autour d'un axe perpendiculaire
+                au plan de l'anneau (<em>Voyez</em> <xref ref="ch2-figure-3" text="custom"><em>fig.</em> 3</xref>). <m>l</m> est le périmètre de la
+                section dont <m>S</m> est la surface, le coëfficient <m>h</m> mesure la conducibilité
+                extérieure, <m>K</m> la conducibilité propre, <m>C</m> la capacité
+                spécifique de chaleur, <m>D</m> la densité. La ligne <m>o\,x\,x'\,x''</m>
+                représente la circonférence moyenne de l'armille ou celle qui
+                passe par les centres de figure de toutes les sections; la distance
+                d'une section à l'origine <m>o</m>, est mesurée par l'arc dont
+                la longueur est <m>x</m>; <m>R</m> est le rayon de la circonférence moyenne.
+            </p>
+            <p>
+                On suppose qu'à raison des petites dimensions et de la
+                forme de la section on puisse regarder comme égales, les
+                températures des différents points d'une même section.
+            </p>
+            <figure xml:id="ch2-figure-3">
+                <!-- Original: Fig. 3, Plate I (PDF 673), at the end of the volume -->
+                <caption/>
+                <image source="ch2-figure-3" width="40%">
+                    <description>
+                        <p>
+                            The mean circumference of the ring (armille), on which the text marks the line
+                            <m>o\,x\,x'\,x''</m>. The plate is so faint in the scan that only traces of the drawing
+                            remain: a short horizontal stroke near the top and a few specks; no lettering can be read.
+                        </p>
+                    </description>
+                </image>
+            </figure>
+        </subsection>
+
+        <!-- Original: 103. -->
+        <subsection xml:id="ch2-art-103">
+            <title/>
+            <p>
+                Concevons que l'on donne actuellement aux différentes
+                tranches de l'armille, des températures initiales arbitraires,
+                et que ce solide soit ensuite exposé à l'air qui conserve la
+                température 0, et qui est déplacé avec une vîtesse constante;
+                le système des températures variera continuellement, la chaleur
+                se propagera dans l'anneau, et elle se dissipera par la
+                surface<nbsp/>: on demande quel sera l'état du solide dans un
+                instant donné.
+            </p>
+            <p>
+                Soit <m>v</m> la température que la section placée à la distance <m>x</m>
+                aura acquise après le temps écoulé <m>t</m>; <m>v</m> est une certaine
+                <!-- page 101 (PDF 133) -->
+                fonction de <m>x</m> et de <m>t</m>, dans laquelle doivent entrer aussi toutes
+                les températures initiales; c'est cette fonction qu'il s'agit de
+                découvrir.
+            </p>
+        </subsection>
+
+        <!-- Original: 104. -->
+        <subsection xml:id="ch2-art-104">
+            <title/>
+            <p>
+                On considérera le mouvement de la chaleur dans une
+                tranche infiniment petite, comprise entre une section placée
+                à la distance <m>x</m>, et une autre section placée à la distance
+                <m>x+dx</m>. L'état de cette tranche pendant la durée d'un instant
+                est celui d'un solide infini que terminent deux plans parallèles
+                retenus à des températures inégales; ainsi la quantité de
+                chaleur qui s'écoule pendant cet instant <m>dt</m> à travers la première
+                section, et passe ainsi de la partie du solide qui précède
+                la tranche dans cette tranche elle-même, est mesurée
+                d'après les principes établis dans l'introduction, par le produit
+                de quatre facteurs, savoir, la conducibilité <m>K</m>, l'aire de la
+                section <m>S</m>, le rapport <m>-\frac{dv}{dx}</m>, et la durée de l'instant; elle a pour
+                expression <m>-KS\frac{dv}{dx}\,dt</m>. Pour connaître la quantité de chaleur
+                qui sort de la même tranche à travers la seconde section, et
+                passe dans la partie contiguë du solide, il faut seulement
+                changer <m>x</m> en <m>x+dx</m> dans l'expression précédente, ou ce qui
+                est la même chose, ajouter à cette expression sa différentielle
+                prise par rapport à <m>x</m><nbsp/>: ainsi la tranche reçoit par une de ses
+                faces une quantité de chaleur égale à <m>-KS\frac{dv}{dx}\,dt</m> et perd
+                par la face opposée une quantité de chaleur exprimée par
+                <!-- The exponent 2 of the first dx² is worn to a faint speck (PDF 133, zoomed at 600 dpi). -->
+                <m>-KS\frac{dv}{dx}\,dt - KS\frac{d^2v}{dx^2}\,dx\,dt</m>. Elle acquiert donc à raison de
+                sa position une quantité de chaleur égale à la différence de
+                deux quantités précédentes, qui est <m>KS\frac{d^2v}{dx^2}\,dx\,dt</m>.
+            </p>
+            <!-- page 102 (PDF 134) -->
+            <p>
+                D'un autre côté cette même tranche dont la surface extérieure
+                est <m>l\,dx</m> et dont la température diffère infiniment peu
+                de <m>v</m>, laisse échapper dans l'air pendant l'instant <m>dt</m> une
+                quantité de chaleur équivalente à <m>hlv\,dx\,dt</m>; il suit de là
+                que cette partie infiniment petite du solide conserve en effet
+                une quantité de chaleur représentée par
+                <md>
+                    <mrow>KS\frac{d^2v}{dx^2}\,dx\,dt - hlv\,dx\,dt</mrow>
+                </md>
+                et qui fait varier sa température. Il faut examiner quelle est
+                la quantité de ce changement.
+            </p>
+        </subsection>
+
+        <!-- Original: 105. -->
+        <subsection xml:id="ch2-art-105">
+            <title/>
+            <p>
+                Le coëfficient <m>C</m> exprime ce qu'il faut de chaleur pour
+                élever l'unité de poids de la substance dont il s'agit depuis
+                la température 0 jusqu'à la température 1; par conséquent,
+                <!-- The lower-case s of "s dx" and "C D s dx" is so printed (PDF 134); the section is S. -->
+                en multipliant le volume <m>s\,dx</m> de la tranche infiniment petite
+                par la densité <m>D</m>, pour connaître son poids, et par la
+                capacité spécifique de chaleur <m>C</m>, on aura <m>CDs\,dx</m>, pour
+                la quantité de chaleur qui éleverait le volume de la tranche
+                depuis la température 0 jusqu'à la température 1. Donc l'accroissement
+                de la température qui résulte de l'addition d'une
+                quantité de chaleur égale à <m>KS\frac{d^2v}{dx^2}\,dx\,dt - hlv\,dx\,dt</m>
+                se trouvera en divisant cette dernière quantité par <m>CDS\,dx</m>.
+                Donc en désignant selon l'usage par <m>\frac{dv}{dt}\,dt</m> l'accroissement
+                de température qui a lieu pendant l'instant <m>dt</m>, on aura
+                l'équation
+                <!-- Set on the line of "l'équation", with its label at the right. -->
+                <md>
+                    <mrow xml:id="ch2-eq-b">\frac{dv}{dt} = \frac{K}{CD}\,\frac{d^2v}{dx^2} - \frac{hl}{CDS}\,v. \tag{b.}</mrow>
+                </md>
+            </p>
+            <p>
+                Nous expliquerons par la suite l'usage que l'on doit faire
+                de cette équation pour en déduire une solution complette,
+                et c'est en cela que consiste la difficulté de la question; nous
+                <!-- page 103 (PDF 135) -->
+                nous bornerons ici à une remarque qui concerne l'état permanent
+                de l'armille.
+            </p>
+        </subsection>
+
+        <!-- Original: 106. -->
+        <subsection xml:id="ch2-art-106">
+            <title/>
+            <p>
+                Supposons que le plan de l'anneau étant horizontal, on
+                place au-dessous de divers points <m>m\,n\,p\,q</m> etc., des foyers de
+                chaleur dont chacun exerce une action constante; la chaleur
+                se propagera dans le solide, et celle qui se dissipe par la
+                surface étant incessamment remplacée par celle qui émane
+                des foyers, la température de chaque section du solide s'approchera
+                de plus en plus d'une valeur stationnaire qui varie
+                d'une section à l'autre. Pour exprimer, au moyen de l'équation
+                (<xref ref="ch2-eq-b" text="custom"><m>b</m></xref>), la loi de ces dernières températures qui subsisteraient
+                d'elles-mêmes si elles étaient établies; il faut supposer
+                que la quantité <m>v</m> ne varie point par rapport à <m>t</m>, ce qui rend
+                nul le terme <m>\frac{dv}{dt}</m>. On aura ainsi l'équation
+                <md>
+                    <mrow>\frac{d^2v}{dx^2} = \frac{hl}{KS}\,v \text{ ou } v = Me^{-x\sqrt{\frac{hl}{KS}}} + Ne^{+x\sqrt{\frac{hl}{KS}}},</mrow>
+                </md>
+                <m>M</m> et <m>N</m> étant les deux constantes.
+            </p>
+        </subsection>
+
+        <!-- Original: 107. -->
+        <subsection xml:id="ch2-art-107">
+            <title/>
+            <p>
+                Supposons qu'une portion de la circonférence de l'anneau,
+                placée entre deux foyers consécutifs, soit divisée en parties
+                égales, désignons par <m>v_1\, v_2\, v_3\, v_4</m>, etc., les températures des
+                points de division dont les distances à l'origine sont
+                <m>x_1\, x_2\, x_3\, x_4</m>, etc., la relation entre <m>v</m> et <m>x</m> sera donnée par
+                l'équation précédente, après que l'on aura déterminé les
+                deux constantes au moyen des deux valeurs de <m>v</m> qui correspondent
+                aux foyers. Désignant par <m>\alpha</m> la quantité <m>e^{-\sqrt{\frac{hl}{KS}}}</m>
+                <!-- page 104 (PDF 136) -->
+                et par <m>\lambda</m> la distance <m>x_2 - x_1</m> de deux points de division consécutifs;
+                on aura les équations<nbsp/>:
+                <md>
+                    <mrow>v_1 = M\alpha^{x_1} + N\alpha^{-x_1}</mrow>
+                    <mrow>v_2 = M\alpha^{\lambda}\,\alpha^{x_1} + N\alpha^{-\lambda}\,\alpha^{-x_1}</mrow>
+                    <mrow>v_3 = M\alpha^{2\lambda}\,\alpha^{2x_1} + N\alpha^{-2\lambda}\,\alpha^{-2x_1},</mrow>
+                </md>
+                <!-- UNREADABLE: PDF page 136, the two exponents λ of "α^λ + α^-λ" did not print: the -->
+                <!-- page shows "α + α⁻" (zoomed at 800 dpi). Supplied as the next lines print them.  -->
+                d'où l'on tire la relation suivante <m>\frac{v_1 + v_3}{v_2} = \alpha^{\lambda} + \alpha^{-\lambda}</m>. On
+                trouverait un résultat semblable pour les trois points dont
+                les températures sont <m>v_2\, v_3\, v_4</m>, et en général pour trois points
+                consécutifs. Il suit de là que si l'on observait les températures
+                <m>v_1\, v_2\, v_3\, v_4\, v_5</m>, etc., de plusieurs points successifs, tous
+                placés entre les deux mêmes foyers <m>m</m> et <m>n</m> et séparés par un
+                intervalle constant <m>\lambda</m>, on reconnaîtrait que trois températures
+                consécutives quelconques sont toujours telles que la somme
+                de deux extrêmes, divisée par la moyenne, donne un quotient
+                constant <m>\alpha^{\lambda} + \alpha^{-\lambda}</m>.
+            </p>
+        </subsection>
+
+        <!-- Original: 108. -->
+        <subsection xml:id="ch2-art-108">
+            <title/>
+            <p>
+                Si, dans l'espace compris entre deux autres foyers <m>n</m> et <m>p</m>,
+                l'on observait les températures de divers autres points séparés
+                par le même intervalle <m>\lambda</m>, on trouverait encore que pour trois
+                points consécutifs quelconques, la somme des deux températures
+                extrêmes, divisée par la moyenne, donne le même
+                quotient <m>\alpha^{\lambda} + \alpha^{-\lambda}</m>. La valeur de ce quotient ne dépend ni de
+                la position, ni de l'intensité des foyers.
+            </p>
+        </subsection>
+
+        <!-- Original: 109. -->
+        <subsection xml:id="ch2-art-109">
+            <title/>
+            <p>
+                Soit <m>q</m> cette valeur constante, on aura l'équation
+                <md>
+                    <mrow>v_3 = q\,v_2 - v_1</mrow>
+                </md>
+                <!-- page 105 (PDF 137) -->
+                on voit par-là que lorsque la circonférence est divisée en
+                parties égales, les températures des points de division, compris
+                entre deux foyers consécutifs, sont représentées par les
+                termes d'une série recurrente dont l'échelle de relation est
+                composée de deux termes <m>q</m> et <m>-1</m>.
+            </p>
+            <p>
+                Les expériences ont pleinement confirmé ce résultat. Nous
+                avons exposé un anneau métallique à l'action permanente et
+                simultanée de divers foyers de chaleur, et nous avons observé
+                les températures stationnaires de plusieurs points séparés
+                par un intervalle constant; nous avons toujours reconnu que
+                les températures de trois points consécutifs quelconques,
+                non séparés par un foyer, avaient entre elles la relation dont
+                il s'agit. Soit que l'on multiplie les foyers, et de quelque manière
+                qu'on les dispose, on ne peut apporter aucun changement
+                à la valeur numérique du quotient <m>\frac{v_1 + v_3}{v_2}</m>; il ne dépend
+                que des dimensions ou de la nature de l'anneau, et non de
+                la manière dont ce solide est échauffé.
+            </p>
+        </subsection>
+
+        <!-- Original: 110. -->
+        <subsection xml:id="ch2-art-110">
+            <title/>
+            <p>
+                Lorsqu'on a trouvé, par l'observation, la valeur du quotient
+                constant <m>q</m> ou <m>\frac{v_1 + v_3}{v_2}</m>, on en conclut la valeur de <m>\alpha^{\lambda}</m>, au
+                moyen de l'équation <m>\alpha^{\lambda} + \alpha^{-\lambda} = q</m>. L'une des racines est <m>\alpha^{\lambda}</m>,
+                et l'autre racine est <m>\alpha^{-\lambda}</m>. Cette quantité étant déterminée, on
+                <!-- The lower-case s of s/l is so printed (PDF 137). -->
+                en conclut la valeur du rapport <m>\frac{h}{K}</m>, qui est <m>\frac{s}{l}\left(\log.\alpha^{\lambda}\right)^2</m>.
+                <!-- The exponent 2 of the first ω² is faint (PDF 137). -->
+                Désignant <m>\alpha^{\lambda}</m> par <m>\omega</m>, on aura <m>\omega^2 - q\omega + 1 = 0</m>. Ainsi le rapport
+                des deux conducibilités se trouve en multipliant <m>\frac{s}{l}</m> par le
+                quarré du logarithme de l'une des racines de l'équation
+                <m>\omega^2 - q\omega + 1 = 0</m>.
+            </p>
+        </subsection>
+    </section>
+
+    <!-- page 106 (PDF 138) -->
+    <!-- Original: SECTION II. -->
+    <section xml:id="ch2-sec-2">
+        <title>Équation du mouvement varié de la chaleur dans une sphère solide</title>
+
+        <!-- Original: 111. -->
+        <subsection xml:id="ch2-art-111">
+            <title/>
+            <p>
+                Une masse solide homogène, de forme sphérique, ayant
+                été plongée pendant un temps infini dans un milieu entretenu
+                à la température permanente 1, est ensuite exposée à
+                l'air qui conserve la température 0, et qui est déplacé avec
+                une vîtesse constante<nbsp/>: il s'agit de déterminer les états successifs
+                du corps pendant toute la durée du refroidissement.
+            </p>
+            <p>
+                On désigne par <m>x</m> la distance d'un point quelconque au
+                centre de la sphère, par <m>v</m> la température de ce même point,
+                après un temps écoulé <m>t</m>; on suppose, pour rendre la question
+                plus générale, que la température initiale, commune à tous
+                les points qui sont placés à la distance <m>x</m> du centre, est différente
+                pour les différentes valeurs de <m>x</m>; c'est ce qui aurait
+                lieu si l'immersion ne durait point un temps infini.
+            </p>
+            <p>
+                Les points du solide, également distants du centre, ne
+                cesseront point d'avoir une température commune; ainsi <m>v</m> est
+                une fonction de <m>x</m> et de <m>t</m>. Lorsqu'on suppose <m>t = 0</m>, il est
+                nécessaire que la valeur de cette fonction convienne à l'état
+                initial qui est donné, et qui est entièrement arbitraire.
+            </p>
+        </subsection>
+
+        <!-- Original: 112. -->
+        <subsection xml:id="ch2-art-112">
+            <title/>
+            <p>
+                On considérera le mouvement instantané de la chaleur
+                dans une couche infiniment peu épaisse, terminée par les
+                deux surfaces sphériques dont les rayons sont <m>x</m> et <m>x+dx</m><nbsp/>:
+                la quantité de chaleur qui, pendant un instant infiniment
+                petit <m>dt</m>, traverse la moindre surface dont le rayon est <m>x</m>, et
+                <!-- page 107 (PDF 139) -->
+                passe ainsi de la partie du solide qui est plus voisine du
+                centre dans la couche sphérique, est égale au produit de
+                quatre facteurs qui sont la conducibilité <m>K</m>, la durée <m>dt</m>,
+                l'étendue <m>4\pi x^2</m> de la surface, et le rapport <m>\frac{dv}{dx}</m>, pris avec un
+                signe contraire; elle est exprimée par <m>-4K\pi x^2\frac{dv}{dx}\,dt</m>.
+            </p>
+            <p>
+                Pour connaître la quantité de chaleur qui s'écoule pendant
+                le même instant par la seconde surface de la même couche,
+                et passe de cette couche dans la partie du solide qui l'enveloppe,
+                il faut changer, dans l'expression précédente, <m>x</m> en
+                <m>x+dx</m>; c'est-à-dire, ajouter au terme <m>-4K\pi x^2\frac{dv}{dx}\,dt</m>, la
+                différentielle de ce terme prise par rapport à <m>x</m>. On trouve
+                <!-- A dot stands after the dx of the denominator inside the bracket (PDF 139): left out. -->
+                ainsi <m>-4K\pi x^2\frac{dv}{dx}\,dt - 4K\pi\,d\left(x^2\frac{dv}{dx}\right)dt</m> pour l'expression
+                de la quantité de chaleur qui sort de la couche sphérique, en
+                traversant sa seconde surface; et si l'on retranche cette quantité
+                de celle qui entre par la première surface, on aura
+                <m>4K\pi\,d\left(x^2\frac{dv}{dx}\right)dt</m>. Cette différence est évidemment la quantité
+                de chaleur qui s'accumule dans la couche intermédiaire,
+                et dont l'effet est de faire varier sa température.
+            </p>
+        </subsection>
+
+        <!-- Original: 113. -->
+        <subsection xml:id="ch2-art-113">
+            <title/>
+            <p>
+                Le coëfficient <m>C</m> désigne ce qu'il faut de chaleur pour élever
+                de la température 0 à la température 1, un poids déterminé
+                qui sert d'unité; <m>D</m> est le poids de l'unité de volume; <m>4\pi x^2\,dx</m>
+                est le volume de la couche intermédiaire, ou n'en diffère que
+                d'une quantité qui doit être omise<nbsp/>: donc <m>4\pi CDx^2\,dx</m> est
+                la quantité de chaleur nécessaire pour porter la tranche intermédiaire
+                de la température 0 à la température 1. Il faudra
+                <!-- page 108 (PDF 140) -->
+                par conséquent diviser la quantité de chaleur qui s'accumule
+                dans cette couche par <m>4\pi CDx^2\,dx</m>, et l'on trouvera l'accroissement
+                de sa température <m>v</m> pendant l'instant <m>dt</m>. On
+                obtiendra aussi l'équation <m>dv = \frac{K}{C.D}\,dt.\frac{d\left(x^2.\frac{dv}{dx}\right)}{x^2\,dx}</m> ou
+                <md>
+                    <mrow xml:id="ch2-eq-c">\frac{dv}{dt} = \frac{K}{C.D}\left(\frac{d^2v}{dx^2} + \frac{2}{x}.\frac{dv}{dx}\right). \tag{c}</mrow>
+                </md>
+            </p>
+        </subsection>
+
+        <!-- Original: 114. -->
+        <subsection xml:id="ch2-art-114">
+            <title/>
+            <p>
+                L'équation précédente représente la loi du mouvement de
+                la chaleur dans l'intérieur du solide, mais les températures
+                des points de la surface sont encore assujéties à une condition
+                particulière qu'il est nécessaire d'exprimer.
+            </p>
+            <p>
+                Cette condition relative à l'état de la surface peut varier
+                selon la nature des questions que l'on traite; on pourrait
+                supposer, par exemple, qu'après avoir échauffé la sphère, et
+                élevé toutes ses molécules à la température de l'eau bouillante,
+                on opère le refroidissement en donnant à tous les points de
+                la surface la température 0, et les retenant à cette température
+                par une cause extérieure quelconque. Dans ce cas on pourrait
+                concevoir que la sphère dont on veut déterminer l'état variable
+                est couverte d'une enveloppe extrêmement peu épaisse,
+                sur laquelle la cause du refroidissement exerce son action.
+                On supposerait, 1<degree/> que cette enveloppe infiniment mince est
+                adhérente au solide, qu'elle est de la même substance que
+                lui, et qu'elle en fait partie, comme les autres portions de
+                la masse; 2<degree/> que toutes les molécules de l'enveloppe sont
+                assujéties à la température 0 par une cause toujours agissante
+                qui empêche que cette température puisse être jamais au-dessus
+                ou au-dessous de zéro. Pour exprimer cette même
+                condition dans le calcul, on doit assujétir la fonction <m>v</m>, qui
+                <!-- page 109 (PDF 141) -->
+                contient <m>x</m> et <m>t</m>, à devenir nulle, lorsqu'on donne à <m>x</m> sa
+                valeur totale <m>X</m> égale au rayon de la sphère, quelle que soit
+                d'ailleurs la valeur de <m>t</m>. On aurait donc dans cette hypothèse,
+                en désignant par <m>\varphi(x,t)</m> la fonction de <m>x</m> et <m>t</m>, qui doit
+                donner la valeur de <m>v</m>, les deux équations
+                <!-- The point before "= 0" is so printed (PDF 141). -->
+                <md>
+                    <mrow>\frac{dv}{dt} = \frac{K}{C.D}\left(\frac{d^2v}{dx^2} + \frac{2}{x}.\frac{dv}{dx}\right) \text{ et } \varphi(X,t). = 0</mrow>
+                </md>
+                de plus il faut que l'état initial soit représenté par cette même
+                fonction <m>\varphi(x,t)</m>; on aura donc pour seconde condition
+                <m>\varphi(x,0) = 1</m>. Ainsi l'état variable d'une sphère solide dans
+                la première hypothèse que nous avons décrite, sera représenté
+                par une fonction <m>v</m>, qui doit satisfaire aux trois équations
+                précédentes. La première est générale, et convient à
+                chaque instant à tous les points de la masse; la seconde
+                affecte les seules molécules de la surface, et la troisième n'appartient
+                qu'à l'état initial.
+            </p>
+        </subsection>
+
+        <!-- Original: 115. -->
+        <subsection xml:id="ch2-art-115">
+            <title/>
+            <p>
+                Si le solide se refroidit dans l'air, la seconde équation est
+                différente; il faut alors concevoir que l'enveloppe extrêmement
+                mince, est retenue par une cause extérieure, dans un état
+                propre à faire sortir à chaque instant de la sphère, une quantité
+                de chaleur égale à celle que la présence du milieu peut
+                lui enlever.
+            </p>
+            <p>
+                Or la quantité de chaleur qui, pendant la durée d'un
+                instant infiniment petit <m>dt</m>, s'écoule dans l'intérieur du solide,
+                à travers la surface sphérique placée à la distance <m>x</m>,
+                est égale à <m>-4K\pi x^2\frac{dv}{dx}\,dt</m>; et cette expression générale est
+                applicable à toutes les valeurs de <m>x</m>. Ainsi, en y supposant
+                <m>x = X</m>, on connaîtra la quantité de chaleur qui, dans l'état
+                <!-- page 110 (PDF 142) -->
+                variable de la sphère, passerait à travers l'enveloppe extrêmement
+                mince qui la termine; d'un autre côté, la surface
+                extérieure du solide ayant une température variable, que
+                nous désignerons par <m>V</m>, laisserait échapper dans l'air une
+                quantité de chaleur proportionnelle à cette température, et
+                à l'étendue de la surface, qui est <m>4\pi X^2</m>. Cette quantité a
+                pour valeur <m>4h\pi X^2V\,dt</m>.
+            </p>
+            <p>
+                Pour exprimer, comme on le suppose, que l'action de
+                l'enveloppe remplace à chaque instant celle qui résulterait de
+                la présence du milieu, il suffit d'égaler la quantité <m>4h\pi X^2V\,dt</m>
+                à la valeur que reçoit l'expression <m>-4K\pi X^2.\frac{dv}{dx}\,dt</m>, lorsqu'on
+                donne à <m>x</m> sa valeur totale <m>X</m>; et l'on obtient par-là
+                l'équation <m>\frac{dv}{dx} = -\frac{h}{K}\,v</m>, qui doit avoir lieu lorsque dans les
+                fonctions <m>\frac{dv}{dx}</m> et <m>v</m> on met, au lieu de <m>x</m>, sa valeur <m>X</m>, ce que
+                l'on désignera en écrivant <m>K\frac{dV}{dx} + hV = 0</m>.
+            </p>
+        </subsection>
+
+        <!-- Original: 116. -->
+        <subsection xml:id="ch2-art-116">
+            <title/>
+            <p>
+                Il faut donc que la valeur de <m>\frac{dv}{dx}</m>, prise lorsque <m>x = X</m>, ait un
+                rapport constant <m>-\frac{h}{K}</m> avec la valeur de <m>v</m>, qui répond au
+                même point. Ainsi, on supposera que la cause extérieure du
+                refroidissement détermine toujours l'état de l'enveloppe extrêmement
+                mince, en sorte que la valeur de <m>\frac{dv}{dx}</m> qui résulte de
+                cet état, soit proportionnelle à la valeur de <m>v</m>, correspondante
+                à <m>x = X</m>, et que le rapport constant de ces deux quantités
+                soit <m>-\frac{h}{K}</m>. Cette condition étant remplie au moyen d'une
+                cause toujours présente, qui s'oppose à ce que la valeur
+                <!-- page 111 (PDF 143) -->
+                extrême de <m>\frac{dv}{dx}</m> soit autre que <m>-\frac{h}{K}\,v</m>, l'action de l'enveloppe
+                tiendra lieu de celle de l'air.
+            </p>
+            <p>
+                Il n'est point nécessaire de supposer que l'enveloppe extérieure
+                soit extrêmement mince, et l'on verra par la suite
+                qu'elle pourrait avoir une épaisseur indéfinie. On considère
+                ici cette épaisseur comme infiniment petite, pour ne fixer
+                l'attention que sur l'état de la superficie du solide.
+            </p>
+        </subsection>
+
+        <!-- Original: 117. -->
+        <subsection xml:id="ch2-art-117">
+            <title/>
+            <p>
+                Il suit de là que les trois équations qui doivent déterminer
+                la fonction <m>\varphi(x,t)</m> ou <m>v</m> sont les suivantes,
+                <!-- "4V" so printed (PDF 143, zoomed at 800 dpi): an old-style 4, where art. 115 has hV. -->
+                <md>
+                    <mrow>\frac{dv}{dt} = \frac{K}{C.D}\left(\frac{d^2v}{dx^2} + \frac{2}{x}.\frac{dv}{dx}\right),\ K\frac{dV}{dx} + 4V = 0,\ \varphi(x,0) = 1.</mrow>
+                </md>
+                La première a lieu pour toutes les valeurs possibles de <m>x</m> et
+                de <m>t</m>; la seconde est satisfaite lorsque <m>x = X</m>, quelle que soit
+                la valeur de <m>t</m>, et la troisième est satisfaite lorsque <m>t = 0</m>,
+                quelle que soit la valeur de <m>x</m>.
+            </p>
+            <p>
+                On pourrait supposer que dans l'état initial, toutes les
+                couches sphériques n'ont pas une même température; c'est
+                ce qui arrive nécessairement, si l'on ne conçoit pas que l'immersion
+                ait duré un temps infini. Dans ce cas, qui est plus
+                général que le précédent, on représentera par <m>Fx</m>, la fonction
+                donnée, qui exprime la température initiale des molécules
+                placées à la distance <m>x</m> du centre de la sphère; on remplacera
+                alors la troisième équation par celle-ci, <m>\varphi(x,0) = Fx</m>.
+            </p>
+            <p>
+                Il ne reste plus qu'une question purement analytique
+                dont on donnera la solution dans l'un des chapitres suivants.
+                Elle consiste à trouver la valeur de <m>v</m>, au moyen de la condition
+                générale, et des deux conditions particulières auxquelles
+                elle est assujétie.
+            </p>
+        </subsection>
+    </section>
+
+    <!-- page 112 (PDF 144) -->
+    <!-- Original: SECTION III. -->
+    <section xml:id="ch2-sec-3">
+        <title>Équations du mouvement varié de la chaleur dans un cylindre solide</title>
+
+        <!-- Original: 118. -->
+        <subsection xml:id="ch2-art-118">
+            <title/>
+            <p>
+                Un cylindre solide, d'une longueur infinie, et dont le côté
+                est perpendiculaire à la base circulaire, ayant été entièrement
+                plongé dans un liquide dont la température est uniforme,
+                s'est échauffé successivement, en sorte que tous les points
+                également éloignés de l'axe, ont acquis la même température;
+                on l'expose ensuite à un courant d'air plus froid; il s'agit de
+                déterminer les températures des différentes couches, après
+                un temps donné.
+            </p>
+            <p>
+                <m>x</m> désigne le rayon d'une surface cylindrique, dont tous
+                les points sont également distants de l'axe; <m>X</m> est le rayon du
+                cylindre; <m>v</m> est la température que les points du solide, situés
+                à la distance <m>x</m> de l'axe, doivent avoir après qu'il s'est écoulé
+                un temps désigné par <m>t</m>, depuis le commencement du refroidissement.
+                Ainsi <m>v</m> est une fonction de <m>x</m> et de <m>t</m>, et si l'on y
+                fait <m>t = 0</m>, il est nécessaire que la fonction de <m>x</m>, qui en proviendra,
+                satisfasse à l'état initial qui est arbitraire.
+            </p>
+        </subsection>
+
+        <!-- Original: 119. -->
+        <subsection xml:id="ch2-art-119">
+            <title/>
+            <p>
+                On considérera le mouvement de la chaleur dans une portion
+                infiniment peu épaisse du cylindre, comprise entre la
+                surface dont le rayon est <m>x</m>, et celle dont le rayon est <m>x+dx</m>.
+                La quantité de chaleur que cette portion reçoit pendant
+                l'instant <m>dt</m>, de la partie du solide qu'elle enveloppe, c'est-à-dire,
+                la quantité qui traverse pendant ce même temps la
+                surface cylindrique dont le rayon est <m>x</m>, et à laquelle nous
+                <!-- page 113 (PDF 145) -->
+                supposons une longueur égale à l'unité, a pour expression
+                <m>-2K\pi x\frac{dv}{dx}\,dt</m>. Pour trouver la quantité de chaleur, qui,
+                traversant la seconde surface dont le rayon est <m>x+dx</m>,
+                passe de la couche infiniment peu épaisse dans la partie du
+                solide qui l'enveloppe, il faut, dans l'expression précédente,
+                changer <m>x</m> en <m>x+dx</m>, ou, ce qui est la même chose, ajouter
+                au terme <m>-2K\pi x\frac{dv}{dx}\,dt</m>, la différentielle de ce terme,
+                prise par rapport à <m>x</m>. Donc la différence de la chaleur reçue
+                à la chaleur perdue, ou la quantité de chaleur qui, s'accumulant
+                dans la couche infiniment petite détermine les changements
+                de température, est cette même différentielle, prise
+                avec un signe contraire, ou <m>2K\pi\,dt\,d\left(x\frac{dv}{dx}\right)</m>; d'un autre
+                côté, le volume de cette couche intermédiaire est <m>2\pi x\,dx</m> et
+                <m>2CD\pi x\,dx</m> exprime ce qu'il faut de chaleur pour l'élever
+                de la température 0 à la température 1, <m>C</m> étant la chaleur
+                spécifique, et <m>D</m> la densité; donc le quotient
+                <md>
+                    <mrow>\frac{2K\pi\,dt\,d\left(x\frac{dv}{dx}\right)}{2C.D\pi x\,dx}</mrow>
+                </md>
+                est l'accroissement que reçoit la température pendant l'instant
+                <m>dt</m>. On obtient ainsi l'équation<nbsp/>:
+                <md>
+                    <mrow>\frac{dv}{dt} = \frac{K}{C.D}\left(\frac{d^2v}{dx^2} + \frac{1}{x}\,\frac{dv}{dx}\right).</mrow>
+                </md>
+            </p>
+        </subsection>
+
+        <!-- Original: 120. -->
+        <subsection xml:id="ch2-art-120">
+            <title/>
+            <p>
+                La quantité de chaleur qui traverse, pendant l'instant <m>dt</m>,
+                la surface cylindrique dont le rayon est <m>x</m>, étant généralement
+                <!-- "exprimeé" so printed (PDF 145). -->
+                exprimeé par <m>2K\pi x\frac{dv}{dx}\,dt</m>, il s'ensuit que l'on
+                <!-- page 114 (PDF 146) -->
+                trouvera celle qui sort pendant le même temps de la superficie
+                du solide, en faisant, dans la valeur précédente, <m>x = X</m>;
+                d'un autre côté, cette même quantité qui se dissipe dans l'air
+                est, selon le principe de la communication de la chaleur,
+                égale à <m>2\pi Xhv\,dt</m>; on doit donc avoir à la surface l'équation
+                déterminée <m>-K\frac{dv}{dx} = hv</m>. La nature de ces équations
+                est expliquée avec plus d'étendue, soit dans les articles qui
+                se rapportent à la sphère, soit dans ceux où l'on donne les
+                équations générales pour un corps d'une figure quelconque.
+                La fonction <m>v</m>, qui représente le mouvement de la chaleur
+                dans un cylindre infini doit donc satisfaire, 1<degree/> à l'équation
+                générale <m>\frac{dv}{dt} = \frac{K}{C.D}\left(\frac{d^2v}{dx^2} + \frac{1}{x}\,\frac{dv}{dx}\right)</m>, qui a lieu quelles que
+                soient <m>x</m> et <m>t</m>; 2<degree/> à l'équation déterminée <m>\frac{h}{K}\,v + \frac{dv}{dx} = 0</m>, qui
+                a lieu, quelle que soit la variable <m>t</m>, lorsque <m>x = X</m>; 3<degree/> à
+                l'équation déterminée <m>v = F(x)</m>. Cette dernière condition
+                doit être remplie pour toutes les valeurs de <m>v</m>, où l'on fait
+                <m>t = 0</m>, quelle que soit la variable <m>x</m>. La fonction arbitraire <m>Fx</m>
+                est supposée connue, et elle correspond à l'état initial.
+            </p>
+        </subsection>
+    </section>
+
+    <!-- Original: SECTION IV. -->
+    <section xml:id="ch2-sec-4">
+        <title>Équations du mouvement uniforme de la chaleur dans un prisme solide d'une longueur infinie</title>
+
+        <!-- Original: 121. -->
+        <subsection xml:id="ch2-art-121">
+            <title/>
+            <p>
+                Une barre prismatique est plongée par une de ses extrémités
+                dans une source constante de chaleur qui maintient
+                cette extrémité à la température <m>A</m>; le reste de cette barre,
+                dont la longueur est infinie, demeure exposé à un courant
+                <!-- page 115 (PDF 147) -->
+                uniforme d'air athmosphérique entretenu à la température 0;
+                il s'agit de déterminer la plus haute température qu'un point
+                donné de la barre puisse acquérir.
+            </p>
+            <p>
+                Cette question diffère de celle de l'<xref ref="ch1-art-73" text="custom">article 73</xref>, en ce qu'on
+                a égard ici à toutes les dimensions du solide, ce qui est nécessaire
+                pour que l'on puisse obtenir une solution exacte.
+                En effet, on est porté à supposer que dans une barre d'une
+                très-petite épaisseur, tous les points d'une même tranche
+                acquièrent des températures sensiblement égales; cependant
+                il peut rester quelque incertitude sur les résultats de cette
+                supposition. Il est donc préférable de résoudre la question
+                rigoureusement, et d'examiner ensuite, par le calcul, jusqu'à
+                quel point, et dans quel cas, on est fondé à regarder comme
+                égales les températures des divers points d'une même section.
+            </p>
+        </subsection>
+
+        <!-- Original: 122. -->
+        <subsection xml:id="ch2-art-122">
+            <title/>
+            <p>
+                La section faite perpendiculairement à la longueur de la
+                barre, est un quarré dont le côté est <m>2l</m>, l'axe de la barre
+                est l'axe des <m>x</m>, et l'origine est à l'extrémité <m>A</m>. Les trois coordonnées
+                rectangulaires d'un point de la barre sont <m>x, y, z</m>,
+                la température fixe du même point est désignée par <m>v</m>.
+            </p>
+            <p>
+                La question consiste à déterminer les températures que
+                l'on doit donner aux divers points de la barre, pour qu'elles
+                continuent de subsister sans aucun changement, tandis que
+                la surface extrême <m>A</m>, qui communique avec la source de
+                chaleur, demeure assujétie, dans tous ses points, à la
+                température permanente <m>A</m>; ainsi <m>v</m> est une fonction de <m>x</m>,
+                de <m>y</m> et de <m>z</m>.
+            </p>
+        </subsection>
+
+        <!-- Original: 123. -->
+        <subsection xml:id="ch2-art-123">
+            <title/>
+            <p>
+                On considérera le mouvement de la chaleur dans une molécule
+                prismatique, comprise entre six plans perpendiculaires
+                <!-- page 116 (PDF 148) -->
+                aux trois axes des <m>x</m>, des <m>y</m> et des <m>z</m>. Les trois premiers plans
+                passent par le point <m>m</m>, dont les coordonnées sont <m>x, y, z</m> et
+                les autres passent par le point <m>m'</m>, dont les coordonnées
+                sont <m>x+dx, y+dy, z+dz</m>.
+            </p>
+            <p>
+                Pour connaître la quantité de chaleur qui, pendant l'unité
+                de temps, pénètre dans la molécule, à travers le premier
+                plan passant par le point <m>m</m>, et perpendiculaire aux <m>x</m>, il faut
+                considérer que la surface de la molécule qui est située sur ce
+                plan, a pour étendue <m>dz\,dy</m>, et que le flux qui traverse
+                cette aire est égal, suivant le théorème de l'<xref ref="ch1-art-98" text="custom">art. 98</xref>, à <m>-K\frac{dv}{dx}</m>;
+                <!-- The z of the next two "dz" is blotted, overprinted (PDF 148); read z. -->
+                ainsi la molécule reçoit à travers le rectangle <m>dz\,dy</m>, passant
+                par le point <m>m</m>, une quantité de chaleur exprimée
+                par <m>-K\,dz\,dy\frac{dv}{dx}</m>. Pour trouver la quantité de chaleur qui
+                traverse la face opposée, et sort de la molécule, il faut substituer,
+                dans l'expression précédente, <m>x+dx</m> à <m>x</m>, ou ce qui
+                est la même chose, ajouter à cette expression sa différentielle
+                prise par rapport à <m>x</m> seulement; on en conclut que la
+                molécule perd, par sa seconde face perpendiculaire aux <m>x</m>,
+                une quantité de chaleur équivalente à
+                <md>
+                    <mrow>-K\,dz\,dy\frac{dv}{dx} - K\,dz\,dy\,d\left(\frac{dv}{dx}\right);</mrow>
+                </md>
+                on doit par conséquent la retrancher de celle qui était entrée
+                par la face opposée; la différence de ces deux quantités est
+                <md>
+                    <mrow>K\,dz.dy\,d\left(\frac{dv}{dx}\right), \text{ ou } K\,dz\,dy\,dx\frac{d^2v}{dx^2};</mrow>
+                </md>
+                elle exprime combien il s'accumule de chaleur dans la molécule,
+                à raison de la propagation suivant le sens des <m>x</m>; et
+                cette chaleur accumulée ferait varier la température de la
+                <!-- page 117 (PDF 149) -->
+                molécule, si elle n'était point compensée par celle qui se
+                perd dans un autre sens.
+            </p>
+            <p>
+                On trouve, de la même manière, qu'à travers le plan perpendiculaire
+                aux <m>y</m>, et passant par le point <m>m</m>, il entre dans
+                la molécule une quantité de chaleur égale à <m>-K\,dz\,dx\frac{dv}{dy}</m>,
+                et que la quantité qui sort par la face opposée est
+                <md>
+                    <mrow>-K\,dz\,dx\frac{dv}{dy} - K\,dz\,dx\,d\left(\frac{dv}{dy}\right),</mrow>
+                </md>
+                cette dernière différentielle étant prise par rapport à <m>y</m> seulement.
+                Donc la différence de ces deux quantités, ou
+                <m>K\,dz\,dx\,dy\frac{d^2v}{dy^2}</m>, exprime combien la molécule acquiert de
+                chaleur, à raison de la propagation dans le sens des <m>y</m>.
+            </p>
+            <p>
+                Enfin on démontre de même que la molécule acquiert, à
+                raison de la propagation dans le sens des <m>z</m>, une quantité
+                de chaleur égale à <m>K\,dx\,dy\,dz\frac{d^2v}{dz^2}</m>. Or, pour qu'elle ne
+                change point de température, il est nécessaire qu'elle conserve
+                autant de chaleur qu'elle en contenait d'abord, en
+                sorte que ce qu'elle en acquiert dans un sens serve à compenser
+                ce qu'elle en perd dans un autre. Donc la somme des
+                trois quantités de chaleur acquises doit être nulle; et l'on
+                forme ainsi l'équation <m>\frac{d^2v}{dx^2} + \frac{d^2v}{dy^2} + \frac{d^2v}{dz^2} = 0</m>.
+            </p>
+        </subsection>
+
+        <!-- Original: 124. -->
+        <subsection xml:id="ch2-art-124">
+            <title/>
+            <p>
+                Il reste maintenant à exprimer les conditions relatives à
+                la surface. Si l'on suppose que le point <m>m</m> appartient à l'une
+                des faces de la barre prismatique, et que cette face est perpendiculaire
+                aux <m>z</m>, on voit que le rectangle <m>dx\,dy</m> laisse
+                <!-- page 118 (PDF 150) -->
+                échapper dans l'air, pendant l'unité de temps, une quantité
+                de chaleur égale à <m>h\,dx\,dy\,V</m>, en désignant par <m>V</m> la température
+                du point <m>m</m> à la surface, c'est-à-dire, ce que devient
+                la fonction cherchée <m>\varphi(x,y,z)</m>, lorsqu'on fait <m>z = l</m>,
+                demi-largeur du prisme. D'un autre côté, la quantité de
+                chaleur qui, en vertu de l'action des molécules, traverse,
+                pendant l'unité de temps, une surface infiniment petite <m>\omega</m>,
+                située dans l'intérieur du prisme, perpendiculairement aux <m>z</m>,
+                est, d'après les théorêmes cités, égale à <m>-K\omega\frac{dv}{dz}</m>. Cette
+                expression est générale, et en l'appliquant aux points pour
+                lesquels la coordonnée <m>z</m> a sa valeur complète <m>l</m>, on en conclut
+                que la quantité de chaleur qui traverse le rectangle <m>dx\,dy</m>,
+                placé à la superficie, est <m>-K\,dx\,dy\frac{dv}{dz}</m>, en donnant à <m>z</m>,
+                dans la fonction <m>\frac{dv}{dz}</m>, sa valeur complète <m>l</m>. Donc les deux
+                quantités <m>-K\,dx\,dy\frac{dv}{dz}</m> et <m>h\,dx\,dy\,v</m>, doivent être égales,
+                afin que l'action des molécules convienne avec celle du
+                milieu. Cette égalité doit aussi subsister si l'on donne à <m>z</m>,
+                dans les fonctions <m>\frac{dv}{dz}</m> et <m>v</m>, la valeur <m>-l</m>, ce qui a lieu pour
+                la face opposée à celle que l'on considérait d'abord. De plus,
+                la quantité de chaleur qui traverse une surface plane infiniment
+                petite <m>\omega</m>, perpendiculaire à l'axe des <m>y</m>, étant
+                <m>-K\omega\frac{dv}{dy}</m>, il s'ensuit que celle qui s'écoule à travers un
+                rectangle <m>dx\,dz</m>, placé sur une face du prisme perpendiculaire
+                aux <m>y</m>, est <m>-K\,dx\,dz\frac{dv}{dy}</m>, en donnant à <m>y</m>, dans la
+                fonction <m>\frac{dv}{dy}</m>, sa valeur complète <m>l</m>. Or, ce rectangle <m>dx\,dz</m>,
+                <!-- page 119 (PDF 151) -->
+                laisse échapper dans l'air une quantité de chaleur exprimée
+                par <m>h\,dx\,dz\,v</m>; il est donc nécessaire que l'on ait l'équation
+                <m>hv = -K\frac{dv}{dy}</m>, lorsqu'on fait <m>y = l</m>, ou <m>y = -l</m>, dans les
+                fonctions <m>v</m> et <m>\frac{dv}{dy}</m>.
+            </p>
+        </subsection>
+
+        <!-- Original: 125. -->
+        <subsection xml:id="ch2-art-125">
+            <title/>
+            <p>
+                La valeur de la fonction <m>v</m> doit être, par hypothèse, égale
+                à <m>A</m>, lorsqu'on suppose <m>x = 0</m>, quelles que soient les valeurs
+                de <m>y</m> et de <m>z</m>. Ainsi, la fonction cherchée <m>v</m> est déterminée
+                par les conditions suivantes<nbsp/>: 1<degree/> elle satisfait pour toutes
+                les valeurs de <m>x, y, z</m> à l'équation générale
+                <md>
+                    <mrow>\frac{d^2v}{dx^2} + \frac{d^2v}{dy^2} + \frac{d^2v}{dz^2} = 0;</mrow>
+                </md>
+                2<degree/> elle satisfait à l'équation <m>\frac{h}{K}\,v + \frac{dv}{dy} = 0</m>, lorsque <m>y</m> équivaut
+                à <m>l</m>, ou <m>-l</m>, quelles que soient <m>x</m> et <m>z</m>, ou à l'équation
+                <m>\frac{h}{K}\,v + \frac{dv}{dz} = 0</m>, lorsque <m>z</m> équivaut à <m>l</m>, ou à <m>-l</m>, quelles
+                que soient <m>x</m> et <m>y</m>; 3<degree/> elle satisfait à l'équation <m>v = A</m>, lorsque
+                <m>x = 0</m>, quelles que soient <m>y</m> et <m>z</m>.
+            </p>
+        </subsection>
+    </section>
+
+    <!-- Original: SECTION V. -->
+    <section xml:id="ch2-sec-5">
+        <title>Équations du mouvement varié de la chaleur dans un cube solide</title>
+
+        <!-- Original: 126. -->
+        <subsection xml:id="ch2-art-126">
+            <title/>
+            <p>
+                Un solide, de forme cubique, dont tous les points ont acquis
+                une même température, est placé dans un courant uniforme
+                d'air atmosphérique, entretenu à la température 0.
+                <!-- page 120 (PDF 152) -->
+                Il s'agit de déterminer les états successifs du corps pendant
+                toute la durée du refroidissement.
+            </p>
+            <p>
+                Le centre du cube est pris pour origine des coordonnées
+                rectangulaires; les trois perpendiculaires, abaissées de ce
+                point sur les faces, sont les axes des <m>x</m>, des <m>y</m> et du <m>z</m>; <m>2l</m> est
+                le côté du cube, <m>v</m> est la température à laquelle un point
+                dont les coordonnées sont <m>x, y, z</m>, se trouve abaissé, après
+                le temps <m>t</m>, qui s'est écoulé depuis le commencement du
+                refroidissement<nbsp/>: la question consiste à déterminer la fonction
+                <m>v</m>, qui contient <m>x, y, z</m> et <m>t</m>.
+            </p>
+        </subsection>
+
+        <!-- Original: 127. -->
+        <subsection xml:id="ch2-art-127">
+            <title/>
+            <p>
+                Pour former l'équation générale à laquelle <m>v</m> doit satisfaire,
+                on cherchera quel est le changement de température
+                qu'une portion infiniment petite du solide doit éprouver
+                pendant l'instant <m>dt</m>, en vertu de l'action des molécules qui
+                en sont extrêmement voisines. On considérera donc une
+                molécule prismatique comprise entre six plans rectangulaires;
+                les trois premiers passent par le point <m>m</m>, dont les
+                coordonnées sont <m>x, y, z</m>, et les trois autres, par le point <m>m'</m>,
+                dont les coordonnées sont <m>x+dx, y+dy, z+dz</m>.
+            </p>
+            <p>
+                La quantité de chaleur qui pénètre pendant l'instant <m>dt</m>
+                dans la molécule, à travers le premier rectangle <m>dy\,dz</m> perpendiculaire
+                aux <m>x</m>, est <m>-K\,dy\,dz\frac{dv}{dx}\,dt</m>, et celle qui sort
+                dans le même temps de la molécule, par la face opposée, se
+                trouve en mettant <m>x+dx</m> au lieu de <m>x</m>, dans l'expression
+                précédente, elle est <m>-K\,dy\,dz\frac{dv}{dx}\,dt - K\,dy\,dz\,d\left(\frac{dv}{dx}\right)dt</m>,
+                cette différentielle étant prise par rapport à <m>x</m> seulement.
+                La quantité de chaleur qui entre pendant l'instant <m>dt</m> dans
+                <!-- page 121 (PDF 153) -->
+                la molécule, à travers le premier rectangle <m>dx\,dz</m>, perpendiculaire
+                à l'axe des <m>y</m>, est <m>-K\,dx\,dz\frac{dv}{dy}\,dt</m>, et celle qui
+                sort de la molécule, dans le même instant, par la face opposée,
+                est <m>-K\,dx\,dz\frac{dv}{dy}\,dt - K\,dx\,dz\,d\left(\frac{dv}{dy}\right)dt</m>, la différentielle
+                étant prise par rapport à <m>y</m> seulement. La quantité
+                de chaleur que la molécule reçoit pendant l'instant <m>dt</m>,
+                par sa face inférieure perpendiculaire à l'axe des <m>z</m>, est
+                <m>-K\,dx\,dy\frac{dv}{dz}\,dt</m>, et celle qu'elle perd par la face opposée
+                est <m>-K\,dx\,dy\frac{dv}{dz}\,dt - K\,dx\,dy\,d\left(\frac{dv}{dz}\right)dt</m>, la différentielle
+                étant prise par rapport à <m>z</m> seulement.
+            </p>
+            <p>
+                Il faut maintenant retrancher la somme de toutes les
+                quantités de chaleur qui sortent de la molécule de la somme
+                des quantités qu'elle reçoit, et la différence est ce qui détermine
+                son accroissement de température pendant un instant<nbsp/>:
+                cette différence est
+                <md>
+                    <mrow>K\,dy\,dz\,d\left(\frac{dv}{dx}\right)dt + K\,dx\,dz\,d\left(\frac{dv}{dy}\right)dt + K\,dx\,dy\,d\left(\frac{dv}{dz}\right)dt,</mrow>
+                    <mrow>\text{ou } K\,dx\,dy\,dz\left\{\frac{d^2v}{dx^2} + \frac{d^2v}{dy^2} + \frac{d^2v}{dz^2}\right\}dt.</mrow>
+                </md>
+            </p>
+        </subsection>
+
+        <!-- Original: 128. -->
+        <subsection xml:id="ch2-art-128">
+            <title/>
+            <p>
+                Si l'on divise la quantité que l'on vient de trouver par
+                celle qui est nécessaire pour élever la molécule de la température
+                0 à la température 1, on connaîtra l'accroissement
+                de température qui s'opère pendant l'instant <m>dt</m>. Or, cette
+                dernière quantité est <m>C.D\,dx\,dy\,dz</m><nbsp/>: car <m>C</m> désigne la capacité
+                de chaleur de la substance; <m>D</m> sa densité, et <m>dx\,dy\,dz</m>
+                le volume de la molécule. On a donc, pour exprimer le mouvement
+                <!-- page 122 (PDF 154) -->
+                de la chaleur dans l'intérieur du solide, l'équation
+                <md>
+                    <mrow xml:id="ch2-eq-d">\frac{dv}{dt} = \frac{K}{C.D}\left(\frac{d^2v}{dx^2} + \frac{d^2v}{dy^2} + \frac{d^2v}{dz^2}\right) \tag{d}</mrow>
+                </md>
+            </p>
+        </subsection>
+
+        <!-- Original: 129. -->
+        <subsection xml:id="ch2-art-129">
+            <title/>
+            <p>
+                Il reste à former les équations qui se rapportent à l'état
+                de la surface, ce qui ne présente aucune difficulté, d'après les
+                principes que nous avons établis. En effet, la quantité de
+                <!-- "dx dy" so printed (PDF 154), where the formula that follows has dy dz. -->
+                chaleur qui traverse, pendant l'instant <m>dt</m>, le rectangle <m>dx\,dy</m>,
+                tracé sur un plan perpendiculaire aux <m>x</m>, est <m>-K\,dy\,dz\frac{dv}{dx}\,dt</m>.
+                Ce résultat, qui s'applique à tous les points du solide, doit
+                avoir lieu aussi lorsque la valeur de <m>x</m> est égale à <m>l</m>, demi-épaisseur
+                du prisme. Dans ce dernier cas, le rectangle <m>dy\,dz</m>
+                étant placé à la superficie, la quantité de chaleur qui le traverse,
+                et se dissipe dans l'air pendant l'instant <m>dt</m>, est
+                exprimée par <m>h\,dy\,dz\,v\,dt</m>, on doit donc avoir, lorsque
+                <m>x = l</m>, l'équation <m>hv = -K\frac{dv}{dx}</m>. Cette condition doit aussi
+                être satisfaite lorsque <m>x = -l</m>.
+            </p>
+            <p>
+                On trouvera de même que, la quantité de chaleur qui
+                traverse le rectangle <m>dx\,dz</m> situé sur un plan perpendiculaire
+                à l'axe des <m>y</m> étant en général <m>-K\,dx\,dz\frac{dv}{dy}</m>, et celle
+                qui à la superficie s'échappe dans l'air à travers ce même
+                rectangle étant <m>h\,dx\,dz\,v\,dt</m>, il est nécessaire que l'on ait
+                l'équation <m>hv + K\frac{dv}{dy} = 0</m>, lorsque <m>y = l</m> ou <m>= -l</m>. Enfin on
+                obtient pareillement l'équation déterminée <m>hv + K\frac{dv}{dz} = 0</m>,
+                qui est satisfaite lorsque <m>z = l</m> ou <m>= -l</m>.
+            </p>
+        </subsection>
+
+        <!-- Original: 130. -->
+        <subsection xml:id="ch2-art-130">
+            <title/>
+            <p>
+                La fonction cherchée, qui exprime le mouvement varié de
+                <!-- page 123 (PDF 155) -->
+                la chaleur dans l'intérieur d'un solide de forme cubique
+                doit donc être déterminée par les conditions suivantes<nbsp/>:
+            </p>
+            <p>
+                1<degree/> Elle satisfait à l'équation générale
+                <md>
+                    <mrow>\frac{dv}{dt} = \frac{K}{C.D}\left(\frac{d^2v}{dx^2} + \frac{d^2v}{dy^2} + \frac{d^2v}{dz^2}\right);</mrow>
+                </md>
+            </p>
+            <p>
+                2<degree/> Elle satisfait aux trois équations déterminées
+                <md>
+                    <mrow>hv + K\frac{dv}{dx} = 0,\ hv + K\frac{dv}{dy} = 0,\ hv + K\frac{dv}{dz} = 0,</mrow>
+                </md>
+                qui ont lieu lorsque <m>x = \pm l</m>, <m>y = \pm l</m>, <m>z = \pm l</m>;
+            </p>
+            <p>
+                3<degree/> Si, dans la fonction <m>v</m> qui contient <m>x, y, z, t</m>, on fait
+                <m>t = 0</m>, quelles que soient les valeurs de <m>x</m>, <m>y</m> et <m>z</m>, on doit
+                avoir, selon l'hypothèse, <m>v = A</m>, qui est la valeur initiale et
+                commune de la température.
+            </p>
+        </subsection>
+
+        <!-- Original: 131. -->
+        <subsection xml:id="ch2-art-131">
+            <title/>
+            <p>
+                L'équation à laquelle on est parvenu dans la question précédente,
+                représente le mouvement de la chaleur dans l'intérieur
+                de tous les solides. Quelle que soit en effet la forme
+                du corps, il est manifeste qu'en le décomposant en molécules
+                prismatiques, on obtiendra ce même résultat. On pourrait
+                donc se borner à démontrer ainsi l'équation de la propagation
+                de la chaleur. Mais afin de rendre plus complète l'exposition
+                des principes, et pour que l'on trouve rassemblés dans un
+                petit nombre d'articles consécutifs les théorêmes qui servent
+                à établir l'équation générale de la propagation dans l'intérieur
+                des solides, et celles qui se rapportent à l'état de la surface,
+                nous procéderons, dans les deux sections suivantes, à la recherche
+                de ces équations, indépendamment de toute question
+                particulière, et sans recourir aux propositions élémentaires
+                que nous avons expliquées dans l'introduction.
+            </p>
+        </subsection>
+    </section>
+
+    <!-- page 124 (PDF 156) -->
+    <!-- Original: SECTION VI. -->
+    <section xml:id="ch2-sec-6">
+        <title>Équation générale de la propagation de la Chaleur dans l'intérieur des solides</title>
+
+        <!-- Original: 132. -->
+        <subsection xml:id="ch2-art-132">
+            <title/>
+            <!-- Original: THÉORÈME I. -->
+            <theorem xml:id="ch2-theorem-1">
+                <title>I</title>
+                <statement>
+                    <p>
+                        Si les différents points d'une masse solide homogène, comprise
+                        entre six plans rectangulaires, ont des températures
+                        actuelles déterminées par l'équation linéaire
+                        <md>
+                            <mrow xml:id="ch2-eq-a-132">v = A - ax - by - cz \tag{a}</mrow>
+                        </md>
+                        et si les molécules placées à la surface extérieure sur les six
+                        plans qui terminent le prisme sont retenues, par une cause
+                        quelconque, à la température exprimée par l'équation (<xref ref="ch2-eq-a-132" text="custom">a</xref>);
+                        toutes les molécules situées dans l'intérieur de la masse conserveront
+                        d'elles-mêmes leur température actuelle, en sorte
+                        qu'il ne surviendra aucun changement dans l'état du prisme.
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                <m>v</m> désigne la température actuelle du point dont les coordonnées
+                sont <m>x, y, z</m>; <m>A, a, b, c</m>, sont des coëfficients
+                constants.
+            </p>
+            <p>
+                Pour démontrer cette proposition, considérons dans le
+                solide trois points quelconques <m>m\,M\,\mu</m>, placés sur une même
+                droite <m>m\mu</m>, que le point <m>M</m> divise en deux parties égales;
+                <!-- "point m" so printed (PDF 156) for the point whose coordinates are x, y, z, -->
+                <!-- the middle point M; the third point below is also printed m.                 -->
+                désignons par <m>x, y, z</m>, les coordonnées du point <m>m</m>, et par <m>v</m>
+                sa température, par <m>x+\alpha, y+\beta, z+\gamma</m> les coordonnées
+                du point <m>\mu</m>, et par <m>w</m> sa température, par <m>x-\alpha, y-\beta, z-\gamma</m>,
+                les coordonnées du point <m>m</m>, et par <m>u</m> sa température, on
+                aura
+                <!-- page 125 (PDF 157) -->
+                <md>
+                    <mrow>v = A - ax - by - cz,\ w = A - a(x+\alpha) - b(y+\beta) - c(z+\gamma)</mrow>
+                    <mrow>u = A - a(x-\alpha) - b(y-\beta) - c(z-\gamma),</mrow>
+                </md>
+                d'où l'on conclut
+                <!-- The a of the second "aα" is upright roman in the print (PDF 157). -->
+                <md>
+                    <mrow>v - w = a\alpha + b\beta + c\gamma, \text{ et } u - v = a\alpha + b\beta + c\gamma.</mrow>
+                </md>
+                Donc <m>v - w = u - v</m>.
+            </p>
+            <p>
+                Or la quantité de chaleur qu'un point reçoit d'un autre
+                dépend de la distance des deux points et de la différence de
+                leurs températures. Donc l'action du point <m>M</m> sur le point <m>\mu</m>
+                est égale à l'action de <m>m</m> sur <m>M</m>, ainsi le point <m>M</m> reçoit autant
+                de chaleur de <m>m</m> qu'il en envoie au point <m>\mu</m>.
+            </p>
+            <p>
+                On tirera la même conséquence quelles que soient la direction
+                et la grandeur de la ligne qui passerait par le point <m>M</m>,
+                et qu'il diviserait en deux parties égales. Donc il est impossible
+                que ce point change de température, car il reçoit de
+                toutes parts autant de chaleur qu'il en donne. Le même raisonnement
+                s'applique aux autres points; donc il ne pourra
+                survenir aucun changement dans l'état du solide.
+            </p>
+        </subsection>
+
+        <!-- Original: 133. -->
+        <subsection xml:id="ch2-art-133">
+            <title/>
+            <!-- Original: COROLLAIRE I. (set in roman type) -->
+            <corollary xml:id="ch2-corollary-1">
+                <title>I</title>
+                <statement>
+                    <p>
+                        Un solide étant compris entre deux plans infinis parallèles
+                        <m>A</m> et <m>B</m>, on suppose que la température actuelle de ses différents
+                        points est exprimé par l'équation <m>v = 1 - z</m>, et que
+                        les deux plans qui le terminent sont retenus par une cause
+                        quelconque, l'un <m>A</m> à la température 1, et l'autre <m>B</m> à la température
+                        0<nbsp/>: ce cas particulier sera donc compris dans le
+                        lemme précédent, en faisant <m>A = 1</m>, <m>a = 0</m>, <m>b = 0</m>, <m>c = 1</m>.
+                    </p>
+                </statement>
+            </corollary>
+        </subsection>
+
+        <!-- page 126 (PDF 158) -->
+        <!-- Original: 134. -->
+        <subsection xml:id="ch2-art-134">
+            <title/>
+            <!-- Original: COROLLAIRE II. (set in roman type, with one passage in italics) -->
+            <corollary xml:id="ch2-corollary-2">
+                <title>II</title>
+                <statement>
+                    <p>
+                        Si l'on se représente dans l'intérieur du même solide un
+                        plan <m>M</m> parallèle à ceux qui le terminent, on voit qu'il
+                        s'écoule à travers ce plan une certaine quantité de chaleur
+                        pendant l'unité de temps; car deux points très-voisins, tels
+                        que <m>m</m> et <m>n</m>, dont l'un est au-dessous du plan et l'autre au-dessus,
+                        sont inégalement échauffés; le premier, dont la température
+                        est plus élevée, doit donc envoyer au second, pendant
+                        chaque instant, une certaine quantité de chaleur qui,
+                        au reste, peut être fort petite, et même insensible, selon la
+                        nature du corps et la distance des deux molécules. Il en est
+                        de même de deux autres points quelconques séparés par le
+                        plan. Le plus échauffé envoie à l'autre une certaine quantité
+                        de chaleur, et la somme de ces actions partielles, ou de toutes
+                        les quantités de chaleur envoyées à travers le plan, compose
+                        un flux continuel dont la valeur ne change point, puisque
+                        toutes les molécules conservent leur température. Il est
+                        facile de prouver <em>que ce flux ou la quantité de chaleur qui
+                        traverse le plan <m>M</m> pendant l'unité de temps, équivaut à celle
+                        qui traverse, pendant le même temps, un autre plan <m>N</m> parallèle
+                        au premier</em>. En effet, la partie de la masse qui est
+                        comprise entre les deux surfaces <m>M</m> et <m>N</m>, recevra continuellement,
+                        à travers le plan <m>M</m>, autant de chaleur qu'elle en perd
+                        à travers le plan <m>N</m>. Si la quantité de chaleur qui, pénétrant
+                        au-delà du plan <m>M</m>, entre dans la partie de la masse que l'on
+                        considère, n'était point égale à celle qui en sort par la surface
+                        opposée <m>N</m>, le solide compris entre les deux surfaces
+                        acquérerait une nouvelle chaleur, ou perdrait une partie de
+                        <!-- page 127 (PDF 159) -->
+                        celle qu'il a, et ses températures ne seraient point constantes,
+                        ce qui est contraire au lemme précédent.
+                    </p>
+                </statement>
+            </corollary>
+        </subsection>
+
+        <!-- Original: 135. -->
+        <subsection xml:id="ch2-art-135">
+            <title/>
+            <p>
+                On prend pour mesure de la conducibilité spécifique d'une
+                substance donnée la quantité de chaleur qui, dans un solide
+                infini, formé de cette substance, et compris entre deux plans
+                parallèles, s'écoule pendant l'unité de temps à travers une
+                surface égale à l'unité, et prise sur un plan intermédiaire
+                quelconque, parallèle aux plans extérieurs dont la distance
+                est égale à l'unité de mesure, et dont l'un est entretenu à la
+                température 1, et l'autre à la température 0. On désigne par
+                le coëfficient <m>K</m>, ce flux constant de chaleur qui traverse
+                toute l'étendue du prisme, et qui est la mesure de la conducibilité.
+            </p>
+        </subsection>
+
+        <!-- Original: 136. -->
+        <subsection xml:id="ch2-art-136">
+            <title/>
+            <!-- Original: LEMME. -->
+            <lemma xml:id="ch2-lemma">
+                <statement>
+                    <p>
+                        Si l'on suppose que toutes les températures du solide dont
+                        il s'agit dans l'article précédent, sont multipliées par un
+                        nombre quelconque <m>g</m>, en sorte que l'équation des températures
+                        soit <m>v = g - gz</m>, au lieu d'être <m>v = 1 - z</m>, et si les
+                        deux plans extérieurs sont entretenus, l'un à la température <m>g</m>,
+                        et l'autre à la température 0, le flux constant de chaleur,
+                        dans cette seconde hypothèse, ou la quantité qui, pendant
+                        l'unité de temps traverse l'unité de surface prise sur un plan
+                        intermédiaire parallèle aux bases, est égale au produit du
+                        premier flux <m>K</m>, multiplié par <m>g</m>.
+                    </p>
+                </statement>
+            </lemma>
+            <p>
+                En effet, puisque toutes les températures ont été augmentées
+                dans le rapport d'un à <m>g</m>, les différences des températures
+                <!-- page 128 (PDF 160) -->
+                des deux points quelconques <m>m</m> et <m>\mu</m>, sont augmentées
+                dans le même rapport. Donc, suivant le principe
+                de la communication de la chaleur, il faut, pour connaître
+                la quantité de chaleur que <m>m</m> envoie à <m>\mu</m>, dans la seconde
+                hypothèse, multiplier par <m>g</m> la quantité que ce point <m>m</m> envoyait
+                à <m>\mu</m> dans la première. Il en serait de même des deux
+                autres points quelconques. Or, la quantité de chaleur qui
+                traverse un plan <m>M</m> résulte de la somme de toutes les actions
+                que les points <m>m\,m'\,m''\,m'''</m> etc., situés d'un même côté du
+                plan, exercent sur les points <m>\mu, \mu', \mu'', \mu'''</m>, etc., situés de l'autre
+                côté. Donc, si dans la première hypothèse le flux constant
+                est désigné par <m>K</m>, il sera égal à <m>gK</m>, lorsqu'on aura multiplié
+                toutes les températures par <m>g</m>.
+            </p>
+        </subsection>
+
+        <!-- Original: 137. -->
+        <subsection xml:id="ch2-art-137">
+            <title/>
+            <!-- Original: THÉORÈME II. -->
+            <theorem xml:id="ch2-theorem-2">
+                <title>II</title>
+                <statement>
+                    <p>
+                        Dans un prisme dont les températures constantes sont
+                        exprimées par l'équation <m>v = A - ax - by - cz</m>, et que
+                        terminent six plans rectangulaires dont tous les points sont
+                        entretenus aux températures déterminées par l'équation précédente,
+                        la quantité de chaleur qui, pendant l'unité de
+                        temps, traverse l'unité de surface prise sur un plan intermédiaire
+                        quelconque perpendiculaire aux <m>z</m>, est la même que
+                        le flux constant dans un solide de même substance, qui
+                        serait compris entre deux plans parallèles infinis, et pour
+                        lequel l'équation des températures constantes serait <m>v = c - cz</m>.
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                Pour le démontrer, considérons dans le prisme, et ensuite
+                dans le solide infini, deux points <m>m</m> et <m>\mu</m> extrêmement voisins
+                et séparés par le plan <m>M</m>, perpendiculaire à l'axe des <m>z</m>; <m>\mu</m> étant
+                au-dessus du plan, et <m>m</m> au-dessous (<em>Voy.</em> <xref ref="ch2-figure-4" text="custom"><em>fig.</em> 4</xref>.), choisissons
+                <!-- page 129 (PDF 161) -->
+                au-dessous du même plan un point <m>m'</m> tel que la
+                perpendiculaire abaissée du point <m>\mu</m> sur le plan soit aussi
+                perpendiculaire sur le milieu <m>h</m> de la distance <m>mm'</m>. Désignons
+                par <m>x, y, z+h</m> les coordonnées du point <m>\mu</m>, dont la température
+                est <m>w</m>, par <m>x-\alpha, y-\beta, z</m> les coordonnées de <m>m</m>,
+                dont la température est <m>v</m>, et par <m>x+\alpha, y+\beta, z</m> les coordonnées
+                de <m>m'</m> dont la température est <m>v'</m>.
+            </p>
+            <figure xml:id="ch2-figure-4">
+                <!-- Original: Fig. 4, Plate I (PDF 673), at the end of the volume -->
+                <caption/>
+                <image source="ch2-figure-4" width="40%">
+                    <description>
+                        <p>
+                            A long horizontal line, the trace of the plane <m>M</m>, lettered <m>M</m> at its right end.
+                            Above the middle of the line is a single point (the point <m>\mu</m> of the text). Below the
+                            line is a short horizontal segment with a point at each end (the points <m>m</m> and <m>m'</m>)
+                            and a short vertical stroke at its middle, under the point above the line. The plate is
+                            faint, and only the letter <m>M</m> can be read.
+                        </p>
+                    </description>
+                </image>
+            </figure>
+            <p>
+                L'action de <m>m</m> sur <m>\mu</m>, ou la quantité de chaleur que <m>m</m>
+                envoie à <m>\mu</m> pendant un certain temps, peut être exprimée
+                par <m>q(v - w)</m>. Le facteur <m>q</m> dépend de la distance <m>m\mu</m>, et
+                de la nature de la masse. L'action de <m>m'</m> sur <m>\mu</m> sera donc
+                exprimée par <m>q(v' - w)</m>; et le facteur <m>q</m> est le même que
+                dans l'expression précédente; donc la somme des deux
+                actions de <m>m</m> sur <m>\mu</m>, et de <m>m'</m> sur <m>\mu</m>, ou la quantité de chaleur
+                que <m>\mu</m> reçoit de <m>m</m> et de <m>m'</m>, est exprimée par
+                <md>
+                    <mrow>q(v - w + v' - w).</mrow>
+                </md>
+            </p>
+            <p>
+                Or, si les points <m>m, \mu, m'</m> appartiennent au prisme, on a
+                <md>
+                    <mrow>w = A - ax - by - c(z+h),\ v = A - a\overline{x-\alpha} - b\overline{y-\beta} - cz,</mrow>
+                </md>
+                <!-- The bar over x + α did not print; the group is set high (PDF 161). Supplied, as in the line above. -->
+                et <m>v' = A - a\overline{x+\alpha} - b\overline{y+\beta} - cz</m>; et si ces mêmes points
+                appartenaient au solide infini, on aurait, par hypothèse,
+                <md>
+                    <mrow>w = c - c\overline{z+h},\ v = c - cz, \text{ et } v' = c - cz.</mrow>
+                </md>
+                Dans le premier cas, on trouve
+                <md>
+                    <mrow>q(v - w + v' - w) = 2qch,</mrow>
+                </md>
+                et, dans le second cas, on a encore le même résultat. Donc
+                la quantité de chaleur que <m>\mu</m> reçoit de <m>m</m> et de <m>m'</m> dans la
+                première hypothèse, lorsque l'équation des températures
+                constantes est <m>v = A - ax - by - cz</m>, équivaut à la
+                <!-- page 130 (PDF 162) -->
+                quantité de chaleur que <m>\mu</m> reçoit de <m>m</m> et de <m>m'</m>, lorsque
+                l'équation des températures constantes est <m>v = c - cz</m>.
+            </p>
+            <p>
+                On tirerait la même conséquence par rapport à trois
+                autres points quelconques <m>m'\,\mu'\,m''</m>, pourvu que le second
+                <m>\mu'</m> fût placé à égale distance des deux autres, et que la hauteur
+                du triangle isoscèle <m>m'\,\mu'\,m''</m> fût parallèle aux <m>z</m>. Or, la
+                quantité de chaleur qui traverse un plan quelconque <m>M</m>
+                résulte de la somme des actions que tous les points <m>m, m'</m>,
+                <m>m'', m'''</m>, etc. situés d'un côté de ce plan, exercent sur tous
+                les points <m>\mu\,\mu'\,\mu''\,\mu'''</m>, etc. situés de l'autre côté<nbsp/>: donc le flux
+                constant qui, pendant l'unité de temps, traverse une partie
+                déterminée du plan <m>M</m> dans le solide infini, est égale à la
+                quantité de chaleur qui s'écoule dans le même temps à
+                travers la même portion du plan <m>M</m> dans le prisme dont les
+                températures sont exprimées par l'équation
+                <md>
+                    <mrow>v = A - ax - by - cz.</mrow>
+                </md>
+            </p>
+        </subsection>
+
+        <!-- Original: 138. -->
+        <subsection xml:id="ch2-art-138">
+            <title/>
+            <!-- Original: COROLLAIRE. (roman type, with the conclusions in italics) -->
+            <corollary xml:id="ch2-corollary-138">
+                <statement>
+                    <!-- "C K" so printed, with a capital C (PDF 162); the next sentence has c K. -->
+                    <p>
+                        Le flux a pour valeur <m>CK</m> dans le solide infini, lorsque
+                        la partie du plan qu'il traverse est l'unité de surface. <em>Il a
+                        donc aussi dans le prisme la même valeur</em> <m>cK</m> <em>ou</em> <m>-K\frac{dv}{dz}</m>.
+                    </p>
+                    <!-- "b k" so printed, with a lower-case k (PDF 162). -->
+                    <p>
+                        On prouve de la même manière <em>que le flux constant qui
+                        a lieu, pendant l'unité de temps, dans le même prisme à
+                        travers l'unité de surface sur un plan quelconque perpendiculaire
+                        aux</em> <m>y</m> <em>est égal à</em> <m>bk</m> <em>ou</em> <m>-K\frac{dv}{dy}</m>; <em>et que celui qui
+                        traverse le plan perpendiculaire aux</em> <m>x</m> <em>a pour valeur</em> <m>aK</m>
+                        <em>ou</em> <m>-K\frac{dv}{dx}</m>.
+                    </p>
+                </statement>
+            </corollary>
+        </subsection>
+
+        <!-- page 131 (PDF 163) -->
+        <!-- Original: 139. -->
+        <subsection xml:id="ch2-art-139">
+            <title/>
+            <p>
+                Les propositions que l'on a démontrées dans les articles
+                précédents s'appliquent aussi au cas où l'action instantanée
+                d'une molécule s'exercerait dans l'intérieur de la masse,
+                jusqu'à une distance appréciable. Il faut, dans ce cas, supposer
+                que la cause qui retient les tranches extérieures des
+                corps dans l'état exprimé par l'équation linéaire, affecte la
+                masse jusqu'à une profondeur finie. Toutes les observations
+                concourent à prouver que, dans les solides et les liquides,
+                la distance dont il s'agit est extrêmement petite.
+            </p>
+        </subsection>
+
+        <!-- Original: 140. -->
+        <subsection xml:id="ch2-art-140">
+            <title/>
+            <!-- Original: THÉORÈME III. (statement in roman type) -->
+            <theorem xml:id="ch2-theorem-3">
+                <title>III</title>
+                <statement>
+                    <p>
+                        Si les températures des points d'un solide sont exprimées
+                        par l'équation <m>v = f(x, y, z, t)</m>, dans laquelle <m>x, y, z</m>
+                        sont les coordonnées de la molécule dont la température est
+                        égale à <m>v</m> après le temps écoulé <m>t</m>; le flux de chaleur qui
+                        traverse une partie d'un plan tracé dans le solide, et perpendiculaire
+                        à l'un des trois axes, n'est plus constant; sa
+                        valeur est différente pour les différentes parties du plan, et
+                        elle varie aussi avec le temps. Cette quantité variable peut
+                        être déterminée par le calcul.
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                Soit <m>\omega</m> un cercle infiniment petit dont le centre coïncide
+                avec le point <m>m</m> du solide et dont le plan soit perpendiculaire
+                à la coordonnée verticale <m>z</m>; il s'écoulera pendant
+                l'instant <m>dt</m>, à travers ce cercle, une certaine quantité de
+                chaleur qui passera de la partie du solide inférieur au plan
+                du cercle, dans la partie supérieure. Ce flux se compose de
+                tous les rayons de chaleur qui partent d'un point inférieur,
+                et parviennent à un point supérieur, en traversant un point
+                <!-- page 132 (PDF 164) -->
+                de la petite surface <m>\omega</m>. Nous allons démontrer <em>que la valeur
+                du flux a pour expression</em> <m>-K\frac{dv}{dz}\,\omega\,dt</m>.
+            </p>
+            <p>
+                Désignons par <m>x'\,y'\,z'</m> les coordonnées du point <m>m</m> dont la
+                température est <m>v'</m>; et supposons que l'on rapporte toutes
+                les autres molécules à ce point <m>m</m> choisi pour l'origine de
+                trois nouveaux axes parallèles aux précédents; soient <m>\xi, \eta, \zeta</m>,
+                les trois coordonnées d'un point rapporté à l'origine <m>m</m>;
+                on aura, pour exprimer la température actuelle <m>w</m> d'une
+                molécule infiniment voisine de <m>m</m>, l'équation linéaire
+                <md>
+                    <mrow>w = v' + \xi\frac{dv'}{dx} + \eta\frac{dv'}{dy} + \zeta\frac{dv'}{dz}.</mrow>
+                </md>
+                Les coëfficients <m>v', \frac{dv'}{dx}, \frac{dv'}{dy}, \frac{dv'}{dz}</m> sont les valeurs que l'on
+                trouve, en substituant dans les fonctions <m>v, \frac{dv}{dx}, \frac{dv}{dy}, \frac{dv}{dz}</m>,
+                aux variables <m>x, y, z</m>, les quantités constantes <m>x', y', z'</m>, qui
+                mesurent les distances du point <m>m</m> aux trois premiers axes
+                des <m>x</m>, des <m>y</m>, des <m>z</m>.
+            </p>
+            <p>
+                Supposons maintenant que le même point <m>m</m> soit aussi
+                une molécule intérieure d'un prisme rectangulaire compris
+                entre six plans perpendiculaires aux trois axes dont <m>m</m> est
+                l'origine; que la température actuelle <m>w</m> de chaque molécule
+                de ce prisme, dont les dimensions sont finies, soit exprimée
+                par l'équation linéaire <m>w = A + a\xi + b\eta + c\zeta</m>, et que les
+                six faces qui terminent le prisme soient retenues aux températures
+                fixes que cette dernière équation leur assigne.
+                L'état des molécules intérieures sera aussi permanent, et il
+                s'écoulera pendant l'instant <m>dt</m>, à travers le cercle <m>\omega</m>, une
+                <!-- "k c" so printed, with a lower-case k (PDF 164). -->
+                quantité de chaleur que mesure l'expression <m>-kc\omega\,dt</m>.
+            </p>
+            <!-- page 133 (PDF 165) -->
+            <p>
+                <!-- "a, b, c" so printed (PDF 165), for the four quantities that follow. -->
+                Cela posé, si l'on prend pour les valeurs des constantes
+                <m>a, b, c</m>, les quantités <m>v', \frac{dv'}{dx}, \frac{dv'}{dy}, \frac{dv'}{dz}</m>, l'état fixe du prisme
+                sera exprimé par l'équation
+                <md>
+                    <mrow>w = v' + \frac{dv'}{dx}\,\xi + \frac{dv'}{dy}\,\eta + \frac{dv'}{dz}\,\zeta.</mrow>
+                </md>
+                Ainsi les molécules infiniment voisines du point <m>m</m> auront,
+                pendant l'instant <m>dt</m>, la même température actuelle dans le
+                solide dont l'état est variable, et dans le prisme dont l'état
+                est constant. Donc le flux qui a lieu au point <m>m</m> pendant
+                l'instant <m>dt</m>, à travers le cercle infiniment petit <m>\omega</m>, est le
+                même dans l'un et l'autre solide<nbsp/>: donc il est exprimé par
+                <m>-K\frac{dv'}{dz}\,\omega\,dt</m>.
+            </p>
+            <p>
+                On en conclut la proposition suivante<nbsp/>:
+            </p>
+            <!-- Original: an unheaded statement, its first part in italics, the rest ("c'est-à-dire ...") in roman. -->
+            <proposition xml:id="ch2-proposition-140">
+                <statement>
+                    <p>
+                        Si dans un solide dont les températures intérieures varient
+                        avec le temps, en vertu de l'action des molécules, on trace
+                        une ligne droite quelconque, et que l'on élève (voy. <xref ref="ch2-figure-5" text="custom">fig. 5</xref>),
+                        aux différents points de cette ligne, les ordonnées <m>pm</m> d'une
+                        courbe plane égales aux températures de ces points prises au
+                        même instant; le flux de chaleur, en chaque point <m>p</m> de la
+                        droite, sera proportionnel à la tangente de l'angle <m>\alpha</m> que
+                        fait l'élément de la courbe avec la parallèle aux abaisses;
+                        c'est-à-dire que si l'on plaçait au point <m>p</m> le centre d'un
+                        cercle infiniment petit <m>\omega</m>, perpendiculaire à la ligne, la
+                        quantité de chaleur écoulée pendant un instant <m>dt</m>, à travers
+                        ce cercle, dans le sens suivant lequel les abaisses <m>ap</m> croissent,
+                        aurait pour mesure le produit de quatre facteurs qui
+                        sont la tangente de l'angle <m>\alpha</m>, un coëfficient constant <m>K</m>,
+                        l'aire <m>\omega</m> du cercle, et la durée <m>dt</m> de l'instant.
+                    </p>
+                </statement>
+            </proposition>
+            <figure xml:id="ch2-figure-5">
+                <!-- Original: Fig. 5, Plate I (PDF 673), at the end of the volume -->
+                <caption/>
+                <image source="ch2-figure-5" width="40%">
+                    <description>
+                        <p>
+                            A plane curve drawn over a straight line, with ordinates such as <m>pm</m> giving the
+                            temperatures of the points of the line; the angle <m>\alpha</m> is the angle that an element of
+                            the curve makes with the line. In the scan the plate is almost blank here: a faint arc,
+                            a short stroke near the top, the letter <m>\alpha</m> at the upper right, and a few specks are
+                            all that can be seen.
+                        </p>
+                    </description>
+                </image>
+            </figure>
+        </subsection>
+
+        <!-- page 134 (PDF 166) -->
+        <!-- Original: 141. -->
+        <subsection xml:id="ch2-art-141">
+            <title/>
+            <!-- Original: COROLLAIRE. (roman type; its last paragraph in italics) -->
+            <corollary xml:id="ch2-corollary-141">
+                <statement>
+                    <p>
+                        Si l'on représente par <m>\varepsilon</m> l'abaisse de cette courbe ou la
+                        distance d'un point <m>p</m> de la droite à un point fixe <m>o</m>; et par
+                        <m>v</m> l'ordonnée qui représente la température du point <m>p</m>;
+                        <m>v</m> variera avec la distance <m>\varepsilon</m> et sera une certaine fonction <m>f\varepsilon</m>
+                        de cette distance; la quantité de chaleur qui s'écoulerait à
+                        travers le cercle <m>\omega</m>, placé au point <m>p</m> perpendiculairement à
+                        la ligne, sera <m>-K\frac{dv}{d\varepsilon}\,\omega\,dt</m>, ou <m>-Kf'(\varepsilon)\,\omega\,dt</m>, en désignant
+                        par <m>f'(\varepsilon)</m> la fonction <m>\frac{df(\varepsilon)}{d\varepsilon}</m>.
+                    </p>
+                    <p>
+                        Nous donnerons à ce résultat l'expression suivante, qui
+                        facilite les applications.
+                    </p>
+                    <p>
+                        <em>Pour connaître le flux actuel de la chaleur en un point</em> <m>p</m>
+                        <em>d'une droite tracée dans un solide, dont les températures
+                        varient par l'action des molécules, il faut diviser la différence
+                        des températures de deux points infiniment voisins du
+                        point</em> <m>p</m> <em>par la distance de ces points. Le flux est proportionnel
+                        au quotient.</em>
+                    </p>
+                </statement>
+            </corollary>
+        </subsection>
+
+        <!-- Original: 142. -->
+        <subsection xml:id="ch2-art-142">
+            <title/>
+            <!-- Original: THÉORÈME IV. (first sentence in roman, the rest in italics) -->
+            <theorem xml:id="ch2-theorem-4">
+                <title>IV</title>
+                <statement>
+                    <p>
+                        Il est facile de déduire des théorêmes précédents les
+                        équations générales de la propagation de la chaleur.
+                    </p>
+                    <p>
+                        Supposons que les différents points d'un solide homogène
+                        d'une forme quelconque, aient reçu des températures initiales
+                        qui varient successivement par l'effet de l'action mutuelle
+                        des molécules, et que l'équation <m>v = f(x, y, z, t)</m>
+                        représente les états successifs du solide, on va démontrer que
+                        la fonction <m>v</m> de quatre variables satisfait nécessairement
+                        à l'équation
+                        <!-- page 135 (PDF 167) -->
+                        <!-- Faint print (PDF 167): the exponents 2 are barely visible. -->
+                        <md>
+                            <mrow>\frac{dv}{dt} = \frac{K}{C.D}\left(\frac{d^2v}{dx^2} + \frac{d^2v}{dy^2} + \frac{d^2v}{dz^2}\right).</mrow>
+                        </md>
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                En effet, considérons le mouvement de la chaleur dans
+                une molécule comprise entre six plans perpendiculaires
+                aux axes des <m>x</m>, des <m>y</m>, et des <m>z</m>; les trois premiers de ces
+                plans passent par le point <m>m</m>, dont les coordonnées sont
+                <m>x, y, z</m>, et les trois autres passent par le point <m>m'</m>, dont les
+                coordonnées sont <m>x+dx, y+dy, z+dz</m>.
+            </p>
+            <p>
+                La molécule reçoit pendant l'instant <m>dt</m>, à travers le
+                rectangle inférieur <m>dx\,dy</m>, qui passe par le point <m>m</m>, une
+                quantité de chaleur égale à <m>-K\,dx\,dy\frac{dv}{dz}\,dt</m>. Pour connaître
+                la quantité qui sort de la molécule par la face opposée,
+                il suffit de changer dans l'expression précédente <m>z</m> en <m>z+dz</m>,
+                c'est-à-dire d'ajouter à cette expression sa propre différentielle
+                prise par rapport à <m>z</m> seulement; on aura donc
+                <md>
+                    <mrow>-K\,dx.dy\frac{dv}{dz}\,dt - K\,dx.dy\,\frac{d\left(\frac{dv}{dz}\right)}{dz}\,dz\,dt</mrow>
+                </md>
+                pour la valeur de la quantité qui sort à travers le rectangle
+                supérieur. La même molécule reçoit encore à travers le premier
+                rectangle <m>dx\,dz</m> qui passe par le point <m>m</m>, une quantité
+                de chaleur égale à <m>-K\frac{dv}{dy}\,dx.dz.dt</m>; et si l'on ajoute
+                à cette expression sa propre différentielle prise par rapport
+                à <m>y</m> seulement, on trouve que la quantité qui sort à travers
+                la face opposée <m>dx\,dz</m>, a pour expression
+                <md>
+                    <mrow>-K\frac{dv}{dy}\,dx\,dz\,dt - K\,\frac{d\left(\frac{dv}{dy}\right)}{dy}\,dy\,dx\,dz\,dt.</mrow>
+                </md>
+            </p>
+            <!-- page 136 (PDF 168) -->
+            <p>
+                Enfin cette molécule reçoit, par le premier rectangle <m>dy\,dz</m>
+                une quantité de chaleur égale à <m>-K\frac{dv}{dx}.dy\,dz\,dt</m>, et ce
+                qu'elle perd à travers le rectangle opposé, qui passe par <m>m'</m>,
+                a pour expression
+                <md>
+                    <mrow>-K\frac{dv}{dx}\,dy\,dz\,dt - K\,\frac{d\left(\frac{dv}{dx}\right)}{dx}\,dx\,dy\,dz\,dt.</mrow>
+                </md>
+            </p>
+            <p>
+                Il faut maintenant prendre la somme des quantités de
+                chaleur que la molécule reçoit, et en retrancher la somme
+                de celles qu'elle perd. On voit par-là qu'il s'accumule durant
+                l'instant <m>dt</m> dans l'intérieur de cette molécule, une quantité
+                totale de chaleur égale à <m>K\left(\frac{d^2v}{dx^2} + \frac{d^2v}{dy^2} + \frac{d^2v}{dz^2}\right)dx\,dy\,dz\,dt</m>.
+                Il ne s'agit plus que de connaître quel est l'accroissement de
+                température qui doit résulter de cette addition de chaleur.
+            </p>
+            <p>
+                <m>D</m> étant la densité du solide, ou le poids de l'unité de
+                volume, et <m>C</m> la capacité spécifique, ou la quantité de chaleur
+                qui élève l'unité de poids de la température 0 à la température
+                1; le produit <m>C.D\,dx\,dy\,dz</m> exprime combien il faut
+                de chaleur pour élever de 0 à 1 la molécule dont le volume
+                est <m>dx\,dy\,dz</m>. Donc en divisant par ce produit la nouvelle
+                quantité de chaleur que la molécule vient d'acquérir, on
+                aura son accroissement de température. On obtient ainsi
+                l'équation générale
+                <md>
+                    <mrow xml:id="ch2-eq-A">\frac{dv}{dt} = \frac{K}{C.D}\left\{\frac{d^2v}{dx^2} + \frac{d^2v}{dy^2} + \frac{d^2v}{dz^2}\right\} \tag{A}</mrow>
+                </md>
+                qui est celle de la propagation de la chaleur dans l'intérieur
+                de tous les corps solides.
+            </p>
+        </subsection>
+
+        <!-- page 137 (PDF 169) -->
+        <!-- Original: 143. -->
+        <subsection xml:id="ch2-art-143">
+            <title/>
+            <p>
+                Indépendamment de cette équation, le système des températures
+                est souvent assujéti à plusieurs conditions déterminées,
+                <!-- After "générale" the page shows a point (PDF 169), a comma whose tail did not print. -->
+                dont on ne peut donner une expression générale,
+                puisqu'elles dépendent de l'espèce de la question.
+            </p>
+            <p>
+                Si la masse dans laquelle la chaleur se propage a des dimensions
+                finies, et si la superficie est retenue par une cause
+                spéciale dans un état donné; par exemple, si tous ses points
+                conservent, en vertu de cette cause, la température constante
+                0, on aura, en désignant la fonction inconnue <m>v</m> par
+                <m>\varphi(x,y,z,t)</m>, l'équation de condition <m>\varphi(x,y,z,t) = 0</m>; il
+                est nécessaire qu'elle soit satisfaite pour toutes les valeurs
+                <!-- "extétérieure" so printed (exté-/térieure across the line break, PDF 169). -->
+                de <m>x, y, z</m>, qui appartiennent aux points de la surface extétérieure,
+                et pour une valeur quelconque de <m>t</m>.
+            </p>
+            <p>
+                De plus, si l'on suppose que les températures initiales du
+                corps sont exprimées par la fonction connue <m>F(x,y,z)</m>,
+                on a aussi l'équation <m>\varphi(x,y,z,0) = F(x,y,z)</m>; la condition
+                exprimée par cette équation doit être remplie pour
+                les valeurs des coordonnées <m>x, y, z</m>, qui conviennent à un
+                point quelconque du solide.
+            </p>
+        </subsection>
+
+        <!-- Original: 144. -->
+        <subsection xml:id="ch2-art-144">
+            <title/>
+            <p>
+                Au lieu d'assujétir la surface du corps à une température
+                constante, on peut supposer que cette température n'est pas
+                la même pour les différents points de la surface, et qu'elle
+                varie avec le temps suivant une loi donnée; c'est ce qui a
+                lieu dans la question des températures terrestres. Dans ce
+                cas l'équation relative à la surface, contient la variable <m>t</m>.
+            </p>
+        </subsection>
+
+        <!-- Original: 145. -->
+        <subsection xml:id="ch2-art-145">
+            <title/>
+            <p>
+                Pour examiner en elle-même, et sous un point de vue
+                très-général, la question de la propagation de la chaleur, il
+                <!-- page 138 (PDF 170) -->
+                faut supposer que le solide, dont l'état initial est donné, a
+                toutes ses dimensions infinies; alors aucune condition spéciale
+                ne trouble la diffusion de la chaleur, et la loi à laquelle
+                ce principe est soumis, devient plus manifeste<nbsp/>: elle
+                est exprimée par l'équation générale
+                <!-- The first denominator is printed dz² (PDF 170, zoomed at 850 dpi), like the third. -->
+                <md>
+                    <mrow>\frac{dv}{dt} = \frac{K}{C.D}\left(\frac{d^2v}{dz^2} + \frac{d^2v}{dy^2} + \frac{d^2v}{dz^2}\right),</mrow>
+                </md>
+                à laquelle il faut joindre celle qui se rapporte à l'état initial
+                et arbitraire du solide.
+            </p>
+            <p>
+                Supposons que la température initiale d'une molécule,
+                dont les coordonnées sont <m>x, y, z</m>, soit une fonction connue
+                <m>F(x,y,z)</m>, et désignons la valeur inconnue <m>v</m> par <m>\varphi(x,y,z,t)</m>,
+                on aura l'équation déterminée <m>\varphi(x,y,z,0) = F(x,y,z)</m>;
+                ainsi la question est réduite à intégrer l'équation générale (<xref ref="ch2-eq-A" text="custom">A</xref>)
+                ensorte qu'elle convienne, lorsque le temps est nul, avec
+                l'équation qui contient la fonction arbitraire <m>F</m>.
+            </p>
+        </subsection>
+    </section>
+
+    <!-- Original: SECTION VII. -->
+    <section xml:id="ch2-sec-7">
+        <title>Équation générale relative à la surface</title>
+
+        <!-- Original: 146. -->
+        <subsection xml:id="ch2-art-146">
+            <title/>
+            <p>
+                Si le solide a une forme déterminée, et si la chaleur primitive
+                se dissipe successivement dans l'air atmosphérique
+                entretenu à une température constante, il faut ajouter à
+                l'équation générale (<xref ref="ch2-eq-A" text="custom">A</xref>) et à celle qui représente l'état initial,
+                une troisième condition relative à l'état de la surface. Nous
+                allons examiner dans les articles suivants, la nature de l'équation
+                qui exprime cette dernière condition.
+            </p>
+            <!-- page 139 (PDF 171) -->
+            <p>
+                Considérons l'état variable d'un solide dont la chaleur se
+                dissipe dans l'air, entretenu à une température fixe 0. Soit <m>\omega</m>
+                une partie infiniment petite de la surface extérieure, et <m>\mu</m> un
+                point de <m>\omega</m>, par lequel on fait passer une normale à la surface;
+                les différents points de cette ligne ont au même instant
+                des températures différentes.
+            </p>
+            <p>
+                Soient <m>v</m> la température actuelle du point <m>\mu</m>, prise pour
+                un instant déterminé, et <m>w</m> la température correspondante
+                d'un point <m>\nu</m> du solide pris sur la normale, et distant du
+                point <m>\mu</m> d'une quantité infiniment petite <m>\alpha</m>. Désignons par
+                <m>x, y, z</m>, les coordonnées du point <m>\mu</m>, et par
+                <md>
+                    <mrow>x + \delta x,\ y + \delta y,\ z + \delta z,</mrow>
+                </md>
+                celles du point <m>\nu</m>; soient <m>f(x,y,z) = 0</m> l'équation connue
+                de la surface du solide, et <m>v = \varphi(x, y, z, t)</m> l'équation générale
+                qui doit donner la valeur de <m>v</m> en fonction des quatre
+                variables <m>x, y, z, t</m>. En différentiant l'équation <m>f(x,y,z) = 0</m>,
+                on aura <m>m\,dx + n\,dy + p\,dz = 0</m>; <m>m, n, p</m> sont des fonctions
+                de <m>x, y, z</m>.
+            </p>
+            <p>
+                Il résulte du corollaire énoncé dans l'<xref ref="ch2-art-141" text="custom">article 141</xref>, que le
+                flux, dans le sens de la normale, ou la quantité de chaleur
+                qui traverserait pendant l'instant <m>dt</m> la surface <m>\omega</m>, si on la
+                plaçait en un point quelconque de cette ligne, perpendiculairement
+                à sa direction, est proportionnelle au quotient
+                que l'on obtient en divisant la différence de température de
+                deux points infiniment voisins par leur distance. Donc l'expression
+                de ce flux à l'extrémité de la normale est
+                <md>
+                    <mrow>-K\frac{w - v}{\alpha}\,\omega\,dt;</mrow>
+                </md>
+                <m>K</m> désignant la conducibilité spécifique de la masse. D'un
+                <!-- page 140 (PDF 172) -->
+                autre côté la surface <m>\omega</m> laisse échapper dans l'air, pendant
+                <!-- "égale a", without the accent, so printed (PDF 172). -->
+                l'instant <m>dt</m>, une quantité de chaleur égale a <m>hv\omega\,dt</m>; <m>h</m> étant
+                la conducibilité relative à l'air atmosphérique. Ainsi le flux
+                de chaleur à l'extrémité de la normale a deux expressions
+                <!-- The lower-case k here and in art. 147 is so printed (PDF 172). -->
+                différentes, savoir<nbsp/>: <m>hv\omega\,dt</m> et <m>-k\frac{w - v}{\alpha}\,\omega\,dt</m>; donc ces deux
+                quantités sont égales; et c'est en exprimant cette égalité,
+                que l'on introduira dans le calcul la condition relative à la
+                surface.
+            </p>
+        </subsection>
+
+        <!-- Original: 147. -->
+        <subsection xml:id="ch2-art-147">
+            <title/>
+            <p>
+                On a <m>w = v + \delta v = v + \frac{dv}{dx}\,\delta x + \frac{dv}{dy}\,\delta y + \frac{dv}{dz}\,\delta z</m>. Or, il
+                suit des principes de la géométrie, que les coordonnées
+                <!-- "d z" so printed (PDF 172), after δx, δy. -->
+                <m>\delta x, \delta y, dz</m>, qui fixent la position du point <m>\nu</m> de la normale
+                par rapport au point <m>\mu</m>, satisfont aux conditions suivantes<nbsp/>:
+                <md>
+                    <mrow>p\,\delta x = m\,\delta z,\ p\,\delta y = n\,\delta z.</mrow>
+                </md>
+                On a donc
+                <md>
+                    <mrow>w - v = \frac{1}{p}\left(m\frac{dv}{dx} + n\frac{dv}{dy} + p\frac{dv}{dz}\right)\delta z:</mrow>
+                </md>
+                on a aussi
+                <md>
+                    <mrow>\alpha = \sqrt{\delta x^2 + \delta y^2 + \delta z^2} = \frac{1}{p}\left(m^2 + n^2 + p^2\right)^{\frac{1}{2}}\delta z,</mrow>
+                </md>
+                ou <m>\alpha = \frac{q}{p}\,\delta z</m>, en désignant par <m>q</m> la quantité
+                <md>
+                    <mrow>\left(m^2 + n^2 + p^2\right)^{\frac{1}{2}};</mrow>
+                </md>
+                donc
+                <md>
+                    <mrow>\frac{w - v}{\alpha} = \left(m\frac{dv}{dx} + n\frac{dv}{dy} + p\frac{dv}{dz}\right)\frac{1}{q}:</mrow>
+                </md>
+                par conséquent l'égalité
+                <md>
+                    <mrow>hv\omega\,dt = -k\left(\frac{w - v}{\alpha}\right)\omega\,dt</mrow>
+                </md>
+                <!-- page 141 (PDF 173) -->
+                devient la suivante
+                <md>
+                    <mrow xml:id="ch2-eq-B">m\frac{dv}{dx} + n\frac{dv}{dy} + p\frac{dv}{dz} + \frac{h}{k}\,vq = 0. \tag{B}</mrow>
+                </md>
+            </p>
+            <p>
+                Cette équation est déterminée et ne s'applique qu'aux points
+                de la surface; elle est celle que l'on doit ajouter à l'équation
+                générale de la propagation de la chaleur (<xref ref="ch2-eq-A" text="custom">A</xref>), et à la condition
+                qui détermine l'état initial du solide; <m>m, n, p, q</m>, sont
+                des fonctions connues des coordonnées des points de la
+                surface.
+            </p>
+        </subsection>
+
+        <!-- Original: 148. -->
+        <subsection xml:id="ch2-art-148">
+            <title/>
+            <p>
+                L'équation <xref ref="ch2-eq-B" text="custom">B</xref> signifie en général que le décroissement de
+                la température, dans le sens de la normale, à l'extrémité du
+                solide, est tel que la quantité de chaleur qui tend à sortir
+                en vertu de l'action des molécules, équivaut toujours à celle
+                que le corps doit perdre dans le milieu.
+            </p>
+            <p>
+                On pourrait concevoir que la masse du solide est prolongée,
+                en sorte que la surface au lieu d'être exposée à l'air,
+                appartient à-la-fois au corps qu'elle termine, et à une enveloppe
+                solide qui le contient. Si, dans cette hypothèse, une
+                cause quelconque réglait à chaque instant le décroissement
+                des températures dans l'enveloppe solide, et la déterminait
+                de manière que la condition exprimée par l'équation <xref ref="ch2-eq-B" text="custom">B</xref>, fût
+                toujours satisfaite, l'action de l'enveloppe tiendrait lieu de
+                celle de l'air, et le mouvement de la chaleur serait le même
+                dans l'un et l'autre cas<nbsp/>: on peut donc supposer que cette
+                cause existe, et déterminer, dans cette hypothèse, l'état
+                variable du solide; c'est ce que l'on fait en employant les
+                deux équations <xref ref="ch2-eq-A" text="custom">A</xref> et <xref ref="ch2-eq-B" text="custom">B</xref>.
+            </p>
+            <p>
+                On voit par-là comment l'interruption de la masse et
+                <!-- page 142 (PDF 174) -->
+                l'action du milieu, troublent la diffusion de la chaleur en
+                l'assujétissant à une condition accidentelle.
+            </p>
+        </subsection>
+
+        <!-- Original: 149. -->
+        <subsection xml:id="ch2-art-149">
+            <title/>
+            <p>
+                On peut aussi considérer sous un autre point de vue cette
+                équation (<xref ref="ch2-eq-B" text="custom">B</xref>), qui se rapporte à l'état de la surface; il
+                faut auparavant déduire une conséquence remarquable du
+                <xref ref="ch2-theorem-3" text="custom">théorême III</xref> (<xref ref="ch2-art-140" text="custom">art. 140</xref>). Nous conserverons la construction
+                rapportée dans le corollaire du même théorême (<xref ref="ch2-art-141" text="custom">art. 141</xref>).
+                Soient <m>x, y, z</m> les coordonnées du point <m>p</m> et
+                <md>
+                    <mrow>x + \delta x,\ y + \delta y,\ z + \delta z,</mrow>
+                </md>
+                celles d'un point <m>q</m> infiniment voisin de <m>p</m>, et marqué sur
+                la droite dont il s'agit; désignons par <m>v</m> et <m>w</m> les températures
+                des deux points <m>p</m> et <m>q</m> prises pour le même instant,
+                on aura
+                <md>
+                    <mrow>w = v + \delta v = v + \frac{dv}{dx}\,\delta x + \frac{dv}{dy}\,\delta y + \frac{dv}{dz}\,\delta z;</mrow>
+                </md>
+                donc le quotient
+                <!-- The second term's denominator is printed dx (PDF 174). -->
+                <md>
+                    <mrow>\frac{\delta v}{\delta\varepsilon} = \frac{dv}{dx}\,\frac{\delta x}{\delta\varepsilon} + \frac{dv}{dx}\,\frac{\delta y}{\delta\varepsilon} + \frac{dv}{dz}\,\frac{\delta z}{\delta\varepsilon} \text{ et } \delta\varepsilon = \sqrt{\delta x^2 + \delta y^2 + \delta z^2};</mrow>
+                </md>
+                <!-- "point m" so printed (PDF 174), for the point p. -->
+                ainsi la quantité de chaleur qui s'écoule à travers la surface
+                <m>\omega</m> placée au point <m>m</m>, perpendiculairement à la droite, est
+                <md>
+                    <mrow>-K\omega\,dt\left\{\frac{dv}{dx}.\frac{\delta x}{\delta\varepsilon} + \frac{dv}{dy}.\frac{\delta y}{\delta\varepsilon} + \frac{dv}{dz}.\frac{\delta z}{\delta\varepsilon}\right\}.</mrow>
+                </md>
+            </p>
+            <p>
+                <!-- The lower-case k of this and the next two terms is so printed (PDF 174-175). -->
+                Le premier terme est le produit de <m>-k\frac{dv}{dx}</m> par <m>dt</m> et par
+                <m>\omega\frac{\delta x}{\delta\varepsilon}</m>. Cette dernière quantité est, d'après les principes de la
+                géométrie, l'aire de la projection de <m>\omega</m> sur le plan des <m>y</m> et <m>z</m>;
+                <!-- page 143 (PDF 175) -->
+                ainsi le produit représente la quantité de chaleur qui s'écoulerait
+                à travers l'aire de la projection, si on la plaçait au
+                point <m>p</m>, perpendiculairement à l'axe des <m>x</m>.
+            </p>
+            <p>
+                Le second terme <m>-k\frac{dv}{dy}\,\omega\frac{\delta y}{\delta\varepsilon}\,dt</m> représente la quantité
+                de chaleur qui traverserait la projection de <m>\omega</m>, faite sur le
+                plan des <m>x</m> et <m>z</m>, si on plaçait cette projection au point <m>p</m>,
+                parallèlement à elle-même.
+            </p>
+            <p>
+                Enfin le troisième terme <m>-k\frac{dv}{dz}\,\omega\frac{\delta z}{\delta\varepsilon}\,dt</m> représente la
+                quantité de chaleur qui s'écoulerait pendant l'instant <m>dt</m>, à
+                travers la projection de <m>\omega</m> sur le plan des <m>x</m> et <m>y</m>, si l'on plaçait
+                cette projection au point <m>p</m>, perpendiculairement à la coordonnée
+                <m>z</m>.
+            </p>
+            <p>
+                On voit par-là <em>que la quantité de chaleur qui s'écoule à
+                travers chaque partie infiniment petite d'une surface tracée
+                dans l'intérieur du solide, peut toujours être décomposée
+                en trois autres, qui pénètrent les trois projections orthogonales
+                de la surface, selon des directions perpendiculaires
+                aux plans des projections</em>. Ce résultat donne naissance à
+                des propriétés analogues à celles que l'on remarque dans
+                la théorie des forces.
+            </p>
+        </subsection>
+
+        <!-- Original: 150. -->
+        <subsection xml:id="ch2-art-150">
+            <title/>
+            <p>
+                La quantité de chaleur qui s'écoule à travers une surface
+                plane, infiniment petite <m>\omega</m>, donnée de figure et de position,
+                étant équivalente à celle qui traverserait ses trois projections
+                orthogonales, il s'ensuit que, si l'on conçoit dans l'intérieur
+                du solide un élément d'une figure quelconque, les quantités
+                de chaleur qui pénètrent dans ce polyèdre par ses différentes
+                faces, se compensent réciproquement<nbsp/>: ou plus exactement,
+                <!-- page 144 (PDF 176) -->
+                la somme des termes du premier ordre, qui entrent
+                dans l'expression de ces quantités de chaleur reçues par la
+                molécule, est zéro; ensorte que la chaleur qui s'y accumule
+                en effet, et fait varier sa température, ne peut être exprimée
+                que par des termes infiniment plus petits que ceux du premier
+                ordre.
+            </p>
+            <p>
+                On voit distinctement ce résultat lorsqu'on établit l'équation
+                générale (<xref ref="ch2-eq-A" text="custom">A</xref>), en considérant le mouvement de la chaleur
+                dans une molécule prismatique (articles <xref ref="ch2-art-127" text="custom">127</xref> et <xref ref="ch2-art-142" text="custom">142</xref>); on le
+                démontre encore pour une molécule d'une figure quelconque,
+                en substituant à la chaleur reçue par chaque face,
+                celle que recevraient ses trois projections.
+            </p>
+            <p>
+                Il est d'ailleurs nécessaire que cela soit ainsi<nbsp/>: car, si une
+                des molécules du solide acquérait pendant chaque instant
+                une quantité de chaleur exprimée par un terme du premier
+                ordre, la variation de sa température serait infiniment plus
+                grande que celle des autres molécules, c'est-à-dire, que
+                pendant chaque instant infiniment petit, sa température augmenterait
+                ou diminuerait d'une quantité finie; ce qui est
+                contraire à l'expérience.
+            </p>
+        </subsection>
+
+        <!-- Original: 151. -->
+        <subsection xml:id="ch2-art-151">
+            <title/>
+            <p>
+                Nous allons appliquer cette remarque à une molécule
+                placée à la surface extérieure du solide.
+            </p>
+            <p>
+                Par un point <m>a</m> (<em>voy.</em> <xref ref="ch2-figure-6" text="custom">fig. 6</xref>), pris sur le plan des <m>x</m> et
+                <m>y</m>, menons deux plans perpendiculaires, l'un à l'axe des
+                <m>x</m>, l'autre à l'axe des <m>y</m>. Par un autre point <m>b</m> du même
+                plan, infiniment voisin de <m>a</m>, menons aussi deux plans
+                parallèles aux deux précédents; les ordonnées <m>z</m>, élevées
+                aux points <m>a, b, c, d</m>, jusqu'à la surface extérieure du
+                solide, marqueront sur cette surface quatre points <m>a', b', c', d'</m>,
+                <!-- page 145 (PDF 177) -->
+                <!-- "arètes" so printed (PDF 177). -->
+                et seront les arètes d'un prisme tronqué, dont la base est
+                le rectangle <m>abcd</m>. Si par le point <m>a'</m>, qui désigne le moins
+                élevé des quatre points <m>a', b', c', d'</m> on fait passer un plan
+                parallèle à celui des <m>x</m> et <m>y</m>, on retranchera du prisme tronqué
+                une molécule, dont une des faces, savoir<nbsp/>: <m>a'\,b'\,c'\,d'</m> se
+                confond avec la superficie du solide. Les valeurs des quatre
+                ordonnées <m>aa'\,cc'\,dd'\,bb'</m> sont les suivantes<nbsp/>:
+                <md>
+                    <mrow>aa' = z</mrow>
+                    <mrow>cc' = z + \frac{dz}{dx}\,dx</mrow>
+                    <mrow>dd' = z + \frac{dz}{dy}\,dy</mrow>
+                    <mrow>bb' = z + \frac{dz}{dx}\,dx + \frac{dz}{dy}\,dy</mrow>
+                </md>
+            </p>
+            <figure xml:id="ch2-figure-6">
+                <!-- Original: Fig. 6, Plate I (PDF 673), at the end of the volume -->
+                <caption/>
+                <image source="ch2-figure-6" width="40%">
+                    <description>
+                        <p>
+                            A vertical line at the left and a horizontal line along the bottom, the axes, and
+                            between them a small rectangular figure drawn with several horizontal lines, the
+                            truncated prism standing on the rectangle <m>abcd</m> of the plane of <m>x</m> and <m>y</m>, with
+                            the points <m>a', b', c', d'</m> on the surface of the solid. The plate is faint, and the
+                            lettering cannot be read in the scan.
+                        </p>
+                    </description>
+                </image>
+            </figure>
+        </subsection>
+
+        <!-- Original: 152. -->
+        <subsection xml:id="ch2-art-152">
+            <title/>
+            <p>
+                L'une des faces perpendiculaires aux <m>x</m> est un triangle, et
+                la face opposée est un trapèze. L'aire du triangle est
+                <md>
+                    <mrow>\frac{1}{2}\,dy\frac{dz}{dy}\,dy,</mrow>
+                </md>
+                et le flux de chaleur dans la direction perpendiculaire à
+                <!-- The lower-case k throughout art. 152-153 is so printed (PDF 177-179). -->
+                cette surface étant <m>-k\frac{dv}{dx}</m> on a, en omettant le facteur <m>dt</m>,
+                <md>
+                    <mrow>-k\frac{dv}{dx}.\frac{dy}{2}\,\frac{dz}{dy}\,dy</mrow>
+                </md>
+                pour l'expression de la quantité de chaleur qui pénètre pendant
+                un instant dans la molécule, à travers le triangle dont
+                il s'agit.
+            </p>
+            <p>
+                L'aire de la face opposée est
+                <md>
+                    <mrow>\frac{1}{2}\,dy\left(\frac{dz}{dx}\,dx + \frac{dz}{dx}\,dx + \frac{dz}{dy}\,dy\right)</mrow>
+                </md>
+                <!-- page 146 (PDF 178) -->
+                et le flux perpendiculaire à cette face est aussi <m>-k\frac{dv}{dx}</m>, en
+                supprimant les termes du second ordre, infiniment plus
+                petits que ceux du premier; on retranchera la quantité de
+                chaleur qui sort par cette seconde face, de celle qui entre
+                par la première et l'on trouvera <m>k\frac{dv}{dx}\,\frac{dz}{dx}\,dx\,dy</m>.
+            </p>
+            <p>
+                Ce terme exprime combien la molécule reçoit de chaleur
+                par les faces perpendiculaires aux <m>x</m>.
+            </p>
+            <p>
+                On trouvera, par un calcul semblable, que la même molécule
+                reçoit, par les faces perpendiculaires aux <m>y</m>, une quantité
+                de chaleur égale à <m>k\frac{dv}{dy}.\frac{dz}{dy}.dx\,dy</m>.
+            </p>
+            <p>
+                La quantité de chaleur que la molécule reçoit par la base
+                rectangulaire est <m>-k\frac{dv}{dz}\,dx\,dy</m>. Enfin, elle laisse échapper
+                dans l'air, à travers la surface supérieure <m>a'\,b'\,c'\,d'</m>, une certaine
+                quantité de chaleur égale au produit de <m>hv</m>, par
+                l'étendue <m>\omega</m> de cette surface. La valeur de <m>\omega</m> est, selon les
+                principes connus, celle de <m>dx\,dy</m>, multipliée par le rapport
+                <m>\frac{\varepsilon}{z}</m>; <m>\varepsilon</m> désigne la longueur de la normale, depuis la surface
+                extérieure jusqu'au plan des <m>x</m> et <m>y</m>, et
+                <md>
+                    <mrow>\varepsilon = z\left(1 + \left(\frac{dz}{dx}\right)^2 + \left(\frac{dz}{dy}\right)^2\right)^{\frac{1}{2}},</mrow>
+                </md>
+                donc la molécule perd à travers sa surface <m>a'\,b'\,c'\,d'</m> une
+                quantité de chaleur égale à <m>hv\,dx\,dy\,\frac{\varepsilon}{z}</m>.
+            </p>
+            <p>
+                Or, les termes du premier ordre qui entrent dans l'expression
+                de la quantité totale de chaleur acquise par la
+                molécule, doivent se détruire, afin que la variation des températures
+                <!-- page 147 (PDF 179) -->
+                ne soit pas à chaque instant une quantité finie<nbsp/>:
+                on doit donc avoir l'équation
+                <md>
+                    <mrow>k\frac{dv}{dx}.\frac{dz}{dx}.dx\,dy + k\frac{dv}{dy}.\frac{dz}{dy}.dx\,dy - k\frac{dv}{dz}\,dx\,dy - hv\frac{\varepsilon}{z}\,dx\,dy = 0,</mrow>
+                    <mrow>\text{ou } \frac{h}{k}\,v.\frac{\varepsilon}{z} = \frac{dv}{dx}.\frac{dz}{dx} + \frac{dv}{dy}.\frac{dz}{dy} - \frac{dv}{dz}.</mrow>
+                </md>
+            </p>
+        </subsection>
+
+        <!-- Original: 153. -->
+        <subsection xml:id="ch2-art-153">
+            <title/>
+            <p>
+                En mettant pour <m>\frac{dz}{dx}</m> et <m>\frac{dz}{dy}</m> leurs valeurs tirées de l'équation
+                <m>m\,dx + n\,dy + p\,dz = 0</m>, et désignant par <m>q</m> la quantité
+                <m>\left(m^2 + n^2 + p^2\right)^{\frac{1}{2}}</m> on a
+                <md>
+                    <mrow xml:id="ch2-eq-B-153">km\frac{dv}{dx} + kn\frac{dv}{dy} + kp\frac{dv}{dz} + hvq = 0, \tag{B}</mrow>
+                </md>
+                on connaît ainsi d'une manière distincte ce que représente
+                chacun des termes de cette équation.
+            </p>
+            <p>
+                En les prenant tous avec des signes contraires et les multipliant
+                par le rectangle <m>dx\,dy</m>, le premier exprime combien
+                la molécule reçoit de chaleur par les deux faces perpendiculaires
+                aux <m>x</m>, le second combien elle en reçoit par
+                ses deux faces perpendiculaires aux <m>y</m>, le troisième combien
+                elle en reçoit par la face perpendiculaire aux <m>z</m>, et le quatrième
+                combien elle en reçoit du milieu. L'équation exprime
+                donc que la somme de tous ces termes du premier ordre
+                est nulle, et que la chaleur acquise ne peut être représentée
+                que par des termes du second ordre.
+            </p>
+        </subsection>
+
+        <!-- Original: 154. -->
+        <subsection xml:id="ch2-art-154">
+            <title/>
+            <p>
+                Pour parvenir à cette équation (<xref ref="ch2-eq-B-153" text="custom">B</xref>) il faut considérer une
+                des molécules dont la base est à la surface du solide, comme
+                <!-- page 148 (PDF 180) -->
+                un vase qui reçoit ou perd la chaleur par ses différentes
+                faces. L'équation signifie que tous les termes du premier
+                ordre qui entrent dans l'expression de la chaleur acquise
+                se détruisent mutuellement; ensorte que cet accroissement
+                de chaleur ne peut être exprimé que par des termes
+                du second ordre. On peut donner à cette molécule, ou la
+                forme d'un prisme droit, dont l'axe est perpendiculaire à la
+                surface du solide, ou celle d'un prisme tronqué, ou une
+                forme quelconque.
+            </p>
+            <p>
+                L'équation générale (<xref ref="ch2-eq-A" text="custom">A</xref>) suppose que tous les termes du
+                premier ordre se détruisent dans l'intérieur de la masse, ce
+                qui est évident pour des molécules prismatiques comprises
+                dans le solide. L'équation (<xref ref="ch2-eq-B" text="custom">B</xref>) exprime le même résultat pour
+                les molécules placées aux limites des corps.
+            </p>
+            <p>
+                Tels sont les points de vue généraux sous lesquels on peut
+                envisager cette partie de la théorie de la chaleur.
+            </p>
+            <p>
+                L'équation <m>\frac{dv}{dt} = \frac{K}{C.D}\left(\frac{d^2v}{dx^2} + \frac{d^2v}{dy^2} + \frac{d^2v}{dz^2}\right)</m> représente le
+                mouvement de la chaleur dans l'intérieur des corps. Ce
+                théorême fait connaître la distribution instantanée dans
+                toutes les substances solides ou liquides; on en pourrait
+                déduire l'équation qui convient à chaque cas particulier.
+            </p>
+            <p>
+                Nous ferons cette application dans les deux articles suivants,
+                à la question du cylindre et à celle de la sphère.
+            </p>
+        </subsection>
+    </section>
+
+    <!-- page 149 (PDF 181) -->
+    <!-- Original: SECTION VIII. -->
+    <section xml:id="ch2-sec-8">
+        <title>Application des équations générales</title>
+
+        <!-- Original: 155. -->
+        <subsection xml:id="ch2-art-155">
+            <title/>
+            <p>
+                Désignons par <m>r</m> le rayon variable d'une enveloppe cylindrique
+                quelconque, et supposons, comme précédemment
+                dans l'<xref ref="ch2-art-118" text="custom">art. 118</xref>, que toutes les molécules également éloignées
+                de l'axe ont à chaque instant une température commune;
+                <m>v</m> sera une fonction de <m>r</m> et <m>t</m>; <m>r</m> est une fonction de <m>y, z</m>,
+                donnée par l'équation <m>r^2 = z^2 + y^2</m>. Il est évident, en premier
+                lieu que la variation de <m>v</m> par rapport à <m>x</m> est nulle; ainsi
+                le terme <m>\frac{d^2v}{dx^2}</m> doit être omis. On aura maintenant, suivant
+                les principes du calcul différentiel, les équations<nbsp/>:
+                <md>
+                    <mrow>\frac{dv}{dz} = \frac{dv}{dr}.\frac{dr}{dz} \text{ et } \frac{d^2v}{dz^2} = \frac{d^2v}{dr^2}.\left(\frac{dr}{dz}\right)^2 + \frac{dv}{dr}.\frac{d^2r}{dz^2}</mrow>
+                    <mrow>\frac{dv}{dy} = \frac{dv}{dr}.\frac{dr}{dy} \text{ et } \frac{d^2v}{dy^2} = \frac{d^2v}{dr^2}\left(\frac{dr}{dy}\right)^2 + \frac{dv}{dr}.\frac{d^2r}{dy^2};</mrow>
+                </md>
+                donc
+                <!-- The brackets are so printed (PDF 181): the second group opens with a brace and closes -->
+                <!-- with a parenthesis and a brace. The closing bracket of the label "(a" is cut off.     -->
+                <md>
+                    <mrow xml:id="ch2-eq-a-155">\frac{d^2v}{dz^2} + \frac{d^2v}{dy^2} = \frac{d^2v}{dr^2}\Bigl\{\left(\frac{dr}{dz}\right)^2 + \left(\frac{dr}{dy}\right)^2\Bigr\} + \frac{dv}{dr}\Bigl\{\frac{d^2r}{dz^2} + \frac{d^2r}{dy^2}\Bigr)\Bigr\}. \tag{a}</mrow>
+                </md>
+                Il faut remplacer dans le second membre les quantités
+                <md>
+                    <mrow>\frac{dr}{dz}, \frac{dr}{dy}, \frac{d^2r}{dz^2}, \frac{d^2r}{dy^2}</mrow>
+                </md>
+                <!-- The exponents 2 of this equation and of the next two lines are faint (PDF 181). -->
+                par leurs valeurs respectives; pour cela on tirera de l'équation
+                <m>z^2 + y^2 = r^2</m>
+                <md>
+                    <mrow>z = r\frac{dr}{dz} \text{ et } 1 = \left(\frac{dr}{dz}\right)^2 + r\frac{d^2r}{dz^2}</mrow>
+                    <mrow>y = r\frac{dr}{dy} \text{ et } 1 = \left(\frac{dr}{dy}\right)^2 + r\frac{d^2r}{dy^2}</mrow>
+                </md>
+                <!-- page 150 (PDF 182) -->
+                et parconséquent
+                <md>
+                    <mrow>z^2 + y^2 = r^2\left\{\left(\frac{dr}{dz}\right)^2 + \left(\frac{dr}{dy}\right)^2\right\}</mrow>
+                    <mrow>2 = \left(\frac{dr}{dz}\right)^2 + \left(\frac{dr}{dy}\right)^2 + r\left\{\frac{d^2r}{dz^2} + \frac{d^2r}{dy^2}\right\}</mrow>
+                </md>
+                <!-- The exponent of r² is worn to a speck (PDF 182). -->
+                la première équation, dont le premier membre est égal à <m>r^2</m>,
+                donne
+                <md>
+                    <mrow xml:id="ch2-eq-b-155">\left(\frac{dr}{dz}\right)^2 + \left(\frac{dr}{dy}\right)^2 = 1 \tag{b}</mrow>
+                </md>
+                la seconde donne, lorsqu'on met pour
+                <md>
+                    <mrow>\left(\frac{dr}{dz}\right)^2 + \left(\frac{dr}{dy}\right)^2</mrow>
+                </md>
+                sa valeur 1
+                <md>
+                    <mrow xml:id="ch2-eq-c-155">\frac{d^2r}{dz^2} + \frac{d^2r}{dy^2} = \frac{1}{r} \tag{c}</mrow>
+                </md>
+            </p>
+            <p>
+                Si maintenant on substitue dans l'équation (<xref ref="ch2-eq-a-155" text="custom"><m>a</m></xref>) les valeurs
+                données par les équations (<xref ref="ch2-eq-b-155" text="custom"><m>b</m></xref>) et (<xref ref="ch2-eq-c-155" text="custom"><m>c</m></xref>), on aura
+                <md>
+                    <mrow>\frac{d^2v}{dz^2} + \frac{d^2v}{dy^2} = \frac{d^2v}{dr^2} + \frac{1}{r}\,\frac{dv}{dr}.</mrow>
+                </md>
+                Donc l'équation qui exprime le mouvement de la chaleur
+                dans le cylindre, est
+                <md>
+                    <mrow>\frac{dv}{dt} = \frac{K}{C.D}\left(\frac{d^2v}{dr^2} + \frac{1}{r}.\frac{dv}{dr}\right),</mrow>
+                </md>
+                comme on l'a trouvé précédemment, <xref ref="ch2-art-119" text="custom">art. 119</xref>.
+            </p>
+            <p>
+                On pourrait aussi ne point supposer que les molécules
+                également éloignées de l'axe, ont reçu une température initiale
+                commune; dans ce cas on parviendrait à une équation
+                beaucoup plus générale.
+            </p>
+        </subsection>
+
+        <!-- Original: 156. -->
+        <subsection xml:id="ch2-art-156">
+            <title/>
+            <p>
+                Pour déterminer, au moyen de l'équation (<xref ref="ch2-eq-A" text="custom">A</xref>), le mouvement
+                <!-- page 151 (PDF 183) -->
+                de la chaleur dans une sphère qui a été plongée dans
+                un liquide, on regardera <m>v</m> comme une fonction de <m>r</m> et <m>t</m>;
+                <m>r</m> est une fonction de <m>x, y, z</m>, donnée par l'équation
+                <md>
+                    <mrow>r^2 = x^2 + y^2 + z^2,</mrow>
+                </md>
+                <m>r</m> étant le rayon variable d'une enveloppe. On aura ensuite
+                <!-- "dr/dv" so printed in the first line (PDF 183, zoomed at 800 dpi). -->
+                <md>
+                    <mrow>\frac{dv}{dx} = \frac{dv}{dr}.\frac{dr}{dv} \text{ et } \frac{d^2v}{dx^2} = \frac{d^2v}{dr^2}\left(\frac{dr}{dx}\right)^2 + \frac{dv}{dr}.\frac{d^2r}{dx^2}</mrow>
+                    <mrow>\frac{dv}{dy} = \frac{dv}{dr}.\frac{dr}{dy} \text{ et } \frac{d^2v}{dy^2} = \frac{d^2v}{dr^2}\left(\frac{dr}{dy}\right)^2 + \frac{dv}{dr}.\frac{d^2r}{dy^2}</mrow>
+                    <mrow>\frac{dv}{dz} = \frac{dv}{dr}.\frac{dr}{dz} \text{ et } \frac{d^2v}{dz^2} = \frac{d^2v}{dr^2}\left(\frac{dr}{dz}\right)^2 + \frac{dv}{dr}.\frac{d^2r}{dz^2}.</mrow>
+                </md>
+            </p>
+            <p>
+                En faisant les substitutions dans l'équation
+                <!-- The first denominator is printed dz² (PDF 183, zoomed at 800 dpi), as on PDF 170. -->
+                <md>
+                    <mrow>\frac{dv}{dt} = \frac{K}{C.D}\left(\frac{d^2v}{dz^2} + \frac{d^2v}{dy^2} + \frac{d^2v}{dz^2}\right),</mrow>
+                </md>
+                on aura
+                <!-- The brackets are so printed (PDF 183): a parenthesis after "C.D." closed by a brace. -->
+                <!-- The closing bracket of the label "(a" is cut off.                                   -->
+                <md>
+                    <mrow xml:id="ch2-eq-a-156">\frac{dv}{dt} = \frac{K}{C.D}.\Bigl(\frac{d^2v}{dr^2}\Bigl\{\left(\frac{dr}{dx}\right)^2 + \left(\frac{dr}{dy}\right)^2 + \left(\frac{dr}{dz}\right)^2\Bigr\} + \frac{dv}{dr}\left(\frac{d^2r}{dx^2} + \frac{d^2r}{dy^2} + \frac{d^2r}{dz^2}\right)\Bigr\} \tag{a}</mrow>
+                </md>
+            </p>
+            <p>
+                L'équation <m>x^2 + y^2 + z^2 = r^2</m> fournit les résultats suivants<nbsp/>:
+                <md>
+                    <mrow>x = r\frac{dr}{dx} \text{ et } 1 = \left(\frac{dr}{dx}\right)^2 + r\frac{d^2r}{dx^2}</mrow>
+                    <mrow>y = r\frac{dr}{dy} \text{ et } 1 = \left(\frac{dr}{dy}\right)^2 + r\frac{d^2r}{dy^2}</mrow>
+                    <mrow>z = r\frac{dr}{dz} \text{ et } 1 = \left(\frac{dr}{dz}\right)^2 + r\frac{d^2r}{dz^2}.</mrow>
+                </md>
+            </p>
+            <p>
+                Les trois équations du premier ordre donnent<nbsp/>:
+                <md>
+                    <mrow>x^2 + y^2 + z^2 = r^2\left\{\left(\frac{dr}{dx}\right)^2 + \left(\frac{dr}{dy}\right)^2 + \left(\frac{dr}{dz}\right)^2\right\}.</mrow>
+                </md>
+            </p>
+            <p>
+                Les trois équations du second ordre donnent<nbsp/>:
+                <md>
+                    <mrow>3 = \left(\frac{dr}{dx}\right)^2 + \left(\frac{dr}{dy}\right)^2 + \left(\frac{dr}{dz}\right)^2 + r\left\{\frac{d^2r}{dx^2} + \frac{d^2r}{dy^2} + \frac{d^2r}{dz^2}\right\};</mrow>
+                </md>
+                <!-- page 152 (PDF 184) -->
+                et mettant pour
+                <md>
+                    <mrow>\left(\frac{dr}{dx}\right)^2 + \left(\frac{dr}{dy}\right)^2 + \left(\frac{dr}{dz}\right)^2</mrow>
+                </md>
+                la valeur 1, on a
+                <md>
+                    <mrow>\frac{d^2r}{dx^2} + \frac{d^2r}{dy^2} + \frac{d^2r}{dz^2} = \frac{2}{r}.</mrow>
+                </md>
+                Faisant les substitutions dans l'équation (<xref ref="ch2-eq-a-156" text="custom"><m>a</m></xref>), on aura l'équation
+                <md>
+                    <mrow>\frac{dv}{dt} = \frac{K}{C.D}\left(\frac{d^2v}{dr^2} + \frac{2}{r}.\frac{dv}{dr}\right),</mrow>
+                </md>
+                qui est la même que celle de l'<xref ref="ch2-art-114" text="custom">art. 114</xref>.
+            </p>
+            <p>
+                L'équation contiendrait un plus grand nombre de termes,
+                si l'on ne supposait point que les molécules également
+                éloignées du centre ont reçu la même température initiale.
+            </p>
+            <p>
+                On pourrait aussi déduire de l'équation déterminée (<xref ref="ch2-eq-B" text="custom">B</xref>),
+                celles qui expriment l'état de la surface dans les équations particulières,
+                où l'on suppose qu'un solide d'une forme donnée,
+                communique sa chaleur à l'air atmosphérique; mais le plus
+                souvent ces équations se présentent d'elles-mêmes, et la
+                forme en est très-simple, lorsque les coordonnées sont
+                choisies convenablement.
+            </p>
+        </subsection>
+    </section>
+
+    <!-- Original: SECTION IX. -->
+    <section xml:id="ch2-sec-9">
+        <title>Remarques générales</title>
+
+        <!-- Original: 157. -->
+        <subsection xml:id="ch2-art-157">
+            <title/>
+            <p>
+                La recherche des lois du mouvement de la chaleur, dans
+                les solides consiste maintenant à intégrer les équations que
+                nous avons rapportées; c'est l'objet des chapitres suivants;
+                <!-- page 153 (PDF 185) -->
+                nous terminerons celui-ci par des remarques générales sur
+                la nature des quantités qui entrent dans notre analyse.
+            </p>
+            <p>
+                Pour mesurer ces quantités et les exprimer en nombre,
+                on les compare à diverses sortes d'unités, au nombre de
+                cinq, savoir<nbsp/>: l'unité de longueur, l'unité de temps, celle de
+                la température, celle du poids, et enfin l'unité qui sert à
+                mesurer les quantités de chaleur. On aurait pu choisir pour
+                cette dernière unité la quantité de chaleur qui élève un
+                volume donné d'une certaine substance, depuis la température
+                0 jusqu'à la température 1. Le choix de cette unité
+                serait préférable à plusieurs égards à celui de la quantité de
+                chaleur nécessaire pour convertir une masse de glace d'un
+                poids donné, en une masse pareille d'eau, sans élever la température
+                0. Nous n'avons adopté cette dernière unité, que
+                parce qu'elle était en quelque sorte fixée d'avance dans plusieurs
+                ouvrages de physique; au reste, cette supposition
+                n'apporterait aucun changement dans les résultats du calcul.
+            </p>
+        </subsection>
+
+        <!-- Original: 158. -->
+        <subsection xml:id="ch2-art-158">
+            <title/>
+            <p>
+                Les éléments spécifiques qui déterminent dans chaque
+                corps les effets mesurables de la chaleur, sont au nombre de
+                trois, savoir<nbsp/>: la conducibilité propre, la conducibilité relative
+                à l'air atmosphérique, et la capacité de chaleur.
+            </p>
+            <p>
+                Les nombres qui expriment ces quantités sont comme la
+                pesanteur spécifique autant de caractères naturels propres
+                aux diverses substances.
+            </p>
+            <p>
+                Nous avons déja remarqué, <xref ref="ch1-art-36" text="custom">art. 36</xref>, que la conducibilité
+                de la surface serait mesurée d'une manière plus exacte, si
+                l'on avait des observations suffisantes sur les effets de la chaleur
+                rayonnante dans les espaces vides d'air.
+            </p>
+            <p>
+                On peut voir, comme nous l'avons annoncé dans la première
+                <!-- page 154 (PDF 186) -->
+                <xref ref="ch1-sec-1" text="custom">section</xref> du <xref ref="ch1" text="custom">chap. I</xref>, <xref ref="ch1-art-11" text="custom">art. 11</xref>, qu'il n'entre dans le
+                calcul que trois coëfficients spécifiques <m>k, h, C</m>; ils doivent
+                être déterminés par des observations, et nous indiquerons
+                par la suite les expériences propres à les faire connaître avec
+                précision.
+            </p>
+        </subsection>
+
+        <!-- Original: 159. -->
+        <subsection xml:id="ch2-art-159">
+            <title/>
+            <p>
+                Le nombre <m>C</m>, qui entre dans le calcul, est toujours
+                multiplié par la densité <m>D</m>, c'est-à-dire, par le nombre
+                d'unités de poids qui équivalent au poids de l'unité de volume;
+                ainsi ce produit <m>CD</m> peut être remplacé par le coëfficient
+                <m>c</m>. Dans ce cas on doit entendre, par capacité spécifique
+                de chaleur, la quantité nécessaire pour élever de la température
+                0 à la température 1 l'unité de volume d'une
+                substance donnée, et non l'unité de poids de cette substance.
+                C'est pour ne pas s'éloigner des définitions communes, que
+                l'on a rapporté dans cet ouvrage la capacité de chaleur au
+                poids et non au volume; mais il serait préférable d'employer
+                le coëfficient <m>c</m> tel que nous venons de le définir; alors il
+                n'entrera dans les expressions analytiques aucune grandeur
+                mesurée par l'unité de poids<nbsp/>: on aura seulement à considérer,
+                1<degree/> la dimension linéaire <m>x</m>, la température <m>v</m>, et le temps <m>t</m>;
+                2<degree/> les coëfficient <m>c</m>, <m>h</m>, et <m>k</m>. Les trois premières quantités sont
+                des indéterminées, et les trois autres sont, pour chaque
+                substance, des éléments constants que l'expérience fait connaître.
+                Quant à l'unité de surface et à l'unité de volume,
+                elles n'ont rien d'absolu, et dépendent de l'unité de longueur.
+            </p>
+        </subsection>
+
+        <!-- Original: 160. -->
+        <subsection xml:id="ch2-art-160">
+            <title/>
+            <p>
+                Il faut maintenant remarquer que chaque grandeur indéterminée
+                ou constante a une <em>dimension</em> qui lui est propre, et
+                que les termes d'une même équation ne pourraient pas être
+                <!-- page 155 (PDF 187) -->
+                comparés, s'ils n'avaient point le même <em>exposant de dimension</em>.
+                Nous avons introduit cette considération dans la théorie de la
+                chaleur pour rendre nos définitions plus fixes, et servir à vérifier
+                le calcul; elle dérive des notions primordiales sur les quantités;
+                c'est pour cette raison que, dans la géométrie et dans
+                la mécanique, elle équivaut aux lemmes fondamentaux que
+                les Grecs nous ont laissés sans démonstration.
+            </p>
+        </subsection>
+
+        <!-- Original: 161. -->
+        <subsection xml:id="ch2-art-161">
+            <title/>
+            <p>
+                Dans la théorie analytique de la chaleur, toute équation
+                (E) exprime une relation nécessaire entre des grandeurs
+                subsistantes <m>x, t, v, c, h, k</m>. Cette relation ne dépend point
+                du choix de l'unité de longueur, qui de sa nature est contingent,
+                c'est-à-dire que, si l'on prenait une unité différente pour
+                mesurer les dimensions linéaires, l'équation (E) serait encore
+                la même. Supposons donc que l'unité de longueur soit
+                changée, et que sa seconde valeur soit équivalente à la première,
+                divisée par <m>m</m>. Une quantité quelconque <m>x</m> qui dans
+                l'équation (E) représente une certaine ligne <m>\overline{ab}</m>, et qui, parconséquent,
+                désigne un certain nombre de fois l'unité de
+                longueur, deviendra <m>mx</m>, afin de correspondre à la même
+                grandeur <m>\overline{ab}</m>; la valeur <m>t</m> du temps et la valeur <m>v</m> de la température
+                ne seront point changées; il n'en sera pas de même
+                des éléments spécifiques <m>h, k, c</m><nbsp/>: le premier <m>h</m> deviendra <m>\frac{h}{m^2}</m>;
+                car il exprime la quantité de chaleur qui sort pendant l'unité
+                de temps, de l'unité de surface à la température 1. Si l'on
+                examine avec attention la nature du coëfficient <m>k</m>, tel que
+                nous l'avons défini dans les art. <xref ref="ch1-art-68" text="custom">68</xref> et <xref ref="ch2-art-135" text="custom">135</xref>, on reconnaîtra
+                qu'il devient <m>\frac{k}{m}</m>; car le flux de chaleur est en raison directe
+                <!-- page 156 (PDF 188) -->
+                de l'étendue de la surface, et en raison inverse de la distance
+                des deux plans infinis (<xref ref="ch1-art-72" text="custom">art. 72</xref>). Quant au coëfficient <m>c</m> qui
+                représente le produit <m>CD</m>, il dépend aussi de l'unité de longueur
+                <!-- The exponents 3 of c/m³ here and below are faint (PDF 188). -->
+                et devient <m>\frac{c}{m^3}</m>; donc l'équation (E) ne doit subir aucun
+                changement, si l'on écrit, au lieu de <m>x</m>, <m>mx</m>, et en même
+                temps <m>\frac{k}{m}, \frac{h}{m^2}, \frac{c}{m^3}</m>, au lieu de <m>k, h, c</m>; le nombre <m>m</m> disparaîtra
+                de lui-même après ces substitutions<nbsp/>: ainsi la dimension de
+                <m>x</m>, par rapport à l'unité de longueur est 1; celle de <m>k</m> est <m>-1</m>,
+                celle de <m>h</m> est <m>-2</m>, et celle de <m>c</m> est <m>-3</m>. Si l'on attribue à
+                chaque quantité son <em>exposant de dimension</em>, l'équation sera
+                homogène, parce que chaque terme aura le même exposant
+                total. Les nombres tels que <m>s</m>, qui représenteraient des surfaces
+                ou des solides, ont la dimension 2 dans le premier
+                cas, et la dimension 3 dans le second. Les angles, les sinus
+                et autres fonctions trigonométriques, les logarithmes ou
+                exposants de puissance sont, d'après les principes du calcul,
+                des nombres <em>absolus</em> qui ne changent point avec l'unité de
+                longueur; on doit donc trouver leur dimension égale à 0,
+                qui est celle de tous les nombre abstraits.
+            </p>
+            <p>
+                Si l'unité de temps, qui était d'abord 1, devient <m>\frac{1}{n}</m>, le
+                nombre <m>t</m> sera <m>nt</m>, et les nombres <m>x</m> et <m>v</m> ne changeront
+                point. Les coëfficients <m>k, h, c</m> seront <m>\frac{k}{n}, \frac{h}{n}, c</m>. Ainsi les dimensions
+                de <m>x, t, v</m>, par rapport à l'unité de temps, sont
+                <m>0, 1, 0</m>, et celles de <m>k, h, c</m>, sont <m>-1, -1, 0</m>.
+            </p>
+            <p>
+                Si l'unité de température était changée, en sorte que la
+                température 1 devînt celle qui répond à un autre effet que
+                l'ébullition de l'eau; et si cet effet exigeait une température
+                <!-- page 157 (PDF 189) -->
+                moindre, qui fût à celle de l'eau bouillante dans le rapport
+                de 1 au nombre <m>p</m>; <m>v</m> deviendrait <m>vp</m>, <m>x</m> et <m>t</m> conserveraient
+                leurs valeurs, et les coëfficiens <m>k, h, c</m> seraient <m>\frac{k}{p}, \frac{h}{p}, \frac{c}{p}</m>.
+            </p>
+            <p>
+                Le tableau suivant représente les dimensions des trois
+                indéterminées et des trois constantes, par rapport à chaque
+                sorte d'unité.
+            </p>
+            <!-- Original: an unnumbered, ruled table without caption (PDF 189). -->
+            <table xml:id="ch2-table-dimensions">
+                <title/>
+                <tabular halign="center" top="major" bottom="major">
+                    <col halign="right" right="major"/>
+                    <col right="minor"/>
+                    <col right="minor"/>
+                    <col/>
+                    <row bottom="minor">
+                        <cell/>
+                        <cell>LONGUEUR.</cell>
+                        <cell>DURÉE.</cell>
+                        <cell>TEMPÉRATURE.</cell>
+                    </row>
+                    <row bottom="minor">
+                        <cell>Exposant de dimension de<ellipsis/> <m>x</m></cell>
+                        <cell><m>1</m></cell>
+                        <cell><m>0</m></cell>
+                        <cell><m>0</m></cell>
+                    </row>
+                    <row bottom="minor">
+                        <cell><m>t</m></cell>
+                        <cell><m>0</m></cell>
+                        <cell><m>1</m></cell>
+                        <cell><m>0</m></cell>
+                    </row>
+                    <row bottom="minor">
+                        <cell><m>v</m></cell>
+                        <cell><m>0</m></cell>
+                        <cell><m>0</m></cell>
+                        <cell><m>1</m></cell>
+                    </row>
+                    <row bottom="minor">
+                        <cell>La conducibilité spécifique<ellipsis/> <m>k</m></cell>
+                        <cell><m>-1</m></cell>
+                        <cell><m>-1</m></cell>
+                        <cell><m>-1</m></cell>
+                    </row>
+                    <row bottom="minor">
+                        <cell>La conducibilité de la surface<ellipsis/> <m>h</m></cell>
+                        <cell><m>-2</m></cell>
+                        <cell><m>-1</m></cell>
+                        <cell><m>-1</m></cell>
+                    </row>
+                    <row>
+                        <cell>La capacité de chaleur<ellipsis/> <m>c</m></cell>
+                        <cell><m>-3</m></cell>
+                        <cell><m>0</m></cell>
+                        <cell><m>-1</m></cell>
+                    </row>
+                </tabular>
+            </table>
+        </subsection>
+
+        <!-- Original: 162. -->
+        <subsection xml:id="ch2-art-162">
+            <title/>
+            <p>
+                Si l'on conservait les coëfficients <m>C</m> et <m>D</m>, dont le produit a
+                été représenté par <m>c</m>, on aurait encore à considérer l'unité
+                de poids, et l'on trouverait que l'exposant de dimension,
+                par rapport à l'unité de longueur, est <m>-3</m> pour la densité <m>D</m>,
+                et 0 pour <m>C</m>.
+            </p>
+            <p>
+                En appliquant la règle précédente aux différentes équations
+                et à leurs transformées, on trouvera qu'elles sont homogènes
+                par rapport à chaque sorte d'unité, et que la dimension
+                de toute quantité angulaire ou exponentielle est nulle.
+                Si cela n'avait point lieu, on aurait commis quelque erreur
+                <!-- page 158 (PDF 190) -->
+                dans le calcul, ou l'on y aurait introduit des expressions
+                abrégées.
+            </p>
+            <p>
+                Si l'on choisit, par exemple, l'équation (<xref ref="ch2-eq-b" text="custom"><m>b</m></xref>) de l'<xref ref="ch2-art-105" text="custom">art. 105</xref>
+                <!-- So printed (PDF 190, zoomed at 500 dpi): lower-case s and no v after the last fraction; -->
+                <!-- the exponent 2 of dx² is faint. Compare the equation as printed on PDF 134.           -->
+                <md>
+                    <mrow>\frac{dv}{dt} = \frac{K}{C.D}.\frac{d^2v}{dx^2} - \frac{hl}{C.D\,s},</mrow>
+                </md>
+                on trouve que, par rapport à l'unité de longueur, la dimension
+                de chacun des trois termes est 0; qu'elle est 1 pour
+                l'unité de température, et <m>-1</m> pour l'unité de temps.
+            </p>
+            <p>
+                Dans l'équation <m>v = Ae^{-x\sqrt{\frac{2h}{kl}}}</m> de l'<xref ref="ch1-art-76" text="custom">art. 76</xref>, la dimension
+                linéaire de chaque terme est 0, et l'on voit que celle de
+                l'exposant <m>x\sqrt{\frac{2h}{kl}}</m> est toujours nulle, soit pour l'unité
+                linéaire, soit pour la durée ou la température.
+            </p>
+        </subsection>
+    </section>
+
 </chapter>

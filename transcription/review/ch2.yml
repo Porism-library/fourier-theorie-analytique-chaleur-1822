@@ -1,0 +1,47 @@
+entry: ch2
+decisions:
+  - pdf_page: 136
+    where: "art. 107, inline relation after the display, 'd'où l'on tire la relation suivante'"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "Zoomed at 300 dpi: the two exponents λ left no ink (a gap after the first α, a bare minus after the second). The reading α^λ + α^-λ is certain, because the same paragraph prints 'constant α^λ + α^-λ' a few lines below and art. 108 prints it too. The file already keeps that reading and has a comment saying what the page shows, which is the rule for a mark that did not print and does not change the sense."
+  - pdf_page: 156
+    pdf_pages: [156, 157]
+    where: "art. 132 and the displays on PDF 157: z+γ, z−γ, cγ"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: settled
+    note: "Zoomed: these are small upright Greek letters printed next to α and β, in the order x+α, y+β, z+γ. The y/γ rule in conventions.md says that here the context settles it (x, y, z are coordinates and α, β, γ the matching increments), and it asks for flags only where a case is in doubt. Here the shape and the context agree, so no flag is needed."
+  - pdf_page: 158
+    pdf_pages: [158, 159]
+    where: "art. 134, Corollaire II, 'parallèle au premier. En effet, ...'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: paragraph
+    note: "The page sets the corollary as one paragraph: 'En effet, la partie de la masse ...' runs on in the same line after the italic passage, through to 'ce qui est contraire au lemme précédent.' on PDF 159. The separate <p> after </corollary> is now merged into the corollary's statement paragraph."
+  - pdf_page: 161
+    where: "art. 137, inline equation 'et v' = A − a x+α − b y+β − cz'"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "Zoomed: the group x + α is set raised and has no bar, so the vinculum failed to print or the type slipped. Taking it as an exponent would give the wrong formula. The bar is plainly meant: v = A − a(x−α) − b(y−β) − cz in the line above, and 2qch is the result on the same page. The file keeps the bar and its comment already records what the page shows."
+  - pdf_page: 172
+    where: "art. 146, first line of the page: 'une quantité de chaleur égale a hvω dt'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "The page prints 'égale a' without the grave accent (zoomed). Restored as printed, with a comment that it is so printed."
+  - pdf_page: 174
+    where: "art. 149, line 4: 'du théorême III (art. 140)'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "Zoomed at 300 dpi: the page prints 'théorême' with a circumflex, the spelling the next line uses as well ('du même théorême'). The xref text now reads 'théorême III'."
+summary: "Six findings: three fixed (Corollaire II was split from its argument, which the page sets as one paragraph; 'égale a' on PDF 172 and 'théorême' on PDF 174 had been modernised and are now as printed) and three rejected (the λ exponents and the overline that did not print are already supplied with comments that say so, and the γ readings are settled by the shape and the context). I could not run an XML validator in this session, so the file's validity was not checked by a tool."
