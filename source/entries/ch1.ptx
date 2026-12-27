@@ -2602,7 +2602,8 @@
                 <!-- The capital V is so printed. The sign before the first x is a "+" with a broken -->
                 <!-- vertical stroke (PDF 97, zoomed at 600 dpi): transcribed as it shows.            -->
                 <m>V = Ae^{+x\sqrt{\frac{2h}{kl}}} + Be^{+x\sqrt{\frac{2h}{kl}}}</m><fn xml:id="ch1-reading-1">The sign before <m>x</m> in the first exponent is printed as a <q>+</q> whose vertical stroke is broken (PDF page 97). It is transcribed as it shows; the argument that follows, which keeps the first term and drops the second, needs a <q>−</q> there.</fn>, <m>A</m> et <m>B</m> étant deux
-                constantes arbitraires; or, si l'on suppose la distance <m>x</m> infinie,
+                <!-- "contantes" so printed (con-/tantes across the line break, PDF 97). -->
+                contantes arbitraires; or, si l'on suppose la distance <m>x</m> infinie,
                 la valeur de la température <m>v</m> doit être infiniment petite;
                 donc le terme <m>Be^{+x\sqrt{\frac{2h}{kl}}}</m> ne subsiste point dans l'intégrale;
                 ainsi l'équation <m>v = Ae^{-x\sqrt{\frac{2h}{kl}}}</m> représente l'état permanent
