@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Transcribed from: Joseph Fourier, Théorie analytique de la chaleur, Paris, Firmin Didot, père et fils, 1822. -->
+<!-- Catalog record: books/fourier-theorie-analytique-chaleur-1822.yml.  Scan: internet-archive thorieanalytiq00four. -->
+<!-- Each entry is its own file in entries/, written by one entry job; the working papers are in ../transcription. -->
+<pretext xml:lang="fr-FR" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <docinfo>
+        <directories external="../assets"/>
+        <!-- Macros for the whole book, in forms MathJax accepts.  An entry job adds the -->
+        <!-- ones its entry needs, one per line, and never changes or removes another's.  -->
+        <macros>
+        </macros>
+    </docinfo>
+
+    <book xml:id="book-fourier-theorie-analytique-chaleur-1822">
+        <title>Théorie analytique de la chaleur</title>
+
+        <frontmatter>
+            <!-- The authors and the colophon's text, kept up to date by the catalog. -->
+            <xi:include href="bibinfo.ptx"/>
+            <titlepage>
+                <titlepage-items/>
+            </titlepage>
+            <colophon xml:id="porism-colophon">
+                <colophon-items/>
+            </colophon>
+            <!-- Original: Discours préliminaire, printed pages i-xxii -->
+            <xi:include href="entries/discours.ptx"/>
+        </frontmatter>
+
+        <!-- Original: I. Introduction, printed pages 1-98 -->
+        <xi:include href="entries/ch1.ptx"/>
+        <!-- Original: II. Équations du mouvement de la chaleur, printed pages 99-158 -->
+        <xi:include href="entries/ch2.ptx"/>
+        <!-- Original: III. Propagation de la chaleur dans un solide rectangulaire infini, printed pages 159-265 -->
+        <xi:include href="entries/ch3.ptx"/>
+        <!-- Original: IV. Du mouvement linéaire et varié de la chaleur dans une armille, printed pages 266-339 -->
+        <xi:include href="entries/ch4.ptx"/>
+        <!-- Original: V. De la propagation de la chaleur dans une sphère solide, printed pages 340-368 -->
+        <xi:include href="entries/ch5.ptx"/>
+        <!-- Original: VI. Du mouvement de la chaleur dans un cylindre solide, printed pages 369-394 -->
+        <xi:include href="entries/ch6.ptx"/>
+        <!-- Original: VII. Propagation de la chaleur dans un prisme rectangulaire, printed pages 395-410 -->
+        <xi:include href="entries/ch7.ptx"/>
+        <!-- Original: VIII. Du mouvement de la chaleur dans un cube solide, printed pages 411-424 -->
+        <xi:include href="entries/ch8.ptx"/>
+        <!-- Original: IX. De la diffusion de la chaleur, printed pages 425-601 -->
+        <xi:include href="entries/ch9.ptx"/>
+
+        <backmatter>
+            <!-- Original: Table des matières contenues dans cet ouvrage, printed pages 602-637 -->
+            <xi:include href="entries/table.ptx"/>
+            <!-- Original: Errata, printed pages 638-639 -->
+            <xi:include href="entries/errata.ptx"/>
+        </backmatter>
+    </book>
+</pretext>
