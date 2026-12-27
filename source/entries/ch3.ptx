@@ -1239,7 +1239,7 @@
                 reste plus qu'à les substituer, et l'on aura<nbsp/>:
                 <md>
                     <mrow xml:id="ch3-eq-alpha-190">\frac{\pi v}{4} = e^{-x}\cos.\,y - \frac{1}{3}e^{-3x}\cos.\,3y + \frac{1}{5}e^{-5x}\cos.\,5y</mrow>
-                    <mrow>\qquad - \frac{1}{7}e^{-7x}\cos.\,7y + \frac{1}{9}e^{-9x}\cos.\,9y + \text{etc.} \tag{\alpha}</mrow>
+                    <mrow>\qquad - \frac{1}{7}e^{-7x}\cos.\,7y + \frac{1}{9}e^{-9x}\cos.\,9y + \text{etc.} \tag{$\alpha$}</mrow>
                 </md>
                 <!-- The page prints the full stop after the label: "(α)." -->
                 Cette valeur de <m>v</m> satisfait à l'équation <m>\frac{d^2v}{dx^2} + \frac{d^2v}{dy^2} = 0</m>; elle devient
@@ -3264,7 +3264,7 @@
                 parvient ainsi à l'équation<nbsp/>:
                 <md>
                     <mrow xml:id="ch3-eq-mu-228">\frac{1}{2}\pi\varphi x = 2\left\{\sin.\,\alpha\sin.\,x + \frac{1}{3^2}\sin.\,3\alpha\sin.\,3x + \frac{1}{5^2}\sin.\,5\alpha\sin.\,5x\right.</mrow>
-                    <mrow>\qquad \left.+ \frac{1}{7^2}\sin.\,7\alpha\sin.\,7x + \text{etc.}\right\} \tag{\mu}</mrow>
+                    <mrow>\qquad \left.+ \frac{1}{7^2}\sin.\,7\alpha\sin.\,7x + \text{etc.}\right\} \tag{$\mu$}</mrow>
                 </md>
                 Si l'on supposait <m>\alpha = \frac{1}{2}\pi</m>, le trapèze se confondrait avec le
                 triangle isoscèle, et l'on aurait, comme précédemment, pour
@@ -3453,7 +3453,7 @@
                 dans l'équation
                 <md>
                     <mrow xml:id="ch3-eq-nu-231">\frac{1}{2}\pi\varphi x = \frac{1}{2}\int\varphi x\,dx + \cos.\,x\int\varphi x\cos.\,x\,dx</mrow>
-                    <mrow>\qquad + \cos.\,2x\int\varphi x\cos.\,2x\,dx + \cos.\,3x\int\varphi x\cos.\,3x\,dx + \text{etc.} \tag{\nu}</mrow>
+                    <mrow>\qquad + \cos.\,2x\int\varphi x\cos.\,2x\,dx + \cos.\,3x\int\varphi x\cos.\,3x\,dx + \text{etc.} \tag{$\nu$}</mrow>
                 </md>
                 la fonction <m>\varphi</m> est périodique, et représentée par une courbe
                 composée d'une multitude d'arcs égaux, dont chacun correspond
@@ -3519,7 +3519,7 @@
                 l'équation (<xref ref="ch3-eq-n-224" text="custom"><m>n</m></xref>) sous la forme suivante<nbsp/>:
                 <md>
                     <mrow xml:id="ch3-eq-nu-231b">\frac{1}{2}\pi\varphi x = \frac{1}{2}\int_0^\pi\varphi x\,dx + \cos.\,x\int_0^\pi\varphi x\cos.\,x\,dx</mrow>
-                    <mrow>\qquad + \cos.\,2x\int_0^\pi\varphi x\cos.\,2x\,dx + \cos.\,3x\int_0^\pi\varphi x\cos.\,3x\,dx + \text{etc.} \tag{\nu}</mrow>
+                    <mrow>\qquad + \cos.\,2x\int_0^\pi\varphi x\cos.\,2x\,dx + \cos.\,3x\int_0^\pi\varphi x\cos.\,3x\,dx + \text{etc.} \tag{$\nu$}</mrow>
                 </md>
                 Au lieu de prendre les intégrales depuis <m>x = 0</m> jusqu'à <m>x = \pi</m>,
                 on pourrait les prendre depuis <m>x = 0</m> jusqu'à <m>x = 2\pi</m>, ou
@@ -3549,7 +3549,7 @@
                 équation comme il suit<nbsp/>:
                 <md>
                     <mrow xml:id="ch3-eq-mu-232">\frac{1}{2}\pi\varphi x = \sin.\,x\int_0^\pi\varphi x\sin.\,x\,dx + \sin.\,2x\int_0^\pi\varphi x\sin.\,2x\,dx</mrow>
-                    <mrow>\qquad + \sin.\,3x\int_0^\pi\varphi x\sin.\,3x\,dx + \text{etc.} \tag{\mu}</mrow>
+                    <mrow>\qquad + \sin.\,3x\int_0^\pi\varphi x\sin.\,3x\,dx + \text{etc.} \tag{$\mu$}</mrow>
                 </md>
                 On pourrait changer les limites des intégrales, et écrire
                 <m>\int_0^{2\pi}</m> ou <m>\int_{-\pi}^{+\pi}</m> au lieu de <m>\int_0^\pi</m>; mais dans chacun de ces deux cas,
@@ -3732,7 +3732,7 @@
                 être prises depuis <m>x = 0</m> jusqu'à <m>x = 2r</m>, et en représentant
                 par X l'intervalle total <m>2r</m>, on aura
                 <md>
-                    <mrow xml:id="ch3-eq-Pi-234">Xfx = \frac{1}{2}\int fx\,dx\ \begin{array}{l} + \cos.\,\left(2\pi\frac{x}{X}\right)\int fx\cos.\,\left(2\pi\frac{x}{X}\right)dx + \cos.\,\left(2.2\pi\frac{x}{X}\right)\int fx\cos.\,2\left(2\pi\frac{x}{X}\right)dx + \text{etc.} \\ + \sin.\,\left(2\pi\frac{x}{X}\right)\int fx\sin.\,\left(2\pi\frac{x}{X}\right)dx + \sin.\,2.\left(2\pi\frac{x}{X}\right)\int fx\sin.\,2\left(2\pi\frac{x}{X}\right)dx + \text{etc.} \end{array} \tag{\Pi}</mrow>
+                    <mrow xml:id="ch3-eq-Pi-234">Xfx = \frac{1}{2}\int fx\,dx\ \begin{array}{l} + \cos.\,\left(2\pi\frac{x}{X}\right)\int fx\cos.\,\left(2\pi\frac{x}{X}\right)dx + \cos.\,\left(2.2\pi\frac{x}{X}\right)\int fx\cos.\,2\left(2\pi\frac{x}{X}\right)dx + \text{etc.} \\ + \sin.\,\left(2\pi\frac{x}{X}\right)\int fx\sin.\,\left(2\pi\frac{x}{X}\right)dx + \sin.\,2.\left(2\pi\frac{x}{X}\right)\int fx\sin.\,2\left(2\pi\frac{x}{X}\right)dx + \text{etc.} \end{array} \tag{$\Pi$}</mrow>
                 </md>
             </p>
         </subsection>
