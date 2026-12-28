@@ -1,0 +1,53 @@
+entry: discours
+decisions:
+  - pdf_page: 20
+    where: "p. x, paragraph 'Telles sont les questions principales que jai résolues'"
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 1
+    source: page
+    printed: 'jai'
+    corrected: "j'ai"
+    prints: '"jai"'
+    means: "\"j'ai\""
+    note: "zoom p20jai: the page clearly prints 'jai' with no apostrophe; only \"j'ai\" works. The old 'As printed' comment was taken out."
+  - pdf_page: 26
+    pdf_pages: [26, 27]
+    where: "pp. xvi–xvii, across the page turn, 'le com- / le complément'"
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 2
+    source: page
+    printed: 'sorte le com-'
+    corrected: 'sorte'
+    prints: '"le com- le complément"'
+    means: '"le complément"'
+    note: "p. xvi ends 'le com-' and p. xvii begins 'le complément': the syllables are set twice across the page turn. The only correction is to drop the first 'le com-'. Old 'As printed' comments taken out."
+  - pdf_page: 28
+    where: "p. xviii, first sentence, 'dans la section II du chapitre III'"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 3
+    source: page
+    printed: 'chapitre III'
+    corrected: 'chapitre IV'
+    prints: '"chapitre III"'
+    means: '"chapitre IV"'
+    reason: 'The distribution of heat between disjoint masses is treated in Section II of Chapter IV ("De la communication de la chaleur entre des masses disjointes"); Section II of Chapter III is the first example of trigonometric series.'
+    note: "The page clearly prints 'chapitre III' in small capitals. The subject is ch4-sec-2, and ch3's Section II deals with something else, so IV is the only reference that works. The errata list does not mention it. The XREF comment now names ch4, section II plainly, without the 'probably' aside, and the old 'As printed' comments are gone."
+  - pdf_page: 30
+    where: "p. xx, paragraph beginning 'Quand aux équations différentielles'"
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 4
+    source: page
+    printed: 'Quand aux'
+    corrected: 'Quant aux'
+    prints: '"Quand aux"'
+    means: '"Quant aux"'
+    note: "The page clearly prints 'Quand aux'. The phrase needs 'Quant aux'. The old 'As printed' comment was taken out."
+summary: "I checked all four reviewer findings on the scan. Each is a real slip of the original that the transcription had faithfully kept: 'jai', the 'le com-' set twice across the page turn, 'chapitre III' where Chapter IV is meant, and 'Quand aux'. Each is now marked with a CORRECTED comment and a misprint decision. The author's errata (PDF 670–671) list nothing for pp. i–xxii, and I found no transcription errors."
