@@ -1,3 +1,121 @@
 entry: ch7
-decisions: []
+decisions:
+  - pdf_page: 427
+    where: 'p. 395'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>\frac{h}{k}\,v + \frac{dv}{dy} = 0</m>, lorsque'
+    corrected: '<m>\frac{h}{k}\,v + \frac{dv}{dz} = 0</m>, lorsque'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 429
+    where: 'p. 397, the first term'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\cos.\,ny + a_2'
+    corrected: '\cos.\,n_1y + a_2'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 429
+    where: 'p. 397'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'que onl'''
+    corrected: 'que l''on'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 429
+    where: 'p. 397'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'en faisant <m>l = 0</m>'
+    corrected: 'en faisant <m>x = 0</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 432
+    where: 'p. 400, the second line'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\cos.\,\frac{\varepsilon_1}{l}}{2\varepsilon_1 + \sin.\,2\varepsilon_1} + \frac{\sin.\,\varepsilon_2\cos.\,\frac{\varepsilon_2}{l}}{2\varepsilon_1 + \sin.\,2\varepsilon_2} + \frac{\sin.\,\varepsilon_3\cos.\,\frac{\varepsilon_3}{l}}'
+    corrected: '\cos.\,\frac{\varepsilon_1}{l}y}{2\varepsilon_1 + \sin.\,2\varepsilon_1} + \frac{\sin.\,\varepsilon_2\cos.\,\frac{\varepsilon_2}{l}y}{2\varepsilon_2 + \sin.\,2\varepsilon_2} + \frac{\sin.\,\varepsilon_3\cos.\,\frac{\varepsilon_3}{l}y}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 436
+    where: 'p. 404'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'à la fraction <m>e^{-x\sqrt{2n_1^2}}</m>. Cette valeur'
+    corrected: 'à la fraction <m>e^{-\sqrt{2n_1^2}}</m>. Cette valeur'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 436
+    where: 'p. 404'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'vers la fraction <m>e^{-x\sqrt{2n_1^2}}</m>; ainsi'
+    corrected: 'vers la fraction <m>e^{-\sqrt{2n_1^2}}</m>; ainsi'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 439
+    where: 'p. 407'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'depuis <m>x = 0</m> jusqu''à <m>x = l</m>, demi'
+    corrected: 'depuis <m>z = 0</m> jusqu''à <m>z = l</m>, demi'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 441
+    where: 'p. 409'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>Km^2\sin.\,ml'
+    corrected: '<m>km^2\sin.\,ml'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 441
+    where: 'p. 409'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>m\frac{m\sin.\,ml}{\cos.\,ml} = \frac{h}{h}</m>'
+    corrected: '<m>\frac{m\sin.\,ml}{\cos.\,ml} = \frac{h}{k}</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 441
+    where: 'p. 409'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'on donnera à <m>x</m> et à <m>z</m>'
+    corrected: 'on donnera à <m>y</m> et à <m>z</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 442
+    where: 'p. 410, the exponent'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'e^{-\frac{x}{2}.\frac{\pi}{2}}'
+    corrected: 'e^{-\frac{x}{l}.\frac{\pi}{2}}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 442
+    where: 'p. 410, the second line'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\alpha^{\sqrt{3^2+2^2}}'
+    corrected: '\alpha^{\sqrt{3^2+3^2}}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The single reviewer (claude) reported no findings for PDF pages 427-442, and I have nothing to add. The transcription is left unchanged."
+corrections: "2026-12-28: 13 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

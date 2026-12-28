@@ -56,4 +56,644 @@ decisions:
     verdict: fixed
     cause: convention
     note: "γ is certain (upright, in the run α, β, γ, δ, ε), but the conventions ask for every y/γ to be flagged until the rule is settled; added one comment covering the three occurrences"
+  - pdf_page: 200
+    where: 'p. 168, the fourth equation'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<mrow>0 = a\sin.\,y + 3^3b\cos.\,3y + 5^3c\cos.\,5y + 7^3d\cos.\,7y'
+    corrected: '<mrow>0 = a\sin.\,y + 3^3b\sin.\,3y + 5^3c\sin.\,5y + 7^3d\sin.\,7y'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 202
+    where: 'p. 170'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '0 = a(13^2 - 1^2) + 5^4b(13^2 - 3^2) + 5^4c'
+    corrected: '0 = a(13^2 - 1^2) + 3^4b(13^2 - 3^2) + 5^4c'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 204
+    where: 'p. 172, the first denominator'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<mrow>\frac{9^2}{9^2 - 5^2}.\frac{11^2}{11^2 - 7^2}'
+    corrected: '<mrow>\frac{9^2}{9^2 - 7^2}.\frac{11^2}{11^2 - 7^2}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 206
+    where: 'p. 174, the value of $a$'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{3.3}{2.3}.\frac{5.5}{4.6}'
+    corrected: '\frac{3.3}{2.4}.\frac{5.5}{4.6}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 206
+    where: 'p. 174, the value of $c$'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{7.7}{1.12}.\frac{9.9}{4.14}'
+    corrected: '\frac{7.7}{2.12}.\frac{9.9}{4.14}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 206
+    where: 'p. 174, the value of $a$'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'a = 2.\ \frac{\pi}{2} \\[4pt]'
+    corrected: 'a = 2.\ \frac{2}{\pi} \\[4pt]'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 206
+    where: 'p. 174, the first fraction'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '<mrow>\frac{2.2}{1.2}.\frac{4.4}{3.5}'
+    corrected: '<mrow>\frac{2.2}{1.3}.\frac{4.4}{3.5}'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 208
+    where: 'p. 176'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'derner'
+    corrected: 'dernier'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 219
+    where: 'p. 187, the second line'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '(\sec.''x - \sec.\,0).</mrow>'
+    corrected: '(\sec.''x - \sec.''0).</mrow>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 224
+    where: 'p. 192'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{\pi v_3}{4} = e^{-5x}\cos.\,5y \text{ etc.}'
+    corrected: '\frac{\pi v_3}{4} = \frac{1}{5}e^{-5x}\cos.\,5y \text{ etc.}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 227
+    where: 'p. 195, the third term'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{1}{5}e^{-3x}\sin.\,5y'
+    corrected: '\frac{1}{5}e^{-5x}\sin.\,5y'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 230
+    where: 'p. 198, the fifth term'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '5\frac{\omega y}{2l}\right.'
+    corrected: '5\frac{\pi y}{2l}\right.'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 230
+    where: 'p. 198, the exponent of the fourth term'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'e^{-7\frac{\pi y}{2l}}'
+    corrected: 'e^{-7\frac{\pi x}{2l}}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 236
+    where: 'p. 204'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'conservent la température 1; l''état'
+    corrected: 'conservent la température 0; l''état'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 238
+    where: 'p. 206'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\varphi(x,0) = 1,\ \varphi(x, \pm'
+    corrected: '\varphi(0,y) = 1,\ \varphi(x, \pm'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 245
+    where: 'p. 213'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'et celui dss équations'
+    corrected: 'et celui des équations'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 245
+    where: 'p. 213'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'Css limites'
+    corrected: 'Ces limites'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 246
+    where: 'p. 214'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '(5^2 - 3^2)\,c^5</mrow>'
+    corrected: '(5^2 - 3^2)\,c_5</mrow>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 247
+    where: 'p. 215'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'a_2 = a_3(2^2 - 1)'
+    corrected: 'a_2 = a_3(3^2 - 1)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 247
+    where: 'p. 215'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\quad B_3 - 4\,B_4 - C_4'
+    corrected: '\quad B_3 = 4\,B_4 - C_4'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 250
+    where: 'p. 218'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '5\,e_5(1^3 - 5^2)'
+    corrected: '5\,e_5(1^2 - 5^2)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 252
+    where: 'p. 220, the second equation'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\text{etc.} = 3b_2\,\frac{(1^2 - 2^2)}'
+    corrected: '\text{etc.} = 2b_2\,\frac{(1^2 - 2^2)}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 252
+    where: 'p. 220, the second equation'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{(1^2 - 2^2)}{1^3.3^2'
+    corrected: '\frac{(1^2 - 2^2)}{1^2.3^2'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 253
+    where: 'p. 221, the third equation'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<mrow>3c\,\frac{(1^2 - 2^2)(3^2 - 2^2)(4^2 - 2^2)(5^2 - 2^2)'
+    corrected: '<mrow>3c\,\frac{(1^2 - 3^2)(2^2 - 3^2)(4^2 - 3^2)(5^2 - 3^2)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 253
+    where: 'p. 221, the second equation'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'DR_2 + ES -'
+    corrected: 'DR_2 + ES_2 -'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 254
+    where: 'p. 222'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{x^5}{2.3.4.5} + \frac{x^7}{2.3.4.5.6.7} + \text{etc.};'
+    corrected: '\frac{x^5}{2.3.4.5} - \frac{x^7}{2.3.4.5.6.7} + \text{etc.};'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 254
+    where: 'p. 222, the last factor'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{x^2}{5^2.\pi}\right) \text{ etc.}'
+    corrected: '\frac{x^2}{5^2.\pi^2}\right) \text{ etc.}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 254
+    where: 'p. 222'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\left(1 - \frac{x^2}{2^2.\pi^2}\right)\left(1 - \frac{x^2}{2^2.\pi^2}\right)\left(1 - \frac{x^2}{2^2.\pi^2}\right)\ldots'
+    corrected: '\left(1 - \frac{x^2}{2^2.\pi^2}\right)\left(1 - \frac{x^2}{3^2.\pi^2}\right)\left(1 - \frac{x^2}{4^2.\pi^2}\right)\ldots'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 255
+    where: 'p. 223, the value of $S$'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'S = \frac{\pi^7}{2.3'
+    corrected: 'S = \frac{\pi^8}{2.3'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 256
+    where: 'p. 224, the fifth equation'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '+ 4\,d^9 + 5\,e^9 +'
+    corrected: '+ 4^9d + 5^9e +'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 257
+    where: 'p. 225, the term in $E$'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{1}{1^2}.\frac{\pi^6}{2.3.4.5.7} +'
+    corrected: '\frac{1}{1^2}.\frac{\pi^6}{2.3.4.5.6.7} +'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 257
+    where: 'p. 225, the term in $E$'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{1}{2^2}.\frac{\pi^6}{2.3.4.5.7} +'
+    corrected: '\frac{1}{2^2}.\frac{\pi^6}{2.3.4.5.6.7} +'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 257
+    where: 'p. 225, the term in $E$'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{1}{3^2}.\frac{\pi^6}{2.3.4.5.7} +'
+    corrected: '\frac{1}{3^2}.\frac{\pi^6}{2.3.4.5.6.7} +'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 257
+    where: 'p. 225, the term in $E$'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{1}{4^2}.\frac{\pi^6}{2.3.4.5.7} +'
+    corrected: '\frac{1}{4^2}.\frac{\pi^6}{2.3.4.5.6.7} +'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 257
+    where: 'p. 225, the value of $b$'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{1}{2^2}.\frac{\pi^4}{2.3} + \frac{1}{2^4}\right)</mrow>'
+    corrected: '\frac{1}{2^2}.\frac{\pi^2}{2.3} + \frac{1}{2^4}\right)</mrow>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 257
+    where: 'p. 225, the value of $b$'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{1}{2^2}.\frac{\pi^4}{1.3.4.5}'
+    corrected: '\frac{1}{2^2}.\frac{\pi^4}{2.3.4.5}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 257
+    where: 'p. 225, the value of $d$'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'C\left(\frac{\pi^4}{3.3.4.5}'
+    corrected: 'C\left(\frac{\pi^4}{2.3.4.5}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 257
+    where: 'p. 225, the value of $d$'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{1}{4^2}.\frac{\pi^4}{2.3} + \frac{1}{4^4}\right)</mrow>'
+    corrected: '\frac{1}{4^2}.\frac{\pi^2}{2.3} + \frac{1}{4^4}\right)</mrow>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 257
+    where: 'p. 225, the value of $d$'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{2.3.4.5.6.7}{\pi^6}'
+    corrected: '\frac{\pi^6}{2.3.4.5.6.7}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 258
+    where: 'p. 226'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'b\sin.\,2x + d\sin.\,3x + e\sin.\,4x +'
+    corrected: 'b\sin.\,2x + c\sin.\,3x + d\sin.\,4x +'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 258
+    where: 'p. 226, the last term of the factor of $\varphi^{\text{v}}0$, for $\sin. x$'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{1}{1^2}.\frac{\pi^2}{2.3} + \frac{1}{1^2}\right)\right.'
+    corrected: '\frac{1}{1^2}.\frac{\pi^2}{2.3} + \frac{1}{1^4}\right)\right.'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 258
+    where: 'p. 226, the last term of the factor of $\varphi^{\text{v}}0$, for $\sin.2 x$'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{1}{2^2}.\frac{\pi^2}{2.3} + \frac{1}{2^2}\right)\right.'
+    corrected: '\frac{1}{2^2}.\frac{\pi^2}{2.3} + \frac{1}{2^4}\right)\right.'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 258
+    where: 'p. 226, the last term of the factor of $\varphi^{\text{v}}0$, for $\sin.3 x$'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{1}{3^2}.\frac{\pi^2}{2.3} + \frac{1}{3^2}\right)\right.'
+    corrected: '\frac{1}{3^2}.\frac{\pi^2}{2.3} + \frac{1}{3^4}\right)\right.'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 258
+    where: 'p. 226, the last term of the factor of $\varphi^{\text{v}}0$, for $\sin.4 x$'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{1}{4^2}.\frac{\pi^2}{2.3} + \frac{1}{4^2}\right)\right.'
+    corrected: '\frac{1}{4^2}.\frac{\pi^2}{2.3} + \frac{1}{4^4}\right)\right.'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 259
+    where: 'p. 227'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'ou aura'
+    corrected: 'on aura'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 260
+    where: 'p. 228'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{1}{2}\sin.\,2x - \frac{1}{3}\sin.\,3x - \frac{1}{4}\sin.\,4x + \text{etc.},'
+    corrected: '\frac{1}{2}\sin.\,2x + \frac{1}{3}\sin.\,3x - \frac{1}{4}\sin.\,4x + \text{etc.},'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 260
+    where: 'p. 228'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{1}{2}\frac{x^8}{2.3} ='
+    corrected: '\frac{1}{2}\frac{x^3}{2.3} ='
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 260
+    where: 'p. 228'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\right) + \frac{1}{4}\sin.\,4x\left(\frac{\pi^2}{2.3} - \frac{1}{4^2}\right) - \text{etc.}'
+    corrected: '\right) - \frac{1}{4}\sin.\,4x\left(\frac{\pi^2}{2.3} - \frac{1}{4^2}\right) - \text{etc.}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 261
+    where: 'p. 229'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\varphi''''''0 + \frac{\pi^3}{2.3}\varphi^{\text{v}}0 + \frac{\pi^4}{2.3.4.5}\varphi^{\text{v}}0 + \frac{\pi^6}{2.3.4.5.6.7}.\varphi^{\text{vii}}0'
+    corrected: '\varphi''''''0 + \frac{\pi^2}{2.3}\varphi^{\text{v}}0 + \frac{\pi^4}{2.3.4.5}\varphi^{\text{vii}}0 + \frac{\pi^6}{2.3.4.5.6.7}.\varphi^{\text{ix}}0'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 261
+    where: 'p. 229, the first equation, second term'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{\pi^2}{2.3}\varphi^{\text{vii}}0 + \frac{\pi^4}{2.3.4.5}\varphi^{\text{v}}0 + \frac{\pi^6}{2.3.4.5.6.7}\varphi^{\text{vii}}0 + \text{etc.} \amp'
+    corrected: '\frac{\pi^2}{2.3}\varphi''''''0 + \frac{\pi^4}{2.3.4.5}\varphi^{\text{v}}0 + \frac{\pi^6}{2.3.4.5.6.7}\varphi^{\text{vii}}0 + \text{etc.} \amp'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 261
+    where: 'p. 229, the second equation, first term'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<mrow>\varphi''''0 + \frac{\pi^2}{2.3}\varphi^{\text{v}}0 + \frac{\pi^4}{2.3.4.5}\varphi^{\text{vii}}0'
+    corrected: '<mrow>\varphi''''''0 + \frac{\pi^2}{2.3}\varphi^{\text{v}}0 + \frac{\pi^4}{2.3.4.5}\varphi^{\text{vii}}0'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 262
+    where: 'p. 230'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\varphi^{\text{iv}}\pi - \frac{1}{6^6}\varphi^{\text{vi}}\pi'
+    corrected: '\varphi^{\text{iv}}\pi - \frac{1}{1^6}\varphi^{\text{vi}}\pi'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 262
+    where: 'p. 230, the fourth line'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{1}{2^7}\sin.\,2x - \frac{1}{3^7}\sin.\,3x'
+    corrected: '\frac{1}{2^7}\sin.\,2x + \frac{1}{3^7}\sin.\,3x'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 263
+    where: 'p. 231, the second line'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{1}{2^2}\sin.\,2x + \frac{1}{3^2}\sin.\,3x'
+    corrected: '\frac{1}{2^3}\sin.\,2x + \frac{1}{3^3}\sin.\,3x'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 263
+    where: 'p. 231, the fourth line'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{1}{2^6}\sin.\,2x + \frac{1}{3^6}\sin.\,3x'
+    corrected: '\frac{1}{2^7}\sin.\,2x + \frac{1}{3^7}\sin.\,3x'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 264
+    where: 'p. 232'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'la nature des coëfficents'
+    corrected: 'la nature des coëfficients'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 264
+    where: 'p. 232'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'se vérifie, lorqu''on'
+    corrected: 'se vérifie, lorsqu''on'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 273
+    where: 'p. 241'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'égal à <m>-\frac{i^2}{2}</m>'
+    corrected: 'égal à <m>-\frac{2}{i^2}</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 275
+    where: 'p. 243, the last fraction'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '- \frac{1}{11.13} - \frac{1}{13.15} -'
+    corrected: '- \frac{1}{11.13} - \frac{1}{15.17} -'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 286
+    where: 'p. 254'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\psi x + \text{ et } fx'
+    corrected: '\psi x \text{ et } fx'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 287
+    where: 'p. 255'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '+ \cos.\,x\int\varphi x\,dx + \cos.\,2x'
+    corrected: '+ \cos.\,x\int\varphi x\cos.\,x\,dx + \cos.\,2x'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 287
+    where: 'p. 255'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '+ \sin.\,x\int\psi x\,dx + \sin.\,2x'
+    corrected: '+ \sin.\,x\int\psi x\sin.\,x\,dx + \sin.\,2x'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 288
+    where: 'p. 256'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '(\psi x + \psi x)\cos.\,ix'
+    corrected: '(\varphi x + \psi x)\cos.\,ix'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 289
+    where: 'p. 257, (N)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{1}{2}rfx = \int_0^r fx\,dx'
+    corrected: '\frac{1}{2}rfx = \frac{1}{2}\int_0^r fx\,dx'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 292
+    where: 'p. 260, the last term'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '+ \sin.\,2x\sin.\,3\alpha'
+    corrected: '+ \sin.\,3x\sin.\,3\alpha'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 294
+    where: 'p. 262, the last term'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'e^{-3\pi\frac{y}{r}}\left(3\pi\frac{x}{r}\right)\int'
+    corrected: 'e^{-3\pi\frac{y}{r}}\sin.\left(3\pi\frac{x}{r}\right)\int'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 295
+    where: 'p. 263'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\left(\cos.\,2\overline{x+\alpha} - \cos.\,2\overline{x+\alpha}\right.'
+    corrected: '\left(\cos.\,2\overline{x-\alpha} - \cos.\,2\overline{x+\alpha}\right)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 295
+    where: 'p. 263'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '+ e^{-4y}\cos.\,4p + \text{etc.}'
+    corrected: '+ e^{-3y}\cos.\,3p + \text{etc.}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 267
+    where: 'p. 235'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '<xref ref="ch3-art-219" text="custom">art. 220</xref>'
+    corrected: '<xref ref="ch3-art-219" text="custom">art. 219</xref>'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 269
+    where: 'p. 237'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '<mrow>\frac{1}{2}\pi = \sin.\,x + \frac{1}{3}\sin.\,3x + \frac{1}{5}\sin.\,5x + \frac{1}{7}\sin.\,7x + \frac{1}{9}'
+    corrected: '<mrow>\frac{1}{4}\pi = \sin.\,x + \frac{1}{3}\sin.\,3x + \frac{1}{5}\sin.\,5x + \frac{1}{7}\sin.\,7x + \frac{1}{9}'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 286
+    where: 'p. 254'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: errata
+    printed: 'mesure la différence de l''ordonnée'
+    corrected: 'mesure la demi-différence de l''ordonnée'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
 summary: "Of eight findings, seven were real, all on PDF 247–291. Four were misprints that had been silently corrected and are now kept as printed with comments: the dash for = (247), ou aura (259), x⁸ (260) and n³ (265); the last of these came from a wrong old comment. Two broken glyphs (253, 256) now have comments, and the three γ (291) have the y/γ flag. The checks' \"meut\" is correct French and was rejected."
+corrections: "2026-12-28: 71 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

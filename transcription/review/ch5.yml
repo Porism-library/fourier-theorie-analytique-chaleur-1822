@@ -7,4 +7,167 @@ decisions:
     verdict: rejected
     cause: already-right
     note: "the page has no displayed formulas: every formula (ε/tang.ε = 1 − hX/K, the ε(1 − ½ε²) fraction, ε² = 3hX/K, the sin.(εx/X) quotient, v = e^(−3ht/C.D.X), X/3h · log.m/C.D) is tall but sits inside a line of running text, and the transcription sets them all inline as <m>"
+  - pdf_page: 375
+    where: 'p. 343'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: 'à l''origine <m>n\,o\,n</m> une ligne'
+    corrected: 'à l''origine <m>o</m> une ligne'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 375
+    where: 'p. 343'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '<m>n\,\omega\,n</m>, <m>n\,2\,\omega\,n</m>'
+    corrected: '<m>n\,\pi\,n</m>, <m>n\,2\,\pi\,n</m>'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 384
+    where: 'p. 352, the first term'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '\frac{\sin.\varepsilon_1\frac{x}{x}}{\varepsilon_1\frac{x}{x}}'
+    corrected: '\frac{\sin.\varepsilon_1\frac{x}{X}}{\varepsilon_1\frac{x}{X}}'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 373
+    where: 'p. 341'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>A\cos.x</m> doit'
+    corrected: '<m>A\cos.nx</m> doit'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 374
+    where: 'p. 342'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<mrow>nx\cos.nx\,(hx - 1)'
+    corrected: '<mrow>nx\cos.nx + (hx - 1)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 376
+    where: 'p. 344'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'équatiou'
+    corrected: 'équation'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 376
+    where: 'p. 344'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'ensuite cette abcisse'
+    corrected: 'ensuite cette abscisse'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 380
+    where: 'p. 348'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'les deux nombres de l''équation'
+    corrected: 'les deux membres de l''équation'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 381
+    where: 'p. 349, the last factor'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\sin.mX\cos.nx = 0'
+    corrected: '\sin.mX\cos.nX = 0'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 384
+    where: 'p. 352, the second denominator'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\sin.n_2x}{n(n_2X'
+    corrected: '\sin.n_2x}{n_2(n_2X'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 384
+    where: 'p. 352, the first term'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\varepsilon_1\operatorname{cosec.}\varepsilon_1 - \cos.\varepsilon^1}'
+    corrected: '\varepsilon_1\operatorname{cosec.}\varepsilon_1 - \cos.\varepsilon_1}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 384
+    where: 'p. 352, the second exponent'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{\varepsilon_2^2}{X_2}t'
+    corrected: '\frac{\varepsilon_2^2}{X^2}t'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 389
+    where: 'p. 357'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'à celle du mercure étant'
+    corrected: 'à celle du liquide étant'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 390
+    where: 'p. 358'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '-hv + hAe^{-ht}'
+    corrected: '-hv + hAe^{-Ht}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 395
+    where: 'p. 363, the second exponent'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'e^{-K\frac{C.D.X^2}{\varepsilon_2^2}t}'
+    corrected: 'e^{-K\frac{\varepsilon_2^2}{C.D.X^2}t}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 395
+    where: 'p. 363'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'la quantité <m>\frac{HX}{K}</m>'
+    corrected: 'la quantité <m>\frac{hX}{K}</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 398
+    where: 'p. 366'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'l''équation <m>\varepsilon - \lambda\operatorname{tang.}\varepsilon</m>'
+    corrected: 'l''équation <m>\varepsilon - \lambda\operatorname{tang.}\varepsilon = 0</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 399
+    where: 'p. 367'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'propoposition'
+    corrected: 'proposition'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The claude reviewer reported no findings. The single automatic check (no display on PDF 385) is rejected: the page sets every formula inline within running text, as the transcription does. The entry file is unchanged."
+corrections: "2026-12-28: 18 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

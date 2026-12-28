@@ -22,4 +22,140 @@ decisions:
     verdict: rejected
     cause: already-right
     note: "On PDF 124 the temperature of μ is an italic w, hooked at the top left like the book's italic v. It is plainly different from the round upright ω of 'dont la surface est ω' on the same page, so the file's w is right. new rule: conventions.md 'ω / w' now covers both letters (ref. PDF 124). Only conventions.md was changed; the entry file was not."
+  - pdf_page: 41
+    where: 'p. 9'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'surperficie'
+    corrected: 'superficie'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 61
+    where: 'p. 29'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'échauffés sons'
+    corrected: 'échauffés sont'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 71
+    where: 'p. 39'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'L''emplo du'
+    corrected: 'L''emploi du'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 76
+    where: 'p. 44'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>g\gamma</m>, <m>d\delta</m>, etc. (<m>g</m>'
+    corrected: '<m>g\gamma</m>, <m>g\delta</m>, etc. (<m>g</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 79
+    where: 'p. 47'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'de la droite <m>AB</m>'
+    corrected: 'de la droite <m>\alpha\beta</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 84
+    where: 'p. 52'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>u - u'' = \left(\frac{b-a}{e}\right)(z - z'')</m>'
+    corrected: '<m>u - u'' = \left(\frac{b''-a''}{e''}\right)(z - z'')</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 91
+    where: 'p. 59'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>K\,(a - \beta)</m>'
+    corrected: '<m>K\,\frac{(a - \beta)}{e}</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 107
+    where: 'p. 75, the last term of the denominator'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{1}{H} + \frac{1}{k}\right)}</mrow>'
+    corrected: '\frac{1}{H} + \frac{1}{h}\right)}</mrow>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 113
+    where: 'p. 81'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'entretenue à la température <m>b</m>. Cette'
+    corrected: 'entretenue à la température <m>a</m>. Cette'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 113
+    where: 'p. 81'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'fixe entretenue à la température <m>b</m> un'
+    corrected: 'fixe entretenue à la température <m>a</m> un'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 124
+    where: 'p. 92'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>\frac{dv''}{dz}</m>, <m>\frac{dv''}{dy}</m>, <m>\frac{dv''}{dz}</m>, sont'
+    corrected: '<m>\frac{dv''}{dx}</m>, <m>\frac{dv''}{dy}</m>, <m>\frac{dv''}{dz}</m>, sont'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 81
+    where: 'p. 49'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'quantité de chaleur envoyé par'
+    corrected: 'quantité de chaleur envoyée par'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 112
+    where: 'p. 80'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'est <m>H\,S\,(n_i - n_{i+1})</m>'
+    corrected: 'est <m>H\,S\,(n_i - m_{i+1})</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 112
+    where: 'p. 80'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>\frac{KS}{e}\,(n_i - n_{i+1})</m>'
+    corrected: '<m>\frac{KS}{e}\,(m_i - n_i)</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 127
+    where: 'p. 95'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: 'dont le côté est <m>\frac{1}{2}\pi</m>'
+    corrected: 'dont le côté est <m>\pi</m>'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
 summary: "One real error fixed: the misprint 'contantes' (PDF 97) had been silently corrected and is now kept as printed. The w/ω finding was rejected because the page prints italic w, and that rule is now in conventions.md. The suspected single prime on gδ'' (PDF 76) was rejected: the full-size photograph shows a clear double prime, as transcribed."
+corrections: "2026-12-28: 15 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

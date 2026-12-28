@@ -16,3 +16,13 @@ The places in the scan these rules were read from are pictured in the catalog: `
 - **ω / w**: ω is a small upright Greek omega (two round bowls, no hooks) used for a small circle or area (PDF 163, 124: 'dont la surface est ω', '−K dv/dz ω dt'). Italic w also occurs as a variable, e.g. the temperature of a neighbouring molecule (PDF 118-120, 124-125): it is drawn like the book's italic v, hooked at the top left, doubled. Write `\omega` for the round upright letter and `w` for the italic one. (see PDF 124, where both stand on one page)
 - **Σ (sum sign)**: Σ is printed small, at text size, as a capital sigma, inline before the term ('Σ q_1(f_1 - f) dt'), and in displays with limits above and below (PDF 646, 614 of the table: i=-∞ to +∞). Write it as a sum sign (latex below), or as capital Sigma where it is named as a letter ('le signe Σ') Write: `\sum`. (see PDF 235)
 - **f / ∫**: inline integrals are set at text size, and the ∫ is almost the same shape as italic f (a long s with a descender). ∫ is followed by d plus a variable (∫dx, ∫dq) or by an integrand, and is slightly taller and more upright; f is a function name followed by its argument (fx, fα, fq, f_1). On PDF 463, 'Fx = ∫dq fq cos. qx', both stand side by side; the OCR often reads ∫ as f Write: `\int, f`. (see PDF 297, 463)
+
+## Corrected misprints
+
+- An apparent misprint is corrected in the text, with a footnote at the spot (`xml:id="…-corrected-k"`,
+  shown as "corrected") that gives what the original prints (the library's transcription policy). This is
+  done only where the page is clear, only one correction works, the surrounding text or mathematics forces
+  it and nothing else has to change, and only when a second reviewer who is not shown the correction
+  arrives at it too.
+- Everything else stays as printed, with a comment: unusual or inconsistent notation, old spelling, slips
+  of punctuation, and anything that may be an error of the author's mathematics rather than of the printing.
