@@ -53,10 +53,9 @@
             l'origine des coordonnées; et le côté est désigné par <m>a</m>.
         </p>
         <p>
-            La première des équations <xref ref="ch8-eq-b" text="custom">(<m>b</m>)</xref> donne
+            La première des équations <xref ref="ch8-eq-b" text="custom">(<m>b</m>)</xref> donne<fn xml:id="ch8-corrected-1">The original prints <m>\frac{k}{K}</m> in the first line, an apparent misprint. The equation (b) has <m>h</m>, and the next line follows.</fn>
             <md>
-                <!-- As printed: k over K in the first line (h over K in the next); "cos py" without its period; the factor e^{-mt} only on the first term. -->
-                <mrow>\mp e^{-mt} n\sin.\,nx\,\cos.\,py\,\cos.\,qz + \frac{k}{K}\cos.\,nx\,\cos py\,\cos.\,qz = 0,</mrow>
+                <mrow>\mp e^{-mt} n\sin.\,nx\,\cos.\,py\,\cos.\,qz + \frac{h}{K}\cos.\,nx\,\cos py\,\cos.\,qz = 0,</mrow>
                 <mrow>\text{ou }\mp n\,\text{tang.}\,nx + \frac{h}{K} = 0,</mrow>
             </md>
             équation qui doit avoir lieu lorsque <m>x = \pm a</m>.
@@ -99,12 +98,11 @@
             </md>
         </p>
         <p>
-            Nous exprimerons cette valeur de <m>v</m> par l'équation suivante<nbsp/>:
+            Nous exprimerons cette valeur de <m>v</m> par l'équation suivante<nbsp/>:<fn xml:id="ch8-corrected-2">The original prints <m>n_1^3</m> in the third line, first exponent, an apparent misprint.</fn><fn xml:id="ch8-corrected-3">The original prints <m>a</m> twice without a subscript in the first line, an apparent misprint.</fn>
             <md>
-                <!-- As printed: the second and third coefficients of the first line are a with no subscript (no trace of one on the page); the first exponent of the third line has the superscript 3, not 2 (zoomed at 800 dpi, compared with the 2 of the first line); the last exponent of the third line has no subscript on n, the space for it empty. -->
-                <mrow>v = \Bigl(a_1\cos.\,n_1x\,e^{-kn_1^2t} + a\cos.\,n_2x\,e^{-kn_2^2t} + a\cos.\,n_3x\,e^{-kn_3^2t} + \text{etc.}\Bigr)</mrow>
+                <mrow>v = \Bigl(a_1\cos.\,n_1x\,e^{-kn_1^2t} + a_2\cos.\,n_2x\,e^{-kn_2^2t} + a_3\cos.\,n_3x\,e^{-kn_3^2t} + \text{etc.}\Bigr)</mrow>
                 <mrow>\Bigl(\cos.\,n_1y\,e^{-kn_1^2t} + \cos.\,n_2y\,e^{-kn_2^2t} + \cos.\,n_3y\,e^{-kn_3^2t} + \text{etc.}\Bigr)</mrow>
-                <mrow>\Bigl(\cos.\,n_1z\,e^{-kn_1^3t} + \cos.\,n_2z\,e^{-kn_2^2t} + \cos.\,n_3z\,e^{-kn^2t} + \text{etc.}\Bigr).</mrow>
+                <mrow>\Bigl(\cos.\,n_1z\,e^{-kn_1^2t} + \cos.\,n_2z\,e^{-kn_2^2t} + \cos.\,n_3z\,e^{-kn_3^2t} + \text{etc.}\Bigr).</mrow>
             </md>
         </p>
         <p>
@@ -125,16 +123,14 @@
             dans laquelle il s'agit de déterminer <m>a_1\,a_2\,a_3</m> etc. Après avoir
             multiplié chaque membre par <m>\cos.\,n_ix</m>, on intégrera depuis
             <m>x = 0</m> jusqu'à <m>x = a</m><nbsp/>: or, il résulte de l'analyse employée
-            précédemment <xref ref="ch7-art-325" text="custom">art. (325)</xref>, que l'on a l'équation
+            précédemment <xref ref="ch7-art-325" text="custom">art. (325)</xref>, que l'on a l'équation<fn xml:id="ch8-corrected-4">The original prints no factor <m>\frac{1}{2}</m> in the second and third denominators, an apparent misprint. The first denominator has it, and so has the quantity <m>\mu_i</m>.</fn>
             <md>
-                <!-- As printed: the factor 1/2 stands only in the first denominator; the first numerator has no point between a and cos. Printed on one line, broken here after the second term. -->
-                <mrow>1 = \frac{\sin.\,n_1a\,\cos.\,n_1x}{\frac{1}{2}n_1a\left(1 + \frac{\sin.\,2n_1a}{2n_1a}\right)} + \frac{\sin.\,n_2a\,.\cos.\,n_2x}{n_2a\left(1 + \frac{\sin.\,2n_2a}{2n_2a}\right)}</mrow>
-                <mrow>+ \frac{\sin.\,n_3a\,.\cos.\,n_3x}{n_3a\left(1 + \frac{\sin.\,2n_3a}{2n_3a}\right)} + \text{etc.}</mrow>
+                <mrow>1 = \frac{\sin.\,n_1a\,\cos.\,n_1x}{\frac{1}{2}n_1a\left(1 + \frac{\sin.\,2n_1a}{2n_1a}\right)} + \frac{\sin.\,n_2a\,.\cos.\,n_2x}{\frac{1}{2}n_2a\left(1 + \frac{\sin.\,2n_2a}{2n_2a}\right)}</mrow>
+                <mrow>+ \frac{\sin.\,n_3a\,.\cos.\,n_3x}{\frac{1}{2}n_3a\left(1 + \frac{\sin.\,2n_3a}{2n_3a}\right)} + \text{etc.}</mrow>
             </md>
-            désignant par <m>\mu_i</m> la quantité <m>\frac{1}{2}\left(1 + \frac{\sin.\,2n_ia}{2n_ia}\right)</m>, on aura
+            désignant par <m>\mu_i</m> la quantité <m>\frac{1}{2}\left(1 + \frac{\sin.\,2n_ia}{2n_ia}\right)</m>, on aura<fn xml:id="ch8-corrected-5">The original prints <m>nx_2</m> in the second term, an apparent misprint.</fn>
             <md>
-                <!-- As printed: "cos. n x_2" in the second term, the subscript under x. -->
-                <mrow>1 = \frac{\sin.\,n_1a}{n_1a\mu_1}\cos.\,n_1x + \frac{\sin.\,n_2a}{n_2a\mu_2}\cos.\,nx_2 + \frac{\sin.\,n_3a}{n_3a\mu_3}\cos.\,n_3x + \text{etc.}</mrow>
+                <mrow>1 = \frac{\sin.\,n_1a}{n_1a\mu_1}\cos.\,n_1x + \frac{\sin.\,n_2a}{n_2a\mu_2}\cos.\,n_2x + \frac{\sin.\,n_3a}{n_3a\mu_3}\cos.\,n_3x + \text{etc.}</mrow>
             </md>
             cette équation aura toujours lieu lorsque l'on donnera à <m>x</m>
             une valeur comprise entre <m>a</m> et <m>-a</m>.
@@ -149,7 +145,7 @@
                 <mrow>+ \frac{\sin.\,n_3a}{n_3a\mu_3a}\cos.\,n_3x\,e^{-kn_3^2t} + \text{etc.}\Bigr)</mrow>
                 <mrow>\Bigl(\frac{\sin.\,n_1a}{n_1a\mu_1a}\cos.\,n_1y\,e^{-kn_1^2t} + \frac{\sin.\,n_2a}{n_2a\mu_2a}\cos.\,n_2y\,e^{-kn_2^2t}</mrow>
                 <mrow>+ \frac{\sin.\,n_3a}{n_3a\mu_3a}\cos.\,n_3y\,e^{-kn_3^2t} + \text{etc.}\Bigr)</mrow>
-                <mrow>\Bigl(\frac{\sin.\,n_1a}{n_1a\mu_1a}\cos.\,n_1z\,e^{-kn_1^2t} + \frac{\sin.\,n_2a}{n_2a\mu_2a}\cos.\,n_2z\,e^{-kn^2t}</mrow>
+                <mrow>\Bigl(\frac{\sin.\,n_1a}{n_1a\mu_1a}\cos.\,n_1z\,e^{-kn_1^2t} + \frac{\sin.\,n_2a}{n_2a\mu_2a}\cos.\,n_2z\,e^{-kn_2^2t}</mrow>
                 <mrow>+ \frac{\sin.\,n_3a}{n_3a\mu_3a}\cos.\,n_3z\,e^{-kn_3^2t} + \text{etc.}\Bigr).</mrow>
             </md>
         </p>
@@ -180,10 +176,9 @@
                 <mrow>\frac{dZ}{dt} = k\frac{d^2Z}{dz^2},\quad \frac{dY}{dt} = k\frac{d^2Y}{dy^2},\quad \frac{dX}{dt} = k\frac{d^2X}{dx^2}.</mrow>
             </md>
             <!-- page 416 (PDF 448) -->
-            On doit avoir aussi pour la condition relative à la surface
+            On doit avoir aussi pour la condition relative à la surface<fn xml:id="ch8-corrected-6">The original prints <m>\frac{k}{K}</m> twice in the first two equations, an apparent misprint. The third equation has it.</fn>
             <md>
-                <!-- As printed: k over K in the first two equations, h over K in the third. -->
-                <mrow>\frac{dV}{dx} + \frac{k}{K}V = 0,\quad \frac{dV}{dy} + \frac{k}{K}V = 0,\quad \frac{dV}{dz} + \frac{h}{K}V = 0,</mrow>
+                <mrow>\frac{dV}{dx} + \frac{h}{K}V = 0,\quad \frac{dV}{dy} + \frac{h}{K}V = 0,\quad \frac{dV}{dz} + \frac{h}{K}V = 0,</mrow>
             </md>
             d'où l'on déduit
             <md>
@@ -259,10 +254,9 @@
             on n'aura plus à considérer que le premier terme de
             l'expression de <m>v</m>; car les valeurs <m>n_1\,n_2\,n_3</m> etc. sont rangées par
             ordre en commençant par la plus petite. Ce terme est donné
-            par l'équation
+            par l'équation<fn xml:id="ch8-corrected-7">The original prints <m>nz</m>, an apparent misprint.</fn>
             <md>
-                <!-- As printed: the third n has no subscript, the space for it empty. -->
-                <mrow>v = \left(\frac{\sin.\,n_1a}{n_1a\mu_1}\right)^3\cos.\,n_1x\;\cos.\,n_1y\;\cos.\,nz\,e^{-3kn_1^2t},</mrow>
+                <mrow>v = \left(\frac{\sin.\,n_1a}{n_1a\mu_1}\right)^3\cos.\,n_1x\;\cos.\,n_1y\;\cos.\,n_1z\,e^{-3kn_1^2t},</mrow>
             </md>
             voilà donc l'état principal vers lequel le système des températures
             <!-- page 418 (PDF 450) -->
@@ -315,16 +309,13 @@
             </md>
         </p>
         <p>
-            <!-- As printed: the denominator of h a is V (zoomed at 650 dpi: a V, with no upright stem of a K), and the sign inside the bracket for mu is a minus. -->
             La quantité <m>na</m> équivaut à <m>\varepsilon</m> qui est une racine de l'équation
-            <m>\varepsilon\,\text{tang.}\,\varepsilon = \frac{ha}{V}</m> et <m>\mu</m> est égale à <m>\frac{1}{2}\left(1 - \frac{\sin.\,2\varepsilon}{2\varepsilon}\right)</m>. On a donc,
+            <m>\varepsilon\,\text{tang.}\,\varepsilon = \frac{ha}{K}</m><fn xml:id="ch8-corrected-8">The original prints <m>V</m>, an apparent misprint.</fn> et <m>\mu</m> est égale à <m>\frac{1}{2}\left(1 + \frac{\sin.\,2\varepsilon}{2\varepsilon}\right)</m><fn xml:id="ch8-corrected-9">The original prints a minus sign, an apparent typo. So <m>\mu</m> was defined.</fn>. On a donc,
             en désignant les différentes racines de cette équation par
-            <m>\varepsilon_1\,\varepsilon_2\,\varepsilon_3</m> etc.,
+            <m>\varepsilon_1\,\varepsilon_2\,\varepsilon_3</m> etc.,<fn xml:id="ch8-corrected-10">The original prints <m>\varepsilon_2^2</m> in the exponent and <m>\varepsilon_3</m> after <m>t</m>, and <m>\varepsilon</m> without a subscript, in the third term, an apparent misprint.</fn><fn xml:id="ch8-corrected-11">The original prints <m>\varepsilon_2</m> in the second exponent, an apparent misprint.</fn><fn xml:id="ch8-corrected-12">The original prints <m>\varepsilon_1</m> in the first exponent, an apparent misprint.</fn>
             <md>
-                <!-- As printed, read at 800 dpi: the exponents print epsilon_1 and epsilon_2 over a^2 with no square visible; the third exponent prints epsilon_2 with a raised mark (read as the square) and, after t, a small epsilon_3; the second bracket has "sin" without its period; the third numerator "sin. 2 epsilon" has no subscript. Readings of these exponents to be checked by a reviewer. -->
-                <!-- As printed: the denominator of the second term reads 2 epsilon_3 (the subscript descends like the old-style 3 of the third term), a misprint for 2 epsilon_2. -->
-                <mrow>2\sqrt[3]{V} = \left(\frac{\sin.\,\varepsilon_1}{\varepsilon_1}\right)^2.\frac{e^{-k\frac{\varepsilon_1}{a^2}t}}{1 + \frac{\sin.\,2\varepsilon_1}{2\varepsilon_1}} + \left(\frac{\sin\varepsilon_2}{\varepsilon_2}\right)^2.\frac{e^{-k\frac{\varepsilon_2}{a^2}t}}{1 + \frac{\sin.\,2\varepsilon_2}{2\varepsilon_3}}</mrow>
-                <mrow>+ \left(\frac{\sin.\,\varepsilon_3}{\varepsilon_3}\right)^2\frac{e^{-k\frac{\varepsilon_2^2}{a^2}t\varepsilon_3}}{1 + \frac{\sin.\,2\varepsilon}{2\varepsilon_3}} + \text{etc.}</mrow>
+                <mrow>2\sqrt[3]{V} = \left(\frac{\sin.\,\varepsilon_1}{\varepsilon_1}\right)^2.\frac{e^{-k\frac{\varepsilon_1^2}{a^2}t}}{1 + \frac{\sin.\,2\varepsilon_1}{2\varepsilon_1}} + \left(\frac{\sin\varepsilon_2}{\varepsilon_2}\right)^2.\frac{e^{-k\frac{\varepsilon_2^2}{a^2}t}}{1 + \frac{\sin.\,2\varepsilon_2}{2\varepsilon_2}}</mrow>
+                <mrow>+ \left(\frac{\sin.\,\varepsilon_3}{\varepsilon_3}\right)^2\frac{e^{-k\frac{\varepsilon_3^2}{a^2}t}}{1 + \frac{\sin.\,2\varepsilon_3}{2\varepsilon_3}} + \text{etc.}</mrow>
             </md>
             <m>\varepsilon_1</m> est entre <m>0</m> et <m>\frac{1}{2}\pi</m>, <m>\varepsilon_2</m> est entre <m>\pi</m> et <m>\frac{3}{2}\pi</m>, <m>\varepsilon_3</m> entre <m>2\pi</m> et <m>\frac{5}{2}\pi</m>,
             les moindres limites <m>\pi, 2\pi, 3\pi</m> etc., approchent de plus en
@@ -378,7 +369,7 @@
             expression de cette forme <m>A\,e^{-3\frac{h}{a}t}</m>. Si maintenant dans
             l'équation <m>\frac{na.\cos.\,na}{\sin.\,na} = 1 - \frac{h}{K}\,a</m>, on suppose que le second
             membre diffère très-peu de l'unité, on trouve <m>\frac{h}{K} = \frac{n^2.a}{3}</m>, donc
-            la franction <m>e^{-kn^2}</m> est <m>e^{-3\frac{h}{a}}</m>.
+            la fraction<fn xml:id="ch8-corrected-13">The original prints <q>franction</q>, an apparent typo.</fn> <m>e^{-kn^2}</m> est <m>e^{-3\frac{h}{a}}</m>.
         </p>
         <p>
             On conclut de là que si le rayon de la sphère est très-petit,
@@ -398,10 +389,9 @@
         </p>
         <p>
             On trouvera donc facilement dans ce cas les valeurs des
-            fractions
+            fractions<fn xml:id="ch8-corrected-14">The original prints <m>\pi</m> in the last exponent, an apparent misprint.</fn>
             <md>
-                <!-- As printed: pi without a square in the last exponent (zoomed at 800 dpi). -->
-                <mrow>e^{-3\frac{\varepsilon^2}{a^2}k};\ e^{-kn^2};\quad\text{ces valeurs sont } e^{-\frac{3k\pi^2}{4a^2}}\text{ et } e^{-\frac{k\pi}{a^2}}.</mrow>
+                <mrow>e^{-3\frac{\varepsilon^2}{a^2}k};\ e^{-kn^2};\quad\text{ces valeurs sont } e^{-\frac{3k\pi^2}{4a^2}}\text{ et } e^{-\frac{k\pi^2}{a^2}}.</mrow>
             </md>
             <!-- page 422 (PDF 454) -->
             On tire de là ces deux conséquences remarquables<nbsp/>: 1<degree/> si les

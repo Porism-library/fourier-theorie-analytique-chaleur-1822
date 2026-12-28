@@ -14,4 +14,131 @@ decisions:
     verdict: fixed
     cause: mended
     note: "The zoom clearly shows a circumflex: 'vîte'. The old spelling is restored."
+  - pdf_page: 444
+    where: 'p. 412, the first line'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\cos.\,qz + \frac{k}{K}\cos.\,nx'
+    corrected: '\cos.\,qz + \frac{h}{K}\cos.\,nx'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 445
+    where: 'p. 413, the first line'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'a\cos.\,n_2x\,e^{-kn_2^2t} + a\cos.\,n_3x'
+    corrected: 'a_2\cos.\,n_2x\,e^{-kn_2^2t} + a_3\cos.\,n_3x'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 445
+    where: 'p. 413, the third line, first exponent'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\cos.\,n_1z\,e^{-kn_1^3t}'
+    corrected: '\cos.\,n_1z\,e^{-kn_1^2t}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 446
+    where: 'p. 414, the second and third denominators'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{\sin.\,n_2a\,.\cos.\,n_2x}{n_2a\left(1 + \frac{\sin.\,2n_2a}{2n_2a}\right)}</mrow> <mrow>+ \frac{\sin.\,n_3a\,.\cos.\,n_3x}{n_3a\left'
+    corrected: '\frac{\sin.\,n_2a\,.\cos.\,n_2x}{\frac{1}{2}n_2a\left(1 + \frac{\sin.\,2n_2a}{2n_2a}\right)}</mrow> <mrow>+ \frac{\sin.\,n_3a\,.\cos.\,n_3x}{\frac{1}{2}n_3a\left'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 446
+    where: 'p. 414, the second term'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\cos.\,nx_2 + \frac{\sin.\,n_3a}{n_3a\mu_3}'
+    corrected: '\cos.\,n_2x + \frac{\sin.\,n_3a}{n_3a\mu_3}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 448
+    where: 'p. 416, the first two equations'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{dV}{dx} + \frac{k}{K}V = 0,\quad \frac{dV}{dy} + \frac{k}{K}V'
+    corrected: '\frac{dV}{dx} + \frac{h}{K}V = 0,\quad \frac{dV}{dy} + \frac{h}{K}V'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 449
+    where: 'p. 417'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\cos.\,nz\,e^{-3kn_1^2t}'
+    corrected: '\cos.\,n_1z\,e^{-3kn_1^2t}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 451
+    where: 'p. 419'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{ha}{V}'
+    corrected: '\frac{ha}{K}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 451
+    where: 'p. 419'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>\frac{1}{2}\left(1 - \frac{\sin.\,2\varepsilon}{2\varepsilon}\right)</m>'
+    corrected: '<m>\frac{1}{2}\left(1 + \frac{\sin.\,2\varepsilon}{2\varepsilon}\right)</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 451
+    where: 'p. 419, the first exponent'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'e^{-k\frac{\varepsilon_1}{a^2}t}'
+    corrected: 'e^{-k\frac{\varepsilon_1^2}{a^2}t}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 451
+    where: 'p. 419, the second exponent'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'e^{-k\frac{\varepsilon_2}{a^2}t}'
+    corrected: 'e^{-k\frac{\varepsilon_2^2}{a^2}t}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 451
+    where: 'p. 419, the third term'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'e^{-k\frac{\varepsilon_2^2}{a^2}t\varepsilon_3}}{1 + \frac{\sin.\,2\varepsilon}{2\varepsilon_3}}'
+    corrected: 'e^{-k\frac{\varepsilon_3^2}{a^2}t}}{1 + \frac{\sin.\,2\varepsilon_3}{2\varepsilon_3}}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 453
+    where: 'p. 421'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'franction'
+    corrected: 'fraction'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 453
+    where: 'p. 421, the last exponent'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'e^{-\frac{k\pi}{a^2}}'
+    corrected: 'e^{-\frac{k\pi^2}{a^2}}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Both findings were confirmed on the scan and fixed: on p. 451 the misprinted denominator 2ε₃ is now kept as printed, with a comment, and on p. 454 the old spelling 'vîte' is restored. No other errors were found."
+corrections: "2026-12-28: 14 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

@@ -56,4 +56,698 @@ decisions:
     verdict: rejected
     cause: misread
     note: "the full-size photograph settles it (zooms p608-numerator-wide, p608-num-sub-close): the subscript under μ in the numerator is a small italic i, slanted, with its foot hooked to the right. It has the same shape as the clear μ_i of Σ sin.(μ_ix), of the exponent Kμ_i²t, of the denominator and of 'a_i sin.(μ_ix)' higher on the page (p608-sum-mu, p608-exp-mu, p608-den-mu, p608-ai-line). It is unlike the upright, flat-footed ₁ of PDF 604. The text's μ_i is what is printed. The display's comment, which recorded the reading ₁, is corrected to say so"
+  - pdf_page: 459
+    where: 'p. 427'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '<xref ref="ch9-figure-16" text="custom">fig. 15</xref>'
+    corrected: '<xref ref="ch9-figure-16" text="custom">fig. 16</xref>'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 462
+    where: 'p. 430'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '<m>r = q''_j\,dq</m> et <m>q = q_i\,dq</m>'
+    corrected: '<m>r = j.dq</m> et <m>q = i.dq</m>'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 466
+    where: 'p. 434'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '<mrow>\frac{\pi v}{2} = e^{-ht}\int\frac{dq.\cos.qx}{1 + q^2}.</mrow>'
+    corrected: '<mrow>\frac{\pi v}{2} = e^{-ht}\int\frac{dq.\cos.qx}{1 + q^2}\,e^{-q^2Kt}.</mrow>'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 467
+    where: 'p. 435'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'Cette fonction <m>\int\frac{dq'
+    corrected: 'Cette fonction <m>\frac{2}{\pi}\int\frac{dq'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 467
+    where: 'p. 435'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'a pour valeur <m>Fx</m>.'
+    corrected: 'a pour valeur <m>-Fx</m>.'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 469
+    where: 'p. 437'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '<m>\frac{qd}{1}</m>'
+    corrected: '<m>\frac{1}{dq}</m>'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 476
+    where: 'p. 444'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '<xref ref="ch9-figure-20" text="custom">fig. 28</xref>'
+    corrected: '<xref ref="ch9-figure-20" text="custom">fig. 20</xref>'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 499
+    where: 'p. 467'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '<m>\int dq\,e^{-q^2}q^{2n}</m>'
+    corrected: '<m>\int dq\,e^{-q^2}q^{n}</m>'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 529
+    where: 'p. 497'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'dans une étendue infinie depuis'
+    corrected: 'dans une étendue finie depuis'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 546
+    where: 'p. 514, (T)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '\frac{t^4}{2.3.4}c^{\mathrm{vi}} + \frac{t^6}{2.3.4.5.6}c'
+    corrected: '\frac{t^3}{2.3}c^{\mathrm{vi}} + \frac{t^4}{2.3.4}c'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 547
+    where: 'p. 515'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: 'd''abord <m>v = a + bx + \int dx\int dx\,v</m>'
+    corrected: 'd''abord <m>v = a + bx + \int dx\int dx\,v_{\prime}</m>'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 549
+    where: 'p. 517'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '<m>v = e^{-tD^2}.\varphi x</m>'
+    corrected: '<m>v = e^{tD^2}.\varphi x</m>'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 550
+    where: 'p. 518'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '= \frac{d^2}{dx^2}\cdot\varphi;'
+    corrected: '= \frac{d^2}{dx^2}\cdot v;'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 581
+    where: 'p. 549'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: errata
+    printed: '<m>ff</m> (fig. VIII), dont'
+    corrected: '<m>ff</m>, dont'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 621
+    where: 'PDF 621'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: errata
+    printed: 'du résultat du calcul'
+    corrected: 'des résultats du calcul'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 460
+    where: 'p. 428'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{du}{dt} = k\frac{d^2u}{dz^2}'
+    corrected: '\frac{du}{dt} = k\frac{d^2u}{dx^2}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 461
+    where: 'p. 429, the second exponent'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\cos.(q_2x)e^{-kq_3^2t}'
+    corrected: '\cos.(q_2x)e^{-kq_2^2t}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 462
+    where: 'p. 430, the first two terms'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'Q_1\cos.q_2x + dq\,Q_2\cos.q_2x'
+    corrected: 'Q_1\cos.q_1x + dq\,Q_2\cos.q_2x'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 468
+    where: 'p. 436'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: '\frac{C.D.S}{HL}\,v'
+    corrected: '\frac{HL}{C.D.S}\,v'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 468
+    where: 'p. 436, the second exponent'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'e^{-k^2\frac{\pi^2}{X^2}t}\sin.\left(2x'
+    corrected: 'e^{-k\frac{\pi^2}{X^2}2^2t}\sin.\left(2x'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 469
+    where: 'p. 437'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\left(ix\frac{X}{\pi}\right).</mrow> </md> L''intégrale'
+    corrected: '\left(ix\frac{\pi}{X}\right).</mrow> </md> L''intégrale'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 470
+    where: 'p. 438'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'e^{-q^2t}\sin.qx\sin.q\alpha'
+    corrected: 'e^{-kq^2t}\sin.qx\sin.q\alpha'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 471
+    where: 'p. 439'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'da\,F\alpha'
+    corrected: 'd\alpha\,F\alpha'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 473
+    where: 'p. 441'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'd\alpha\,f\alpha\cos.q\alpha,</mrow> </md> car on'
+    corrected: 'd\alpha\,f\alpha\sin.q\alpha,</mrow> </md> car on'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 474
+    where: 'p. 442'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'à <m>q = -\frac{1}{0}</m>'
+    corrected: 'à <m>q = \frac{1}{0}</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 480
+    where: 'p. 448'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\pi F\alpha = \int_0^\infty dq\cos.qx\int_{+\infty}^{+\infty}'
+    corrected: '\pi Fx = \int_0^\infty dq\cos.qx\int_{-\infty}^{+\infty}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 480
+    where: 'p. 448'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>fx = F(-x)</m>'
+    corrected: '<m>Fx = F(-x)</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 480
+    where: 'p. 448, the second line'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\int dq\cos.qx\int_0^\infty d\alpha\,\varphi\alpha\cos.q\alpha\;{}_{-\infty}^{+\infty}'
+    corrected: '\int_0^\infty dq\cos.qx\int_{-\infty}^{+\infty} d\alpha\,\varphi\alpha\cos.q\alpha'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 483
+    where: 'p. 451'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'en celle de la différence'
+    corrected: 'est celle de la différence'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 484
+    where: 'p. 452'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'il faut convoir'
+    corrected: 'il faut concevoir'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 486
+    where: 'p. 454, the first term'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\left(a^1e^{-n_1(x'
+    corrected: '\left(a_1e^{-n_1(x'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 486
+    where: 'p. 454, the third exponent'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'e^{-n_3(x + 2q\sqrt{kt}}'
+    corrected: 'e^{-n_3(x + 2q\sqrt{kt})}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 488
+    where: 'p. 456'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 't - \frac{x}{\sqrt{\frac{Kt}{C.D}}}'
+    corrected: 't - \frac{x}{2\sqrt{\frac{Kt}{C.D}}}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 489
+    where: 'p. 457, the second limit'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'jusqu''à } x + 2q\sqrt{\frac{Kt}{C.D}} = -\frac{1}{0},'
+    corrected: 'jusqu''à } x + 2q\sqrt{\frac{Kt}{C.D}} = 0,'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 490
+    where: 'p. 458, the last radical'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\sqrt{\frac{Ht}{C.D}}'
+    corrected: '\sqrt{\frac{Kt}{C.D}}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 491
+    where: 'PDF 491'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'que ce mu'
+    corrected: 'que ce mur'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 492
+    where: 'p. 460'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'des temps différents <m>x_1\,x_2\,x_3</m>'
+    corrected: 'des temps différents <m>t_1\,t_2\,t_3</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 493
+    where: 'the last exponent'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'e^{-\left(\frac{x}{2\sqrt{\frac{Kt}{C.D}}}\right)}'
+    corrected: 'e^{-\left(\frac{x}{2\sqrt{\frac{Kt}{C.D}}}\right)^2}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 495
+    where: 'p. 463, the second exponent'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'e^{-q^2}.e^{-x\sqrt{\frac{h}{k}}}e^{2q\sqrt{ht}}'
+    corrected: 'e^{-q^2}.e^{x\sqrt{\frac{h}{k}}}e^{2q\sqrt{ht}}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 499
+    where: 'p. 467'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'e^{-q^2}e^{-2aq^2}'
+    corrected: 'e^{-q^2}e^{-2aq}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 499
+    where: 'p. 467'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'a_2e^{-n_1^2kt}\cos.n_2x + a_3e^{-n_1^3kt}\cos.u_3 +'
+    corrected: 'a_2e^{-n_2^2kt}\cos.n_2x + a_3e^{-n_3^2kt}\cos.n_3x +'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 500
+    where: 'p. 468, the first line'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{e^{2q\sqrt{-kt}}}{2} + \frac{e^{2q\sqrt{-kt}}}{2}'
+    corrected: '\frac{e^{2q\sqrt{-kt}}}{2} + \frac{e^{-2q\sqrt{-kt}}}{2}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 501
+    where: 'p. 469, the first line'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'h_2\sin.n_2(v + 2q'
+    corrected: 'a_2\sin.n_2(x + 2q'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 504
+    where: 'p. 472'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'z + 2\sqrt{t}'
+    corrected: 'z + 2q\sqrt{t}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 512
+    where: 'p. 480'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'lorsque y fait'
+    corrected: 'lorsqu''on y fait'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 519
+    where: 'p. 487, the second form'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 't = \frac{1}{\omega}\left(\frac{2\alpha x - \alpha^2}{4kt}\right)'
+    corrected: 't = \frac{1}{\omega}\left(\frac{2\alpha x - \alpha^2}{4k}\right)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 519
+    where: 'p. 487'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'ou commettra'
+    corrected: 'on commettra'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 521
+    where: 'p. 489, the exponent'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'e^{\frac{x^2}{4kt}}'
+    corrected: 'e^{-\frac{x^2}{4kt}}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 530
+    where: 'p. 498, (c)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\sqrt{\frac{1}{x^2} + \frac{4h}{kx^2}}'
+    corrected: '\sqrt{\frac{1}{x^4} + \frac{4h}{kx^2}}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 530
+    where: 'p. 498'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{{}^{-\sqrt{\frac{1}{4} + \frac{h}{k}x^2}}}'
+    corrected: '\frac{e^{-\sqrt{\frac{1}{4} + \frac{h}{k}x^2}}}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 531
+    where: 'p. 499, (d)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'e^{-\sqrt{h\,x^2 + \frac{1}{4}}}\cdot\sqrt{\frac{1}{x} + \sqrt{\frac{4h}{k}\,\frac{1}{x^2} + \frac{1}{x}}}'
+    corrected: 'e^{-\sqrt{\frac{h}{k}\,x^2 + \frac{1}{4}}}\cdot\sqrt{\frac{1}{x^2} + \sqrt{\frac{4h}{k}\,\frac{1}{x^2} + \frac{1}{x^4}}}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 531
+    where: 'p. 499'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'on remplacer <m>h</m>'
+    corrected: 'on remplacera <m>h</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 532
+    where: 'p. 500'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'les valeurs de <m>Y</m> et'
+    corrected: 'les valeurs de <m>V</m> et'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 534
+    where: 'p. 502'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'la conducibilité <m>X</m>'
+    corrected: 'la conducibilité <m>K</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 537
+    where: 'p. 505, (e)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '+ (h - y)^2 + (c'
+    corrected: '+ (b - y)^2 + (c'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 541
+    where: 'p. 509'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'conditious'
+    corrected: 'conditions'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 545
+    where: 'p. 513, (δ)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'e^{-\beta^2}.F(\alpha + 2\beta\sqrt{t})'
+    corrected: 'e^{-\beta^2}.F(x + 2\beta\sqrt{t})'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 546
+    where: 'p. 514, the last line'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\left(c'''' + \int dt\,v^{\mathrm{vi}}\right)'
+    corrected: '\left(c^{\mathrm{iv}} + \int dt\,v^{\mathrm{vi}}\right)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 547
+    where: 'p. 515, the second line'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\left(a_{\prime} + b_{\prime} + \int'
+    corrected: '\left(a_{\prime} + b_{\prime}x + \int'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 557
+    where: 'p. 525, (φ)'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: '\cos.px - p\alpha)'
+    corrected: '\cos.(px - p\alpha)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 561
+    where: 'p. 529'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{DW}{dt}'
+    corrected: '\frac{dW}{dt}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 562
+    where: 'p. 530, (δ'')'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\varphi(\alpha + 2\mu\sqrt{t})'
+    corrected: '\varphi(x + 2\mu\sqrt{t})'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 564
+    where: 'p. 532'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\sqrt{t} = \int dp.\sin'
+    corrected: '\sqrt{t}.\int dp.\sin'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 565
+    where: 'p. 533, the second integral'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\sin.y^2.\sin.2by.</mrow>'
+    corrected: '\sin.y^2.\cos.2by.</mrow>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 566
+    where: 'p. 534'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'd\alpha\,f(\alpha, \beta)\int dq'
+    corrected: 'd\beta\,f(\alpha, \beta)\int dq'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 574
+    where: 'p. 542, the second term'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{d}{dt}Ft + \frac{x^4}{2.3.4}\cdot'
+    corrected: '\frac{d}{dt}ft + \frac{x^4}{2.3.4}\cdot'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 575
+    where: 'p. 543'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{d^6}{dx^6}ft'
+    corrected: '\frac{d^6}{dt^6}ft'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 576
+    where: 'p. 544'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\int da\,fa\int dq'
+    corrected: '\int d\alpha\,f\alpha\int dq'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 581
+    where: 'p. 549'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\int da\,fa\frac{\sin'
+    corrected: '\int d\alpha\,f\alpha\frac{\sin'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 604
+    where: 'p. 572'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'b^2\sin.2x'
+    corrected: 'b_2\sin.2x'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 617
+    where: 'PDF 617'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'uu effet'
+    corrected: 'un effet'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 626
+    where: 'p. 594'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'pandant'
+    corrected: 'pendant'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 632
+    where: 'p. 600'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'parconrant'
+    corrected: 'parcourant'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 633
+    where: 'p. 601'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'aequises'
+    corrected: 'acquises'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 496
+    where: 'p. 464, the first argument'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\psi\left(\frac{-x + \alpha}{2\sqrt{kt}}\right) - \psi'
+    corrected: '\psi\left(\frac{-x - \alpha}{2\sqrt{kt}}\right) - \psi'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 497
+    where: 'p. 465'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'v = e^{-kt}\left\{\psi\left(\frac{-\alpha}{2\sqrt{kt}} - \psi\left(\frac{\alpha}{2\sqrt{kt}}\right)\right\}\right.,'
+    corrected: 'v = e^{-ht}\left\{\psi\left(\frac{-\alpha}{2\sqrt{kt}}\right) - \psi\left(\frac{\alpha}{2\sqrt{kt}}\right)\right\},'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 535
+    where: 'p. 503'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: 'doive être conservé seul sous le radical'
+    corrected: 'doive être omis sous le radical'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
 summary: "Two real misprints had been silently corrected and are now kept as printed with comments: q'_j on PDF 462 and (h−y)² on PDF 537. Six findings were rejected after looking at the page: the faded exponent on PDF 473, the no-display flags on PDF 514 and 579, 'conditious', which really is printed, and the two subscripts on PDF 604 and 608, which the full-size photographs show to be an italic i, as the text has. No questions remain. Note: codex checked only PDF 457–476."
+corrections: "2026-12-28: 77 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

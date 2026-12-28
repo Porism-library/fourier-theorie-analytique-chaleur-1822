@@ -15,4 +15,608 @@ decisions:
     verdict: fixed
     cause: added
     note: "The page breaks off at 'A₃ sin. n−1' and 'B₃ sin. n−1', with '+ etc.' on the next line and no dots. Removed the added \\cdots. The existing comment already records the break."
+  - pdf_page: 299
+    where: 'p. 267'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>a</m>; on en composera'
+    corrected: '<m>u</m>; on en composera'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 300
+    where: 'p. 268'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>n = a\sin.\frac{ix}{r}</m>'
+    corrected: '<m>u = a\sin.\frac{ix}{r}</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 302
+    where: 'p. 270, the first term'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\begin{array}{l} a\sin.\left(0'
+    corrected: '\begin{array}{l} a_0\sin.\left(0'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 302
+    where: 'p. 270, the first term'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<mrow>u = b^0 +'
+    corrected: '<mrow>u = b_0 +'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 302
+    where: 'p. 270, the second exponent'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'b_2\cos.2\frac{x}{r}\end{array}\right|\, e^{-\frac{kt}{r^2}}'
+    corrected: 'b_2\cos.2\frac{x}{r}\end{array}\right|\, e^{-2^2\frac{kt}{r^2}}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 304
+    where: 'p. 272, the second exponent'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\int\cos.\left(2\frac{x}{r}\right)fx\,dx\end{array}\right|\, e^{-\frac{kt}{r^2}}'
+    corrected: '\int\cos.\left(2\frac{x}{r}\right)fx\,dx\end{array}\right|\, e^{-2^2\frac{kt}{r^2}}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 311
+    where: 'p. 279'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\left(a_a + b\sin.\frac{u}{r}'
+    corrected: '\left(a_0 + b\sin.\frac{u}{r}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 316
+    where: 'p. 284'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>\frac{m\beta + a\omega}{m + \omega}</m>'
+    corrected: '<m>\frac{m\beta + \alpha\omega}{m + \omega}</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 316
+    where: 'p. 284'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>\alpha + (\alpha - \beta)\frac{\omega}{m}</m>'
+    corrected: '<m>\alpha - (\alpha - \beta)\frac{\omega}{m}</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 317
+    where: 'p. 285'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: '\text{ et de }d\beta'
+    corrected: '\text{ et }d\beta'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 319
+    where: 'p. 287, the first equation'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{K}{m},(c - y'
+    corrected: '\frac{K}{m}\varphi(c - y'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 320
+    where: 'p. 288, the last term'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\delta + (\gamma - \delta)\frac{\omega}{m},\ \omega + (\psi'
+    corrected: '\delta + (\gamma - \delta)\frac{\omega}{m},\ \bar{\omega} + (\psi'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 320
+    where: 'p. 288, the last term'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\overline{\gamma - \delta})\frac{\omega}{m},\ \omega + (\psi'
+    corrected: '\overline{\gamma - \delta})\frac{\omega}{m},\ \bar{\omega} + (\psi'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 321
+    where: 'p. 289, the third equation'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<mrow>d\beta = \frac{k}{m}\,dt\bigl((\delta'
+    corrected: '<mrow>d\gamma = \frac{k}{m}\,dt\bigl((\delta'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 323
+    where: 'p. 291, the last equation'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<mrow>a_{n+1} \amp = a_n(q + 2) - a_1</mrow>'
+    corrected: '<mrow>a_{n+1} \amp = a_n(q + 2) - a_{n-1}</mrow>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 324
+    where: 'p. 292'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>q + 2 = \cos.u</m>'
+    corrected: '<m>q + 2 = 2\cos.u</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 326
+    where: 'p. 294, the third term'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<mrow>\qquad + c_1\frac{\sin.u'''' - \sin.0.u''''}{\sin.u}'
+    corrected: '<mrow>\qquad + c_1\frac{\sin.u'''' - \sin.0.u''''}{\sin.u''''}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 327
+    where: 'p. 295, the second value'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<mrow>\delta = \frac{1}{n}(a + b + c + \text{etc.}) + a_1\left(\frac{\sin.3u'
+    corrected: '<mrow>\gamma = \frac{1}{n}(a + b + c + \text{etc.}) + a_1\left(\frac{\sin.3u'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 327
+    where: 'p. 295, the first term'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\left(\frac{\sin.3u - \sin.u}{\sin.u}\right)'
+    corrected: '\left(\frac{\sin.3u - \sin.2u}{\sin.u}\right)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 327
+    where: 'p. 295, the exponent of the second term'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{\sin.3u'' - \sin.2u''}{\sin.u''}e^{-2\frac{k}{m}t\sin.\text{V}u''''}'
+    corrected: '\frac{\sin.3u'' - \sin.2u''}{\sin.u''}e^{-2\frac{k}{m}t\sin.\text{V}u''}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 327
+    where: 'p. 295, the third term'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{\sin.3u'''' - \sin.3u''''}{\sin.u''''}'
+    corrected: '\frac{\sin.3u'''' - \sin.2u''''}{\sin.u''''}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 328
+    where: 'p. 296, the last term of the line for $d$'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{\Delta\sin.3u''''}{\sin.u}'
+    corrected: '\frac{\Delta\sin.3u''''}{\sin.u''''}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 328
+    where: 'p. 296'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '1.\frac{\omega}{n},\ 2.\frac{\omega}{n},\ 3.\frac{\omega}{n},\ 4.\frac{\omega}{n}'
+    corrected: '1.\frac{\pi}{n},\ 2.\frac{\pi}{n},\ 3.\frac{\pi}{n},\ 4.\frac{\pi}{n}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 332
+    where: 'p. 300'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'parelèle'
+    corrected: 'parallèle'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 334
+    where: 'p. 302'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'pendent l''instant'
+    corrected: 'pendant l''instant'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 334
+    where: 'p. 302, the first equation'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '(a_n - 2\alpha_1 + \alpha_2)'
+    corrected: '(\alpha_n - 2\alpha_1 + \alpha_2)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 335
+    where: 'p. 303'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'valeurs de <m>a_1\, a_2\, a_3 \ldots a_n</m> satisfont'
+    corrected: 'valeurs de <m>\alpha_1\, \alpha_2\, \alpha_3 \ldots \alpha_n</m> satisfont'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 336
+    where: 'p. 304'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>q = -\sin.\text{V}.(u)</m>'
+    corrected: '<m>q = -2\sin.\text{V}.(u)</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 336
+    where: 'p. 304'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>b = -2\sin.\text{V}\left(2\frac{\pi}{n}\right)</m>'
+    corrected: '<m>q = -2\sin.\text{V}\left(2\frac{\pi}{n}\right)</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 338
+    where: 'p. 306'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'l''art. <m>2\frac{\pi}{n}</m>'
+    corrected: 'l''arc. <m>2\frac{\pi}{n}</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 340
+    where: 'p. 308'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'de <m>a_{m+1}</m> l''équation'
+    corrected: 'de <m>\alpha_{m+1}</m> l''équation'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 340
+    where: 'p. 308, the exponent of the third term'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'B_3\cos.0.u_3)e^{-2\frac{k}{m}t\sin.\text{V}.u_2}'
+    corrected: 'B_3\cos.0.u_3)e^{-2\frac{k}{m}t\sin.\text{V}.u_3}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 341
+    where: 'p. 309, the value of $\alpha_3$'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<mrow>\alpha_3 = (A_1\sin.2.u_1 + B_1\sin.2.u_1)e^{-2\frac{k}{m}+\sin.\text{v}.u_1}</mrow> <mrow>\qquad + (A_2\sin.2.u_2 + B_2\cos.2.u_2)e^{-2\frac{k}{m}+\sin.\text{v}.u_2}</mrow> <mrow>\qquad + (A_3\sin.2.u_3 + B_3\cos.2.u_3)e^{-2\frac{k}{m}+\sin.\text{v}.u_3} + \text{etc.}</mrow>'
+    corrected: '<mrow>\alpha_3 = (A_1\sin.2.u_1 + B_1\cos.2.u_1)e^{-2\frac{k}{m}t\sin.\text{v}.u_1}</mrow> <mrow>\qquad + (A_2\sin.2.u_2 + B_2\cos.2.u_2)e^{-2\frac{k}{m}t\sin.\text{v}.u_2}</mrow> <mrow>\qquad + (A_3\sin.2.u_3 + B_3\cos.2.u_3)e^{-2\frac{k}{m}t\sin.\text{v}.u_3} + \text{etc.}</mrow>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 341
+    where: 'p. 309, the value of $\alpha_n$'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'B_1\cos.\overline{n-1}.u_2)e^{-2\frac{k}{m}+\sin.\text{v}.u_1}</mrow> <mrow>\qquad + (A_2\sin.\overline{n-1}.u_2 + B_2\cos.\overline{n-1}.u_2)e^{-2\frac{k}{m}+\sin.\text{v}.u_2}</mrow> <mrow>\qquad + (A_3\sin.\overline{n-1}.u_3 + B_2\cos.\overline{n-1}.u_3)e^{-2\frac{k}{m}+\sin.\text{v}.u_3} + \text{etc.}</mrow>'
+    corrected: 'B_1\cos.\overline{n-1}.u_1)e^{-2\frac{k}{m}t\sin.\text{v}.u_1}</mrow> <mrow>\qquad + (A_2\sin.\overline{n-1}.u_2 + B_2\cos.\overline{n-1}.u_2)e^{-2\frac{k}{m}t\sin.\text{v}.u_2}</mrow> <mrow>\qquad + (A_3\sin.\overline{n-1}.u_3 + B_3\cos.\overline{n-1}.u_3)e^{-2\frac{k}{m}t\sin.\text{v}.u_3} + \text{etc.}</mrow>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 341
+    where: 'p. 309, the value of $\alpha_n$'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\alpha_n = (A_1\sin.\overline{n-1}.u_2 +'
+    corrected: '\alpha_n = (A_1\sin.\overline{n-1}.u_1 +'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 343
+    where: 'p. 311, the value of $\alpha_3$, the first line'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'B_1\cos.2.0.\frac{2\pi}{\pi}\right)'
+    corrected: 'B_1\cos.2.0.\frac{2\pi}{n}\right)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 343
+    where: 'p. 311, the value of $\alpha_3$, the second line'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\left(A_2\sin.2.0.\frac{2\pi}{n} + B_2\cos.2.0.\frac{2\pi}{n}\right)'
+    corrected: '\left(A_2\sin.2.1.\frac{2\pi}{n} + B_2\cos.2.1.\frac{2\pi}{n}\right)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 344
+    where: 'p. 312, the third term'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\sin.\text{V}.3.\frac{2\pi}{n},\text{ etc.}</mrow>'
+    corrected: '\sin.\text{V}.2.\frac{2\pi}{n},\text{ etc.}</mrow>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 345
+    where: 'p. 313, the value of $a_1$'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'B_2\cos.1.1.\frac{2\pi}{n} + B_3\cos.0.2'
+    corrected: 'B_2\cos.0.1.\frac{2\pi}{n} + B_3\cos.0.2'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 345
+    where: 'p. 313, the value of $a_2$'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'A_2\cos.0.1.\frac{2\pi}{n} + A_3\sin.1.2'
+    corrected: 'A_2\sin.1.1.\frac{2\pi}{n} + A_3\sin.1.2'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 345
+    where: 'p. 313, the value of $a_2$'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'B_2\sin.1.1.\frac{2\pi}{n} + B_3\cos.1.2'
+    corrected: 'B_2\cos.1.1.\frac{2\pi}{n} + B_3\cos.1.2'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 345
+    where: 'p. 313, the third equation'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<mrow>\alpha_3 = A_1\sin.2.0.\frac{2\pi}{n} + A_2\sin.2.1'
+    corrected: '<mrow>a_3 = A_1\sin.2.0.\frac{2\pi}{n} + A_2\sin.2.1'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 345
+    where: 'p. 313, the last equation'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<mrow>\alpha_n = A_1\sin.\overline{n-1}.0.\frac{2\pi}{n} +'
+    corrected: '<mrow>a_n = A_1\sin.\overline{n-1}.0.\frac{2\pi}{n} +'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 345
+    where: 'p. 313, the last equation'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'A_3\sin.\overline{n-1}\ + \text{etc.}'
+    corrected: 'A_3\sin.\overline{n-1}.2.\frac{2\pi}{n} + \text{etc.}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 345
+    where: 'p. 313, the last equation'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'B_3\sin.\overline{n-1}\ + \text{etc.}'
+    corrected: 'B_3\cos.\overline{n-1}.2.\frac{2\pi}{n} + \text{etc.}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 347
+    where: 'p. 315'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '1 \ldots 2 \ldots 2 \ldots 3 \ldots i'
+    corrected: '1 \ldots 2 \ldots 3 \ldots i'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 348
+    where: 'p. 316, the third term'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\cos.0\overline{\mu + \nu}\,q</mrow>'
+    corrected: '\cos.2\overline{\mu + \nu}\,q</mrow>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 348
+    where: 'p. 316'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 's = \cos.0\alpha + \cos.2\alpha'
+    corrected: 's = \cos.0\alpha + \cos.1\alpha + \cos.2\alpha'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 348
+    where: 'p. 316'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>1 - \cos.\alpha = 1</m>'
+    corrected: '<m>1 - \cos.\alpha = 0</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 349
+    where: 'p. 317'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'est nulle, est que'
+    corrected: 'est nulle, et que'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 350
+    where: 'p. 318'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'terme à terme les deux deux séries comparées'
+    corrected: 'terme à terme les deux séries comparées'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 351
+    where: 'p. 319'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\ldots a_n = B_1</m>'
+    corrected: '\ldots a_n = nB_1</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 351
+    where: 'p. 319, the third term'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'a_3\cos.3q'
+    corrected: 'a_3\cos.2q'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 352
+    where: 'p. 320, the value of $A_3$'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<mrow>\frac{1}{2}nA_3 \amp = a_1\sin.0.3.'
+    corrected: '<mrow>\frac{1}{2}nA_3 \amp = a_1\sin.0.2.'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 352
+    where: 'p. 320, the value of $A_3$'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'a_3\sin.2.2.\frac{2\pi}{n} + \text{etc.} = \mathrm{S}a_i\cos.'
+    corrected: 'a_3\sin.2.2.\frac{2\pi}{n} + \text{etc.} = \mathrm{S}a_i\sin.'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 352
+    where: 'p. 320, the value of $B_3$'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<mrow>\frac{1}{2}nB_3 \amp = a_1\cos.0.3.\frac{2\pi}{n} + a_2\cos.1.3.\frac{2\pi}{n} + a_3\cos.2.3.'
+    corrected: '<mrow>\frac{1}{2}nB_3 \amp = a_1\cos.0.2.\frac{2\pi}{n} + a_2\cos.1.2.\frac{2\pi}{n} + a_3\cos.2.2.'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 353
+    where: 'p. 321'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: '\text{esc.}'
+    corrected: '\text{etc.}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 353
+    where: 'p. 321, the value of $\alpha_j$'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'N_2\cos.\overline{j-1}\,q_2)\varepsilon^{t\sin.\text{V}.}'
+    corrected: 'N_2\cos.\overline{j-1}\,q_2)\varepsilon^{t\sin.\text{V}.q_2}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 353
+    where: 'p. 321, the value of $\alpha_n$'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'N_2\cos.\overline{n-1}\,q_2)\varepsilon^{t\sin.\text{V}.q}'
+    corrected: 'N_2\cos.\overline{n-1}\,q_2)\varepsilon^{t\sin.\text{V}.q_2}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 353
+    where: 'p. 321, the value of $N_2$'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{2}{a}\mathrm{S}a_i\cos.\overline{i-1}\,q_2'
+    corrected: '\frac{2}{n}\mathrm{S}a_i\cos.\overline{i-1}\,q_2'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 353
+    where: 'p. 321, the second line'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'q_2\qquad M_3 ='
+    corrected: 'q_2\qquad M_2 ='
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 356
+    where: 'p. 324'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'de <m>a_j</m> la somme'
+    corrected: 'de <m>\alpha_j</m> la somme'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 357
+    where: 'p. 325, the second line'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\mathrm{S}\alpha_i\cos.\overline{i-1}.\frac{2\pi}{n}\right)e'
+    corrected: '\mathrm{S}a_i\cos.\overline{i-1}.\frac{2\pi}{n}\right)e'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 361
+    where: 'p. 329'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'sera remplacé par <m>\frac{dx}{x}</m>.'
+    corrected: 'sera remplacé par <m>\frac{x}{dx}</m>.'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 361
+    where: 'p. 329'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>\cos.(j - 1)\frac{2\pi}{dx}</m> est'
+    corrected: '<m>\cos.(j - 1)\frac{2\pi}{n}</m> est'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 365
+    where: 'p. 333, the first line'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '2\cos.x\cos.2)e^{-kt}'
+    corrected: '2\cos.x\cos.\alpha)e^{-kt}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 367
+    where: 'p. 335'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>\frac{dv}{dt} = k\frac{d^2v}{dt^2}</m>'
+    corrected: '<m>\frac{dv}{dt} = k\frac{d^2v}{dx^2}</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Both findings were right, and both were minor. The \\cdots added to system (m) on PDF 345 is removed. The y occurrences on PDF 317-319 and 368 are confirmed as y by context and now flagged, as conventions.md requires."
+corrections: "2026-12-28: 67 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

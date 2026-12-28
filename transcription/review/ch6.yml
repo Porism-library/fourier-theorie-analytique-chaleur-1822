@@ -30,4 +30,311 @@ decisions:
     cause: glyph
     glyphs: ["2", "4"]
     note: "Up close the exponent differs plainly from the ² glyphs in X²U_i² beside it and in the top display; it has the book's old-style 4. It is now transcribed 2^4 k m_i as printed, with a comment noting that the display above has 2^2."
+  - pdf_page: 410
+    where: 'p. 378'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '\int\cos.\,(\sqrt{g}.\sin.\,r)\,dx,'
+    corrected: '\int\cos.\,(x\sqrt{g}.\sin.\,r)\,dr,'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 424
+    where: 'p. 392, before the second term'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '\ \frac{\int_0^X(x\varphi x.u_2\,dx)}{U_2^2'
+    corrected: '+ \frac{\int_0^X(x\varphi x.u_2\,dx)}{U_2^2'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 402
+    where: 'p. 370, the fourth term'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{g^2x^4}{2^2.4^2} + \frac{g^3x^6}'
+    corrected: '\frac{g^2x^4}{2^2.4^2} - \frac{g^3x^6}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 402
+    where: 'p. 370, the fourth term on the left'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{g^2X^4}{2^2.4^2} + \frac{g^3X^6}'
+    corrected: '\frac{g^2X^4}{2^2.4^2} - \frac{g^3X^6}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 402
+    where: 'p. 370, the last term'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{6g^3X^4}{'
+    corrected: '\frac{6g^3X^5}{'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 403
+    where: 'p. 371'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'toutes les valeurs de <m>u</m> qui satisfont'
+    corrected: 'toutes les valeurs de <m>g</m> qui satisfont'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 404
+    where: 'p. 372, the first term of the second equation'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<mrow>\frac{dy}{dt} + 2'
+    corrected: '<mrow>\frac{dy}{d\theta} + 2'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 405
+    where: 'p. 373'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{d^3X}{dx} = 0, \text{ etc.}'
+    corrected: '\frac{d^3X}{dx^3} = 0, \text{ etc.}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 405
+    where: 'p. 373, the second term'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{d^{i+1}y}{d\theta^{i+2}} + \theta'
+    corrected: '\frac{d^{i+1}y}{d\theta^{i+1}} + \theta'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 405
+    where: 'p. 373'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'et <m>\frac{d^{i+1}y}{d\theta^{i+1}}</m> recevront'
+    corrected: 'et <m>\frac{d^{i+2}y}{d\theta^{i+2}}</m> recevront'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 408
+    where: 'p. 376'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{g^2x^4}{2^2 3^2}'
+    corrected: '\frac{g^2x^4}{2^2 4^2}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 410
+    where: 'p. 378'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{2^2.4^2}{\theta^4} - \frac{2^2.4^2.6^2}{\theta^6}'
+    corrected: '\frac{\theta^4}{2^2.4^2} - \frac{\theta^6}{2^2.4^2.6^2}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 411
+    where: 'p. 379, the last coefficient'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\quad A_4 = \frac{1}{2^8}'
+    corrected: '\quad A_8 = \frac{1}{2^8}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 411
+    where: 'p. 379, the last denominator'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '{1.2.3.6} \text{ etc.}'
+    corrected: '{1.2.3.4} \text{ etc.}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 413
+    where: 'p. 381'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\theta\,\frac{dy}{d\theta^2} = 0'
+    corrected: '\theta\,\frac{d^2y}{d\theta^2} = 0'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 413
+    where: 'p. 381, the four equations'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<mrow>-y = y'' + y\theta''''</mrow> <mrow>-y'' = 2y'''' + y\theta''''''</mrow> <mrow>-y'''' = 3y'''''' + y\theta^{\mathrm{IV}}</mrow> <mrow>-y'''''' = 4y^{\mathrm{IV}} + y\theta^{\mathrm{V}}</mrow>'
+    corrected: '<mrow>-y = y'' + \theta y''''</mrow> <mrow>-y'' = 2y'''' + \theta y''''''</mrow> <mrow>-y'''' = 3y'''''' + \theta y^{\mathrm{IV}}</mrow> <mrow>-y'''''' = 4y^{\mathrm{IV}} + \theta y^{\mathrm{V}}</mrow>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 413
+    where: 'p. 381, the second line of fractions'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{-y''''}{2y'''''' + \theta y''''''} = \frac{-1}{1 +'
+    corrected: '\frac{-y''''}{2y'''' + \theta y''''''} = \frac{-1}{2 +'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 415
+    where: 'p. 383, the last term'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{m^3}{k^3}.\frac{x^9}{'
+    corrected: '\frac{m^3}{k^3}.\frac{x^6}{'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 416
+    where: 'p. 384'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>\frac{2^3k\theta_2}{X^2}</m>'
+    corrected: '<m>\frac{2^2k\theta_2}{X^2}</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 417
+    where: 'p. 385'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{m^2}{k^3}\,\frac{x^4}{2^2.4^2} - \frac{m^3}{k^4}'
+    corrected: '\frac{m^2}{k^2}\,\frac{x^4}{2^2.4^2} - \frac{m^3}{k^3}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 417
+    where: 'p. 385'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>u_1</m>, <m>u_2</m>, <m>u</m> etc.; chacun'
+    corrected: '<m>u_1</m>, <m>u_2</m>, <m>u_3</m> etc.; chacun'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 419
+    where: 'p. 387, the first term on the right'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\left(u\,\frac{\rho}{x}\right)_\omega'
+    corrected: '\left(u\,\frac{\sigma}{x}\right)_\omega'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 420
+    where: 'p. 388'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{n}{k}\,s + \frac{d^2\sigma}{dx^2} + \frac{1}{x}\,\frac{d\sigma}{dx} = 0'
+    corrected: '\frac{n}{k}\,s + \frac{d^2s}{dx^2} + \frac{1}{x}\,\frac{ds}{dx} = 0'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 420
+    where: 'p. 388'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: '\frac{du}{dx}\,\sigma + u\frac{d\sigma}{dx} + u\,\frac{\sigma}{x} ='
+    corrected: '\frac{du}{dx}\,\sigma - u\frac{d\sigma}{dx} + u\,\frac{\sigma}{x} ='
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 421
+    where: 'p. 389, the second term of the first line'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\sqrt{\frac{n}{k}}\,\psi''\left(x\sqrt{\frac{m}{k}}\right)\psi'
+    corrected: '\sqrt{\frac{n}{k}}\,\psi''\left(x\sqrt{\frac{n}{k}}\right)\psi'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 421
+    where: 'p. 389, the second value'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\text{ et } \frac{hX}{2k} = X\sqrt{\frac{n}{k}}'
+    corrected: '\text{ et } \frac{hX}{2k} = -X\sqrt{\frac{n}{k}}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 423
+    where: 'p. 391'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>\frac{k}{2^2}X^2\theta_i</m>'
+    corrected: '<m>\frac{2^2k}{X^2}\theta_i</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 423
+    where: 'p. 391'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'jusqu''à <m>a = X</m>'
+    corrected: 'jusqu''à <m>x = X</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 424
+    where: 'p. 392'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'la solution complète de de la question'
+    corrected: 'la solution complète de la question'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 424
+    where: 'p. 392, the first denominator'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{h^2X}{4^2k^2\theta_1}'
+    corrected: '\frac{h^2X^2}{4^2k^2\theta_1}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 424
+    where: 'p. 392, the exponent of the first term'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'u_1.\,e^{-\frac{2^2kt}{X^2}\theta_2}'
+    corrected: 'u_1.\,e^{-\frac{2^2kt}{X^2}\theta_1}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 424
+    where: 'p. 392, the third term'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '(x\varphi x.u_2\,dx)}{U_3^2'
+    corrected: '(x\varphi x.u_3\,dx)}{U_3^2'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 424
+    where: 'p. 392, the third term'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\,u.\,e^{-\frac{2^2kt}{X^2}\theta_3}'
+    corrected: '\,u_3.\,e^{-\frac{2^2kt}{X^2}\theta_3}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 411
+    where: 'p. 379, the second coefficient'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'A_4 = \frac{1}{2^2}.\,\frac{3.4}{1.2}'
+    corrected: 'A_4 = \frac{1}{2^4}.\,\frac{3.4}{1.2}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "I settled all four findings on the scan and fixed all four. The supplied point on PDF 411 is now the printed gap, the two printed points on PDF 412 are restored, and the two superscript misprints are now transcribed as printed with comments: θ^5 on PDF 410 and 2^4 on PDF 423."
+corrections: "2026-12-28: 34 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

@@ -44,4 +44,149 @@ decisions:
     verdict: fixed
     cause: mended
     note: "Zoomed at 300 dpi: the page prints 'théorême' with a circumflex, the spelling the next line uses as well ('du même théorême'). The xref text now reads 'théorême III'."
+  - pdf_page: 145
+    where: 'p. 113'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'exprimeé'
+    corrected: 'exprimée'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 154
+    where: 'p. 122'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'pendant l''instant <m>dt</m>, le rectangle <m>dx\,dy</m>,'
+    corrected: 'pendant l''instant <m>dt</m>, le rectangle <m>dy\,dz</m>,'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 156
+    where: 'p. 124'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'les coordonnées du point <m>m</m>, et par <m>v</m>'
+    corrected: 'les coordonnées du point <m>M</m>, et par <m>v</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 169
+    where: 'p. 137'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'extétérieure'
+    corrected: 'extérieure'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 170
+    where: 'p. 138'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{K}{C.D}\left(\frac{d^2v}{dz^2} + \frac{d^2v}{dy^2} + \frac{d^2v}{dz^2}\right),</mrow> </md> à laquelle'
+    corrected: '\frac{K}{C.D}\left(\frac{d^2v}{dx^2} + \frac{d^2v}{dy^2} + \frac{d^2v}{dz^2}\right),</mrow> </md> à laquelle'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 172
+    where: 'p. 140'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>\delta x, \delta y, dz</m>'
+    corrected: '<m>\delta x, \delta y, \delta z</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 174
+    where: 'p. 142, the second term'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{\delta x}{\delta\varepsilon} + \frac{dv}{dx}\,\frac{\delta y}'
+    corrected: '\frac{\delta x}{\delta\varepsilon} + \frac{dv}{dy}\,\frac{\delta y}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 174
+    where: 'p. 142'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'placée au point <m>m</m>, perpend'
+    corrected: 'placée au point <m>p</m>, perpend'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 183
+    where: 'p. 151, the first line'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{dv}{dx} = \frac{dv}{dr}.\frac{dr}{dv}'
+    corrected: '\frac{dv}{dx} = \frac{dv}{dr}.\frac{dr}{dx}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 190
+    where: 'p. 158'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{hl}{C.D\,s},</mrow>'
+    corrected: '\frac{hl}{C.D\,s}\,v,</mrow>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 183
+    where: 'p. 151, the first denominator'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<mrow>\frac{dv}{dt} = \frac{K}{C.D}\left(\frac{d^2v}{dz^2} + \frac{d^2v}{dy^2} + \frac{d^2v}{dz^2}\right),</mrow> </md> on aura'
+    corrected: '<mrow>\frac{dv}{dt} = \frac{K}{C.D}\left(\frac{d^2v}{dx^2} + \frac{d^2v}{dy^2} + \frac{d^2v}{dz^2}\right),</mrow> </md> on aura'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 186
+    where: 'p. 154'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'les coëfficient <m>c</m>'
+    corrected: 'les coëfficients <m>c</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 137
+    where: 'p. 105'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '\left(\log.\alpha^{\lambda}\right)^2'
+    corrected: '\left(\log.\alpha\right)^2'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 143
+    where: 'p. 111'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '\frac{dV}{dx} + 4V = 0'
+    corrected: '\frac{dV}{dx} + hV = 0'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 137
+    where: 'p. 105'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: 'quarré du logarithme de l''une'
+    corrected: 'quarré du logarithme hyperbolique de l''une'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 137
+    where: 'p. 105'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: 'l''une des racines de l''équation <m>\omega^2 - q\omega + 1 = 0</m>.'
+    corrected: 'l''une des racines de l''équation <m>\omega^2 - q\omega + 1 = 0</m> et divisant le produit par <m>\lambda^2</m>.'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
 summary: "Six findings: three fixed (Corollaire II was split from its argument, which the page sets as one paragraph; 'égale a' on PDF 172 and 'théorême' on PDF 174 had been modernised and are now as printed) and three rejected (the λ exponents and the overline that did not print are already supplied with comments that say so, and the γ readings are settled by the shape and the context). I could not run an XML validator in this session, so the file's validity was not checked by a tool."
+corrections: "2026-12-28: 16 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."
