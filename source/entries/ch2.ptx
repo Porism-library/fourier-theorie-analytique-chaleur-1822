@@ -293,8 +293,8 @@
                 <!-- The exponent 2 of the first ω² is faint (PDF 137). -->
                 Désignant <m>\alpha^{\lambda}</m> par <m>\omega</m>, on aura <m>\omega^2 - q\omega + 1 = 0</m>. Ainsi le rapport
                 des deux conducibilités se trouve en multipliant <m>\frac{s}{l}</m> par le
-                quarré du logarithme de l'une des racines de l'équation
-                <m>\omega^2 - q\omega + 1 = 0</m>.
+                quarré du logarithme hyperbolique<fn xml:id="ch2-corrected-15">The original does not print the word <q>hyperbolique</q>. The author's own list of errata adds it.</fn> de l'une des racines de l'équation
+                <m>\omega^2 - q\omega + 1 = 0</m> et divisant le produit par <m>\lambda^2</m><fn xml:id="ch2-corrected-16">The original does not print the words <q>et divisant le produit par <m>\lambda^2</m></q>. The author's own list of errata adds them.</fn>.
             </p>
         </subsection>
     </section>

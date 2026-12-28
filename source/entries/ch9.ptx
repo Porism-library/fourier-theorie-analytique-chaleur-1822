@@ -2753,8 +2753,8 @@
                 que celles de <m>K</m> et <m>g</m>, et si l'on suppose que la distance <m>x</m> augmente
                 sans limite, le terme <m>\frac{2H}{Kg}x^2</m> deviendra toujours beaucoup
                 plus grand que <m>\frac{1}{4}</m>. Les distances peuvent d'abord être
-                assez petites pour que ce terme <m>\frac{2H}{Kg}x^2</m> doive être conservé
-                seul sous le radical. Alors les temps sont proportionnels aux
+                assez petites pour que ce terme <m>\frac{2H}{Kg}x^2</m> doive être omis<fn xml:id="ch9-corrected-77">The original prints <q>conservé seul</q>. The author's own list of errata corrects it.</fn>
+                sous le radical. Alors les temps sont proportionnels aux
                 quarrés des distances: mais à mesure que la chaleur s'écoule
                 dans le sens de la longueur infinie, la loi de la propagation
                 s'altère, et les temps deviennent proportionnels aux distances.

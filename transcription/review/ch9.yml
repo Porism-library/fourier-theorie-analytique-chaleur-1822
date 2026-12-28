@@ -740,5 +740,14 @@ decisions:
     printed: 'v = e^{-kt}\left\{\psi\left(\frac{-\alpha}{2\sqrt{kt}} - \psi\left(\frac{\alpha}{2\sqrt{kt}}\right)\right\}\right.,'
     corrected: 'v = e^{-ht}\left\{\psi\left(\frac{-\alpha}{2\sqrt{kt}}\right) - \psi\left(\frac{\alpha}{2\sqrt{kt}}\right)\right\},'
     note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 535
+    where: 'p. 503'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: 'doive être conservé seul sous le radical'
+    corrected: 'doive être omis sous le radical'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
 summary: "Two real misprints had been silently corrected and are now kept as printed with comments: q'_j on PDF 462 and (h−y)² on PDF 537. Six findings were rejected after looking at the page: the faded exponent on PDF 473, the no-display flags on PDF 514 and 579, 'conditious', which really is printed, and the two subscripts on PDF 604 and 608, which the full-size photographs show to be an italic i, as the text has. No questions remain. Note: codex checked only PDF 457–476."
-corrections: "2026-12-28: 76 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."
+corrections: "2026-12-28: 77 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

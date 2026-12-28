@@ -170,5 +170,23 @@ decisions:
     printed: '\frac{dV}{dx} + 4V = 0'
     corrected: '\frac{dV}{dx} + hV = 0'
     note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 137
+    where: 'p. 105'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: 'quarré du logarithme de l''une'
+    corrected: 'quarré du logarithme hyperbolique de l''une'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 137
+    where: 'p. 105'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: 'l''une des racines de l''équation <m>\omega^2 - q\omega + 1 = 0</m>.'
+    corrected: 'l''une des racines de l''équation <m>\omega^2 - q\omega + 1 = 0</m> et divisant le produit par <m>\lambda^2</m>.'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
 summary: "Six findings: three fixed (Corollaire II was split from its argument, which the page sets as one paragraph; 'égale a' on PDF 172 and 'théorême' on PDF 174 had been modernised and are now as printed) and three rejected (the λ exponents and the overline that did not print are already supplied with comments that say so, and the γ readings are settled by the shape and the context). I could not run an XML validator in this session, so the file's validity was not checked by a tool."
-corrections: "2026-12-28: 14 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."
+corrections: "2026-12-28: 16 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."
