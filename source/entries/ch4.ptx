@@ -194,7 +194,7 @@
             </p>
             <p>
                 Pour déterminer les coëfficients <m>a_0\, a_1\, a_2\, a_3 \ldots\; b_0\, b_1\, b_2\, b_3</m> etc.
-                on emploiera l'équation (H)<!-- XREF: ch3, (H), art. 234 --> art. 234<!-- XREF: ch3, art. 234 -->, qui a été démontrée
+                on emploiera l'équation (H)<!-- XREF: ch3, (H), art. 234 --> <xref ref="ch3-art-234" text="custom">art. 234</xref>, qui a été démontrée
                 dans la dernière section<!-- XREF: ch3, Section VII --> du <xref ref="ch3" text="custom">chapitre précédent</xref>.
             </p>
             <p>
@@ -2367,7 +2367,7 @@
                 théorème a lieu généralement quelle que soit la forme de la
                 fonction <m>fx</m> dans l'intervalle de <m>x = 0</m> à <m>x = 2\pi</m>; il est le
                 même que celui qui est exprimé par les équations qui donnent
-                le développement de <m>Fx</m>, page 260<!-- XREF: ch3, art. 235, page 260 (PDF 292), the development of Fx in sines and cosines -->, et nous verrons
+                le développement de <m>Fx</m>, <xref ref="ch3-art-235" text="custom">page 260</xref>, et nous verrons
                 dans la suite que l'on peut démontrer immédiatement la
                 vérité de l'<xref ref="ch4-eq-B-279" text="custom">équation (B)</xref>, indépendamment des considérations
                 précédentes.
@@ -2475,7 +2475,7 @@
                 <md>
                     <mrow>fx = \frac{1}{2\pi}\int d\alpha f\alpha\sum\cos.i(\alpha - x)</mrow>
                 </md>
-                équation qui a été démontrée précédemment, pages 260<!-- XREF: ch3, art. 235, page 260 (PDF 292), the development of Fx in sines and cosines --> et <xref ref="ch4-eq-279-phi" text="custom">333</xref>
+                équation qui a été démontrée précédemment, <xref ref="ch3-art-235" text="custom">pages 260</xref> et <xref ref="ch4-eq-279-phi" text="custom">333</xref>
                 et qu'il est d'ailleurs facile de vérifier. Enfin la même fonction
                 satisfait à l'équation différentielle <m>\frac{dv}{dt} = K\frac{d^2v}{dx^2}</m>. Quelle
                 que soit la valeur du temps <m>t</m>, la température <m>v</m> est donnée

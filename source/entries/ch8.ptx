@@ -73,7 +73,7 @@
             sont toutes représentées par la construction que l'on a employée
             <!-- page 413 (PDF 445) -->
             <!-- "employée": the accent of the second e is not visible on the page (worn). -->
-            dans la question précédente, art. (321)<!-- XREF: ch7, art. 321 -->. Nous désignerons
+            dans la question précédente, <xref ref="ch7-art-321" text="custom">art. (321)</xref>. Nous désignerons
             ces racines par <m>n_1\,n_2\,n_3\,n_4</m> etc. Ainsi l'on pourra
             donner à <m>v</m> la valeur particulière exprimée par l'équation
             <md>
@@ -125,7 +125,7 @@
             dans laquelle il s'agit de déterminer <m>a_1\,a_2\,a_3</m> etc. Après avoir
             multiplié chaque membre par <m>\cos.\,n_ix</m>, on intégrera depuis
             <m>x = 0</m> jusqu'à <m>x = a</m><nbsp/>: or, il résulte de l'analyse employée
-            précédemment art. (325)<!-- XREF: ch7, art. 325 -->, que l'on a l'équation
+            précédemment <xref ref="ch7-art-325" text="custom">art. (325)</xref>, que l'on a l'équation
             <md>
                 <!-- As printed: the factor 1/2 stands only in the first denominator; the first numerator has no point between a and cos. Printed on one line, broken here after the second term. -->
                 <mrow>1 = \frac{\sin.\,n_1a\,\cos.\,n_1x}{\frac{1}{2}n_1a\left(1 + \frac{\sin.\,2n_1a}{2n_1a}\right)} + \frac{\sin.\,n_2a\,.\cos.\,n_2x}{n_2a\left(1 + \frac{\sin.\,2n_2a}{2n_2a}\right)}</mrow>
