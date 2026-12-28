@@ -1,7 +1,2059 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <appendix xml:id="table" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Table des matières contenues dans cet ouvrage</title>
-    <p>
-        Not yet transcribed (printed pages 602-637).
-    </p>
+    <!-- page [602] (PDF 634) -->
+    <!-- The page opens with "TABLE" over "DES MATIÈRES CONTENUES DANS CET OUVRAGE (*)." in capitals.
+         Layout of the table: each chapter heading ("CHAPITRE PREMIER.") over its title in capitals,
+         each section heading ("SECTION PREMIÈRE.") over its title in italics, then groups of
+         articles: a centred line "ART. 2, 3, 4, ..." in small capitals, and under it a paragraph
+         whose first line carries, in a left-hand column headed "Pages" on each page, the page on
+         which the first of those articles begins (or "Ibid."). Here the chapters are sections,
+         the sections subsections (their printed labels in the Original comments); the centred
+         line is a paragraph whose article numbers are links to the articles; the page number
+         opens the summary paragraph and is a link to the first article of the group. The column
+         head "Pages", repeated at the top of each page, is not transcribed. -->
+
+    <!-- Original: CHAPITRE PREMIER. -->
+    <section xml:id="table-ch1">
+        <title>Introduction</title>
+
+        <!-- Original: SECTION PREMIÈRE. -->
+        <subsection xml:id="table-ch1-sec-1">
+            <title>Exposition de l'objet de cet Ouvrage</title>
+
+            <p>
+                <!-- The footnote mark (*) stands after the table's title, "OUVRAGE (*).", on PDF 634;
+                     PreTeXt allows no footnote in a title, so the note hangs on the first words of the table. -->
+                Article <xref ref="ch1-art-1" text="custom">1</xref>.<fn>Chaque paragraphe de cette Table indique la matière traitée dans les articles qui sont écrits en tête de ce paragraphe. Le premier de ces articles commence à la page marquée à gauche.</fn>
+            </p>
+            <p>
+                <xref ref="ch1-art-1" text="custom">1</xref>. Objet des recherches théoriques.
+            </p>
+
+            <p>
+                Art. <xref ref="ch1-art-2" text="custom">2</xref>, <xref ref="ch1-art-3" text="custom">3</xref>, <xref ref="ch1-art-4" text="custom">4</xref>, <xref ref="ch1-art-5" text="custom">5</xref>, <xref ref="ch1-art-6" text="custom">6</xref>, <xref ref="ch1-art-7" text="custom">7</xref>, <xref ref="ch1-art-8" text="custom">8</xref>, <xref ref="ch1-art-9" text="custom">9</xref>, <xref ref="ch1-art-10" text="custom">10</xref>.
+            </p>
+            <p>
+                <xref ref="ch1-art-2" text="custom">2</xref>. Exemples divers, armille, cube, sphère, prisme infini; la température
+                variable d'un point quelconque est une fonction des coordonnées
+                de ce point et du temps.<mdash/>La quantité de chaleur qui,
+                pendant l'unité de temps, traverse une surface donnée dans l'intérieur
+                du solide, est aussi une fonction du temps écoulé, et des
+                quantités qui déterminent la forme et la position de la surface.
+                <mdash/>La théorie a pour objet de découvrir ces fonctions.
+            </p>
+
+            <p>
+                Art. <xref ref="ch1-art-11" text="custom">11</xref>.
+            </p>
+            <p>
+                <xref ref="ch1-art-11" text="custom">8</xref>. Les trois quantités spécifiques qu'il est nécessaire d'observer, sont
+                <!-- page 603 (PDF 635) -->
+                la <em>capacité</em>, la conducibilité propre, ou <em>perméabilité</em>, et la conducibilité
+                extérieure, ou <em>pénétrabilité</em>. Les coëfficients qui les
+                expriment peuvent d'abord être regardés comme des nombres
+                constants, indépendants des températures.
+            </p>
+
+            <p>
+                Art. <xref ref="ch1-art-12" text="custom">12</xref>.
+            </p>
+            <p>
+                <xref ref="ch1-art-12" text="custom">9</xref>. Premier exposé de la question des températures terrestres.
+            </p>
+
+            <p>
+                Art. <xref ref="ch1-art-13" text="custom">13</xref>, <xref ref="ch1-art-14" text="custom">14</xref>, <xref ref="ch1-art-15" text="custom">15</xref>.
+            </p>
+            <p>
+                <xref ref="ch1-art-13" text="custom">11</xref>. Conditions nécessaires aux applications de la théorie, objet des expériences.
+            </p>
+
+            <p>
+                Art. <xref ref="ch1-art-16" text="custom">16</xref>, <xref ref="ch1-art-17" text="custom">17</xref>, <xref ref="ch1-art-18" text="custom">18</xref>, <xref ref="ch1-art-19" text="custom">19</xref>, <xref ref="ch1-art-20" text="custom">20</xref>, <xref ref="ch1-art-21" text="custom">21</xref>.
+            </p>
+            <p>
+                <xref ref="ch1-art-16" text="custom">12</xref>. Les rayons de chaleur qui sortent d'un même point d'une surface,
+                n'ont point la même intensité. L'intensité de chaque rayon est
+                proportionnelle au cosinus de l'angle que sa direction fait avec
+                la normale à la surface. Remarques diverses, et considérations
+                sur l'objet et l'étendue des questions thermologiques, et sur les
+                rapports de l'analyse générale avec l'étude de la nature.
+            </p>
+        </subsection>
+
+        <!-- Original: SECTION II. -->
+        <subsection xml:id="table-ch1-sec-2">
+            <title>Notions générales et définitions préliminaires</title>
+
+            <p>
+                Art. <xref ref="ch1-art-22" text="custom">22</xref>, <xref ref="ch1-art-23" text="custom">23</xref>, <xref ref="ch1-art-24" text="custom">24</xref>.
+            </p>
+            <p>
+                <xref ref="ch1-art-22" text="custom">18</xref>. Température permanente, thermomètre. La température désignée
+                par 0 est celle de la glace fondante. Nous désignons par 1 celle
+                de l'ébullition de l'eau dans un vase donné, sous une pression
+                donnée.
+            </p>
+
+            <p>
+                Art. <xref ref="ch1-art-25" text="custom">25</xref>.
+            </p>
+            <p>
+                <xref ref="ch1-art-25" text="custom">20</xref>. L'unité qui sert à mesurer les quantités de chaleur, est la chaleur
+                nécessaire pour résoudre en eau liquide une certaine masse d'eau
+                glacée.
+            </p>
+
+            <!-- page 604 (PDF 636) -->
+            <p>
+                Art. <xref ref="ch1-art-26" text="custom">26</xref>.
+            </p>
+            <p>
+                <xref ref="ch1-art-26" text="custom">20</xref>. Capacité spécifique de chaleur.
+            </p>
+
+            <p>
+                Art. <xref ref="ch1-art-27" text="custom">27</xref>, <xref ref="ch1-art-28" text="custom">28</xref>, <xref ref="ch1-art-29" text="custom">29</xref>.
+            </p>
+            <p>
+                <em>Ibid.</em> Températures mesurées par les accroissements de volume, ou par
+                les quantités de chaleur ajoutées.<mdash/>On ne considère ici que les
+                cas où les augmentations de volume sont proportionnelles aux
+                augmentations de la quantité de chaleur. Cette condition n'a
+                point lieu dans les liquides en général; elle est sensiblement vraie
+                pour les corps solides dont les températures diffèrent beaucoup
+                de celles qui causent le changement d'état.
+            </p>
+
+            <p>
+                Art. <xref ref="ch1-art-30" text="custom">30</xref>.
+            </p>
+            <p>
+                <xref ref="ch1-art-30" text="custom">22</xref>. Notion de la conducibilité extérieure.
+            </p>
+
+            <p>
+                Art. <xref ref="ch1-art-31" text="custom">31</xref>.
+            </p>
+            <p>
+                <em>Ibid.</em> On peut regarder d'abord la quantité de chaleur perdue comme
+                proportionnelle à la température. Cette proposition n'est sensiblement
+                vraie que pour certaines limites de température.
+            </p>
+
+            <p>
+                Art. <xref ref="ch1-art-32" text="custom">32</xref>, <xref ref="ch1-art-33" text="custom">33</xref>, <xref ref="ch1-art-34" text="custom">34</xref>, <xref ref="ch1-art-35" text="custom">35</xref>.
+            </p>
+            <p>
+                <!-- As printed: no full stop after "parties" (zoomed, PDF 636). -->
+                <xref ref="ch1-art-32" text="custom">23</xref>. La chaleur perdue dans le milieu est formée de plusieurs parties
+                Cet effet est composé et variable. Chaleur lumineuse.
+            </p>
+
+            <p>
+                Art. <xref ref="ch1-art-36" text="custom">36</xref>.
+            </p>
+            <p>
+                <xref ref="ch1-art-36" text="custom">25</xref>. Mesure de la conducibilité extérieure.
+            </p>
+
+            <p>
+                Art. <xref ref="ch1-art-37" text="custom">37</xref>.
+            </p>
+            <p>
+                <em>Ibid.</em> Notion de la conducibilité propre; on observe aussi cette propriété
+                dans les liquides.
+            </p>
+
+            <p>
+                Art. <xref ref="ch1-art-38" text="custom">38</xref>, <xref ref="ch1-art-39" text="custom">39</xref>.
+            </p>
+            <p>
+                <xref ref="ch1-art-38" text="custom">26</xref>. Équilibre des températures. Cet effet est indépendant du contact.
+            </p>
+
+            <!-- page 605 (PDF 637) -->
+            <p>
+                <!-- The mark after 42 looks like a full stop (a comma without its tail, zoomed, PDF 637); read as a comma. -->
+                Art. <xref ref="ch1-art-40" text="custom">40</xref>, <xref ref="ch1-art-41" text="custom">41</xref>, <xref ref="ch1-art-42" text="custom">42</xref>, <xref ref="ch1-art-43" text="custom">43</xref>, <xref ref="ch1-art-44" text="custom">44</xref>, <xref ref="ch1-art-45" text="custom">45</xref>, <xref ref="ch1-art-46" text="custom">46</xref>, <xref ref="ch1-art-47" text="custom">47</xref>, <xref ref="ch1-art-48" text="custom">48</xref>, <xref ref="ch1-art-49" text="custom">49</xref>.
+            </p>
+            <p>
+                <xref ref="ch1-art-40" text="custom">26</xref>. Premières notions de la chaleur rayonnante, et de l'équilibre qui
+                s'établit dans les espaces vides d'air, de la cause qui réfléchit les
+                rayons de la chaleur, ou qui les contient dans les corps, du mode
+                de communication entre les molécules intérieures, de la loi qui
+                règle l'intensité des rayons émis. Cette loi n'est point troublée
+                par la réflexion de la chaleur.
+            </p>
+
+            <p>
+                Art. <xref ref="ch1-art-50" text="custom">50</xref>, <xref ref="ch1-art-51" text="custom">51</xref>.
+            </p>
+            <p>
+                <xref ref="ch1-art-50" text="custom">34</xref>. Première notion des effets de la chaleur réfléchie.
+            </p>
+
+            <p>
+                Art. <xref ref="ch1-art-52" text="custom">52</xref>, <xref ref="ch1-art-53" text="custom">53</xref>, <xref ref="ch1-art-54" text="custom">54</xref>, <xref ref="ch1-art-55" text="custom">55</xref>, <xref ref="ch1-art-56" text="custom">56</xref>.
+            </p>
+            <p>
+                <xref ref="ch1-art-52" text="custom">37</xref>. Remarques sur les propriétés statiques ou dynamiques de la chaleur.
+                Elle est le principe de toute élasticité, et la force élastique des
+                fluides aériformes indique exactement les températures.
+            </p>
+        </subsection>
+
+        <!-- Original: SECTION III. -->
+        <subsection xml:id="table-ch1-sec-3">
+            <title>Principe de la communication de la chaleur</title>
+
+            <p>
+                Art. <xref ref="ch1-art-57" text="custom">57</xref>, <xref ref="ch1-art-58" text="custom">58</xref>, <xref ref="ch1-art-59" text="custom">59</xref>.
+            </p>
+            <p>
+                <xref ref="ch1-art-57" text="custom">39</xref>. Lorsque deux molécules d'un même solide sont extrêmement voisines
+                et ont des températures inégales, la molécule plus échauffée
+                communique à celle qui l'est moins une quantité de chaleur
+                exactement exprimée par le produit formé de la durée de l'instant,
+                de la différence extrêmement petite des températures, et
+                d'une certaine fonction de la distance des molécules.
+            </p>
+
+            <p>
+                Art. <xref ref="ch1-art-60" text="custom">60</xref>.
+            </p>
+            <p>
+                <xref ref="ch1-art-60" text="custom">42</xref>. Lorsqu'un corps échauffé est placé dans un milieu aériforme d'une
+                température moins élevée, il perd à chaque instant une quantité
+                de chaleur que l'on peut regarder, dans les premières recherches,
+                comme proportionnelle à l'excès de la température de la surface
+                sur la température du milieu.
+            </p>
+
+            <!-- page 606 (PDF 638) -->
+            <p>
+                <!-- No article is numbered 64 in chapter I (63 is followed by 65, PDF 76-78), so "64" has no link. -->
+                Art. <xref ref="ch1-art-61" text="custom">61</xref>, <xref ref="ch1-art-62" text="custom">62</xref>, <xref ref="ch1-art-63" text="custom">63</xref>, 64.
+            </p>
+            <p>
+                <xref ref="ch1-art-61" text="custom">43</xref>. Les propositions énoncées dans les deux articles précédents sont
+                fondées sur diverses observations. Le premier objet de la théorie
+                est de découvrir toutes les conséquences exactes de ces propositions.
+                On peut ensuite mesurer les variations des coëfficients, en
+                comparant les résultats du calcul avec des expériences très-précises.
+            </p>
+        </subsection>
+
+        <!-- Original: SECTION IV. -->
+        <subsection xml:id="table-ch1-sec-4">
+            <title>Du mouvement uniforme et linéaire de la chaleur</title>
+
+            <p>
+                Art. <xref ref="ch1-art-65" text="custom">65</xref>.
+            </p>
+            <p>
+                <xref ref="ch1-art-65" text="custom">46</xref>. Les températures permanentes d'un solide infini compris entre
+                deux bases parallèles retenues à des températures fixes, sont exprimées
+                par l'équation <m>\overline{v-a}.\,e = \overline{b-a}.\,z</m>; <m>a</m> et <m>b</m> sont les températures
+                des deux plans extrêmes, <m>e</m> leur distance, et <m>v</m> la température
+                de la section, dont la distance au plan inférieur est <m>z</m>.
+            </p>
+
+            <p>
+                Art. <xref ref="ch1-art-66" text="custom">66</xref>, <xref ref="ch1-art-67" text="custom">67</xref>.
+            </p>
+            <p>
+                <xref ref="ch1-art-66" text="custom">49</xref>. Notion et mesure du flux de la chaleur.
+            </p>
+
+            <p>
+                Art. <xref ref="ch1-art-68" text="custom">68</xref>, <xref ref="ch1-art-69" text="custom">69</xref>.
+            </p>
+            <p>
+                <xref ref="ch1-art-68" text="custom">53</xref>. Mesure de la conducibilité propre.
+            </p>
+
+            <p>
+                Art. <xref ref="ch1-art-70" text="custom">70</xref>.
+            </p>
+            <p>
+                <xref ref="ch1-art-70" text="custom">55</xref>. Remarques sur les cas où l'action directe de la chaleur se porterait
+                à une distance sensible.
+            </p>
+
+            <p>
+                Art. <xref ref="ch1-art-71" text="custom">71</xref>.
+            </p>
+            <p>
+                <xref ref="ch1-art-71" text="custom">56</xref>. État du même solide, lorsque le plan supérieur est exposé à l'air.
+            </p>
+
+            <p>
+                Art. <xref ref="ch1-art-72" text="custom">72</xref>.
+            </p>
+            <p>
+                <xref ref="ch1-art-72" text="custom">58</xref>. Conditions générales du mouvement linéaire de la chaleur.
+            </p>
+        </subsection>
+
+        <!-- page 607 (PDF 639) -->
+        <!-- Original: SECTION V. -->
+        <subsection xml:id="table-ch1-sec-5">
+            <!-- As printed: "dens" (zoomed, PDF 639), for "dans". -->
+            <title>Loi des températures permanentes dens un prisme d'une petite épaisseur</title>
+
+            <p>
+                Art. <xref ref="ch1-art-73" text="custom">73</xref>, <xref ref="ch1-art-74" text="custom">74</xref>, <xref ref="ch1-art-75" text="custom">75</xref>, <xref ref="ch1-art-76" text="custom">76</xref>, <xref ref="ch1-art-77" text="custom">77</xref>, <xref ref="ch1-art-78" text="custom">78</xref>, <xref ref="ch1-art-79" text="custom">79</xref>, <xref ref="ch1-art-80" text="custom">80</xref>.
+            </p>
+            <p>
+                <xref ref="ch1-art-73" text="custom">60</xref>. Équation du mouvement linéaire de la chaleur dans le prisme.
+                Conséquences diverses de cette équation.
+            </p>
+        </subsection>
+
+        <!-- Original: SECTION VI. -->
+        <subsection xml:id="table-ch1-sec-6">
+            <title>De l'échauffement des espaces clos</title>
+
+            <p>
+                Art. <xref ref="ch1-art-81" text="custom">81</xref>, <xref ref="ch1-art-82" text="custom">82</xref>, <xref ref="ch1-art-83" text="custom">83</xref>, <xref ref="ch1-art-84" text="custom">84</xref>.
+            </p>
+            <p>
+                <!-- As printed: "une surface b" (italic b, zoomed at 600 dpi, PDF 639); the same surface is
+                     called σ four lines below ("la surface échauffée σ"). -->
+                <xref ref="ch1-art-81" text="custom">68</xref>. L'état final de l'enceinte solide qui termine l'espace échauffé par
+                une surface <m>b</m>, maintenue à la température <m>\alpha</m>, est exprimée par
+                l'équation suivante<nbsp/>:
+                <md>
+                    <mrow>m - n = (\alpha - n)\,\frac{P}{1+P}.</mrow>
+                </md>
+                La valeur de <m>P</m> est <m>\frac{\sigma}{S}\cdot\left(\frac{g}{h} + \frac{ge}{K} + \frac{g}{H}\right)</m>. <m>m</m> est la température
+                de l'air intérieur, <m>n</m> la température de l'air extérieur, <m>g</m>, <m>h</m>, <m>H</m>
+                mesurent respectivement la pénétrabilité de la surface échauffée <m>\sigma</m>,
+                celle de la surface intérieure de l'enceinte <m>S</m>, et celle de la surface
+                extérieure <m>S</m>, <m>e</m> est l'épaisseur de l'enceinte, et <m>K</m> sa conducibilité
+                propre.
+            </p>
+
+            <p>
+                Art. <xref ref="ch1-art-85" text="custom">85</xref>, <xref ref="ch1-art-86" text="custom">86</xref>.
+            </p>
+            <p>
+                <xref ref="ch1-art-85" text="custom">72</xref>. Conséquences remarquables de l'équation précédente.
+            </p>
+
+            <p>
+                <!-- The body prints the article after 90 as "84" (PDF 113, id ch1-art-84-2); the table's 91 links to it. -->
+                Art. <xref ref="ch1-art-87" text="custom">87</xref>, <xref ref="ch1-art-88" text="custom">88</xref>, <xref ref="ch1-art-89" text="custom">89</xref>, <xref ref="ch1-art-90" text="custom">90</xref>, <xref ref="ch1-art-84-2" text="custom">91</xref>.
+            </p>
+            <p>
+                <xref ref="ch1-art-87" text="custom">75</xref>. Mesure de la quantité de chaleur nécessaire pour retenir à une
+                température constante un corps dont la surface est séparée de
+                l'air extérieur par plusieurs enceintes successives. Effets remarquables
+                <!-- page 608 (PDF 640) -->
+                de la séparation des surfaces. Ces conséquences s'appliquent
+                à des questions très-variées.
+            </p>
+        </subsection>
+
+        <!-- Original: SECTION VII. -->
+        <subsection xml:id="table-ch1-sec-7">
+            <title>Du mouvement uniforme de la chaleur suivant les trois dimensions</title>
+
+            <p>
+                <!-- The body prints these articles as "85" and "86" (PDF 115-116, ids ch1-art-85-2, ch1-art-86-2). -->
+                Art. <xref ref="ch1-art-85-2" text="custom">92</xref> et <xref ref="ch1-art-86-2" text="custom">93</xref>.
+            </p>
+            <p>
+                <xref ref="ch1-art-85-2" text="custom">83</xref>. Les températures permanentes d'un solide compris entre six plans
+                rectangulaires sont exprimées par l'équation
+                <md>
+                    <mrow>v = A + ax + by + cz.</mrow>
+                </md>
+                <m>x</m>, <m>y</m>, <m>z</m> sont les coordonnées d'un point quelconque, dont <m>v</m> est
+                la température; <m>A</m>, <m>a</m>, <m>b</m>, <m>c</m> sont des nombres constants. Si les
+                plans extrêmes sont retenus par des causes quelconques à des
+                températures fixes qui satisfont à l'équation précédente, le système
+                final de toutes les températures intérieures sera exprimé par
+                la même équation.
+            </p>
+
+            <p>
+                <!-- The body prints article 94 as "87" (PDF 118, id ch1-art-87-2). -->
+                Art. <xref ref="ch1-art-87-2" text="custom">94</xref>, <xref ref="ch1-art-95" text="custom">95</xref>.
+            </p>
+            <p>
+                <xref ref="ch1-art-87-2" text="custom">86</xref>. Mesure du flux de chaleur dans ce prisme.
+            </p>
+        </subsection>
+
+        <!-- Original: SECTION VIII. -->
+        <subsection xml:id="table-ch1-sec-8">
+            <title>Mesure du mouvement de la chaleur en un point donné d'une masse solide</title>
+
+            <p>
+                Art. <xref ref="ch1-art-96" text="custom">96</xref>, <xref ref="ch1-art-97" text="custom">97</xref>, <xref ref="ch1-art-98" text="custom">98</xref>, <xref ref="ch1-art-99" text="custom">99</xref>.
+            </p>
+            <p>
+                <xref ref="ch1-art-96" text="custom">89</xref>. On suppose que le système variable des températures d'un solide
+                est exprimé par l'équation <m>v = F(x, y, z, t)</m>, où <m>v</m> désigne
+                la température que l'on observerait après le temps écoulé <m>t</m>,
+                au point dont les coordonnées sont <m>x</m>, <m>y</m>, <m>z</m>, et l'on forme l'expression
+                analytique du flux de chaleur dans l'intérieur du solide,
+                suivant une direction donnée.
+            </p>
+
+            <!-- page 609 (PDF 641) -->
+            <p>
+                <!-- The body prints two articles numbered 100 (PDF 127 and 129); the one that begins on p. 95 is ch1-art-100. -->
+                Art. <xref ref="ch1-art-100" text="custom">100</xref>.
+            </p>
+            <p>
+                <!-- The page number is faint; read 95 (zoomed, PDF 641). The exponent is faint: read -gt, as in the body (art. 100, PDF 127). -->
+                <xref ref="ch1-art-100" text="custom">95</xref>. Application du théorème précédent au cas où la fonction <m>F</m> est
+                <m>e^{-gt}.\cos.\,x\,\cos.\,y\,\cos.\,z</m>.
+            </p>
+        </subsection>
+    </section>
+
+    <!-- Original: CHAPITRE II. -->
+    <section xml:id="table-ch2">
+        <!-- The table's title is singular; the chapter's own heading is plural (PDF 131). An unaccented capital E, as printed. -->
+        <title>Equation du mouvement de la chaleur</title>
+
+        <!-- Original: SECTION PREMIÈRE. -->
+        <subsection xml:id="table-ch2-sec-1">
+            <title>Equation du mouvement varié de la chaleur dans une armille</title>
+
+            <p>
+                Articles <xref ref="ch2-art-101" text="custom">101</xref>, <xref ref="ch2-art-102" text="custom">102</xref>, <xref ref="ch2-art-103" text="custom">103</xref>, <xref ref="ch2-art-104" text="custom">104</xref>, <xref ref="ch2-art-105" text="custom">105</xref>.
+            </p>
+            <p>
+                <xref ref="ch2-art-101" text="custom">99</xref>. Le mouvement variable de la chaleur dans l'armille, est exprimé
+                par l'équation
+                <md>
+                    <mrow>\frac{dv}{dt} = \frac{K}{C.D}\cdot\frac{d^2v}{dx^2} - \frac{hl}{C.D.S}.v.</mrow>
+                </md>
+                L'arc <m>x</m> mesure la distance d'une tranche à l'origine 0; <m>v</m> est la
+                température que cette tranche acquiert après le temps écoulé <m>t</m>;
+                <m>K</m>, <m>C</m>, <m>D</m>, <m>h</m> sont des coëfficients spécifiques; <m>S</m> est la surface de
+                la section, dont la révolution engendre l'anneau; <m>l</m> est le contour
+                de cette section.
+            </p>
+
+            <p>
+                <!-- The marks between the numbers are faint and mixed (commas, a semicolon, a full stop, PDF 641); read as commas. -->
+                Art. <xref ref="ch2-art-106" text="custom">106</xref>, <xref ref="ch2-art-107" text="custom">107</xref>, <xref ref="ch2-art-108" text="custom">108</xref>, <xref ref="ch2-art-109" text="custom">109</xref>, <xref ref="ch2-art-110" text="custom">110</xref>.
+            </p>
+            <p>
+                <!-- The print of these formulas is very faint (PDF 641, zoomed at 600 dpi). The exponent 2 of ω²
+                     and the exponent 2 of the bracket do not show; supplied as the body has them (art. 110, PDF 137:
+                     ω² − qω + 1 = 0, and h/K the square of a logarithm). UNREADABLE: PDF page 641, the exponents. -->
+                <xref ref="ch2-art-106" text="custom">103</xref>. Les températures des points placés à égales distances sont représentées
+                par les termes d'une série récurrente. L'observation des
+                températures <m>v_1</m>, <m>v_2</m>, <m>v_3</m>, de trois points consécutifs, donne la
+                mesure du rapport <m>\frac{h}{K}</m><nbsp/>: on a <m>\frac{v_1 + v_3}{v_2} = q</m>. <m>\omega^2 - q\omega + 1 = 0</m>. et
+                <m>\frac{h}{K} = \frac{S}{l}\left(\frac{\log.\,\omega}{\lambda\log.\,e}\right)^2</m>. La distance de deux points consécutifs est
+                <m>\lambda</m>, et <m>\log.\,\omega</m> est le logarithme décimal d'une des deux valeurs
+                de <m>\omega</m>.
+            </p>
+        </subsection>
+
+        <!-- page 610 (PDF 642) -->
+        <!-- Original: SECTION II. -->
+        <subsection xml:id="table-ch2-sec-2">
+            <title>Equation du mouvement varié de la chaleur dans une sphère solide</title>
+
+            <p>
+                Art. <xref ref="ch2-art-111" text="custom">111</xref>, <xref ref="ch2-art-112" text="custom">112</xref>, <xref ref="ch2-art-113" text="custom">113</xref>, <xref ref="ch2-art-114" text="custom">114</xref>.
+            </p>
+            <p>
+                <xref ref="ch2-art-111" text="custom">106</xref>. <m>x</m> désignant le rayon d'une couche quelconque, le mouvement de
+                la chaleur dans la sphère est exprimé par l'équation
+                <md>
+                    <mrow>\frac{dv}{dt} = \frac{K}{C.D}\cdot\left(\frac{d^2v}{dx^2} + \frac{2}{x}\cdot\frac{dv}{dx}\right).</mrow>
+                </md>
+            </p>
+
+            <p>
+                <!-- 114 stands in this group and in the one before, as printed. -->
+                Art. <xref ref="ch2-art-114" text="custom">114</xref>, <xref ref="ch2-art-115" text="custom">115</xref>, <xref ref="ch2-art-116" text="custom">116</xref>, <xref ref="ch2-art-117" text="custom">117</xref>.
+            </p>
+            <p>
+                <xref ref="ch2-art-114" text="custom">108</xref>. Conditions relatives à l'état de la surface et à l'état initial du solide.
+            </p>
+        </subsection>
+
+        <!-- Original: SECTION III. -->
+        <subsection xml:id="table-ch2-sec-3">
+            <title>Equation du mouvement varié de la chaleur dans un cylindre solide</title>
+
+            <p>
+                Art. <xref ref="ch2-art-118" text="custom">118</xref>, <xref ref="ch2-art-119" text="custom">119</xref>, <xref ref="ch2-art-120" text="custom">120</xref>.
+            </p>
+            <p>
+                <xref ref="ch2-art-118" text="custom">112</xref>. Les températures de ce solide sont déterminées par trois équations;
+                l'une se rapporte aux températures intérieures, la seconde exprime
+                l'état continuel de la surface, la troisième exprime l'état
+                initial du solide.
+            </p>
+        </subsection>
+
+        <!-- Original: SECTION IV. -->
+        <subsection xml:id="table-ch2-sec-4">
+            <title>Equation du mouvement uniforme de la chaleur dans un prisme solide d'une longueur infinie</title>
+
+            <p>
+                Art. <xref ref="ch2-art-121" text="custom">121</xref>, <xref ref="ch2-art-122" text="custom">122</xref>, <xref ref="ch2-art-123" text="custom">123</xref>.
+            </p>
+            <p>
+                <!-- A speck stands after "= 0;" (PDF 642): left out. As printed: "cordonnées" (zoomed, PDF 642), for "coordonnées". -->
+                <xref ref="ch2-art-121" text="custom">114</xref>. Le système des températures fixes satisfait à l'équation
+                <md>
+                    <mrow>\frac{d^2v}{dx^2} + \frac{d^2v}{dy^2} + \frac{d^2v}{dz^2} = 0;</mrow>
+                </md>
+                <m>v</m> est la température d'un point dont les cordonnées sont <m>x</m>, <m>y</m>, <m>z</m>.
+            </p>
+
+            <p>
+                Art. <xref ref="ch2-art-124" text="custom">124</xref>, <xref ref="ch2-art-125" text="custom">125</xref>.
+            </p>
+            <p>
+                <xref ref="ch2-art-124" text="custom">117</xref>. Equation relative à l'état de la surface et à celui de la première
+                tranche.
+            </p>
+        </subsection>
+
+        <!-- page 611 (PDF 643) -->
+        <!-- Original: SECTION V. -->
+        <subsection xml:id="table-ch2-sec-5">
+            <title>Equation du mouvement varié de la chaleur dans un cube solide</title>
+
+            <p>
+                Art. <xref ref="ch2-art-126" text="custom">126</xref>, <xref ref="ch2-art-127" text="custom">127</xref>, <xref ref="ch2-art-128" text="custom">128</xref>, <xref ref="ch2-art-129" text="custom">129</xref>, <xref ref="ch2-art-130" text="custom">130</xref>, <xref ref="ch2-art-131" text="custom">131</xref>.
+            </p>
+            <p>
+                <xref ref="ch2-art-126" text="custom">119</xref>. Le système des températures variables est déterminé par trois équations;
+                l'une exprime l'état intérieur, la seconde se rapporte à
+                l'état de la surface, et la troisième exprime l'état initial.
+            </p>
+        </subsection>
+
+        <!-- Original: SECTION VI. -->
+        <subsection xml:id="table-ch2-sec-6">
+            <!-- As printed: "des solide" (zoomed, PDF 643), for "des solides"; "générale", "intérieur" with their accents faint. -->
+            <title>Equation générale de la propagation de la chaleur dans l'intérieur des solide</title>
+
+            <p>
+                Art. <xref ref="ch2-art-132" text="custom">132</xref>, <xref ref="ch2-art-133" text="custom">133</xref>, <xref ref="ch2-art-134" text="custom">134</xref>, <xref ref="ch2-art-135" text="custom">135</xref>, <xref ref="ch2-art-136" text="custom">136</xref>, <xref ref="ch2-art-137" text="custom">137</xref>, <xref ref="ch2-art-138" text="custom">138</xref>, <xref ref="ch2-art-139" text="custom">139</xref>.
+            </p>
+            <p>
+                <!-- The page number is faint; read 124 (PDF 643). In the display, no sign shows between "ax" and
+                     "by" (zoomed at 600 dpi, PDF 643): the minus is supplied, as the body prints the equation
+                     (art. 132, v = A − ax − by − cz). UNREADABLE: PDF page 643, the sign before by. -->
+                <xref ref="ch2-art-132" text="custom">124</xref>. Démonstration élémentaire des propriétés du mouvement uniforme
+                de la chaleur dans un solide compris entre six plans rectangulaires,
+                les températures constantes étant exprimées par
+                l'équation linéaire
+                <md>
+                    <mrow>v = A - ax - by - cz.</mrow>
+                </md>
+                Les températures ne peuvent changer, parce que chaque point
+                du solide reçoit autant de chaleur qu'il en donne. La quantité
+                de chaleur qui traverse, durant l'unité de temps, un plan perpendiculaire
+                à l'axe des <m>z</m> est la même en quelque point de cet
+                axe que passe le plan.<mdash/>La valeur de ce flux commun est celle
+                qui aurait lieu, si les coëfficients <m>a</m> et <m>b</m> étaient nuls.
+            </p>
+
+            <p>
+                Art. <xref ref="ch2-art-140" text="custom">140</xref>, <xref ref="ch2-art-141" text="custom">141</xref>.
+            </p>
+            <p>
+                <!-- As printed: "la température est o" (an upright o, zoomed, PDF 643), probably for v. -->
+                <xref ref="ch2-art-140" text="custom">131</xref>. Expression analytique du flux dans l'intérieur d'un solide quelconque.
+                L'équation des températures étant <m>v = f(x, y, z, t)</m> la
+                fonction <m>-K\omega.\frac{dv}{dz}</m> exprime la quantité de chaleur qui traverse,
+                pendant l'instant <m>dt</m>, une aire infiniment petite <m>\omega</m>, perpendiculaire
+                à l'axe des <m>z</m>, au point dont les coordonnées sont <m>x</m>, <m>y</m>, <m>z</m>,
+                et dont la température est o après le temps écoulé <m>t</m>.
+            </p>
+
+            <!-- page 612 (PDF 644) -->
+            <p>
+                Art. <xref ref="ch2-art-142" text="custom">142</xref>, <xref ref="ch2-art-143" text="custom">143</xref>, <xref ref="ch2-art-144" text="custom">144</xref>, <xref ref="ch2-art-145" text="custom">145</xref>.
+            </p>
+            <p>
+                <!-- The label reads "AE)" on the page (zoomed at 600 dpi, PDF 644): the opening bracket is broken
+                     and a mark like an A stands before the E. Read (E), as the table cites this equation on the
+                     next page ("l'équation générale (E)"); the body labels it (A) (art. 142). -->
+                <xref ref="ch2-art-142" text="custom">134</xref>. Il est facile de déduire du théorême précédent, l'équation générale
+                du mouvement de la chaleur, qui est
+                <md>
+                    <mrow xml:id="table-eq-E-134">\frac{dv}{dt} = \frac{K}{C.D}\cdot\left(\frac{d^2v}{dx^2} + \frac{d^2v}{dy^2} + \frac{d^2v}{dz^2}\right). \tag{E}</mrow>
+                </md>
+            </p>
+        </subsection>
+
+        <!-- Original: SECTION VII. -->
+        <subsection xml:id="table-ch2-sec-7">
+            <title>Équation générale relative à la surface</title>
+
+            <p>
+                Art. <xref ref="ch2-art-146" text="custom">146</xref>, <xref ref="ch2-art-147" text="custom">147</xref>, <xref ref="ch2-art-148" text="custom">148</xref>, <xref ref="ch2-art-149" text="custom">149</xref>, <xref ref="ch2-art-150" text="custom">150</xref>, <xref ref="ch2-art-151" text="custom">151</xref>, <xref ref="ch2-art-152" text="custom">152</xref>, <xref ref="ch2-art-153" text="custom">153</xref>, <xref ref="ch2-art-154" text="custom">154</xref>.
+            </p>
+            <p>
+                <!-- The exponents of m² and n² and the exponent 1/2 are faint (zoomed at 600 dpi, PDF 644):
+                     the exponent of the bracket shows as a small mark over a stroke, read 1/2 (q is the root). -->
+                <xref ref="ch2-art-146" text="custom">138</xref>. On démontre que les températures variables des points de la surface
+                d'un corps qui se refroidit dans l'air, satisfont à cette équation<nbsp/>:
+                <md>
+                    <mrow>m.\frac{dv}{dx} + n.\frac{dv}{dy} + p.\frac{dv}{dz} + \frac{h}{K}.vq = 0, \quad m\,dx + n\,dy + p\,dz = 0</mrow>
+                </md>
+                étant l'équation différentielle de la surface qui termine le solide, et
+                <m>q</m> étant égale à <m>(m^2 + n^2 + p^2)^{\frac{1}{2}}</m>. Pour découvrir cette équation,
+                on considère une molécule de l'enveloppe qui termine le solide,
+                et l'on exprime que la température de cet élément ne change point
+                d'une grandeur finie pendant un instant infiniment petit. Cette
+                condition a lieu et continue de subsister après que l'action régulière
+                du milieu s'est exercée pendant un instant très-petit.<mdash/>On
+                peut donner à l'élément de l'enveloppe une forme quelconque.
+                Le cas où cette molécule est formée par des sections rectangulaires
+                offre des propriétés remarquables. Dans le cas le plus
+                simple, qui est celui où la base est parallèle au plan tangent, la
+                vérité de l'équation est évidente.
+            </p>
+        </subsection>
+
+        <!-- page 613 (PDF 645) -->
+        <!-- Original: SECTION VIII. -->
+        <subsection xml:id="table-ch2-sec-8">
+            <title>Application des équations générales</title>
+
+            <p>
+                Art. <xref ref="ch2-art-155" text="custom">155</xref>, <xref ref="ch2-art-156" text="custom">156</xref>.
+            </p>
+            <p>
+                <xref ref="ch2-art-155" text="custom">149</xref>. En appliquant l'équation générale <xref ref="table-eq-E-134" text="custom">(E)</xref> au cas du cylindre et de la
+                sphère, on trouve les mêmes équations que celles de la <xref ref="table-ch2-sec-3" text="custom">section III</xref>
+                et de la <xref ref="table-ch2-sec-2" text="custom">section II</xref> de ce chapitre.
+            </p>
+        </subsection>
+
+        <!-- Original: SECTION IX. -->
+        <subsection xml:id="table-ch2-sec-9">
+            <title>Remarques générales</title>
+
+            <p>
+                Art. <xref ref="ch2-art-157" text="custom">157</xref>, <xref ref="ch2-art-158" text="custom">158</xref>, <xref ref="ch2-art-159" text="custom">159</xref>, <xref ref="ch2-art-160" text="custom">160</xref>, <xref ref="ch2-art-161" text="custom">161</xref>, <xref ref="ch2-art-162" text="custom">162</xref>.
+            </p>
+            <p>
+                <xref ref="ch2-art-157" text="custom">152</xref>. Considérations fondamentales sur la nature des quantités <m>x</m>, <m>t</m>, <m>v</m>,
+                <m>k</m>, <m>h</m>, <m>C</m>, <m>D</m>, qui entrent dans toutes les expressions analytiques
+                de la Théorie de la chaleur. Chacune de ces quantités a un exposant
+                de dimension qui se rapporte à la longueur, ou à la
+                durée, ou à la température; on trouve ces exposans en faisant
+                varier les unités de mesure.
+            </p>
+        </subsection>
+    </section>
+
+    <!-- Original: CHAPITRE III. -->
+    <section xml:id="table-ch3">
+        <title>Propagation de la chaleur dans un solide rectangulaire infini</title>
+
+        <!-- Original: SECTION PREMIÈRE. -->
+        <subsection xml:id="table-ch3-sec-1">
+            <title>Exposition de la question</title>
+
+            <p>
+                Articles <xref ref="ch3-art-163" text="custom">163</xref>, <xref ref="ch3-art-164" text="custom">164</xref>, <xref ref="ch3-art-165" text="custom">165</xref>, <xref ref="ch3-art-166" text="custom">166</xref>.
+            </p>
+            <p>
+                <xref ref="ch3-art-163" text="custom">159</xref>. Les températures constantes d'une lame rectangulaire comprise
+                entre deux arêtes parallèles, infinies, retenues à la température 0,
+                sont exprimées par l'équation <m>\frac{d^2v}{dx^2} + \frac{d^2v}{dy^2} = 0</m>.
+            </p>
+
+            <!-- page 614 (PDF 646) -->
+            <p>
+                Art. <xref ref="ch3-art-167" text="custom">167</xref>, <xref ref="ch3-art-168" text="custom">168</xref>, <xref ref="ch3-art-169" text="custom">169</xref>, <xref ref="ch3-art-170" text="custom">170</xref>.
+            </p>
+            <p>
+                <xref ref="ch3-art-167" text="custom">163</xref>. On considère l'état de cette lame à une distance extrêmement grande
+                de l'arête transversale, le rapport des températures de deux
+                points, dont <m>x_1</m>, <m>y</m>, et <m>x_2</m>, <m>y</m> sont les coordonnées, change à
+                mesure que la valeur de <m>y</m> augmente; <m>x_1</m> et <m>x_2</m> conservant leurs
+                valeurs respectives. Ce rapport a une limite dont il approche de
+                plus en plus, et lorsque <m>y</m> est infinie, il est exprimé par le produit
+                d'une fonction de <m>x</m> et d'une fonction de <m>y</m>. Cette remarque
+                suffit pour découvrir la forme générale de <m>v</m>, savoir<nbsp/>:
+                <md>
+                    <mrow>v = \sum_{i=1}^{i=\infty} a_i\,e^{-(2i-1)x}.\cos.\left(\overline{2i-1}.\,y\right).</mrow>
+                </md>
+                Il est facile de connaître comment le mouvement de la chaleur
+                s'accomplit dans cette lame.
+            </p>
+        </subsection>
+
+        <!-- Original: SECTION II. -->
+        <subsection xml:id="table-ch3-sec-2">
+            <title>Premier exemple de l'usage des séries trigonométriques dans la théorie de la chaleur</title>
+
+            <p>
+                Art. <xref ref="ch3-art-171" text="custom">171</xref>, <xref ref="ch3-art-172" text="custom">172</xref>, <xref ref="ch3-art-173" text="custom">173</xref>, <xref ref="ch3-art-174" text="custom">174</xref>, <xref ref="ch3-art-175" text="custom">175</xref>, <xref ref="ch3-art-176" text="custom">176</xref>, <xref ref="ch3-art-177" text="custom">177</xref>, <xref ref="ch3-art-178" text="custom">178</xref>.
+            </p>
+            <p>
+                <xref ref="ch3-art-171" text="custom">167</xref>. Recherche des coëfficients dans l'équation
+                <md>
+                    <mrow>1 = a\cos.\,x + b\cos.\,3x + c\cos.\,5x + d\cos.\,7x +, \text{ etc.}</mrow>
+                </md>
+                On en conclut
+                <md>
+                    <mrow>a_i = \frac{1}{2i-1}\cdot\frac{4}{\pi}(-1)^{i+1},</mrow>
+                </md>
+                ou
+                <md>
+                    <mrow>\frac{\pi}{4} = \cos.\,x - \frac{1}{3}\cos.\,3x + \frac{1}{5}\cos.\,5x - \frac{1}{7}\cos.\,7x +, \text{ etc.}</mrow>
+                </md>
+            </p>
+        </subsection>
+
+        <!-- page 615 (PDF 647) -->
+        <!-- Original: SECTION III. -->
+        <subsection xml:id="table-ch3-sec-3">
+            <title>Remarques sur ces séries</title>
+
+            <p>
+                <!-- A full stop stands after 180 (PDF 647); read as a comma. -->
+                Art. <xref ref="ch3-art-179" text="custom">179</xref>, <xref ref="ch3-art-180" text="custom">180</xref>, <xref ref="ch3-art-181" text="custom">181</xref>.
+            </p>
+            <p>
+                <!-- The page number is faint; read 177 (PDF 647). -->
+                <xref ref="ch3-art-179" text="custom">177</xref>. Pour trouver la valeur de la série qui forme le second membre,
+                on suppose que le nombre <m>m</m> des termes est limité, et la série devient
+                une fonction de <m>x</m> et <m>m</m>. On développe cette fonction selon
+                les puissances réciproques de <m>m</m>, et l'on fait <m>m</m> infini.
+            </p>
+
+            <p>
+                Art. <xref ref="ch3-art-182" text="custom">182</xref>, <xref ref="ch3-art-183" text="custom">183</xref>, <xref ref="ch3-art-184" text="custom">184</xref>.
+            </p>
+            <p>
+                <xref ref="ch3-art-182" text="custom">180</xref>. On applique le même procédé à plusieurs autres séries.
+            </p>
+
+            <p>
+                Art. <xref ref="ch3-art-185" text="custom">185</xref>, <xref ref="ch3-art-186" text="custom">186</xref>, <xref ref="ch3-art-187" text="custom">187</xref>, <xref ref="ch3-art-188" text="custom">188</xref>.
+            </p>
+            <p>
+                <xref ref="ch3-art-185" text="custom">184</xref>. Dans le développement précédent, qui donne la valeur de la fonction
+                de <m>x</m> et de <m>m</m>, on détermine rigoureusement les limites
+                dans lesquelles est comprise la somme de tous les termes, à
+                partir d'un terme donné.
+            </p>
+
+            <p>
+                Art. <xref ref="ch3-art-189" text="custom">189</xref>.
+            </p>
+            <p>
+                <!-- The display is very faint (zoomed at 600 dpi, PDF 647): the exponent of (−1) shows only
+                     its i, and the minus of 2i − 1 under the bar does not show. Supplied: the exponent i+1, as
+                     on the page before (a_i, PDF 646) and as the series π/4 = cos. x − ... requires, and the
+                     minus. UNREADABLE: PDF page 647, "+1" of the exponent and the minus under the bar. -->
+                <xref ref="ch3-art-189" text="custom">189</xref>. Procédé très-simple pour former la série
+                <md>
+                    <mrow>\frac{\pi}{4} = \sum_{i=1}^{i=\infty}\frac{(-1)^{i+1}}{2i-1}.\cos.\left(\overline{2i-1}.\,x\right).</mrow>
+                </md>
+            </p>
+        </subsection>
+
+        <!-- Original: SECTION IV. -->
+        <subsection xml:id="table-ch3-sec-4">
+            <title>Solution générale</title>
+
+            <p>
+                Art. <xref ref="ch3-art-190" text="custom">190</xref>, <xref ref="ch3-art-191" text="custom">191</xref>.
+            </p>
+            <p>
+                <xref ref="ch3-art-190" text="custom">190</xref>. Expression analytique du mouvement de la chaleur dans la table
+                rectangulaire; il se décompose en mouvements simples.
+            </p>
+
+            <p>
+                Art. <xref ref="ch3-art-192" text="custom">192</xref>, <xref ref="ch3-art-193" text="custom">193</xref>, <xref ref="ch3-art-194" text="custom">194</xref>, <xref ref="ch3-art-195" text="custom">195</xref>.
+            </p>
+            <p>
+                <xref ref="ch3-art-192" text="custom">193</xref>. Mesure de la quantité de chaleur qui traverse une arête parallèle
+                <!-- page 616 (PDF 648) -->
+                ou perpendiculaire à la base. Cette expression du flux suffirait
+                pour vérifier la solution.
+            </p>
+
+            <p>
+                Art. <xref ref="ch3-art-196" text="custom">196</xref>, <xref ref="ch3-art-197" text="custom">197</xref>, <xref ref="ch3-art-198" text="custom">198</xref>, <xref ref="ch3-art-199" text="custom">199</xref>.
+            </p>
+            <p>
+                <xref ref="ch3-art-196" text="custom">197</xref>. Conséquences de cette solution. La table rectangulaire doit être
+                considérée comme faisant partie d'un plan infini; la solution exprime
+                les températures permanentes de tous les points de ce plan.
+            </p>
+
+            <p>
+                Art. <xref ref="ch3-art-200" text="custom">200</xref>, <xref ref="ch3-art-201" text="custom">201</xref>, <xref ref="ch3-art-202" text="custom">202</xref>, <xref ref="ch3-art-203" text="custom">203</xref>, <xref ref="ch3-art-204" text="custom">204</xref>.
+            </p>
+            <p>
+                <xref ref="ch3-art-200" text="custom">200</xref>. On démontre que la question proposée n'admet aucune autre solution
+                différente de celle que l'on vient de rapporter.
+            </p>
+        </subsection>
+
+        <!-- Original: SECTION V. -->
+        <subsection xml:id="table-ch3-sec-5">
+            <title>Expression finie du résultat de la solution</title>
+
+            <p>
+                Art. <xref ref="ch3-art-205" text="custom">205</xref>, <xref ref="ch3-art-206" text="custom">206</xref>.
+            </p>
+            <p>
+                <xref ref="ch3-art-205" text="custom">207</xref>. La température d'un point de la table rectangulaire, dont <m>x</m> et <m>y</m>
+                sont les coordonnées, est ainsi exprimée
+                <md>
+                    <mrow>\frac{\pi}{2}v = \text{arc. tang.}\left(\frac{2\cos.\,y}{e^x - e^{-x}}\right).</mrow>
+                </md>
+            </p>
+        </subsection>
+
+        <!-- Original: SECTION VI. -->
+        <subsection xml:id="table-ch3-sec-6">
+            <title>Développement d'une fonction arbitraire en séries trigonométriques</title>
+
+            <p>
+                Art. <xref ref="ch3-art-207" text="custom">207</xref>, <xref ref="ch3-art-208" text="custom">208</xref>, <xref ref="ch3-art-209" text="custom">209</xref>, <xref ref="ch3-art-210" text="custom">210</xref>, <xref ref="ch3-art-211" text="custom">211</xref>, <xref ref="ch3-art-212" text="custom">212</xref>, <xref ref="ch3-art-213" text="custom">213</xref>, <xref ref="ch3-art-214" text="custom">214</xref>.
+            </p>
+            <p>
+                <xref ref="ch3-art-207" text="custom">210</xref>. On obtient ce développement en déterminant les valeurs des coëfficients
+                inconnus dans les équations suivantes dont le nombre
+                est infini,
+                <md>
+                    <mrow>A = a + 2b + 3c + 4d + \text{etc.}</mrow>
+                    <mrow>B = a + 2^3b + 3^3c + 4^3d + \text{etc.}</mrow>
+                    <mrow>C = a + 2^5b + 3^5c + 4^5d + \text{etc.}</mrow>
+                    <mrow>D = a + 2^7b + 3^7c + 4^7d + \text{etc.}</mrow>
+                    <mrow>\text{etc.} \qquad\qquad \text{etc.}</mrow>
+                </md>
+                <!-- page 617 (PDF 649) -->
+                Pour résoudre ces équations, on suppose d'abord que le nombre
+                des équations est <m>m</m>, et qu'il y a seulement un nombre <m>m</m> d'inconnues
+                <m>a</m>, <m>b</m>, <m>c</m>, <m>d</m>, etc. en omettant tous les termes subséquents.
+                On détermine les inconnues pour une certaine valeur du
+                nombre <m>m</m>, ensuite on augmente successivement cette valeur de
+                <m>m</m>, et l'on cherche la limite dont s'approchent continuellement
+                les valeurs des coëfficients; ces limites sont les quantités qu'il
+                s'agit de déterminer.<mdash/>Expression des valeurs de <m>a</m>, <m>b</m>, <m>c</m>, <m>d</m>, <m>e</m>, etc.
+                lorsque <m>m</m> est infini.
+            </p>
+
+            <p>
+                Art. <xref ref="ch3-art-215" text="custom">215</xref>, <xref ref="ch3-art-216" text="custom">216</xref>.
+            </p>
+            <p>
+                <xref ref="ch3-art-215" text="custom">226</xref>. On développe sous la forme
+                <md>
+                    <mrow>a\sin.\,x + b\sin.\,2x + c\sin.\,3x + d\sin.\,4x + \text{etc.}</mrow>
+                </md>
+                la fraction <m>\varphi x</m>, que l'on suppose d'abord ne contenir que des
+                puissances impaires de <m>x</m>.
+            </p>
+
+            <p>
+                Art. <xref ref="ch3-art-217" text="custom">217</xref>, <xref ref="ch3-art-218" text="custom">218</xref>.
+            </p>
+            <p>
+                <xref ref="ch3-art-217" text="custom">228</xref>. Expression différente de ce même développement. Application à la
+                fonction <m>e^x - e^{-x}</m>.
+            </p>
+
+            <p>
+                Art. <xref ref="ch3-art-219" text="custom">219</xref>, <xref ref="ch3-art-220" text="custom">220</xref>, <xref ref="ch3-art-221" text="custom">221</xref>.
+            </p>
+            <p>
+                <!-- In the second display, as printed: the left member is π/2 alone, without φx (zoomed at
+                     600 dpi, PDF 649; the next display has π/2 φx), and the third integral ends "sin. iα",
+                     probably for sin. 3α. In the last display the end of "sin. iα" prints as one broken glyph
+                     (zoomed at 600 dpi): read iα, as the general term requires. UNREADABLE: PDF page 649, "iα". -->
+                <xref ref="ch3-art-219" text="custom">231</xref>. La fonction quelconque <m>\varphi x</m> peut être développée sous cette forme<nbsp/>:
+                <md>
+                    <mrow>a\sin.\,x + a_2\sin.\,2x + a_3\sin.\,3x \ldots + a_i\sin.\,ix + \text{etc.}</mrow>
+                </md>
+                La valeur du coëfficient général <m>a_i</m> est <m>\frac{2}{\pi}\int_0^\pi dx\,\varphi x\sin.\,ix</m>. On en
+                conclut ce théorême très-simple<nbsp/>:
+                <md>
+                    <mrow>\frac{\pi}{2} = \sin.\,x\int_0^\pi d\alpha\,\varphi\alpha.\sin.\,\alpha + \sin.\,2x.\int_0^\pi d\alpha\,\varphi\alpha\sin.\,2\alpha + \sin.\,3x.\int_0^\pi d\alpha\,\varphi\alpha\sin.\,i\alpha + \text{etc.}</mrow>
+                </md>
+                ou
+                <md>
+                    <mrow>\frac{\pi}{2}\varphi x = \sum_{i=1}^{i=\infty}\sin.\,ix\int_0^\pi d\alpha\,\varphi\alpha\sin.\,i\alpha.</mrow>
+                </md>
+            </p>
+
+            <!-- page 618 (PDF 650) -->
+            <p>
+                Art. <xref ref="ch3-art-222" text="custom">222</xref>, <xref ref="ch3-art-223" text="custom">223</xref>.
+            </p>
+            <p>
+                <!-- As printed (zoomed at 600 dpi, PDF 650): sin. x, sin. 4x, sin. 7x, sin. 9x, where the
+                     coefficients 2/1.3, 4/3.5, 6/5.7, 8/7.9 call for sin. 2x, sin. 4x, sin. 6x, sin. 8x. -->
+                <xref ref="ch3-art-222" text="custom">237</xref>. Application de ce théorême; on en déduit cette série remarquable:
+                <md>
+                    <mrow>\frac{\pi}{4}\cos.\,x = \frac{2}{1.3}\sin.\,x + \frac{4}{3.5}\sin.\,4x + \frac{6}{5.7}\sin.\,7x + \frac{8}{7.9}\sin.\,9x + \text{etc.}</mrow>
+                </md>
+            </p>
+
+            <p>
+                Art. <xref ref="ch3-art-224" text="custom">224</xref>, <xref ref="ch3-art-225" text="custom">225</xref>, <xref ref="ch3-art-226" text="custom">226</xref>.
+            </p>
+            <p>
+                <!-- As printed: the integrand ends with ψ, without its argument α (zoomed at 600 dpi, PDF 650). -->
+                <xref ref="ch3-art-224" text="custom">239</xref>. Second théorême sur le développement des fonctions en séries trigonométriques<nbsp/>:
+                <md>
+                    <mrow>\frac{\pi}{2}\psi x = \sum_{i=-\infty}^{i=\infty}\cos.\,ix\int_0^\pi d\alpha\cos.\,i\alpha\,\psi</mrow>
+                </md>
+                Applications; on en conclut cette série remarquable<nbsp/>:
+                <md>
+                    <mrow>\frac{1}{2}\pi\sin.\,x = \frac{1}{2} - \frac{\cos.\,2x}{1.3} - \frac{\cos.\,4x}{3.5} - \frac{\cos.\,6x}{5.7} - \frac{\cos.\,(8x)}{7.9} - \text{etc.}</mrow>
+                </md>
+            </p>
+
+            <p>
+                <!-- 226 stands in this group and in the one before, as printed. -->
+                Art. <xref ref="ch3-art-226" text="custom">226</xref>, <xref ref="ch3-art-227" text="custom">227</xref>, <xref ref="ch3-art-228" text="custom">228</xref>, <xref ref="ch3-art-229" text="custom">229</xref>, <xref ref="ch3-art-230" text="custom">230</xref>.
+            </p>
+            <p>
+                <xref ref="ch3-art-226" text="custom">243</xref>. Les théorêmes précédents s'appliquent aux fonctions discontinues,
+                et résolvent les questions qui se sont élevées sur l'analyse de
+                Daniel Bernouilli dans le problême des cordes vibrantes.<mdash/>La
+                valeur de la série
+                <md>
+                    <mrow>\sin.\,x.\sin.\,\text{vers.}\,\alpha + \frac{1}{2}\sin.\,2x.\sin.\,\text{vers.}\,2\alpha + \frac{1}{3}\sin.\,3x.\sin.\,\text{vers.}\,3\alpha + \text{etc.}</mrow>
+                </md>
+                est <m>\frac{1}{2}\pi</m>, si l'on choisit pour <m>x</m> une quantité plus grande que 0
+                et moindre que <m>\alpha</m>; et la valeur de la série est 0, si <m>x</m> est une
+                quantité quelconque comprise entre <m>\alpha</m> et <m>\frac{1}{2}\pi</m>. Application à d'autres
+                exemples remarquables; lignes courbes ou surfaces qui se
+                confondent dans une partie de leur cours, et diffèrent dans toutes
+                les autres parties.
+            </p>
+
+            <!-- page 619 (PDF 651) -->
+            <p>
+                Art. <xref ref="ch3-art-231" text="custom">231</xref>, <xref ref="ch3-art-232" text="custom">232</xref>, <xref ref="ch3-art-233" text="custom">233</xref>.
+            </p>
+            <p>
+                <xref ref="ch3-art-231" text="custom">250</xref>. Une fonction quelconque <m>Fx</m> peut être développée sous cette forme:
+                <md>
+                    <mrow>Fx = A + \left\{\begin{array}{l} a_1\cos.\,x + a_2\cos.\,2x + a_3\cos.\,3x + a_4\cos.\,4x + \text{etc.}\\ b_1\sin.\,x + b_2\sin.\,2x + b_3\sin.\,3x + b_4\sin.\,4x + \text{etc.}\end{array}\right.</mrow>
+                </md>
+                Chacun des coëfficients est une intégrale définie. On a en général
+                <md>
+                    <mrow>2\pi A = \int_{-\pi}^{+\pi} dx\,Fx, \qquad \pi a_i = \int_{-\pi}^{+\pi} dx\,Fx\cos.\,ix</mrow>
+                </md>
+                et
+                <md>
+                    <mrow>\pi b_i = \int_{-\pi}^{+\pi} dx\,Fx.\sin.\,ix.</mrow>
+                </md>
+                On forme ainsi ce théorême général, qui est un des éléments
+                principaux de notre analyse<nbsp/>:
+                <md>
+                    <mrow xml:id="table-eq-250">2\pi Fx = \sum_{i=-\infty}^{i=+\infty}\left(\cos.\,ix\int_{-\pi}^{+\pi} d\alpha\,F\alpha\cos.\,i\alpha + \sin.\,ix\int_{-\pi}^{+\pi} d\alpha\,F\alpha.\sin.\,i\alpha\right),</mrow>
+                </md>
+                ou
+                <md>
+                    <mrow>2\pi Fx = \sum_{i=-\infty}^{i=+\infty}\int_{-\pi}^{+\pi} d\alpha\,F\alpha\cos.\,(ix - i\alpha).</mrow>
+                </md>
+            </p>
+
+            <p>
+                Art. <xref ref="ch3-art-234" text="custom">234</xref>.
+            </p>
+            <p>
+                <xref ref="ch3-art-234" text="custom">256</xref>. On doit regarder comme entièrement arbitraires les valeurs de <m>Fx</m>,
+                qui répondent aux valeurs de <m>x</m> comprises entre <m>-\pi</m> et <m>+\pi</m>.
+                On peut aussi choisir pour <m>x</m> des limites quelconques.
+            </p>
+
+            <p>
+                Art. <xref ref="ch3-art-235" text="custom">235</xref>.
+            </p>
+            <p>
+                <xref ref="ch3-art-235" text="custom">258</xref>. Remarques diverses sur l'usage des développements en séries trigonométriques.
+            </p>
+        </subsection>
+
+        <!-- page 620 (PDF 652) -->
+        <!-- Original: SECTION VII. -->
+        <subsection xml:id="table-ch3-sec-7">
+            <title>Application à la question actuelle</title>
+
+            <p>
+                Art. <xref ref="ch3-art-236" text="custom">236</xref>, <xref ref="ch3-art-237" text="custom">237</xref>.
+            </p>
+            <p>
+                <xref ref="ch3-art-236" text="custom">261</xref>. Expression des températures permanentes dans la table rectangulaire
+                infinie, l'état de l'arête transversale étant représenté par une
+                fonction arbitraire.
+            </p>
+        </subsection>
+    </section>
+
+    <!-- Original: CHAPITRE IV. -->
+    <section xml:id="table-ch4">
+        <title>Du mouvement linéaire et varié de la chaleur dans une armille</title>
+
+        <!-- Original: SECTION PREMIÈRE. -->
+        <subsection xml:id="table-ch4-sec-1">
+            <title>Solution générale de la question</title>
+
+            <p>
+                <!-- As printed: "ARTICLE I." (zoomed, PDF 652), where chapter IV begins with article 238 (p. 266);
+                     left unlinked. The page number is linked to article 238. -->
+                Article 1.
+            </p>
+            <p>
+                <xref ref="ch4-art-238" text="custom">266</xref>. Le mouvement variable que l'on considère est composé de mouvements
+                simples. Dans chacun de ces mouvements, les températures
+                conservent leurs rapports primitifs, et décroissent, avec le
+                temps, comme les ordonnées <m>v</m> de la ligne dont l'équation est
+                <m>v = Ae^{-mt}</m>. Formation de l'expression générale.
+            </p>
+
+            <p>
+                <!-- As printed: "245, 243, 244" (zoomed, PDF 652), probably for 242, 243, 244: article 242
+                     begins on p. 272, and 245 heads the next group. The printed 245 is left unlinked; the page
+                     number is linked to article 242. -->
+                Art. 245, <xref ref="ch4-art-243" text="custom">243</xref>, <xref ref="ch4-art-244" text="custom">244</xref>.
+            </p>
+            <p>
+                <xref ref="ch4-art-242" text="custom">272</xref>. Application à des exemples remarquables. Conséquences diverses
+                de la solution.
+            </p>
+
+            <p>
+                Art. <xref ref="ch4-art-245" text="custom">245</xref>, <xref ref="ch4-art-246" text="custom">246</xref>.
+            </p>
+            <p>
+                <xref ref="ch4-art-245" text="custom">277</xref>. Le système des températures converge rapidement vers un état régulier
+                et final, exprimé par la première partie de l'intégrale.
+                Alors la somme des températures des deux points diamétralement
+                <!-- page 621 (PDF 653) -->
+                opposés est la même, quelle que soit la position du diamètre.
+                Elle équivaut à la température moyenne.<mdash/>Dans chaque mouvement
+                simple, la circonférence est divisée par des nœuds équidistants.
+                Tous ces mouvements partiels disparaissent progressivement,
+                excepté le premier; et en général la chaleur distribuée
+                dans le solide y affecte une disposition régulière, indépendante
+                de l'état initial.
+            </p>
+        </subsection>
+
+        <!-- Original: SECTION II. -->
+        <subsection xml:id="table-ch4-sec-2">
+            <title>De la communication de la chaleur entre des masses disjointes</title>
+
+            <p>
+                Art. <xref ref="ch4-art-247" text="custom">247</xref>, <xref ref="ch4-art-248" text="custom">248</xref>, <xref ref="ch4-art-249" text="custom">249</xref>, <xref ref="ch4-art-250" text="custom">250</xref>.
+            </p>
+            <p>
+                <xref ref="ch4-art-247" text="custom">282</xref>. De la communication de la chaleur entre deux masses. Expression
+                des températures variables. Remarque sur la valeur du coëfficient
+                qui mesure la conducibilité.
+            </p>
+
+            <p>
+                Art. <xref ref="ch4-art-251" text="custom">251</xref>, <xref ref="ch4-art-252" text="custom">252</xref>, <xref ref="ch4-art-253" text="custom">253</xref>, <xref ref="ch4-art-254" text="custom">254</xref>, <xref ref="ch4-art-255" text="custom">255</xref>.
+            </p>
+            <p>
+                <xref ref="ch4-art-251" text="custom">287</xref>. De la communication de la chaleur entre <m>n</m> masses disjointes, rangées
+                en ligne droite. Expression de la température variable de
+                chaque masse; elle est donnée par une fonction du temps écoulé,
+                du coëfficient qui mesure la conducibilité, et de toutes les températures
+                initiales regardées comme arbitraires.
+            </p>
+
+            <p>
+                Art. <xref ref="ch4-art-256" text="custom">256</xref>, <xref ref="ch4-art-257" text="custom">257</xref>.
+            </p>
+            <p>
+                <xref ref="ch4-art-256" text="custom">296</xref>. Conséquences remarquables de cette solution.
+            </p>
+
+            <p>
+                Art. <xref ref="ch4-art-258" text="custom">258</xref>.
+            </p>
+            <p>
+                <xref ref="ch4-art-258" text="custom">298</xref>. Application au cas où le nombre des masses est infini.
+            </p>
+
+            <p>
+                Art. <xref ref="ch4-art-259" text="custom">259</xref>, <xref ref="ch4-art-260" text="custom">260</xref>, <xref ref="ch4-art-261" text="custom">261</xref>, <xref ref="ch4-art-262" text="custom">262</xref>, <xref ref="ch4-art-263" text="custom">263</xref>, <xref ref="ch4-art-264" text="custom">264</xref>, <xref ref="ch4-art-265" text="custom">265</xref>, <xref ref="ch4-art-266" text="custom">266</xref>.
+            </p>
+            <p>
+                <xref ref="ch4-art-259" text="custom">300</xref>. De la communication de la chaleur entre <m>n</m> masses disjointes rangées
+                circulairement. Équations différentielles propres à la question,
+                intégration de ces équations. La température variable de chacune
+                des masses est exprimée en fonction du coëfficient qui mesure la
+                conducibilité, du temps qui s'est écoulé depuis l'instant où la
+                <!-- page 622 (PDF 654) -->
+                communication a commencé, et de toutes les températures initiales
+                qui sont arbitraires<nbsp/>: mais pour connaître entièrement ces
+                fonctions, il est nécessaire d'effectuer l'élimination des coëfficients.
+            </p>
+
+            <p>
+                Art. <xref ref="ch4-art-267" text="custom">267</xref>, <xref ref="ch4-art-268" text="custom">268</xref>, <xref ref="ch4-art-269" text="custom">269</xref>, <xref ref="ch4-art-270" text="custom">270</xref>, <xref ref="ch4-art-271" text="custom">271</xref>.
+            </p>
+            <p>
+                <xref ref="ch4-art-267" text="custom">312</xref>. Élimination des coëfficients dans les équations qui contiennent ces
+                inconnues, et les températures initiales données.
+            </p>
+
+            <p>
+                Art. <xref ref="ch4-art-272" text="custom">272</xref>, <xref ref="ch4-art-273" text="custom">273</xref>.
+            </p>
+            <p>
+                <xref ref="ch4-art-272" text="custom">321</xref>. Formation de la solution générale; expression analytique du résultat.
+            </p>
+
+            <p>
+                Art. <xref ref="ch4-art-274" text="custom">274</xref>, <xref ref="ch4-art-275" text="custom">275</xref>, <xref ref="ch4-art-276" text="custom">276</xref>.
+            </p>
+            <p>
+                <xref ref="ch4-art-274" text="custom">323</xref>. Application et conséquences de cette solution.
+            </p>
+
+            <p>
+                Art. <xref ref="ch4-art-277" text="custom">277</xref>, <xref ref="ch4-art-278" text="custom">278</xref>.
+            </p>
+            <p>
+                <xref ref="ch4-art-277" text="custom">328</xref>. Examen du cas où l'on suppose le nombre <m>n</m> infini. On obtient la
+                solution relative à l'anneau solide, rapportée dans l'<xref ref="ch4-art-241" text="custom">article 241</xref>,
+                et le théorême de l'<xref ref="ch3-art-234" text="custom">article 234</xref>. On connaît ainsi l'origine de
+                l'analyse que nous avons employée pour résoudre les équations
+                relatives aux corps continus.
+            </p>
+
+            <p>
+                Art. <xref ref="ch4-art-279" text="custom">279</xref>.
+            </p>
+            <p>
+                <xref ref="ch4-art-279" text="custom">332</xref>. Expression analytique des deux résultats précédents.
+            </p>
+
+            <p>
+                Art. <xref ref="ch4-art-280" text="custom">280</xref>, <xref ref="ch4-art-281" text="custom">281</xref>, <xref ref="ch4-art-282" text="custom">282</xref>.
+            </p>
+            <p>
+                <!-- As printed: dv/dx (zoomed at 600 dpi, PDF 654), probably for dv/dt. -->
+                <xref ref="ch4-art-280" text="custom">334</xref>. On démontre que la question du mouvement de la chaleur dans
+                l'armille, n'admet aucune autre solution. Cette intégrale de
+                l'équation <m>\frac{dv}{dx} = \frac{d^2v}{dx^2}</m> est évidemment la plus générale que l'on
+                puisse former.
+            </p>
+        </subsection>
+    </section>
+
+    <!-- page 623 (PDF 655) -->
+    <!-- Original: CHAPITRE V. -->
+    <section xml:id="table-ch5">
+        <title>De la propagation de la chaleur dans une sphère solide</title>
+
+        <!-- Original: SECTION PREMIÈRE. -->
+        <subsection xml:id="table-ch5-sec-1">
+            <title>Solution générale</title>
+
+            <p>
+                <!-- As printed: "237" (zoomed, PDF 655), for 287; left unlinked. -->
+                Art. <xref ref="ch5-art-283" text="custom">283</xref>, <xref ref="ch5-art-284" text="custom">284</xref>, <xref ref="ch5-art-285" text="custom">285</xref>, <xref ref="ch5-art-286" text="custom">286</xref>, 237, <xref ref="ch5-art-288" text="custom">288</xref>, <xref ref="ch5-art-289" text="custom">289</xref>.
+            </p>
+            <p>
+                <xref ref="ch5-art-283" text="custom">340</xref>. On considère en premier lieu que le rapport des températures variables
+                des deux points du solide s'approche continuellement
+                d'une limite déterminée. Cette remarque conduit à l'équation
+                <m>v = A.\frac{\sin.\,(nx)}{x}e^{-Kn^2t}</m>, qui exprime le mouvement simple de
+                la chaleur dans la sphère. Le nombre <m>n</m> a une infinité de valeurs
+                données par l'équation déterminée <m>\frac{nX}{\tang.\,nX} = 1 - hX</m>. On
+                désigne par <m>X</m> le rayon de la sphère, et par <m>x</m> le rayon d'une
+                sphère concentrique quelconque, dont <m>v</m> est la température,
+                après le temps écoulé <m>t</m>; <m>h</m> et <m>K</m> sont les coëfficients spécifiques;
+                <m>A</m> est une constante quelconque. Constructions propres à faire
+                connaître la nature de l'équation déterminée, les limites et les
+                valeurs de ses racines.
+            </p>
+
+            <p>
+                Art. <xref ref="ch5-art-290" text="custom">290</xref>, <xref ref="ch5-art-291" text="custom">291</xref>, <xref ref="ch5-art-292" text="custom">292</xref>.
+            </p>
+            <p>
+                <xref ref="ch5-art-290" text="custom">347</xref>. Formation de la solution générale; état final du solide.
+            </p>
+
+            <p>
+                Art. <xref ref="ch5-art-293" text="custom">293</xref>.
+            </p>
+            <p>
+                <xref ref="ch5-art-293" text="custom">350</xref>. Application au cas où la sphère a été échauffée par une longue immersion.
+            </p>
+        </subsection>
+
+        <!-- page 624 (PDF 656) -->
+        <!-- Original: SECTION II. -->
+        <subsection xml:id="table-ch5-sec-2">
+            <title>Remarques diverses sur cette solution</title>
+
+            <p>
+                Art. <xref ref="ch5-art-294" text="custom">294</xref>, <xref ref="ch5-art-295" text="custom">295</xref>, <xref ref="ch5-art-296" text="custom">296</xref>.
+            </p>
+            <p>
+                <xref ref="ch5-art-294" text="custom">352</xref>. Conséquences relatives aux sphères d'un petit rayon, et aux températures
+                finales d'une sphère quelconque.
+            </p>
+
+            <p>
+                <!-- No group of the table names article 297 (PDF 656). -->
+                Art. <xref ref="ch5-art-298" text="custom">298</xref>, <xref ref="ch5-art-299" text="custom">299</xref>, <xref ref="ch5-art-300" text="custom">300</xref>.
+            </p>
+            <p>
+                <xref ref="ch5-art-298" text="custom">357</xref>. Température variable d'un thermomètre plongé dans un liquide
+                qui se refroidit librement. Application de ces résultats à la comparaison
+                et à l'usage des thermomètres.
+            </p>
+
+            <p>
+                Art. <xref ref="ch5-art-301" text="custom">301</xref>.
+            </p>
+            <p>
+                <xref ref="ch5-art-301" text="custom">362</xref>. Expression de la température moyenne de la sphère en fonction du
+                temps écoulé.
+            </p>
+
+            <p>
+                Art. <xref ref="ch5-art-302" text="custom">302</xref>, <xref ref="ch5-art-303" text="custom">303</xref>, <xref ref="ch5-art-304" text="custom">304</xref>.
+            </p>
+            <p>
+                <xref ref="ch5-art-302" text="custom">363</xref>. Application aux sphères d'un très-grand rayon, et à celles dont le
+                rayon est très-petit.
+            </p>
+
+            <p>
+                Art. <xref ref="ch5-art-305" text="custom">305</xref>.
+            </p>
+            <p>
+                <xref ref="ch5-art-305" text="custom">366</xref>. Remarque sur la nature de l'équation déterminée qui donne toutes
+                les valeurs de <m>n</m>.
+            </p>
+        </subsection>
+    </section>
+
+    <!-- Original: CHAPITRE VI. -->
+    <section xml:id="table-ch6">
+        <title>Du mouvement de la chaleur dans un cylindre solide</title>
+
+        <p>
+            Art. <xref ref="ch6-art-306" text="custom">306</xref>, <xref ref="ch6-art-307" text="custom">307</xref>.
+        </p>
+        <p>
+            <xref ref="ch6-art-306" text="custom">369</xref>. On remarque en premier lieu que le rapport des températures variables
+            de deux points du solide s'approche continuellement d'une
+            limite déterminée, et l'on connaît par-là l'expression du mouvement
+            simple. La fonction de <m>x</m>, qui est un des facteurs de cette
+            <!-- page 625 (PDF 657) -->
+            expression, est donnée par une équation différentielle du second
+            ordre. Il entre dans cette fonction un nombre <m>g</m>, qui doit satisfaire
+            à une équation déterminée.
+        </p>
+
+        <p>
+            Art. <xref ref="ch6-art-308" text="custom">308</xref>, <xref ref="ch6-art-309" text="custom">309</xref>.
+        </p>
+        <p>
+            <xref ref="ch6-art-308" text="custom">372</xref>. Analyse de cette équation. On démontre, au moyen des principaux
+            théorêmes de l'algèbre, que toutes les racines de l'équation sont
+            réelles.
+        </p>
+
+        <p>
+            Art. <xref ref="ch6-art-310" text="custom">310</xref>.
+        </p>
+        <p>
+            <xref ref="ch6-art-310" text="custom">375</xref>. La fonction <m>u</m> de la variable <m>x</m> est exprimée
+            <md>
+                <mrow>u = \frac{1}{\pi}\int_0^\pi dr\,\cos.\,(x\sqrt{g}.\sin.\,r);</mrow>
+            </md>
+            et l'équation déterminée est <m>hu + \frac{du}{dx} = 0</m>, en donnant à <m>x</m> sa
+            valeur totale <m>X</m>.
+        </p>
+
+        <p>
+            Art. <xref ref="ch6-art-311" text="custom">311</xref>, <xref ref="ch6-art-312" text="custom">312</xref>.
+        </p>
+        <p>
+            <xref ref="ch6-art-311" text="custom">378</xref>. Le développement de la fonction <m>\varphi(z)</m> étant représenté par
+            <md>
+                <mrow>a + bz + c\frac{z^2}{2} + d.\frac{z^3}{2.3} + \text{etc.},</mrow>
+            </md>
+            la valeur de la série
+            <md>
+                <mrow>a + \frac{bt^2}{2^2} + \frac{ct^4}{2^2.4^2} + \frac{dt^6}{2^2.4^2.6^2} + \text{etc.}</mrow>
+            </md>
+            est
+            <md>
+                <mrow>\frac{1}{\pi}\int_0^\pi du\,\varphi\,(t\sin.\,u).</mrow>
+            </md>
+            Remarque sur cet usage des intégrales définies.
+        </p>
+
+        <p>
+            Art. <xref ref="ch6-art-313" text="custom">313</xref>.
+        </p>
+        <p>
+            <xref ref="ch6-art-313" text="custom">381</xref>. Expression de la fonction <m>u</m> de la variable <m>x</m> en fraction continue.
+        </p>
+
+        <!-- page 626 (PDF 658) -->
+        <p>
+            Art. <xref ref="ch6-art-314" text="custom">314</xref>.
+        </p>
+        <p>
+            <xref ref="ch6-art-314" text="custom">382</xref>. Formation de la solution générale.
+        </p>
+
+        <p>
+            Art. <xref ref="ch6-art-315" text="custom">315</xref>, <xref ref="ch6-art-316" text="custom">316</xref>, <xref ref="ch6-art-317" text="custom">317</xref>, <xref ref="ch6-art-318" text="custom">318</xref>.
+        </p>
+        <p>
+            <xref ref="ch6-art-315" text="custom">384</xref>. Exposition de l'analyse qui détermine les valeurs des coëfficients.
+        </p>
+
+        <p>
+            Art. <xref ref="ch6-art-319" text="custom">319</xref>.
+        </p>
+        <p>
+            <xref ref="ch6-art-319" text="custom">391</xref>. Solution générale.
+        </p>
+
+        <p>
+            Art. <xref ref="ch6-art-320" text="custom">320</xref>.
+        </p>
+        <p>
+            <xref ref="ch6-art-320" text="custom">393</xref>. Conséquences de cette solution.
+        </p>
+    </section>
+
+    <!-- Original: CHAPITRE VII. -->
+    <section xml:id="table-ch7">
+        <title>Propagation de la chaleur dans un prisme rectangulaire</title>
+
+        <p>
+            Art. <xref ref="ch7-art-321" text="custom">321</xref>, <xref ref="ch7-art-322" text="custom">322</xref>, <xref ref="ch7-art-323" text="custom">323</xref>.
+        </p>
+        <p>
+            <xref ref="ch7-art-321" text="custom">395</xref>. Expression du mouvement simple déterminé par les propriétés générales
+            de la chaleur, et par la figure du solide. Il entre dans
+            cette expression un arc <m>\varepsilon</m> qui satisfait à une équation transcendante,
+            dont toutes les racines sont réelles.
+        </p>
+
+        <p>
+            <!-- The body prints article 324 as "241" (PDF 430, id ch7-art-241). -->
+            Art. <xref ref="ch7-art-241" text="custom">324</xref>.
+        </p>
+        <p>
+            <xref ref="ch7-art-241" text="custom">398</xref>. On détermine tous les coëfficients inconnus par des intégrales définies.
+        </p>
+
+        <p>
+            Art. <xref ref="ch7-art-325" text="custom">325</xref>.
+        </p>
+        <p>
+            <xref ref="ch7-art-325" text="custom">399</xref>. Solution générale de la question.
+        </p>
+
+        <p>
+            Art. <xref ref="ch7-art-326" text="custom">326</xref>, <xref ref="ch7-art-327" text="custom">327</xref>.
+        </p>
+        <p>
+            <xref ref="ch7-art-326" text="custom">401</xref>. La question proposée n'admet aucune autre solution.
+        </p>
+
+        <p>
+            Art. <xref ref="ch7-art-328" text="custom">328</xref>, <xref ref="ch7-art-329" text="custom">329</xref>.
+        </p>
+        <p>
+            <xref ref="ch7-art-328" text="custom">403</xref>. Températures des points de l'axe du prisme.
+        </p>
+
+        <p>
+            Art. <xref ref="ch7-art-330" text="custom">330</xref>.
+        </p>
+        <p>
+            <xref ref="ch7-art-330" text="custom">405</xref>. Application au cas où l'épaisseur du prisme est très-petite.
+        </p>
+
+        <!-- page 627 (PDF 659) -->
+        <p>
+            Art. <xref ref="ch7-art-331" text="custom">331</xref>, <xref ref="ch7-art-332" text="custom">332</xref>.
+        </p>
+        <p>
+            <xref ref="ch7-art-331" text="custom">406</xref>. La solution fait connaître comment s'établit le mouvement uniforme
+            de la chaleur dans l'intérieur du solide.
+        </p>
+
+        <p>
+            <!-- So printed: 332 a second time (PDF 659), as the body numbers two articles 332 (PDF 439 and 441);
+                 the second, which begins on p. 409, is ch7-art-332-2. -->
+            Art. <xref ref="ch7-art-332-2" text="custom">332</xref>.
+        </p>
+        <p>
+            <xref ref="ch7-art-332-2" text="custom">409</xref>. Application à des prismes dont la base a de grandes dimensions.
+        </p>
+    </section>
+
+    <!-- Original: CHAPITRE VIII. -->
+    <section xml:id="table-ch8">
+        <title>Du mouvement de la chaleur dans un cube solide</title>
+
+        <p>
+            Art. <xref ref="ch8-art-333" text="custom">333</xref>, <xref ref="ch8-art-334" text="custom">334</xref>.
+        </p>
+        <p>
+            <xref ref="ch8-art-333" text="custom">411</xref>. Expression du mouvement simple. Il y entre un arc <m>\varepsilon</m> qui doit satisfaire
+            à une équation trigonométrique dont toutes les racines
+            sont réelles.
+        </p>
+
+        <p>
+            Art. <xref ref="ch8-art-335" text="custom">335</xref>, <xref ref="ch8-art-336" text="custom">336</xref>.
+        </p>
+        <p>
+            <xref ref="ch8-art-335" text="custom">413</xref>. Formation de la solution générale.
+        </p>
+
+        <p>
+            Art. <xref ref="ch8-art-337" text="custom">337</xref>.
+        </p>
+        <p>
+            <xref ref="ch8-art-337" text="custom">417</xref>. La question ne peut admettre aucune autre solution.
+        </p>
+
+        <p>
+            Art. <xref ref="ch8-art-338" text="custom">338</xref>.
+        </p>
+        <p>
+            <em>Ibid.</em> Conséquence de cette solution.
+        </p>
+
+        <p>
+            Art. <xref ref="ch8-art-339" text="custom">339</xref>.
+        </p>
+        <p>
+            <xref ref="ch8-art-339" text="custom">418</xref>. Expression de la température moyenne.
+        </p>
+
+        <p>
+            Art. <xref ref="ch8-art-340" text="custom">340</xref>.
+        </p>
+        <p>
+            <xref ref="ch8-art-340" text="custom">420</xref>. Comparaison du mouvement final de la chaleur dans le cube, avec
+            le mouvement qui a lieu dans la sphère.
+        </p>
+
+        <p>
+            Art. <xref ref="ch8-art-341" text="custom">341</xref>.
+        </p>
+        <p>
+            <xref ref="ch8-art-341" text="custom">422</xref>. Application au cas simple que l'on a considéré dans l'<xref ref="ch1-art-100" text="custom">art. 100</xref>.
+        </p>
+    </section>
+
+    <!-- page 628 (PDF 660) -->
+    <!-- Original: CHAPITRE IX. -->
+    <section xml:id="table-ch9">
+        <title>De la diffusion de la chaleur</title>
+
+        <!-- Original: SECTION PREMIÈRE. -->
+        <subsection xml:id="table-ch9-sec-1">
+            <title>Du mouvement libre de la chaleur dans une ligne infinie</title>
+
+            <p>
+                Articles <xref ref="ch9-art-342" text="custom">342</xref>, <xref ref="ch9-art-343" text="custom">343</xref>, <xref ref="ch9-art-344" text="custom">344</xref>.
+            </p>
+            <p>
+                <xref ref="ch9-art-342" text="custom">428</xref>. On considère le mouvement linéaire de la chaleur dans une ligne
+                infinie, dont une partie a été échauffée; l'état initial est représenté
+                par <m>v = Fx</m>. On démontre le théorême suivant:
+                <md>
+                    <mrow>\frac{\pi}{2}.\,Fx = \int_0^\infty dq\cos.\,qx\int_0^\infty d\alpha\,F\alpha\cos.\,q\alpha.</mrow>
+                </md>
+                La fonction <m>Fx</m> satisfait à la condition <m>Fx = F(-x)</m>. Expression
+                des températures variables.
+            </p>
+
+            <p>
+                <!-- No group of the table names articles 345, 346, 347 (PDF 660). -->
+                Art. <xref ref="ch9-art-348" text="custom">348</xref>.
+            </p>
+            <p>
+                <xref ref="ch9-art-348" text="custom">433</xref>. Application au cas où tous les points de la partie échauffée ont reçu
+                la même température initiale. L'intégrale
+                <md>
+                    <mrow>\int_0^\infty\frac{dq}{q}.\sin.\,q.\cos.\,qx \quad\text{est}\quad \frac{1}{2}\pi,</mrow>
+                </md>
+                Si l'on donne à <m>x</m> une valeur comprise entre 1 et <m>-1</m>; et cette
+                intégrale définie a une valeur nulle, si <m>x</m> n'est pas comprise entre
+                1 et <m>-1</m>.
+            </p>
+
+            <p>
+                Art. <xref ref="ch9-art-349" text="custom">349</xref>.
+            </p>
+            <p>
+                <em>Ibid.</em> Application au cas où l'échauffement donné résulte de l'état final
+                que détermine l'action d'un foyer.
+            </p>
+
+            <!-- page 629 (PDF 661) -->
+            <p>
+                Art. <xref ref="ch9-art-350" text="custom">350</xref>.
+            </p>
+            <p>
+                <xref ref="ch9-art-350" text="custom">434</xref>. Valeurs discontinues de la fonction exprimée par l'intégrale
+                <md>
+                    <mrow>\int_0^\infty\frac{dq}{1+q^2}.\cos.\,qx.</mrow>
+                </md>
+            </p>
+
+            <p>
+                Art. <xref ref="ch9-art-351" text="custom">351</xref>, <xref ref="ch9-art-352" text="custom">352</xref>, <xref ref="ch9-art-353" text="custom">353</xref>.
+            </p>
+            <p>
+                <!-- As printed: "ganche" (zoomed, PDF 661), for "gauche". -->
+                <xref ref="ch9-art-351" text="custom">435</xref>. On considère le mouvement linéaire de la chaleur dans une ligne
+                infinie dont les températures initiales sont représentées par <m>v = fx</m>
+                à la distance <m>x</m> vers la droite de l'origine, et par <m>v = -fx</m> à la
+                distance <m>x</m> vers la ganche de l'origine. Expression de la température
+                variable d'un point quelconque. On déduit cette solution
+                de l'analyse qui exprime le mouvement de la chaleur dans une
+                ligne infinie.
+            </p>
+
+            <p>
+                Art. <xref ref="ch9-art-354" text="custom">354</xref>.
+            </p>
+            <p>
+                <xref ref="ch9-art-354" text="custom">439</xref>. Expression des températures variables lorsque l'état initial de la
+                partie échauffée est exprimée par une fonction entièrement
+                arbitraire.
+            </p>
+
+            <p>
+                Art. <xref ref="ch9-art-355" text="custom">355</xref>, <xref ref="ch9-art-356" text="custom">356</xref>, <xref ref="ch9-art-357" text="custom">357</xref>, <xref ref="ch9-art-358" text="custom">358</xref>.
+            </p>
+            <p>
+                <xref ref="ch9-art-355" text="custom">441</xref>. Les développements des fonctions en sinus ou cosinus d'arcs multiples
+                se transforment en intégrales définies.
+            </p>
+
+            <p>
+                Art. <xref ref="ch9-art-359" text="custom">359</xref>.
+            </p>
+            <p>
+                <xref ref="ch9-art-359" text="custom">444</xref>. On démontre le théorême suivant<nbsp/>:
+                <md>
+                    <mrow>\frac{\pi}{2}fx = \int_0^\infty dq.\sin.\,qx\int_0^\infty d\alpha\,f\alpha\sin.\,q\alpha.</mrow>
+                </md>
+                La fonction <m>fx</m> satisfait à cette condition<nbsp/>: <m>f(-x) = -fx</m>.
+            </p>
+
+            <p>
+                Art. <xref ref="ch9-art-360" text="custom">360</xref>, <xref ref="ch9-art-361" text="custom">361</xref>, <xref ref="ch9-art-362" text="custom">362</xref>.
+            </p>
+            <p>
+                <!-- The label of the equation of article 234 is printed as a small π, "(π)" (zoomed, PDF 662);
+                     the body labels it (Π), ch3-eq-Pi-234. -->
+                <xref ref="ch9-art-360" text="custom">446</xref>. Usage des résultats précédents. On démontre le théorême exprimé
+                par cette équation générale:
+                <!-- page 630 (PDF 662) -->
+                <md>
+                    <mrow>\pi\varphi x = \int_{-\infty}^{+\infty} d\alpha\,\varphi\alpha\int_0^\infty dq\cos\,(qx - q\alpha).</mrow>
+                </md>
+                Cette équation est évidemment comprise dans l'équation (<xref ref="ch3-eq-Pi-234" text="custom"><m>\pi</m></xref>),
+                rapportée <xref ref="ch3-art-234" text="custom">article 234</xref>. (<em>Voir</em> <xref ref="ch9-art-397" text="custom">art. 397</xref>).
+            </p>
+
+            <p>
+                Art. <xref ref="ch9-art-363" text="custom">363</xref>.
+            </p>
+            <p>
+                <xref ref="ch9-art-363" text="custom">450</xref>. La solution précédente fait aussi connaître le mouvement variable
+                de la chaleur dans une ligne infinie, dont un point est assujetti
+                à une température constante.
+            </p>
+
+            <p>
+                Art. <xref ref="ch9-art-364" text="custom">364</xref>.
+            </p>
+            <p>
+                <xref ref="ch9-art-364" text="custom">453</xref>. On peut aussi résoudre cette même question au moyen d'une autre
+                forme de l'intégrale. Formation de cette intégrale.
+            </p>
+
+            <p>
+                Art. <xref ref="ch9-art-365" text="custom">365</xref>, <xref ref="ch9-art-366" text="custom">366</xref>.
+            </p>
+            <p>
+                <xref ref="ch9-art-365" text="custom">455</xref>. Application de cette solution à un prisme infini, dont les températures
+                initiales sont nulles. Conséquences remarquables.
+            </p>
+
+            <p>
+                Art. <xref ref="ch9-art-367" text="custom">367</xref>, <xref ref="ch9-art-368" text="custom">368</xref>, <xref ref="ch9-art-369" text="custom">369</xref>.
+            </p>
+            <p>
+                <xref ref="ch9-art-367" text="custom">461</xref>. La même intégrale s'applique à la question de la diffusion de la
+                chaleur. La solution que l'on en déduit est conforme à celle que
+                l'on a rapportée dans les articles <xref ref="ch9-art-347" text="custom">347</xref>, <xref ref="ch9-art-348" text="custom">348</xref>.
+            </p>
+
+            <p>
+                Art. <xref ref="ch9-art-370" text="custom">370</xref>, <xref ref="ch9-art-371" text="custom">371</xref>.
+            </p>
+            <p>
+                <xref ref="ch9-art-370" text="custom">466</xref>. Remarques sur diverses formes de l'intégrale de l'équation
+                <md>
+                    <mrow>\frac{dv}{dt} = \frac{d^2v}{dx^2}.</mrow>
+                </md>
+            </p>
+        </subsection>
+
+        <!-- Original: SECTION II. -->
+        <subsection xml:id="table-ch9-sec-2">
+            <title>Du mouvement libre de la chaleur dans un solide infini</title>
+
+            <p>
+                Art. <xref ref="ch9-art-372" text="custom">372</xref>, <xref ref="ch9-art-373" text="custom">373</xref>, <xref ref="ch9-art-374" text="custom">374</xref>, <xref ref="ch9-art-375" text="custom">375</xref>, <xref ref="ch9-art-376" text="custom">376</xref>.
+            </p>
+            <p>
+                <xref ref="ch9-art-372" text="custom">470</xref>. L'expression du mouvement variable de la chaleur dans une masse
+                <!-- page 631 (PDF 663) -->
+                solide infinie, et selon les trois dimensions, se déduit immédiatement
+                de celle du mouvement linéaire. L'intégrale de l'équation
+                <md>
+                    <mrow>\frac{dv}{dt} = \frac{d^2v}{dx^2} + \frac{d^2v}{dy^2} + \frac{d^2v}{dz^2}</mrow>
+                </md>
+                résout la question proposée. Il ne peut y avoir aucune intégrale
+                plus étendue; elle se déduit aussi de la valeur particulière
+                <md>
+                    <mrow>v = e^{-n^2t}.\cos.\,nx,</mrow>
+                </md>
+                ou de celle-ci:
+                <md>
+                    <mrow>v = \frac{e^{\frac{-x^2}{4t}}}{\sqrt{t}},</mrow>
+                </md>
+                qui satisfont l'une et l'autre à l'équation <m>\frac{dv}{dt} = \frac{d^2v}{dx^2}</m>. La généralité
+                des intégrales que l'on obtient est fondée sur la proposition
+                suivante, que l'on peut regarder comme évidente d'elle-même.
+                Deux fonctions des variables <m>x</m>, <m>y</m>, <m>z</m>, <m>t</m> sont nécessairement
+                identiques, si elles satisfont à l'équation différentielle
+                <md>
+                    <mrow>\frac{dv}{dt} = \frac{d^2v}{dx^2} + \frac{d^2v}{dy^2} + \frac{d^2v}{dz^2},</mrow>
+                </md>
+                et si en même temps elles ont la même valeur pour une certaine
+                valeur de <m>t</m>.
+            </p>
+
+            <p>
+                Art. <xref ref="ch9-art-377" text="custom">377</xref>, <xref ref="ch9-art-378" text="custom">378</xref>, <xref ref="ch9-art-379" text="custom">379</xref>, <xref ref="ch9-art-380" text="custom">380</xref>, <xref ref="ch9-art-381" text="custom">381</xref>, <xref ref="ch9-art-382" text="custom">382</xref>, <xref ref="ch9-art-383" text="custom">383</xref>.
+            </p>
+            <p>
+                <xref ref="ch9-art-377" text="custom">480</xref>. La chaleur contenue dans une partie d'un prisme infini, dont tous
+                les autres points ont une température initiale nulle, commence à
+                se distribuer dans toute la masse; et après un certain intervalle
+                de temps, l'état d'une partie du solide ne dépend point de la distribution
+                de la chaleur initiale, mais seulement de sa quantité.
+                Ce dernier résultat n'est point dû à l'augmentation de la distance
+                comprise entre un point de la masse et la partie qui avait été
+                échauffée; il est entièrement dû à l'augmentation du temps écoulé.
+                <!-- page 632 (PDF 664) -->
+                <mdash/>Dans toutes les questions soumises au calcul, les exposants
+                sont des nombres absolus, et non des quantités. On ne doit point
+                omettre les parties de ces exposants qui sont incomparablement
+                plus petites que les autres, mais seulement celles qui ont des
+                valeurs absolues extrêmement petites.
+            </p>
+
+            <p>
+                <!-- 383 stands in this group and in the one before, as printed. -->
+                Art. <xref ref="ch9-art-383" text="custom">383</xref>, <xref ref="ch9-art-384" text="custom">384</xref>, <xref ref="ch9-art-385" text="custom">385</xref>.
+            </p>
+            <p>
+                <xref ref="ch9-art-383" text="custom">490</xref>. Les mêmes remarques s'appliquent à la distribution de la chaleur
+                dans un solide infini.
+            </p>
+        </subsection>
+
+        <!-- Original: SECTION III. -->
+        <subsection xml:id="table-ch9-sec-3">
+            <title>Des plus hautes températures dans un solide infini</title>
+
+            <p>
+                Art. <xref ref="ch9-art-386" text="custom">386</xref>, <xref ref="ch9-art-387" text="custom">387</xref>.
+            </p>
+            <p>
+                <xref ref="ch9-art-386" text="custom">494</xref>. La chaleur contenue dans une partie du prisme se distribue dans
+                toute la masse. La température d'un point éloigné s'élève progressivement,
+                arrive à sa plus grande valeur, et décroît ensuite.
+                Le temps après lequel ce maximum a lieu, est une fonction de
+                la distance <m>x</m>. Expression de cette fonction pour un prisme dont
+                les points échauffés ont reçu la même température initiale.
+            </p>
+
+            <p>
+                Art. <xref ref="ch9-art-388" text="custom">388</xref>, <xref ref="ch9-art-389" text="custom">389</xref>, <xref ref="ch9-art-390" text="custom">390</xref>, <xref ref="ch9-art-391" text="custom">391</xref>.
+            </p>
+            <p>
+                <xref ref="ch9-art-388" text="custom">497</xref>. Solution d'une question analogue à la précédente. Conséquences
+                diverses de cette solution.
+            </p>
+
+            <p>
+                Art. <xref ref="ch9-art-392" text="custom">392</xref>, <xref ref="ch9-art-393" text="custom">393</xref>, <xref ref="ch9-art-394" text="custom">394</xref>, <xref ref="ch9-art-395" text="custom">395</xref>.
+            </p>
+            <p>
+                <xref ref="ch9-art-392" text="custom">503</xref>. On considère le mouvement de la chaleur dans un solide infini, et
+                l'on détermine les plus hautes températures des points très-éloignés
+                de la partie primitivement échauffée.
+            </p>
+        </subsection>
+
+        <!-- page 633 (PDF 665) -->
+        <!-- Original: SECTION IV. -->
+        <subsection xml:id="table-ch9-sec-4">
+            <title>Comparaison des intégrales</title>
+
+            <p>
+                Art. <xref ref="ch9-art-396" text="custom">396</xref>.
+            </p>
+            <p>
+                <xref ref="ch9-art-396" text="custom">509</xref>. Première intégrale (<m>\alpha</m>) de l'équation <m>\frac{dv}{dt} = \frac{d^2v}{dx^2}</m> (<m>a</m>). Cette intégrale
+                exprime le mouvement de la chaleur dans l'armille.
+            </p>
+
+            <p>
+                Art. <xref ref="ch9-art-397" text="custom">397</xref>.
+            </p>
+            <p>
+                <xref ref="ch9-art-397" text="custom">511</xref>. Seconde intégrale (<m>\beta</m>) de cette même équation (<m>a</m>). Elle exprime
+                le mouvement linéaire de la chaleur dans un solide infini.
+            </p>
+
+            <p>
+                Art. <xref ref="ch9-art-398" text="custom">398</xref>.
+            </p>
+            <p>
+                <xref ref="ch9-art-398" text="custom">513</xref>. On en déduit deux autres formes (<m>\gamma</m>) et (<m>\delta</m>) de l'intégrale, qui dérivent,
+                comme la précédente, de l'intégrale (<m>\alpha</m>).
+            </p>
+
+            <p>
+                Art. <xref ref="ch9-art-399" text="custom">399</xref>, <xref ref="ch9-art-400" text="custom">400</xref>.
+            </p>
+            <p>
+                <xref ref="ch9-art-399" text="custom">514</xref>. Premier développement de la valeur de <m>v</m> selon les puissances croissantes
+                du temps <m>t</m>. Deuxième développement, selon les puissanses
+                de <m>v</m>. Le premier doit contenir une seule fonction arbitraire
+                de <m>t</m>.
+            </p>
+
+            <p>
+                Art. <xref ref="ch9-art-401" text="custom">401</xref>.
+            </p>
+            <p>
+                <xref ref="ch9-art-401" text="custom">517</xref>. Notation propre à représenter ces développements. Le calcul qui
+                en dérive dispense d'effectuer le développement en série.
+            </p>
+
+            <p>
+                Art. <xref ref="ch9-art-402" text="custom">402</xref>.
+            </p>
+            <p>
+                <!-- As printed: dv² in the first term after "=" (zoomed at 600 dpi, PDF 665), probably for dy². -->
+                <xref ref="ch9-art-402" text="custom">519</xref>. Application aux équations
+                <md>
+                    <mrow xml:id="table-eq-c-402">\frac{d^2v}{dt^2} = \frac{d^2v}{dv^2} + \frac{d^2v}{dz^2} \tag{c}</mrow>
+                    <mrow xml:id="table-eq-d-402">\text{et}\quad \frac{d^2v}{dt^2} + \frac{d^4v}{dz^4} = 0 \tag{d}</mrow>
+                </md>
+                <!-- The two equations stand on one line on the page, "(c), et ... = 0 (d)."; set as two lines, each with its label. -->
+            </p>
+
+            <p>
+                Art. <xref ref="ch9-art-403" text="custom">403</xref>.
+            </p>
+            <p>
+                <!-- In (e), as printed (zoomed, PDF 666): d²v/dx² in the second term and dz².dy² in the third;
+                     in (f), dx⁴ in the second term among dz², dz⁶, dz⁸. -->
+                <xref ref="ch9-art-403" text="custom">523</xref>. Application aux équations
+                <!-- page 634 (PDF 666) -->
+                <md>
+                    <mrow xml:id="table-eq-e-403">\frac{d^2v}{dt^2} + \frac{d^2v}{dx^2} + 2.\frac{d^4v}{dz^2.dy^2} + \frac{d^4v}{dy^4} = 0, \tag{e}</mrow>
+                    <mrow xml:id="table-eq-f-403">\text{et}\quad \frac{dv}{dt} = a.\frac{d^2v}{dz^2} + b.\frac{d^4v}{dx^4} + c.\frac{d^6v}{dz^6} + d.\frac{d^8v}{dz^8} + \text{etc.} \tag{f}</mrow>
+                </md>
+            </p>
+
+            <p>
+                Art. <xref ref="ch9-art-404" text="custom">404</xref>.
+            </p>
+            <p>
+                <!-- So printed: 523 for this group and for the one before (PDF 665, 666). -->
+                <xref ref="ch9-art-404" text="custom">523</xref>. Usage du théorême <xref ref="ch9-eq-E-361" text="custom">E</xref> de l'<xref ref="ch9-art-361" text="custom">article 361</xref>, pour former l'intégrale de
+                l'équation (<xref ref="table-eq-f-403" text="custom"><m>f</m></xref>) de l'article précédent.
+            </p>
+
+            <p>
+                Art. <xref ref="ch9-art-405" text="custom">405</xref>.
+            </p>
+            <p>
+                <xref ref="ch9-art-405" text="custom">525</xref>. Usage du même théorême pour former l'intégrale de l'équation (<xref ref="table-eq-d-402" text="custom"><m>d</m></xref>),
+                qui convient aux lames élastiques.
+            </p>
+
+            <p>
+                Art. <xref ref="ch9-art-406" text="custom">406</xref>.
+            </p>
+            <p>
+                <xref ref="ch9-art-406" text="custom">529</xref>. Seconde forme de cette même intégrale.
+            </p>
+
+            <p>
+                Art. <xref ref="ch9-art-407" text="custom">407</xref>.
+            </p>
+            <p>
+                <xref ref="ch9-art-407" text="custom">530</xref>. Lemmes qui servent à effectuer ces transformations.
+            </p>
+
+            <p>
+                Art. <xref ref="ch9-art-408" text="custom">408</xref>.
+            </p>
+            <p>
+                <!-- "page 449" is the page of equation (E) of article 361 (PDF 481). -->
+                <xref ref="ch9-art-408" text="custom">533</xref>. Notre théorême exprimé par l'équation (<xref ref="ch9-eq-E-361" text="custom">E</xref>), <xref ref="ch9-eq-E-361" text="custom">page 449</xref>, convient à
+                un nombre quelconque de variables.
+            </p>
+
+            <p>
+                Art. <xref ref="ch9-art-409" text="custom">409</xref>.
+            </p>
+            <p>
+                <xref ref="ch9-art-409" text="custom">535</xref>. Usage de cette proposition pour former l'intégrale de l'équation (<xref ref="table-eq-c-402" text="custom"><m>c</m></xref>)
+                de l'<xref ref="ch9-art-402" text="custom">article 402</xref>.
+            </p>
+
+            <p>
+                Art. <xref ref="ch9-art-410" text="custom">410</xref>.
+            </p>
+            <p>
+                <xref ref="ch9-art-410" text="custom">537</xref>. Application du même théorême à l'équation
+                <md>
+                    <mrow>\frac{d^2v}{dx^2} + \frac{d^2v}{dy^2} + \frac{d^2v}{dz^2} = 0.</mrow>
+                </md>
+            </p>
+
+            <p>
+                Art. <xref ref="ch9-art-411" text="custom">411</xref>.
+            </p>
+            <p>
+                <xref ref="ch9-art-411" text="custom">538</xref>. Intégrale de l'équation (<xref ref="table-eq-e-403" text="custom"><m>e</m></xref>) des surfaces élastiques vibrantes.
+            </p>
+
+            <p>
+                Art. <xref ref="ch9-art-412" text="custom">412</xref>.
+            </p>
+            <p>
+                <xref ref="ch9-art-412" text="custom">540</xref>. Seconde forme de cette intégrale.
+            </p>
+
+            <!-- page 635 (PDF 667) -->
+            <p>
+                Art. <xref ref="ch9-art-413" text="custom">413</xref>.
+            </p>
+            <p>
+                <xref ref="ch9-art-413" text="custom">541</xref>. Usage du même théorême pour obtenir les intégrales, en sommant
+                les séries qui les représente. Application à l'équation
+                <md>
+                    <mrow>\frac{dv}{dt} = \frac{d^2v}{dz^2}.</mrow>
+                </md>
+                Intégrale sous forme finie, contenant deux fonctions arbitraires
+                de <m>t</m>.
+            </p>
+
+            <p>
+                Art. <xref ref="ch9-art-414" text="custom">414</xref>.
+            </p>
+            <p>
+                <xref ref="ch9-art-414" text="custom">545</xref>. Les expressions changent de forme lorsqu'on choisit d'autres limites
+                des intégrales définies.
+            </p>
+
+            <p>
+                Art. <xref ref="ch9-art-415" text="custom">415</xref>, <xref ref="ch9-art-416" text="custom">416</xref>.
+            </p>
+            <p>
+                <xref ref="ch9-art-415" text="custom">546</xref>. Construction qui sert à démontrer l'équation générale
+                <md>
+                    <mrow xml:id="table-eq-B-415">fx = \frac{1}{2\pi}\int_{-\infty}^{+\infty} d\alpha\,f\alpha.\int_{-\infty}^{+\infty} dp\cos.\,(px - p\alpha). \tag{B}</mrow>
+                </md>
+            </p>
+
+            <p>
+                Art. <xref ref="ch9-art-417" text="custom">417</xref>.
+            </p>
+            <p>
+                <xref ref="ch9-art-417" text="custom">551</xref>. On peut prendre des limites quelconques <m>a</m> et <m>b</m> pour l'intégrale
+                par rapport à <m>\alpha</m>. Ces limites sont celles des valeurs de <m>x</m>, qui
+                correspondent à des valeurs subsistantes de la fonction <m>fx</m>. Toute
+                autre valeur de <m>x</m> donne pour <m>fx</m> un résultat nul.
+            </p>
+
+            <p>
+                Art. <xref ref="ch9-art-418" text="custom">418</xref>.
+            </p>
+            <p>
+                <!-- The minus of the lower limit of the sum does not show: a gap stands between "i =" and "∞"
+                     (zoomed at 600 dpi, PDF 667). Supplied, as the upper limit is +∞ and the integral runs from −∞.
+                     UNREADABLE: PDF page 667, the sign of the lower limit. -->
+                <xref ref="ch9-art-418" text="custom">554</xref>. La même remarque convient à l'équation générale
+                <md>
+                    <mrow>fx = \frac{1}{2\pi}\sum_{i=-\infty}^{i=+\infty}.\int_{-\infty}^{+\infty} d\alpha\,f\alpha\cos.\,\left(i.\frac{2\pi}{X}.\overline{x-\alpha}\right),</mrow>
+                </md>
+                dont le second membre représente une fonction périodique.
+            </p>
+
+            <p>
+                Art. <xref ref="ch9-art-419" text="custom">419</xref>.
+            </p>
+            <p>
+                <!-- As printed: "la variable principale v" (PDF 668), probably for x. -->
+                <xref ref="ch9-art-419" text="custom">557</xref>. Le caractère principal du théorême exprimé par l'équation (<xref ref="table-eq-B-415" text="custom">B</xref>),
+                consiste en ce que le signe <m>f</m> de fonction est transporté à une
+                <!-- page 636 (PDF 668) -->
+                autre indéterminée <m>\alpha</m>, et que la variable principale <m>v</m> n'est plus
+                que sous le signe cosinus.
+            </p>
+
+            <p>
+                Art. <xref ref="ch9-art-420" text="custom">420</xref>.
+            </p>
+            <p>
+                <xref ref="ch9-art-420" text="custom">558</xref>. Usage de ces théorêmes dans le calcul des quantités imaginaires.
+            </p>
+
+            <p>
+                Art. <xref ref="ch9-art-421" text="custom">421</xref>.
+            </p>
+            <p>
+                <xref ref="ch9-art-421" text="custom">559</xref>. Application à l'équation
+                <md>
+                    <mrow>\frac{d^2v}{dz^2} + \frac{d^2v}{dy^2} = 0.</mrow>
+                </md>
+            </p>
+
+            <p>
+                Art. <xref ref="ch9-art-422" text="custom">422</xref>.
+            </p>
+            <p>
+                <xref ref="ch9-art-422" text="custom">561</xref>. Expression générale de la fluxion de l'ordre <m>i</m>:
+                <md>
+                    <mrow>\frac{d^i(fx)}{dx^i}.</mrow>
+                </md>
+            </p>
+
+            <p>
+                Art. <xref ref="ch9-art-423" text="custom">423</xref>.
+            </p>
+            <p>
+                <xref ref="ch9-art-423" text="custom">562</xref>. Construction qui sert à démontrer l'équation générale.<mdash/>Conséquences
+                relatives à l'étendue des équations de ce genre, aux valeurs
+                de <m>fx</m>, qui répondent aux limites de <m>x</m>, aux valeurs infinies
+                de <m>fx</m>.
+            </p>
+
+            <p>
+                Art. <xref ref="ch9-art-424" text="custom">424</xref>, <xref ref="ch9-art-425" text="custom">425</xref>, <xref ref="ch9-art-426" text="custom">426</xref>, <xref ref="ch9-art-427" text="custom">427</xref>.
+            </p>
+            <p>
+                <xref ref="ch9-art-424" text="custom">566</xref>. La méthode qui consiste à déterminer par des intégrales définies les
+                coëfficients inconnus du développement d'une fonction de <m>x</m>,
+                sous la forme
+                <md>
+                    <mrow>a\varphi(\mu_1.x) + b\varphi(\mu_2.x) + c\varphi(\mu_3.x) + \text{etc.}</mrow>
+                </md>
+                se déduit des éléments de l'analyse algébrique. Exemple relatif
+                à la distribution de la chaleur dans la sphère solide. En examinant
+                sous ce point de vue le procédé qui sert à déterminer les
+                coëfficients, on résout facilement les questions qui peuvent s'élever
+                sur l'emploi de tous les termes du second membre, sur la
+                discontinuité des fonctions, sur les valeurs singulières ou infinies.
+                <!-- page 637 (PDF 669) -->
+                <mdash/>Les équations que l'on obtient par cette méthode expriment,
+                ou l'état variable, ou l'état initial des masses de dimensions
+                infinies.<mdash/>La forme des intégrales qui conviennent à la
+                théorie de la chaleur, représente à-la-fois la composition des mouvements
+                simples, et celle d'une infinité d'effets partiels, dus à
+                l'action de tous les points du solide.
+            </p>
+
+            <p>
+                Art. <xref ref="ch9-art-428" text="custom">428</xref>.
+            </p>
+            <p>
+                <xref ref="ch9-art-428" text="custom">580</xref>. Remarques générales sur la méthode qui a servi à résoudre les questions
+                analytiques de la théorie de la chaleur.
+            </p>
+
+            <p>
+                Art. <xref ref="ch9-art-429" text="custom">429</xref>.
+            </p>
+            <p>
+                <xref ref="ch9-art-429" text="custom">589</xref>. Remarques générales sur les principes dont on a déduit les équations
+                différentielles du mouvement de la chaleur.
+            </p>
+
+            <p>
+                Art. <xref ref="ch9-art-430" text="custom">430</xref>.
+            </p>
+            <p>
+                <xref ref="ch9-art-430" text="custom">595</xref>. Dénominations relatives aux propriétés générales de la chaleur.
+            </p>
+
+            <p>
+                Art. <xref ref="ch9-art-431" text="custom">431</xref>.
+            </p>
+            <p>
+                <xref ref="ch9-art-431" text="custom">596</xref>. Notations proposées.
+            </p>
+
+            <p>
+                Art. <xref ref="ch9-art-432" text="custom">432</xref>, <xref ref="ch9-art-433" text="custom">433</xref>.
+            </p>
+            <p>
+                <xref ref="ch9-art-432" text="custom">597</xref>. Remarques générales sur la nature des coëfficients qui entrent dans
+                les équations différentielles du mouvement de la chaleur.
+            </p>
+
+            <!-- Centred, in spaced small capitals: "FIN DE LA TABLE." -->
+            <p>
+                Fin de la table.
+            </p>
+        </subsection>
+    </section>
 </appendix>
