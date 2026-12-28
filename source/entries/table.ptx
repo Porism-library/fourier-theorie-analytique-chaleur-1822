@@ -1928,7 +1928,7 @@
                 <xref ref="ch9-art-419" text="custom">557</xref>. Le caractère principal du théorême exprimé par l'équation (<xref ref="table-eq-B-415" text="custom">B</xref>),
                 consiste en ce que le signe <m>f</m> de fonction est transporté à une
                 <!-- page 636 (PDF 668) -->
-                autre indéterminée <m>\alpha</m>, et que la variable principale <m>x</m><fn xml:id="table-corrected-15">The original prints <m>v</m>, an apparent misprint. In equation <xref ref="table-eq-B-415"/> the function sign is carried over to <m>\alpha</m>, and <m>x</m> is the variable that remains only under the cosine, in <m>\cos.(px - p\alpha)</m>; <m>v</m> does not occur there.</fn> n'est plus
+                autre indéterminée <m>\alpha</m>, et que la variable principale <m>x</m><fn xml:id="table-corrected-15">The original prints <m>v</m>, an apparent misprint. In equation <xref ref="table-eq-B-415" text="custom">(B)</xref> the function sign is carried over to <m>\alpha</m>, and <m>x</m> is the variable that remains only under the cosine, in <m>\cos.(px - p\alpha)</m>; <m>v</m> does not occur there.</fn> n'est plus
                 que sous le signe cosinus.
             </p>
 
