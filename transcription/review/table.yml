@@ -1,0 +1,313 @@
+entry: table
+decisions:
+  - pdf_page: 636
+    pdf_pages: [636, 637, 653, 654, 655, 656, 658, 659, 664]
+    where: "whole page (automatic check: no display)"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: misread
+    note: "On these pages the lines set on their own are the centred 'ART. ...' lines, not formulas; the only formulas (PDF 654, 655) run inline in the text lines, as transcribed."
+  - pdf_page: 639
+    where: "Ch. I, section V, title"
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 1
+    source: page
+    printed: 'dens un prisme'
+    corrected: 'dans un prisme'
+    prints: '"dens"'
+    means: '"dans"'
+    note: "the page clearly prints 'dens'. The marker is at the end of the section's first paragraph, since a title may hold no comment for a note."
+  - pdf_page: 639
+    where: "Ch. I, section VI, p. 68"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 2
+    source: page
+    printed: 'surface <m>b</m>'
+    corrected: 'surface <m>\sigma</m>'
+    prints: '$b$'
+    means: '$\sigma$'
+    reason: 'The same heated surface is called $\sigma$ four lines below and in the value of $P$, and the body (art. 81) names it $\sigma$.'
+    note: "the page prints an italic b; the body, art. 81 (PDF 100), names the heated surface σ, as the table itself does four lines below"
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 641
+    where: "Ch. II, section I, p. 103, exponents of ω² and of the bracket"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    note: "The print is too faint to show any mark there (page image). The exponents the body has (art. 110) are supplied, with an UNREADABLE comment. Nothing on the page contradicts them."
+  - pdf_page: 642
+    where: "Ch. II, section IV, p. 114"
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 3
+    source: page
+    printed: 'cordonnées'
+    corrected: 'coordonnées'
+    prints: '"cordonnées"'
+    means: '"coordonnées"'
+    note: "misspelled word, clearly printed"
+  - pdf_page: 643
+    where: "Ch. II, section VI, title"
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 4
+    source: page
+    printed: 'intérieur des solide'
+    corrected: 'intérieur des solides'
+    prints: '"des solide"'
+    means: '"des solides"'
+    note: "the page prints 'des solide'. The marker is at the end of the section's first paragraph, since a title may hold no comment for a note."
+  - pdf_page: 643
+    where: "Ch. II, section VI, p. 124, display v = A − ax − by − cz"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    note: "The print fails between 'ax' and 'by', so no mark shows at all. The minus is supplied from the body (art. 132), with an UNREADABLE comment. The term −cz confirms the pattern."
+  - pdf_page: 643
+    where: "Ch. II, section VI, p. 131, last line"
+    reviewers: [claude]
+    severity: meaning
+    verdict: question
+    source: page
+    printed: 'dont la température est o'
+    corrected: 'dont la température est <m>v</m>'
+    prints: '"o"'
+    means: '$v$'
+    reason: 'The temperature at the point $x, y, z$ after the time $t$ is $v = f(x, y, z, t)$, named two lines above.'
+    note: "an upright o stands where the temperature v is meant; no other letter fits Left as printed: the correction changes markup, not only what is printed."
+    reading: 3
+    reader_note: The original prints "o", perhaps a misprint for $v$. The temperature at the point $x, y, z$ after the time $t$ is $v = f(x, y, z, t)$, named two lines above.
+  - pdf_page: 647
+    where: "Ch. III, section III, p. 189, display"
+    reviewers: [claude]
+    severity: meaning
+    verdict: fixed
+    cause: added
+    note: "The archive's full-size photograph (zoom p647-display, p647-exp) shows π/4 = − Σ_{i=1}^{i=∞} (−1)^i/(2i−1) . cos.(2i−1 . x). There is a minus before the Σ, the exponent is i alone with nothing after it, and the minus under the bar shows. Compare p646-exp-i1, where the page before clearly prints (−1)^{i+1} with its '+ 1'. The transcription had supplied '+1' and left out the minus before Σ. Corrected from the photograph. −(−1)^i = (−1)^{i+1}, so the series is right as printed and is no misprint. The UNREADABLE comment is replaced by one that says what the photograph shows."
+  - pdf_page: 649
+    where: "Ch. III, section VI, p. 226"
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 6
+    source: page
+    printed: 'la fraction'
+    corrected: 'la fonction'
+    prints: '"fraction"'
+    means: '"fonction"'
+    note: "φx is the function being developed in sines ('fonction' throughout the table and the body)"
+  - pdf_page: 649
+    where: "Ch. III, section VI, p. 231, second display, left member"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 7
+    source: page
+    printed: '\frac{\pi}{2} = \sin.\,x'
+    corrected: '\frac{\pi}{2}\varphi x = \sin.\,x'
+    prints: '$\frac{\pi}{2} = \sin. x \ldots$'
+    means: '$\frac{\pi}{2}\varphi x = \sin. x \ldots$'
+    reason: 'The right member is the sine development of $\varphi x$ with $a_i = \frac{2}{\pi}\int_0^\pi dx\,\varphi x \sin. ix$, and the next display gives the same theorem as $\frac{\pi}{2}\varphi x = \sum \ldots$.'
+    note: "the left member lacks φx; the following display, written with the sign Σ, has it"
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 649
+    where: "Ch. III, section VI, p. 231, second display, third integral"
+    reviewers: [claude]
+    severity: meaning
+    verdict: question
+    source: page
+    printed: '\varphi\alpha\sin.\,i\alpha + \text{etc.}'
+    corrected: '\varphi\alpha\sin.\,3\alpha + \text{etc.}'
+    prints: '$\sin. 3x \int d\alpha\,\varphi\alpha \sin. i\alpha$'
+    means: '$\sin. 3x \int d\alpha\,\varphi\alpha \sin. 3\alpha$'
+    reason: 'The terms run $\sin. x \int \varphi\alpha \sin. \alpha$, $\sin. 2x \int \varphi\alpha \sin. 2\alpha$, so the third must have $\sin. 3\alpha$.'
+    note: "the third term breaks the pattern of the first two Left as printed: a second reviewer is not certain of the correction (The third term sin 3x·∫dα φα sin iα mixes 3 and i, so it is wrong. But there are two fixes: iα→3α, or 3x→ix to make it the general term (the body's (D) has both a sin 3x term and a general sin ix term, '…+ sin ix ∫(…)+etc.'). Either may be what the author meant)."
+    reading: 4
+    reader_note: The original prints $\sin. 3x \int d\alpha\,\varphi\alpha \sin. i\alpha$, perhaps a misprint for $\sin. 3x \int d\alpha\,\varphi\alpha \sin. 3\alpha$. The terms run $\sin. x \int \varphi\alpha \sin. \alpha$, $\sin. 2x \int \varphi\alpha \sin. 2\alpha$, so the third must have $\sin. 3\alpha$.
+  - pdf_page: 650
+    where: "Ch. III, section VI, p. 237, display"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 9
+    source: page
+    printed: '\frac{2}{1.3}\sin.\,x + \frac{4}{3.5}\sin.\,4x + \frac{6}{5.7}\sin.\,7x + \frac{8}{7.9}\sin.\,9x'
+    corrected: '\frac{2}{1.3}\sin.\,2x + \frac{4}{3.5}\sin.\,4x + \frac{6}{5.7}\sin.\,6x + \frac{8}{7.9}\sin.\,8x'
+    prints: '$\sin. x$, $\sin. 7x$, $\sin. 9x$'
+    means: '$\sin. 2x$, $\sin. 6x$, $\sin. 8x$'
+    reason: 'The coefficient $\frac{2n}{(2n-1)(2n+1)}$ goes with $\sin. 2nx$; the body (art. 223, p. 239) develops $\cos. x$ in $\sin. 2x$, $\sin. 4x$, $\sin. 6x$, $\sin. 8x$.'
+    note: "checked against the body, PDF 271: cos x = (2/π){(1/1+1/3) sin 2x + (1/3+1/5) sin 4x + ...}"
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 650
+    where: "Ch. III, section VI, p. 239, first display"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 10
+    source: page
+    printed: '\cos.\,i\alpha\,\psi'
+    corrected: '\cos.\,i\alpha\,\psi\alpha'
+    prints: '$\int d\alpha \cos. i\alpha\,\psi$'
+    means: '$\int d\alpha \cos. i\alpha\,\psi\alpha$'
+    reason: 'The integrand is a function of the variable of integration $\alpha$, as in the companion theorem of p. 231.'
+    note: "ψ stands without its argument α"
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 650
+    where: "Ch. III, section VI, p. 239, first display"
+    reviewers: []
+    severity: meaning
+    verdict: question
+    note: "Possible mathematical error: with the sum running from i = −∞ to +∞, the right member is ∫ψ + 2Σ_{i≥1} cos ix ∫ψα cos iα dα, which equals π ψx, not (π/2) ψx. The body's equation (n) (art. 224, PDF 272) reads (π/2)φx = (1/2)∫φ + Σ_{i=1}^{∞} cos ix ∫φ cos ix, which is half the table's sum. So the table's statement is off by a factor 2, unless the lower limit is meant to be 0 with the i = 0 term halved. The archive's full-size photograph (zoom p650-theorem239) shows the print clearly and as transcribed: (π/2)ψx on the left, limits i = −∞ and i = ∞, and ψ with no α after it (correction 10). So the doubt rests on the mathematics alone, not on the reading. A mathematician should decide whether readers get a note."
+  - pdf_page: 652
+    where: "Ch. IV, section I, first group heading 'ARTICLE I.'"
+    reviewers: [claude]
+    severity: minor
+    verdict: question
+    note: "The page clearly prints 'ARTICLE I.', but chapter IV begins with article 238 (p. 266). The group should probably read 'Art. 238, 239, 240, 241', since the next group begins with 242. No single correction is certain, so the text keeps the printed heading, unlinked, with its comment. The archive's full-size photograph (zoom p652-article) confirms 'ARTICLE I.' clearly. The I has the same shape as the book's figure 1 in 'ART. 179, 180, 181.' (zoom p647-art-179), so it is transcribed 'Article 1.'. The photograph settles what is printed, but not which articles the author meant. A person should decide whether to note it."
+  - pdf_page: 652
+    where: "Ch. IV, section I, second group heading"
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 11
+    source: page
+    printed: 'Art. 245'
+    corrected: 'Art. 242'
+    prints: '"245"'
+    means: '"242"'
+    reason: 'Article 242 begins on p. 272, the page given for this group, and 245 heads the next group.'
+    note: "the run 245, 243, 244 calls for 242"
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 654
+    where: "Ch. IV, section II, p. 334"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 12
+    source: page
+    printed: '\frac{dv}{dx} = \frac{d^2v}{dx^2}'
+    corrected: '\frac{dv}{dt} = \frac{d^2v}{dx^2}'
+    prints: '$\frac{dv}{dx}$'
+    means: '$\frac{dv}{dt}$'
+    reason: 'The equation of the variable movement in the armille, whose integral is meant, is $\frac{dv}{dt} = \frac{d^2v}{dx^2}$ (with the constants reduced), as everywhere else in the table.'
+    note: "the page clearly prints dv/dx; the left member of a heat equation is a time derivative"
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 655
+    where: "Ch. V, section I, group heading"
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 13
+    source: page
+    printed: '286</xref>, 237'
+    corrected: '286</xref>, 287'
+    prints: '"237"'
+    means: '"287"'
+    reason: 'It stands between 286 and 288 in the run 283 to 289.'
+    note: "clear on the page"
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 661
+    where: "Ch. IX, section I, p. 435"
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 14
+    source: page
+    printed: 'ganche'
+    corrected: 'gauche'
+    prints: '"ganche"'
+    means: '"gauche"'
+    note: "misspelled word (turned u), set against 'vers la droite' just before"
+  - pdf_page: 665
+    where: "Ch. IX, section IV, p. 514, 'selon les puissanses de v'"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 15
+    source: page
+    printed: 'puissanses de <m>v</m>'
+    corrected: 'puissances de <m>x</m>'
+    prints: '"puissanses de $v$"'
+    means: '"puissances de $x$"'
+    reason: 'The value of $v$ cannot be developed in powers of $v$; the body (art. 400, p. 514) gives the second development "selon les puissances ascendantes de $x$".'
+    note: "misspelled word and wrong letter in one phrase; checked against the body (PDF 546). Lines 2–3 of the paragraph were rejoined so that each printed phrase stands on one line; the text is unchanged."
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 665
+    where: "Ch. IX, section IV, p. 514, 'une seule fonction arbitraire de t'"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 16
+    source: page
+    printed: 'une seule fonction arbitraire de <m>t</m>'
+    corrected: 'une seule fonction arbitraire de <m>x</m>'
+    prints: '"une seule fonction arbitraire de $t$"'
+    means: '"une seule fonction arbitraire de $x$"'
+    reason: 'In the first development, in powers of $t$, the constant "représente ici une fonction quelconque de $x$" (body, art. 399, p. 514); it is the second development that holds two arbitrary functions of $t$.'
+    note: "checked against the body, PDF 546-547"
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 665
+    where: "Ch. IX, section IV, p. 519, equation (c)"
+    reviewers: [claude]
+    severity: meaning
+    verdict: question
+    note: "The page prints d²v/dt² = d²v/dv² + d²v/dz²; the denominator dv² is surely wrong. The body (art. 402, PDF 551) has d²v/dt² = d²v/dx² + d²v/dy². So either dy² (keeping the table's z) or dx² gives a correct equation, and no single correction is certain. The archive's full-size photograph (zoom p665-eq-c) shows the denominator clearly as d v², the same italic v as in the numerators. It is not the y of dy² (zoom p666-eq410-xyz: y has a descender), nor the x of dx² (zoom p665-eq-a-dx, p666-eq410-xyz). So the reading is certain. The question rests on the mathematics: which variable was meant. The text keeps the printed form. A person should decide on the correction."
+    reading: 1
+    reader_note: 'In equation (c) the original prints $\frac{d^2v}{dv^2}$, which cannot be right. The body (art. 402) has $\frac{d^2v}{dt^2} = \frac{d^2v}{dx^2} + \frac{d^2v}{dy^2}$; we keep the printed form.'
+  - pdf_page: 666
+    where: "Ch. IX, section IV, p. 523, equation (e)"
+    reviewers: [claude]
+    severity: meaning
+    verdict: question
+    note: "The page prints d²v/dt² + d²v/dx² + 2 d⁴v/dz².dy² + d⁴v/dy⁴ = 0. The equation of vibrating elastic surfaces needs a fourth derivative in the second term, and its mixed term must use the same variable. That takes two changes, either d⁴v/dx⁴ … dx².dy² or d⁴v/dz⁴ … dz².dy², so no single correction is certain. The archive's full-size photograph (zoom p666-eq-e) shows the print clearly and as transcribed. The second term is d²v/dx²: its raised 2 has the shape of the 2 in d²v/dt², not the 4 in d⁴v. The mixed term is dz².dy², with a z like that of dz² in p666-eq410-xyz. So the reading is certain, and the question rests on the mathematics. The text keeps the printed form."
+    reading: 2
+    reader_note: 'In equation (e) the original prints $\frac{d^2v}{dx^2}$ and $\frac{d^4v}{dz^2.dy^2}$. The equation of elastic surfaces is $\frac{d^2v}{dt^2} + \frac{d^4v}{dx^4} + 2\frac{d^4v}{dx^2 dy^2} + \frac{d^4v}{dy^4} = 0$; we keep the printed form.'
+  - pdf_page: 666
+    where: "Ch. IX, section IV, p. 523, equation (f)"
+    reviewers: [claude]
+    severity: meaning
+    verdict: question
+    source: page
+    printed: 'b.\frac{d^4v}{dx^4}'
+    corrected: 'b.\frac{d^4v}{dz^4}'
+    prints: '$\frac{d^4v}{dx^4}$'
+    means: '$\frac{d^4v}{dz^4}$'
+    reason: 'Every other term of the series differentiates with respect to $z$ ($dz^2$, $dz^6$, $dz^8$); in the body (art. 403) all four terms use one and the same variable.'
+    note: "the single odd variable; the body (PDF 555) uses one variable throughout Left as printed: a second reviewer is not certain of the correction (The table's (f), dv/dt = a d²v/dz² + b d⁴v/dx⁴ + c d⁶v/dz⁶ + d d⁸v/dz⁸, mixes x and z, so it is wrong. But the body's (f) (p. 521) is written entirely in x, which makes the printed dx⁴ the body-consistent term. Two fixes work: dx⁴→dz⁴ (one change, matches the table's other terms) or the three dz's → dx (matches the body))."
+    reading: 5
+    reader_note: The original prints $\frac{d^4v}{dx^4}$, perhaps a misprint for $\frac{d^4v}{dz^4}$. Every other term of the series differentiates with respect to $z$ ($dz^2$, $dz^6$, $dz^8$); in the body (art. 403) all four terms use one and the same variable.
+  - pdf_page: 667
+    where: "Ch. IX, section IV, p. 541"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: settled
+    note: "'les séries qui les représente' is a grammatical slip (agreement), which the standing rules leave as printed"
+  - pdf_page: 667
+    where: "Ch. IX, section IV, p. 554, lower limit of Σ"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    note: "There is a blank where the minus would stand in 'i =  ∞'; the print failed and no other sign shows. The minus is supplied, since the upper limit is +∞, with an UNREADABLE comment."
+  - pdf_page: 668
+    where: "Ch. IX, section IV, p. 557"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 18
+    source: page
+    printed: 'principale <m>v</m>'
+    corrected: 'principale <m>x</m>'
+    prints: '$v$'
+    means: '$x$'
+    reason: 'In equation [[table-eq-B-415]] the function sign is carried over to $\alpha$, and $x$ is the variable that remains only under the cosine, in $\cos.(px - p\alpha)$; $v$ does not occur there.'
+    note: "v does not appear in (B); x is the only variable left under the cosine"
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+summary: "All nine automatic 'missing display' flags were false alarms. The transcription matched the scan everywhere except the display of p. 189, fixed below. 18 slips of the original are marked for correction. Two equations, (c) and (e), have no single certain correction and get reader notes. The archive's photograph settled the display of p. 189: it prints −Σ(−1)^i, which is now transcribed. It confirmed the printed readings of the other questions, which rest on the mathematics. Two more questions are left for a person: 'ARTICLE I.' heading chapter IV, and a possible factor-2 error in the theorem of p. 239. The author's errata cover no page of the table."
