@@ -593,8 +593,8 @@
                     <mrow>Fx = F(-x),\quad fx = -f(-x),\quad \varphi x = Fx + fx.</mrow>
                 </md>
                 <!-- page 440 (PDF 472) -->
-                On a déja fait usage de cette remarque dans les art. 233<!-- XREF: ch3, art. 233 --> et
-                234<!-- XREF: ch3, art. 234 -->. On sait aussi que chaque état initial donne lieu à un
+                On a déja fait usage de cette remarque dans les <xref ref="ch3-art-233" text="custom">art. 233</xref> et
+                <xref ref="ch3-art-234" text="custom">234</xref>. On sait aussi que chaque état initial donne lieu à un
                 état variable partiel qui se forme comme s'il était seul. La
                 composition de ces divers états n'apporte aucun changement
                 dans les températures qui auraient lieu séparément pour
@@ -780,7 +780,7 @@
                     <!-- "s'n." with a broken i; the third denominator prints "π − 3²α²" (PDF 476, zoomed). -->
                     <mrow>\frac{1}{2\alpha}\sin.x = \frac{\sin.\alpha.\sin.x}{\pi^2 - \alpha^2} + \frac{\sin.2\alpha.\sin.2x}{\pi^2 - 2^2.\alpha^2} + \frac{\sin.3\alpha.\sin.3x}{\pi^2 - 3^2\alpha^2} + \text{etc.},</mrow>
                 </md>
-                que nous avons rapportée (art. 226<!-- XREF: ch3, art. 226 -->), donne immédiatement
+                que nous avons rapportée (<xref ref="ch3-art-226" text="custom">art. 226</xref>), donne immédiatement
                 l'intégrale <m>\frac{2}{\pi}\int\frac{dq\sin.q\pi\sin.qx}{1 - q^2}</m>; cette dernière expression
                 équivaut à <m>\sin.x</m>, si <m>x</m> est comprise entre <m>0</m> et <m>\pi</m>, et sa valeur
                 est nulle toutes les fois que <m>x</m> surpasse <m>\pi</m>.
@@ -950,7 +950,7 @@
             <title/>
             <p>
                 On pourrait déduire directement l'équation <xref ref="ch9-eq-E-361" text="custom">(E)</xref> du théorème
-                rapporté dans l'art. 234<!-- XREF: ch3, art. 234 -->, p. 256 et 257<!-- XREF: ch3, art. 234, pages 256-257 (PDF 288-289), the development of an arbitrary function in sines and cosines of multiple arcs -->, qui donne le développement
+                rapporté dans l'<xref ref="ch3-art-234" text="custom">art. 234</xref>, p. 256 et 257<!-- XREF: ch3, art. 234, pages 256-257 (PDF 288-289), the development of an arbitrary function in sines and cosines of multiple arcs -->, qui donne le développement
                 d'une fonction quelconque <m>Fx</m> en série de sinus et de
                 cosinus d'arcs multiples. On passe de cette dernière proposition
                 à celles que nous venons de démontrer en donnant
@@ -4349,7 +4349,7 @@
                 représentent les intégrales des équations différentielles. La
                 forme de ces expressions dépend aussi des limites des intégrales
                 définies. Nous citerons un seul exemple de ce calcul
-                en rappelant le résultat de l'art. 311<!-- XREF: ch6, art. 311 -->, pag. 380<!-- XREF: ch6, art. 311, page 380 (PDF 412), the equation that ends the article -->. Si, dans l'équation
+                en rappelant le résultat de l'<xref ref="ch6-art-311" text="custom">art. 311</xref>, pag. 380<!-- XREF: ch6, art. 311, page 380 (PDF 412), the equation that ends the article -->. Si, dans l'équation
                 qui termine cet article, on écrit <m>x + t\sin.u</m> sous le
                 signe de fonction <m>\varphi</m>, on a
                 <md>
@@ -4695,7 +4695,7 @@
             <title/>
             <p>
                 Il faut considérer sous le même point de vue le théorème
-                exprimé par l'équation (<m>\Pi</m>)<!-- XREF: ch3, art. 234, equation (Π) --> de l'art. 234<!-- XREF: ch3, art. 234 -->, pag. 258<!-- XREF: ch3, art. 234, page 258 (PDF 290), equation (Π) -->. Cette
+                exprimé par l'équation (<m>\Pi</m>)<!-- XREF: ch3, art. 234, equation (Π) --> de l'<xref ref="ch3-art-234" text="custom">art. 234</xref>, pag. 258<!-- XREF: ch3, art. 234, page 258 (PDF 290), equation (Π) -->. Cette
                 équation sert à développer une fonction arbitraire <m>fx</m> en une
                 suite de sinus et de cosinus d'arcs multiples. La fonction <m>fx</m>
                 désigne une fonction entièrement arbitraire, c'est-à-dire une
@@ -5028,7 +5028,7 @@
                 on remplacera la somme des termes placés sous le signe <m>\sum</m>
                 par sa valeur, qui se déduit de théorèmes connus. Nous
                 avons vu précédemment divers exemples de ce calcul, Section
-                III<!-- XREF: ch3, Section III -->, <xref ref="ch3" text="custom">Chap. III</xref>. Il donne ce résultat en supposant, pour
+                <xref ref="ch3" text="custom">III</xref>, <xref ref="ch3" text="custom">Chap. III</xref>. Il donne ce résultat en supposant, pour
                 rendre l'expression plus simple, <m>2\pi = X</m>, et désignant <m>\alpha - x</m>
                 par <m>r</m>.
                 <md>
@@ -5180,7 +5180,7 @@
                 traité cette même question par l'analyse, en déterminant le
                 <!-- page 568 (PDF 600) -->
                 mouvement varié de la chaleur dans un corps cylindrique
-                (art. 308<!-- XREF: ch6, art. 308 -->, pag. 372 et 373<!-- XREF: ch6, art. 308, pages 372-373 (PDF 404-405) -->). Cela posé, la question consiste
+                (<xref ref="ch6-art-308" text="custom">art. 308</xref>, pag. 372 et 373<!-- XREF: ch6, art. 308, pages 372-373 (PDF 404-405) -->). Cela posé, la question consiste
                 à trouver pour <m>a_1, a_2, a_3, \ldots\ldots\, a_i</m>, etc., des valeurs numériques
                 telles que le second membre de l'équation <xref ref="ch9-eq-e-424" text="custom">(<m>e</m>)</xref> devienne
                 nécessairement égal à <m>xFx</m>, lorsqu'on y mettra pour
@@ -5342,7 +5342,7 @@
                 </md>
                 ayant toujours lieu lorsque les indices <m>i</m> et <m>j</m> sont des nombres
                 différents, on obtient, en déterminant les coëfficients
-                <m>a_i, b_i</m>, l'équation générale (<m>\Pi</m>), page 258<!-- XREF: ch3, art. 234, page 258 (PDF 290), equation (Π) -->, qui ne diffère pas
+                <m>a_i, b_i</m>, l'équation générale (<m>\Pi</m>), <xref ref="ch3-art-234" text="custom">page 258</xref>, qui ne diffère pas
                 de l'équation <xref ref="ch9-eq-A-418" text="custom">(A)</xref>, <xref ref="ch9-eq-A-418" text="custom">page 555</xref>.
             </p>
         </subsection>
@@ -5466,8 +5466,8 @@
                 Nous avons déjà prouvé l'exactitude rigoureuse de ces résultats,
                 qui ne s'étaient point encore présentés dans l'analyse,
                 et nous avons montré le véritable sens des propositions qui
-                les expriment. On a vu, par exemple, dans l'article 223<!-- XREF: ch3, art. 223 -->,
-                page 238<!-- XREF: ch3, art. 223, page 238 (PDF 270), cos. x developed in sines of multiple arcs -->, que la fonction <m>\cos.x</m> est développée en une
+                les expriment. On a vu, par exemple, dans l'<xref ref="ch3-art-223" text="custom">article 223</xref>,
+                <xref ref="ch3-art-223" text="custom">page 238</xref>, que la fonction <m>\cos.x</m> est développée en une
                 suite de sinus d'arcs multiples, en sorte que dans l'équation
                 qui donne ce développement, le premier membre ne contient
                 que des puissances paires de la variable, et le second

@@ -1,7 +1,143 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <appendix xml:id="errata" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Errata</title>
+    <!-- page [638] (PDF 670) -->
+    <!-- Each correction is one paragraph, one printed line (or two, for P. 549). The page
+         references are links to the article in which the cited page falls (PDF = page + 32);
+         where the errata name the article, the article number is linked too. Words quoted
+         from the text to be replaced ("art. 220", "fig. 15") are left unlinked. -->
+
     <p>
-        Not yet transcribed (printed pages 638-639).
+        <xref ref="ch1-art-100" text="custom">Page 95</xref>, <xref ref="ch1-art-100" text="custom">article 100</xref>, ligne 2 de cet article: au lieu de <m>\frac{1}{2}\pi</m>, <em>lire</em> <m>\pi</m>
+    </p>
+
+    <p>
+        <!-- As printed: "au au lieu de", the word "au" doubled. -->
+        <xref ref="ch2-art-110" text="custom">P. 105</xref>, <xref ref="ch2-art-110" text="custom">art. 110</xref>, lig. 5 de cet art.: au au lieu de <m>\alpha^{\lambda}</m>, <em>lire</em> <m>\alpha</m>
+    </p>
+    <p>
+        Lig. 3 du même art.: après le mot <em>logarithme</em>, ajouter <em>hyperbolique</em>
+    </p>
+    <p>
+        <!-- As printed: "pas" (zoomed at 600 dpi, PDF 670), for "par". -->
+        Dernière lig. du même art., à la fin: ajouter <em>et divisant le produit pas</em> <m>\lambda^2</m>
+    </p>
+    <p>
+        <xref ref="ch2-art-117" text="custom">P. 111</xref>, <xref ref="ch2-art-117" text="custom">art. 117</xref>, lig. 3 de cet art.: au lieu de <m>4V</m>, <em>lire</em> <m>hV</m>
+    </p>
+
+    <p>
+        <xref ref="ch3-art-176" text="custom">P. 174</xref>, lig. 9: au lieu de <m>\frac{2.2}{1.2}</m>, <em>lire</em> <m>\frac{2.2}{1.3}</m>.
+    </p>
+
+    <p>
+        <xref ref="ch3-art-221" text="custom">P. 235</xref>, <xref ref="ch3-art-221" text="custom">art. 221</xref>, lig. 1 de cet art.: au lieu de <em>art.</em> 220, lire <em>art.</em> 219
+    </p>
+    <p>
+        <xref ref="ch3-art-221" text="custom">P. 237</xref>, lig. 2: à la suite de l'équation, ajouter (<m>m</m>)
+    </p>
+
+    <p>
+        Et lig. 6 de l'<xref ref="ch3-art-222" text="custom">art. 222</xref>: au lieu de <m>\frac{1}{2}\pi</m>, <em>lire</em> <m>\frac{1}{4}\pi</m>
+    </p>
+
+    <p>
+        <xref ref="ch3-art-233" text="custom">P. 254</xref>, lig. 20: au lieu de <em>la différence</em>, lire <em>la demi-différence</em>
+    </p>
+    <p>
+        <xref ref="ch5-art-285" text="custom">P. 343</xref>, lig. 3: après le mot <em>origine</em>, au lieu de <m>n\,o\,n</m>, lire <m>o</m>
+    </p>
+    <p>
+        Et lig. 10: au lieu de <m>n\omega n</m>, <m>n2\omega,n</m>, lire <m>n\pi n</m>, <m>n2\pi n</m>
+    </p>
+
+    <p>
+        <xref ref="ch5-art-293" text="custom">P. 352</xref>, à la fin de l'<xref ref="ch5-art-293" text="custom">art. 293</xref>: au lieu de <m>\frac{x}{x}</m> <em>et</em> <m>\frac{x}{x}</m>, lire <m>\frac{x}{X}</m> <em>et</em> <m>\frac{x}{X}</m>
+    </p>
+
+    <p>
+        <xref ref="ch6-art-310" text="custom">P. 378</xref>, lig. 8: au lieu de <m>\cos.\,(\sqrt{g}.\sin.\,r)\,dr</m>, lire <m>\cos.\,(x\sqrt{g}.\sin.\,r)\,dr</m>
+    </p>
+    <p>
+        <xref ref="ch6-art-319" text="custom">P. 392</xref>, lig. 6: entre les deux premiers termes, écrire le signe <m>+</m>
+    </p>
+    <p>
+        <xref ref="ch9-art-344" text="custom">P. 427</xref>, <xref ref="ch9-art-344" text="custom">art. 344</xref>, lig. 10 de cet art.: au lieu de <em>fig.</em> 15, lire <em>fig.</em> 16.
+    </p>
+    <p>
+        <xref ref="ch9-art-346" text="custom">P. 430</xref>, lig. 18: au lieu de <m>q_j\,dq</m> et <m>q_i\,dq</m>, lire <m>j.dq</m> et <m>i.dq</m>
+    </p>
+
+    <p>
+        <!-- As printed: "art. 351" (zoomed, PDF 670). Page 434 holds the end of art. 349, whose
+             last formula lacks this factor; art. 351 begins on p. 435. Probably for art. 349.
+             The page reference is linked to art. 349, the article number as printed. The
+             exponent's 2 is small and faint, read as 2. -->
+        <xref ref="ch9-art-349" text="custom">P. 434</xref>, à la fin de l'<xref ref="ch9-art-351" text="custom">art. 351</xref>: écrire le facteur <m>e^{-q^2Kt}</m>
+    </p>
+
+    <p>
+        <xref ref="ch9-art-350" text="custom">P. 435</xref>, lig. 3: après le mot <em>fonction</em>, écrire le facteur <m>\frac{2}{\pi}</m>
+    </p>
+
+    <p>
+        <!-- As printed: "−Fr" (zoomed at 600 dpi, PDF 670), probably for −Fx. -->
+        Et <xref ref="ch9-art-351" text="custom">art. 351</xref>, lig. 10: au lieu de <m>Fx</m>, lire <m>-Fr</m>
+    </p>
+
+    <p>
+        <xref ref="ch9-art-353" text="custom">P. 437</xref>, <xref ref="ch9-art-353" text="custom">art. 353</xref>, lig. 7: au lieu de <m>\frac{qd}{1}</m>, lire <m>\frac{1}{dq}</m>
+    </p>
+
+    <p>
+        <xref ref="ch9-art-358" text="custom">P. 444</xref>, <xref ref="ch9-art-358" text="custom">art. 358</xref>, lig. 3: écrire au-devant de chaque expression le facteur <m>\frac{\pi}{2}</m>
+    </p>
+    <p>
+        Et lig. 10 du même art.: au lieu de <em>fig.</em> 28, lire <em>fig.</em> 20.
+    </p>
+
+    <!-- page 639 (PDF 671) -->
+    <p>
+        <!-- The first exponent's 2 is broken in the print (PDF 671, zoomed at 600 dpi); read as 2,
+             as the text of p. 467 prints q^{2n}. -->
+        <xref ref="ch9-art-370" text="custom">P. 467</xref>, lig. 8: au lieu de <m>q^{2n}</m>, lire <m>q^n</m>
+    </p>
+    <p>
+        <xref ref="ch9-art-375" text="custom">P. 477</xref>, lig. 10: au lieu de la lettre <m>p</m>, écrire la lettre <m>q</m>
+    </p>
+    <p>
+        <xref ref="ch9-art-388" text="custom">P. 497</xref>, <xref ref="ch9-art-388" text="custom">art. 388</xref>, lig. 5: au lieu de <em>infinie</em>, lire <em>finie</em>
+    </p>
+    <p>
+        <xref ref="ch9-art-391" text="custom">P. 503</xref>, lig. 11 et 12: au lieu des mots <em>conservé seul</em>, lire <em>omis</em>
+    </p>
+
+    <p>
+        <!-- The bar of the first fraction is broken in the print; the exponents of the second
+             and third numerators are faint, read 3 and 6 (PDF 671, zoomed at 600 dpi). -->
+        <xref ref="ch9-art-399" text="custom">P. 514</xref>, lig. 15: au lieu de <m>\frac{t^4}{2.3.4}</m>, lire <m>\frac{t^3}{2.3}</m>; et au lieu de <m>\frac{t^6}{2.3.4.5.6}</m>, lire <m>\frac{t^4}{2.3.4}</m>
+    </p>
+
+    <p>
+        <!-- The second v carries a faint low mark at its right (PDF 671, zoomed at 600 dpi), read
+             as the lower prime of v_′, the notation of p. 515, line 3. -->
+        <xref ref="ch9-art-399" text="custom">P. 515</xref>, lig. 3: au lieu de <m>v</m>, lire <m>v_{\prime}</m>
+    </p>
+    <p>
+        <xref ref="ch9-art-401" text="custom">P. 517</xref>, <xref ref="ch9-art-401" text="custom">art. 401</xref>, lig. 3 de cet article: au lieu de <m>-tD^2</m>, lire <m>tD^2</m>
+    </p>
+
+    <p>
+        <!-- The bar of the first fraction is not printed (worn); the dot before φ is faint. -->
+        <xref ref="ch9-art-401" text="custom">P. 518</xref>, lig. 15: au lieu de <m>\frac{d^2}{dx^2}\cdot\varphi</m>, lire <m>\frac{d^2}{dx^2}\cdot v</m>
+    </p>
+
+    <p>
+        <!-- "facilement": the f's hook is worn and the letter looks like a t (PDF 671, zoomed). -->
+        <xref ref="ch9-art-416" text="custom">P. 549</xref>, lig. 7: supprimer les mots (fig. VIII). On suppléera facilement
+        la construction
+    </p>
+    <p>
+        <xref ref="ch9-art-428" text="custom">P. 589</xref>, lig. 4: au lieu de ces mots, <em>du résultat</em>, lire <em>des résultats</em>
     </p>
 </appendix>

@@ -1,0 +1,38 @@
+entry: errata
+decisions:
+  - pdf_page: 670
+    where: "P. 343, lig. 3 (the point label o)"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: settled
+    note: "The zoom does show an upright o between italic n's. But chapter 5 sets the same label, in the very passage this line corrects, as <m>n\\,o\\,n</m> and <m>o</m> ('l'origine o'). The errata keep the book's form. Setting the point label o upright everywhere would need a new book-wide rule. It does not change the sense."
+  - pdf_page: 670
+    where: "P. 105, art. 110, lig. 5 ('au au lieu de')"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: settled
+    note: "The page does print 'au au'. This entry is the author's errata list, and the list itself is never corrected. Kept as printed with its comment, as the reviewer agrees."
+  - pdf_page: 670
+    where: "Dernière lig. du même art. ('divisant le produit pas')"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: settled
+    note: "The page prints 'pas' for 'par'. The errata list is never corrected. Kept as printed with its comment."
+  - pdf_page: 670
+    where: "P. 434, à la fin de l'art. 351"
+    reviewers: [claude]
+    severity: meaning
+    verdict: rejected
+    cause: settled
+    note: "The page clearly prints 'art. 351'. The errata list is never corrected. The comment records that p. 434 holds the end of art. 349. 'P. 434' links to art. 349, and the printed 'art. 351' links to art. 351, as printed."
+  - pdf_page: 670
+    where: "Et art. 351, lig. 10 ('lire −Fr')"
+    reviewers: [claude]
+    severity: meaning
+    verdict: rejected
+    cause: settled
+    note: "The page clearly prints '−Fr'. The errata list is never corrected. The comment noting a probable −Fx is kept."
+summary: "This entry is the author's errata list, which is never corrected, so the four slips the reviewer found in it (au au, pas, art. 351, −Fr) stay as printed with their comments. The upright point label o on P. 343 keeps chapter 5's math form for consistency. No change was made to the file."
