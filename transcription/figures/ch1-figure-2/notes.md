@@ -1,43 +1,36 @@
-# ch1-figure-2 notes
+# ch1-figure-2 — notes
 
-- The scan is very faint. Every line is paler than the ink threshold (grey 210), so `./fig sample`
-  found only the labels and dots. The overlay therefore shows all lines blue. I measured the lines
-  by eye from 4–8x zooms instead, so expect errors of about 2 units.
-- Left solid: lower base y=44.5 (x 49–238), upper base y=290 (x 48–144), and a straight slant
-  from (144,290) to (238,44.5). The vertical left side at x=46.5 is visible only from y=149 to
-  288, and I drew only that part. Below it there is just a faint smudge. The section L is at
-  y=131.2 and runs from x=49 past the slant to x≈312.
-- Right solid: lower base y=46 (x 368–598), upper base y=361.5 (x 365–536), and a slant from
-  (536,361.5) to (598,46). The left side at x=365 is clear from y≈130 up to the top. L′ is at
-  y=132.5 (x 368–580). There is a faint short horizontal stroke near (527–556, 218) inside the
-  right drawing. It may be a worn label (b′?). I left it out.
-- Labels: the strokes are fragments. The text fixed the letters: L, L′, n (below), n′ (above),
-  a, b, e, a′. The left letters are a below the base, b above the top, and e beside the left
-  side near y=80. On the right, the transcription's description says the upper point is marked
-  p. The scan shows a mark beside each dot. By analogy with n/n′ I labelled the lower dot p and
-  the upper one p′. **This is not settled**: the marks are too worn to read a prime with
-  certainty. On the right I could read no b′ and no e′.
-- After review, the annotations now give the second solid's upper base as b′ and the distance
-  between its bases as e′, both taken from the text and marked "not lettered in the figure".
-- I checked after review and left these out: a small dark cross-shaped fragment on L at about
-  (96.5,130) and on L′ at about (445,133). Each sits exactly halfway between its two points
-  (n/n′, p/p′), but the 8x zooms show no trace of a segment joining them. They look like the dark
-  fragments seen elsewhere along the faint lines, so they may be blots. If they were meant as
-  crossing marks, that is not settled. The stroke near (525–556, 218) is only a pale grey smudge
-  in the zoom (probably show-through), and I left it out too.
-- The heading "Fig. 2." at the top left is redrawn as plain text.
-- Second review round:
-  - The left letter at (36,80) is now ε, not e. In an 8x zoom the glyph is open on the right,
-    with a dot at its foot, which does not look like a closed e. It sits halfway between the
-    lower base (y 44.5) and L (y 131), where the side is not drawn. That fits ε, the height of
-    L, as the text uses it. The glyph is only a fragment, so the letter is not certain. The
-    annotation now gives it as epsilon, marked beside the undrawn stretch from the base up to
-    L. The side's annotation no longer claims an e, and the first solid's e is given as "not
-    lettered".
-  - The second drawing's right slant is now a broken line that follows the faint trace:
-    (536,361.5), (556,258), (556,230), (568,170), (580,120), (598,46). It includes the short
-    near-vertical piece at x 556. The top stretch, from 361 down to 258, is barely visible.
-  - I still left out the faint horizontal stroke at y≈216 (x 527–560) that meets the vertical
-    piece. It is no darker than the lines, and it could be part of the drawing, a worn label,
-    or show-through. Not settled.
-  - L′ keeps its prime, as the text has it. No prime is visible in the scan.
+- The scan is very washed out. At the tool's ink threshold (grey 210) only the dots, the label
+  fragments and the small marks at the line ends count as ink; every line is paler. So `sample`
+  and the overlay could not place the lines. I measured them by eye from 4x–8x zooms, and
+  the match percentages say almost nothing about the lines. I could not set up the figure again
+  with a higher `--ink`, because only `./fig` was allowed.
+- Left solid: base y=44 (x 47–238), left side x=46, top y=290 (x 46–144), a slant from
+  (144,290) to (238,44) (see below). L at y=131 runs from x=49 past the slant to about x=312, where it fades.
+- Right solid: base y=45 (x 365–598), left side x=365, top y=361 (x 365–535). The right side
+  is a slightly irregular slanting line traced through (554,257), (556,229), (568,174) and
+  (580,110). There is a short horizontal stroke at y=217, x 528–557, whose meaning I could not
+  tell; I drew it as printed. L' at y=132 runs x 367–580.
+- Both left sides are clearly visible above L and almost gone below it. The small corner marks
+  at (47,44) and (368,45) suggest that they reach the base, so I drew them full height. This is
+  a judgement call.
+- Labels: the text fixes n (below L) and n' (above L) on the left. On the right, L is printed
+  without a visible prime, but the text calls it L', so I labelled it L'. The right points are
+  labelled p' (upper) and p (lower) on the pattern of n and n'. The transcription's description
+  says the upper one is "p", and the text is cut off before naming them, so check this.
+- Labels added after review, from fragments only (each is one or two dark strokes in the zooms;
+  the letters are inferred from the text, not read): ε at (36,81), a curved '<'-like mark left
+  of the left side between the base and L (the text's common height ε); a at (144,33) below the
+  left base; b at (92,302), a slanted stroke with a faint vertical above the left top; a' at
+  (478,35), two slanted strokes below the right base. I found no mark above the right top (b')
+  and none for the distances e and e'. So those are named only in the annotations.
+- Left slant re-traced from an 8x zoom as a broken line: it runs about 6 units further left in
+  its upper half, (144,290), (148,269), (155,254), (161,237), (172,212), (185,177), (196,156),
+  and keeps the old line from L down, (205,131), (226,75), (238,44). The left top now ends at x=144.
+- Right side: nearly vertical at x≈580 from L' (y=135) down to y≈102. Below that it is barely
+  visible down to the corner mark at (597,46). I kept a straight segment (579,102)–(598,45) so
+  that the outline closes. It is not confirmed by the ink.
+- The small dark marks on L (x≈96) and L' (x≈445) are blots 2–3 units across, like the dark
+  spots at the line ends and corners. I take them as darker spots in the printed line and drew
+  no ticks.
+- The heading "Fig. 2." is drawn in plain type and is smaller than the printed one.
