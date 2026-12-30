@@ -67,7 +67,8 @@
             <figure xml:id="ch3-figure-7">
                 <!-- Original: Fig. 7, Plate I (PDF 673), at the end of the volume -->
                 <caption/>
-                <image source="ch3-figure-7" width="40%">
+                <image width="40%">
+                    <!-- Redrawn in PreFigure from the scan's crop, assets/ch3-figure-7.pdf, which stays beside it. -->
                     <description>
                         <p>
                             The infinite rectangular solid B<nbsp/>A<nbsp/>C seen in section: two parallel
@@ -76,6 +77,37 @@
                             in the scan; only the labels B, C, A and parts of the lines can be seen.
                         </p>
                     </description>
+                    <prefigure xmlns="https://prefigure.org" label="ch3-figure-7-diagram">
+                        <diagram dimensions="(583,442)" margins="(0,0,0,0)">
+                          <coordinates bbox="(0,0,583,442)">
+                            <definition>BL=(58,135)</definition>
+                            <definition>BR=(396,135)</definition>
+                            <line at="plane-B" endpoints="(BL,(58,419))" thickness="2"/>
+                            <line at="plane-C" endpoints="((396,118),(396,419))" thickness="2"/>
+                            <line at="plane-A" endpoints="(BL,BR)" thickness="2"/>
+                            <label at="lab-B" anchor="(40,253)" alignment="c"><m>\mathrm{B}</m></label>
+                            <label at="lab-C" anchor="(413,255)" alignment="c"><m>\mathrm{C}</m></label>
+                            <label at="lab-A" anchor="(249,115)" alignment="c"><m>\mathrm{A}</m></label>
+                            <label at="lab-B2" anchor="(43,47)" alignment="c"><m>\mathrm{B}</m></label>
+                            <label at="lab-C2" anchor="(417,50)" alignment="c"><m>\mathrm{C}</m></label>
+                            <label at="lab-fig" anchor="(500,350)" alignment="c"><m>\textit{Fig. 7.}</m></label>
+                          </coordinates>
+                          <annotations>
+                            <annotation ref="figure" text="Figure 7. Section of the infinite solid B A C: two parallel vertical planes B and C, joined at the bottom by the plane A perpendicular to both. Below A, the source B prime A C prime. Three parts.">
+                              <annotation ref="solid-BAC" text="The solid B A C, between the three planes A, B and C, infinite upward as drawn.">
+                                <annotation ref="plane-B" text="The plane B, the left vertical line, rising from the left end of A."><annotation ref="lab-B"/></annotation>
+                                <annotation ref="plane-C" text="The plane C, the right vertical line, parallel to B, rising from the right end of A."><annotation ref="lab-C"/></annotation>
+                                <annotation ref="plane-A" text="The plane A, the horizontal base line, perpendicular to B and C; the source of heat."><annotation ref="lab-A"/></annotation>
+                              </annotation>
+                              <annotation ref="source" text="The other part B prime A C prime, below A, held at temperature 1. Its letters are printed B and C, below the base, under the planes B and C.">
+                                <annotation ref="lab-B2"/>
+                                <annotation ref="lab-C2"/>
+                              </annotation>
+                              <annotation ref="fig-number" text="The figure number, Fig. 7, printed at upper right."><annotation ref="lab-fig"/></annotation>
+                            </annotation>
+                          </annotations>
+                        </diagram>
+                    </prefigure>
                 </image>
             </figure>
             <p>

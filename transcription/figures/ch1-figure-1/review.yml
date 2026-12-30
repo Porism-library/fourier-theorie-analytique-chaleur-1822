@@ -1,0 +1,9 @@
+figure: ch1-figure-1
+findings:
+  - kind: extra
+    severity: minor
+    where: "right of the slanting line, at y = 398 (x 330-510) and y = 155 (x 400-510)"
+    scan_shows: "Very faint grey horizontal bands that seem to carry the B-beta and A'-ordinate levels on past the line alpha beta, out to about x = 510. They are much paler than any line of the figure and have no sharp ink in them, so they are most likely show-through or text lines from the page, not printed parts of the figure."
+    redraw_shows: "The ordinates stop on the line alpha beta and nothing is drawn to the right of it. That is very likely correct. This finding only records the doubt."
+    confidence: low
+summary: "Faithful. The vertical segment A B, the four ordinates from A, A', B', B, and the line alpha beta all match the scan within a line's width: the ends of the ordinates fall on the slant at (330,287) and (376,153), as the scan shows. Labels and caption match the scan and the text, and the annotation tree is correct and complete. The only note is a low-confidence doubt about faint marks to the right that are probably show-through."

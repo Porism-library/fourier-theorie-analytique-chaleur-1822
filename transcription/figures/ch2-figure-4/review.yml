@@ -1,0 +1,9 @@
+figure: ch2-figure-4
+findings:
+  - kind: missing
+    severity: minor
+    where: "around the points m and m prime, near (269, 24), (411, 28) and (427, 31)"
+    scan_shows: "Short slanted strokes: one hanging below the dot m down to about y = 23, one below the dot m prime down to about y = 28, and a small isolated slanted stroke to the right of m prime at about x = 427, y = 31. They may be what is left of the faint letters m and m prime (or a prime), or they may be engraving or scan artifacts. None can be read as a letter."
+    redraw_shows: "Plain round dots at m and m prime with nothing beside them. This is consistent with the transcription's statement that only M can be read, so this is reported only in case a cleaner copy of the plate shows labels there."
+    confidence: low
+summary: "The redraw matches the scan closely. The plane line with M at its right end, the point mu, the segment m m prime, the tick at its midpoint and the small foot tick on the plane line under mu are all where the scan has them. The annotations are correct and complete for the text. The only note is a set of faint unreadable strokes near m and m prime that may be lost labels."

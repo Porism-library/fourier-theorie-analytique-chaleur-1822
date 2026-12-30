@@ -1,0 +1,6 @@
+NOT REDRAWABLE: the crop holds only a blurred ghost of the plate (faint grey smudges, likely show-through or an unfocused scan), not a line drawing whose lines, crossings and letters can be measured.
+
+- `./fig sample 25` finds almost no ink in the whole 679 x 400 crop. The only runs are a few specks and stray hand-drawn strokes: two dots near (196,218) and (195,150), a short slash near (325,230), and a scrawled "Fig. 6"-like mark at the top right (x 485-605, y 320-355). None of the drawing's lines show up as ink.
+- What you can make out by eye is too blurred to trace: a vertical band near x 53 (y 30-320), a horizontal band near y 38 (x 120-520), horizontal bands near y 218, 190 and 150 between x 200 and 325, and a vertical band near x 325. It does not show how the prism is drawn in perspective, where its edges meet, or where the ordinates aa', bb', cc', dd' stand.
+- None of the letters a, b, c, d, a', b', c', d' can be read, so no label could be placed from the scan.
+- The text (Ch. 2, p. 145) defines the construction: a rectangle abcd in the plane of x and y, ordinates up to the surface at a', b', c', d', and a truncated prism. A diagram drawn from that would be a reconstruction, not a redraw of this plate. A clearer scan of the plate (another copy or edition) would be needed.
