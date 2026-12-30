@@ -68,7 +68,7 @@
                 De plus le nombre <m>n</m> ne peut pas être pris arbitrairement.
                 <!-- page 342 (PDF 374) -->
                 En effet si dans l'équation déterminée <m>\frac{dv}{dx} + hv = 0</m> on substitue
-                la valeur de <m>v</m>, on trouvera<fn xml:id="ch5-corrected-2">The original prints no sign before <m>(hx - 1)</m>, an apparent misprint.</fn>
+                la valeur de <m>v</m>, on trouvera<fn xml:id="ch5-corrected-2">The original prints no sign before <m>(hx - 1)</m>, an apparent misprint: <m>+</m> is missing.</fn>
                 <md>
                     <mrow>nx\cos.nx + (hx - 1)\sin.nx = 0.</mrow>
                 </md>
@@ -996,7 +996,7 @@
                 les limites, et indique les moyens de déterminer la valeur
                 numérique de chacune d'elles. L'examen analytique des
                 équations de ce genre donnerait les mêmes résultats. On
-                pourra d'abord reconnaître que l'équation <m>\varepsilon - \lambda\operatorname{tang.}\varepsilon = 0</m><fn xml:id="ch5-corrected-17">The original prints nothing after <m>\varepsilon</m>, an apparent misprint. So the equation stands below.</fn>,
+                pourra d'abord reconnaître que l'équation <m>\varepsilon - \lambda\operatorname{tang.}\varepsilon = 0</m><fn xml:id="ch5-corrected-17">The original prints nothing after <m>\varepsilon</m>, an apparent misprint: <m>= 0</m> is missing. So the equation stands below.</fn>,
                 dans laquelle <m>\lambda</m> est un nombre connu moindre que l'unité,
                 n'a aucune racine imaginaire de la forme <m>m + n\sqrt{-1}</m>. Il
                 suffit de substituer au lieu de <m>\varepsilon</m> cette dernière quantité, et

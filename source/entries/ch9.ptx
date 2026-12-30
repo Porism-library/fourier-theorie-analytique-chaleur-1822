@@ -382,7 +382,7 @@
                 <!-- page 435 (PDF 467) -->
                 <m>y = e^{-x}</m>. On voit ici un second exemple d'une fonction
                 discontinue exprimée par une intégrale définie. Cette fonction
-                <m>\frac{2}{\pi}\int\frac{dq.\cos.qx}{1 + q^2}</m><fn xml:id="ch9-corrected-7">The original prints the integral without a factor, an apparent typo.</fn> équivaut à <m>e^{-x}</m> lorsque <m>x</m> est positive,
+                <m>\frac{2}{\pi}\int\frac{dq.\cos.qx}{1 + q^2}</m><fn xml:id="ch9-corrected-7">The original prints the integral without a factor, an apparent typo: <m>\frac{2}{\pi}</m> is missing.</fn> équivaut à <m>e^{-x}</m> lorsque <m>x</m> est positive,
                 mais elle est <m>e^{x}</m> lorsque <m>x</m> est négative.
             </p>
         </subsection>
