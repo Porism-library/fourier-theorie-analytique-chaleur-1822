@@ -1,0 +1,327 @@
+# The figures of this book: redrawn in PreFigure, or still the scan's crop.
+# Written by porism-worker's figures job; the catalog reads it.  A figure is settled
+# when it is redrawn, or after 2 jobs without a redraw that passed its review.
+count: 20
+settled: 19
+figures:
+  ch1-figure-1:
+    entry: ch1
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-30'
+      worker: porism-worker 2026.12.29.1947+g5046cae
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 0.61
+    review:
+      findings: 1
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.78
+      redraw_ink_matched: 0.201
+      renderer: rsvg-convert
+    note: "Faithful. The vertical segment A B, the four ordinates from A, A', B', B, and the line alpha beta all match the scan within a line's width: the ends of the ordinates fall on the slant at (330,287) and (376,153), as the scan shows. Labels and caption match the scan and the text, and the annotation tree is correct and complete. The only note is a low-confidence doubt about faint marks to the right that are probably show-through."
+  ch1-figure-2:
+    entry: ch1
+    status: crop
+    jobs: 1
+    last_try:
+      date: '2026-12-30'
+      worker: porism-worker 2026.12.29.1947+g5046cae
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 6
+      cost_usd: 2.16
+    review:
+      findings: 3
+      must_fix: 2
+      caught:
+        - job: 1
+          round: 1
+          kind: annotation
+          where: second solid, upper base (base-b2) and the second solid's group
+          what: "scan shows: The text names the second solid's upper base by its temperature b' and its thickness e' ('la base supérieure, à la température fixe b''; 'dont la distance perpendiculaire est e''). In the figure, the upper base carries no legible letter. redraw shows: base-b2 says 'The upper base; its letter is not legible in the scan.' This talks about the scan, which readers of the book never see. It"
+        - job: 1
+          round: 2
+          kind: label
+          where: letter at the left of the first drawing, near (36, 80)
+          what: "scan shows: One small letter printed at about y = 80, halfway between the lower base (y = 44.5) and the section L (y = 131). That is the stretch where the left side is not drawn, well below where the drawn side begins (y = 149). The glyph is a curved stroke with a dot at its foot, too faint to tell 'e' from 'ε'. Its position matches ε, the height of L above the lower base, which the text uses righ"
+        - job: 1
+          round: 2
+          kind: annotation
+          where: side-1 / lab-e
+          what: "scan shows: The letter sits beside the gap between the lower base and L, not beside the drawn part of the left side (y 149 to 288). So it marks the stretch from the base up to L (likely ε) at least as plausibly as the whole distance e between the bases. redraw shows: The annotation says the drawn vertical left side is 'marked e, the distance between the bases', and groups the label under that line"
+        - job: 1
+          round: 3
+          kind: missing
+          where: right drawing, just left of the uneven slanting side, a short horizontal stroke at y = 217 from about x = 526 to x = 555, below the vertical piece of the slant at x = 556, y = 230 to 257
+          what: "scan shows: A faint but distinct short horizontal stroke, as dark as the slant itself, running left from the foot of the vertical piece of the right drawing's slanting side (zoom 505 190 80 90). With the vertical piece it forms a small step or hook shape. redraw shows: Nothing there. The slant polygon goes from (556,230) straight on to (568,170), and no stroke runs left at y = 217."
+        - job: 1
+          round: 3
+          kind: annotation
+          where: annotation of side-2 (right drawing, left side)
+          what: "scan shows: The left side of the second solid is drawn only from the section L' (y = 132) up to the upper base (y = 362). It does not reach the lower base, so its length is e' minus epsilon, not e'. redraw shows: The annotation says the side runs 'from the section L prime up to the upper base' and also that 'its height is the distance e prime between the bases'. The two statements contradict each "
+    match:
+      scan_ink_matched: 0.696
+      redraw_ink_matched: 0.127
+      renderer: rsvg-convert
+    note: "The geometry, the crossings and the labels (L, L', n, n', p, p', a, a', b, epsilon, Fig. 2.) match the faded scan closely, including L running past the slant in the left drawing and both left sides stopping at L. Open points: one faint short horizontal stroke beside the right drawing's slant is not drawn (doubtful, may be a blemish), and the side-2 annotation wrongly equates the drawn side with the distance e'."
+  ch2-figure-3:
+    entry: ch2
+    status: crop
+    jobs: 1
+    last_try:
+      date: '2026-12-30'
+      worker: porism-worker 2026.12.29.1947+g5046cae
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 1
+      cost_usd: 0.13
+    not_redrawable: true
+    note: "NOT REDRAWABLE: the plate has all but vanished from the scan; no line, curve or letter of the drawing can be measured.\n\n- The crop is 579 x 300 units. In `./fig grid` and a full zoom, the only ink above the threshold is the broken caption \"Fig. 3\" at the upper left (about x 50-150, y 220-260) and one speck near (443, 231).\n- Elsewhere there are only very pale grey smudges (around (240,245), (440,235), (440,65), (340,30)). They may be what is left of the ring (armille) and its letters o, x, x', x"
+  ch2-figure-4:
+    entry: ch2
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-30'
+      worker: porism-worker 2026.12.29.1947+g5046cae
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 4
+      cost_usd: 0.84
+    review:
+      findings: 1
+      must_fix: 0
+      caught:
+        - job: 1
+          round: 1
+          kind: missing
+          where: on the plane line M at x = 342, y = 110, directly under mu
+          what: "scan shows: A short vertical tick crossing the plane line, about 2-3 units above and below it (the '-+-' at x 337-345). It lines up with mu and with the stroke at the midpoint h of m m', so it marks where the perpendicular from mu meets the plane M. redraw shows: The plane line is plain at x = 342, with no tick. The perpendicular is drawn only as the short stroke at h, from y 32 to 49."
+        - job: 1
+          round: 1
+          kind: annotation
+          where: annotation 'perp'
+          what: "scan shows: Two marks for the perpendicular from mu: the stroke at h (y 32-49) and the tick where it crosses the plane M (x 342, y 110). redraw shows: The annotation says 'seul ce bout de la perpendiculaire abaissée de mu est dessiné' (only this piece is drawn), and nothing says where the perpendicular meets the plane. Once the plane tick is added, the annotation should name it too, e.g. the foot "
+    match:
+      scan_ink_matched: 0.862
+      redraw_ink_matched: 0.641
+      renderer: rsvg-convert
+    note: The redraw matches the scan closely. The plane line with M at its right end, the point mu, the segment m m prime, the tick at its midpoint and the small foot tick on the plane line under mu are all where the scan has them. The annotations are correct and complete for the text. The only note is a set of faint unreadable strokes near m and m prime that may be lost labels.
+  ch2-figure-5:
+    entry: ch2
+    status: crop
+    jobs: 1
+    last_try:
+      date: '2026-12-30'
+      worker: porism-worker 2026.12.29.1947+g5046cae
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 1
+      cost_usd: 0.15
+    not_redrawable: true
+    note: "NOT REDRAWABLE: the plate in the scan is almost blank. The figure itself (curve, line, ordinate pm, abscissa ap) cannot be seen, so a redraw would be invented, not traced.\n\nWhat the crop shows (579 x 458 units):\n- `./fig sample 10` finds ink in only a few places: broken strokes near (115-225, 395-420), probably worn lettering such as \"Fig. 5\"; a short bent stroke near (315-355, 344-356); the letter alpha near (405-420, 387-396); and specks near (297, 83), (443, 203), (207, 38).\n- The rest is fai"
+  ch2-figure-6:
+    entry: ch2
+    status: crop
+    jobs: 1
+    last_try:
+      date: '2026-12-30'
+      worker: porism-worker 2026.12.29.1947+g5046cae
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 1
+      cost_usd: 0.19
+    not_redrawable: true
+    note: "NOT REDRAWABLE: the crop holds only a blurred ghost of the plate (faint grey smudges, likely show-through or an unfocused scan), not a line drawing whose lines, crossings and letters can be measured.\n\n- `./fig sample 25` finds almost no ink in the whole 679 x 400 crop. The only runs are a few specks and stray hand-drawn strokes: two dots near (196,218) and (195,150), a short slash near (325,230), and a scrawled \"Fig. 6\"-like mark at the top right (x 485-605, y 320-355). None of the drawing's lin"
+  ch3-figure-7:
+    entry: ch3
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-30'
+      worker: porism-worker 2026.12.29.1947+g5046cae
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 0.76
+    review:
+      findings: 6
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.675
+      redraw_ink_matched: 0.147
+      renderer: rsvg-convert
+    note: "The right vertical, the base, the stub of C below A, and all five letters are in the right places with the right characters (the tick after each C is the letter's own serif, not a prime). The left vertical cannot be seen in this faded scan at all, so it is drawn from the text alone. The other findings are minor: label extent and annotation wording."
+  ch3-figure-8:
+    entry: ch3
+    status: crop
+    jobs: 1
+    last_try:
+      date: '2026-12-30'
+      worker: porism-worker 2026.12.29.1947+g5046cae
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 1
+      cost_usd: 0.2
+    not_redrawable: true
+    note: "NOT REDRAWABLE: the plate is all but lost in this scan. Nothing can be measured from it, and redrawing it would mean inventing the figure from the text.\n\n- `./fig sample 10` finds no line ink at all. The only dark runs are a few isolated specks: near (20–40, 172), (228, 22), (228, 180), (47, 12) and (408, 12). There is also a cluster of slanted strokes at x 460–555, y 125–170 that looks like show-through of italic text from the other side of the leaf, not part of the plate.\n- `grid.png` and zoom"
+  ch3-figure-9:
+    entry: ch3
+    status: crop
+    jobs: 1
+    last_try:
+      date: '2026-12-30'
+      worker: porism-worker 2026.12.29.1947+g5046cae
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 1
+      cost_usd: 0.18
+    not_redrawable: true
+    note: "NOT REDRAWABLE: the plate is almost entirely lost in this scan; only scattered fragments of ink survive, so a redraw would have to invent most of the curve and its labels.\n\nWhat `./fig sample 10` and the zooms show (units, y up, 758 x 292):\n- The axis, in broken pieces only, at y ≈ 49–53: x ≈ 115–135, 250–380, 405–435, 535–555, 670–725.\n- One short piece of the curve, a straight-looking stroke from about (225,220) to (305,196). Two small marks above it near (225,227) and (280,215) may be pieces "
+  ch3-figure-10:
+    entry: ch3
+    status: crop
+    jobs: 1
+    last_try:
+      date: '2026-12-30'
+      worker: porism-worker 2026.12.29.1947+g5046cae
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 1
+      cost_usd: 0.23
+    not_redrawable: true
+    note: "NOT REDRAWABLE: the plate is almost entirely lost in this scan. Only the axis, a few ordinates and one short arc can be traced; most of the line the text describes (the arc φφα below the axis, the repeated arcs from π to 3π) and nearly all of the lettering exist only as blurs 20 to 30 units wide. Redrawing it would mean inventing the curve and the labels from the text, not tracing the figure.\n\nWhat can be measured (figure units, 758 x 421, y up):\n- Horizontal axis at y ≈ 199, faint, about x 40 t"
+  ch3-figure-11:
+    entry: ch3
+    status: crop
+    jobs: 1
+    last_try:
+      date: '2026-12-30'
+      worker: porism-worker 2026.12.29.1947+g5046cae
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 1
+      cost_usd: 0.21
+    not_redrawable: true
+    note: "NOT REDRAWABLE: the plate has almost disappeared from this scan, so most of the drawing cannot be traced. Redrawing it would mean making the curves up.\n\nWhat survives (842 x 542 units):\n- The horizontal axis, a pale smear near y ≈ 148, running roughly from x ≈ 125 to x ≈ 825.\n- Five pale vertical ordinates, near x ≈ 218, 302, 465, 632 and 705.\n- One stretch of the upper curve, in short dark dashes from about (385,435) through (465,462) to (705,498).\n- The labels F' (near (210,275) and (310,370))"
+  ch5-figure-12:
+    entry: ch5
+    status: crop
+    jobs: 1
+    last_try:
+      date: '2026-12-30'
+      worker: porism-worker 2026.12.29.1947+g5046cae
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 1
+      cost_usd: 0.2
+    not_redrawable: true
+    note: "NOT REDRAWABLE: the scanned plate is too faint to trace or read. Only blurred grey ghosts of the lines are left and none of the lettering can be read, so a redraw would be a reconstruction from the text, not a tracing of the figure.\n\nWhat I measured:\n- `./fig sample 10` finds almost no ink at the grey-210 threshold. Across the 1000 x 450 figure it picks up only about twenty isolated specks of a unit or two: scan noise and stray fragments, none of them a line. The overlay in `./fig build` uses th"
+  ch5-figure-13:
+    entry: ch5
+    status: crop
+    jobs: 1
+    last_try:
+      date: '2026-12-30'
+      worker: porism-worker 2026.12.29.1947+g5046cae
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 1
+      cost_usd: 0.16
+    not_redrawable: true
+    note: "NOT REDRAWABLE: the plate is too faint in this scan to trace; only blurred ghosts of the lines remain and none of the lettering can be read.\n\n- `./fig sample 10` finds almost no ink in the 458 x 550 crop: a few scattered specks (stray marks near the top left, a short dash at y≈212 for x 240–270, specks near (300–320, 320–420) and (410, 495)), and a short stub at the foot of the left vertical (x≈130, y≈30). None of these makes a continuous line, curve or label.\n- In `grid.png` and `zoom/whole.png"
+  ch5-figure-14:
+    entry: ch5
+    status: crop
+    jobs: 1
+    last_try:
+      date: '2026-12-30'
+      worker: porism-worker 2026.12.29.1947+g5046cae
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 1
+      cost_usd: 0.21
+    not_redrawable: true
+    note: "NOT REDRAWABLE: the plate is almost blank in this scan. Only blurred grey ghosts of the lines are left, and no lettering can be read, so a redraw could not be traced. It would have to be made up.\n\nWhat was measured (crop 492 x 550 units):\n- `./fig sample 10` finds almost no ink. There is a short stub of the bottom horizontal line near y≈33 (x≈120–170 and x≈390–440), plus a few isolated specks (x≈40–130 at y≈495–517, (240,196), (280,255), (310,298), (330,303)). The ink threshold does not pick up "
+  ch7-figure-15:
+    entry: ch7
+    status: crop
+    jobs: 1
+    last_try:
+      date: '2026-12-30'
+      worker: porism-worker 2026.12.29.1947+g5046cae
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 1
+      cost_usd: 0.2
+    not_redrawable: true
+    note: "NOT REDRAWABLE: in this scan the plate is a blurred ghost; its curves and lettering cannot be measured or read, so a redraw would be a reconstruction from the formula and not a tracing of the print.\n\nWhat the crop (979 x 471 units) shows:\n\n- `./fig sample 20` finds almost no ink. The branches of u = ε tang. ε and the vertical\n  asymptotes show only as wide pale-grey smears, lighter than the ink threshold (grey 210).\n  Smears that may be asymptotes or branches lie near x ≈ 30, 140, 230, 580, 690,"
+  ch9-figure-16:
+    entry: ch9
+    status: crop
+    jobs: 1
+    last_try:
+      date: '2026-12-30'
+      worker: porism-worker 2026.12.29.1947+g5046cae
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 1
+      cost_usd: 0.18
+    not_redrawable: true
+    note: "NOT REDRAWABLE: the plate is almost entirely lost in this scan; apart from a brace at the left, the drawing survives only as faint blurred traces that cannot be measured or read.\n\n- `./fig grid` (558 x 592) at the standard ink threshold (210) shows only the large brace at the left (x 25-55, y 130-420) and a few specks.\n- In zooms, two pale horizontal bands can just be made out: one at y ≈ 420 (x ≈ 100-510, broken near x ≈ 280-300 and x ≈ 390) and one at y ≈ 85 (x ≈ 120-480). Each has a soft blur"
+  ch9-figure-17:
+    entry: ch9
+    status: crop
+    jobs: 1
+    last_try:
+      date: '2026-12-30'
+      worker: porism-worker 2026.12.29.1947+g5046cae
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 1
+      cost_usd: 0.23
+    not_redrawable: true
+    note: "NOT REDRAWABLE: the plate is too faint in this scan to trace. No line or curve reaches the ink threshold anywhere; only blurry grey ghosts are left, and they do not fix the shape of the arcs.\n\nWhat `./fig sample 10` and zooms show (500 x 229 units):\n- Above the threshold there are only fragments of four letters F at about (33,105), (139,152), (340,152) and (439,106). They sit roughly symmetric about x ≈ 237, which fits \"two equal arcs to the right and to the left of o\". There is also a small mar"
+  ch9-figure-18:
+    entry: ch9
+    status: crop
+    jobs: 1
+    last_try:
+      date: '2026-12-30'
+      worker: porism-worker 2026.12.29.1947+g5046cae
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 1
+      cost_usd: 0.16
+    not_redrawable: true
+    note: 'NOT REDRAWABLE: the plate is too faint in the scan to trace. `./fig sample 10` finds no ink in any column. It does not find even the horizontal axis; the only runs it reports (x=240, 380, 460) are isolated specks. In `grid.png` and a full zoom, only a pale grey horizontal axis shows (y ≈ 116, x ≈ 25–460). There is also a wide, blurred diagonal band, with no edges, rising from lower left (≈ 60,25) through about (240,116) toward the upper right (≈ 420,265), and a vague smudge near the top right co'
+  ch9-figure-19:
+    entry: ch9
+    status: crop
+    jobs: 1
+    last_try:
+      date: '2026-12-30'
+      worker: porism-worker 2026.12.29.1947+g5046cae
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 1
+      cost_usd: 0.14
+    not_redrawable: true
+    note: "NOT REDRAWABLE: the plate is too faint in the scan to trace; no line, curve or label survives.\n\n- `./fig sample 10` finds ink in only 8 of 49 columns, and each time it is one isolated speck\n  (for example x=240 at y=147 and 25, x=350–390 at y≈150–165, x=410 at y=66). None of these\n  specks lines up with another into an axis or a curve.\n- `grid.png` and the full zoom show only a pale grey blur. It may be the ghost of the two\n  logarithmic branches and the axis, but it is below the ink threshold a"
+  ch9-figure-20:
+    entry: ch9
+    status: crop
+    jobs: 1
+    last_try:
+      date: '2026-12-30'
+      worker: porism-worker 2026.12.29.1947+g5046cae
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 1
+      cost_usd: 0.15
+    not_redrawable: true
+    note: "NOT REDRAWABLE: the plate is too faint in the scan. Almost none of the drawing survives, so the curves cannot be traced and would have to be made up from the formula.\n\nWhat the crop shows (500 x 321 units, sampled every 5 units, zoomed over the whole figure):\n\n- Three short dark pieces on one row, y ≈ 154: x 235–245, x 255–277 and x 370–397. These are probably bits of the horizontal axis. They give its height and nothing more: no ends, and no axis of y.\n- Scattered specks: a row of short slanted"

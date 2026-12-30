@@ -1,0 +1,8 @@
+NOT REDRAWABLE: the scanned plate is too faint to trace or read. Only blurred grey ghosts of the lines are left and none of the lettering can be read, so a redraw would be a reconstruction from the text, not a tracing of the figure.
+
+What I measured:
+- `./fig sample 10` finds almost no ink at the grey-210 threshold. Across the 1000 x 450 figure it picks up only about twenty isolated specks of a unit or two: scan noise and stray fragments, none of them a line. The overlay in `./fig build` uses the same threshold, so it could not check a redraw against the scan at all.
+- In the enlarged views (`zoom/left.png`, `zoom/right.png`) you can just make out where some lines are by eye, but not well enough to measure. There is a horizontal axis near y = 200. There are vertical lines near x = 35, 250, 690 and 910; the one near 690 is the clearest. Steep branches of the tangent curve rise between them, and near (140-200, 200-280) there is what may be the small square o 1 ω 1. None of these can be placed to within a line's width, and the slanted line m o m and the point h cannot be found.
+- The text names the labels o, 1, ω, h, m o m, n o n, n π n and n 2π n. In the scan the lettering is only scattered marks (for example near the top left at x 100-210, y 400-430), and no character can be made out.
+
+Possible next steps: get a better scan of page 343 (pdf page 375) and crop it again, or set the figure up again with a much higher `--ink` threshold to see whether the ghost lines become measurable. With the current crop, any diagram would rest on the text and on the shape of y = tan x, not on the printed figure.

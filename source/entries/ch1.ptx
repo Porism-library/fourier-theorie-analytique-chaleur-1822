@@ -1911,7 +1911,8 @@
             <figure xml:id="ch1-figure-1">
                 <!-- Original: Fig. 1, Plate I (PDF 673), at the end of the volume -->
                 <caption/>
-                <image source="ch1-figure-1" width="30%">
+                <image width="30%">
+                    <!-- Redrawn in PreFigure from the scan's crop, assets/ch1-figure-1.pdf, which stays beside it. -->
                     <description>
                         <p>
                             A vertical segment with four points marked on it, from the bottom up <m>A</m>, <m>A'</m>, <m>B'</m>, <m>B</m>.
@@ -1922,6 +1923,54 @@
                             of the horizontal lines (the temperatures) decrease uniformly from <m>A</m> to <m>B</m>.
                         </p>
                     </description>
+                    <prefigure xmlns="https://prefigure.org" label="ch1-figure-1-diagram">
+                        <diagram dimensions="(533,492)" margins="(0,0,0,0)">
+                          <coordinates bbox="(0,0,533,492)">
+                            <definition>A=(130,70)</definition>
+                            <definition>Ap=(130,153)</definition>
+                            <definition>Bp=(130,287)</definition>
+                            <definition>B=(130,392.5)</definition>
+                            <definition>alpha=(405,70)</definition>
+                            <definition>beta=(294,392.5)</definition>
+                            <definition>slope=(294-405)/(392.5-70)</definition>
+                            <definition>Apr=(405+slope*(153-70),153)</definition>
+                            <definition>Bpr=(405+slope*(287-70),287)</definition>
+
+                            <line at="AB" endpoints="(A,B)" thickness="3.5"/>
+                            <line at="A-alpha" endpoints="(A,alpha)" thickness="3"/>
+                            <line at="Ap-line" endpoints="(Ap,Apr)" thickness="3"/>
+                            <line at="Bp-line" endpoints="(Bp,Bpr)" thickness="3"/>
+                            <line at="B-beta" endpoints="(B,beta)" thickness="3"/>
+                            <line at="alpha-beta" endpoints="(alpha,beta)" thickness="3"/>
+
+                            <label at="lab-A" anchor="(127,55)" alignment="c"><m>A</m></label>
+                            <label at="lab-Ap" anchor="(117,166)" alignment="c"><m>A'</m></label>
+                            <label at="lab-Bp" anchor="(117,298)" alignment="c"><m>B'</m></label>
+                            <label at="lab-B" anchor="(130,404)" alignment="c"><m>B</m></label>
+                            <label at="lab-alpha" anchor="(420,58)" alignment="c"><m>\alpha</m></label>
+                            <label at="lab-beta" anchor="(305,410)" alignment="c"><m>\beta</m></label>
+                            <label at="lab-fig" anchor="(118,450)" alignment="c">Fig. 1.</label>
+                          </coordinates>
+                          <annotations>
+                            <annotation ref="figure" text="Figure 1. A vertical segment A B, the distance between the two planes, with A at the bottom, A prime and B prime between. Perpendicular ordinates run right from A, A prime, B prime and B, their ends joined by the straight line alpha beta. Four parts, the caption first.">
+                              <annotation ref="caption" text="The caption printed above the figure: Fig. 1."><annotation ref="lab-fig"/></annotation>
+                              <annotation ref="AB" text="The vertical segment A B, the distance between the plane A at the bottom and the plane B at the top. From the bottom up it carries A, A prime, B prime, B.">
+                                <annotation ref="A-pt" text="A, the bottom end of A B, the plane A."><annotation ref="lab-A"/></annotation>
+                                <annotation ref="Ap-pt" text="A prime, an intermediate section, above A."><annotation ref="lab-Ap"/></annotation>
+                                <annotation ref="Bp-pt" text="B prime, another intermediate section, above A prime."><annotation ref="lab-Bp"/></annotation>
+                                <annotation ref="B-pt" text="B, the top end of A B, the plane B."><annotation ref="lab-B"/></annotation>
+                              </annotation>
+                              <annotation ref="ordinates" text="The four ordinates, horizontal, perpendicular to A B, representing the temperatures. They grow shorter from the bottom up, their right ends on one straight line.">
+                                <annotation ref="A-alpha" text="The ordinate A alpha, from A, the longest, representing the temperature a."><annotation ref="lab-alpha"/></annotation>
+                                <annotation ref="Ap-line" text="The ordinate from A prime, ending on the line alpha beta."/>
+                                <annotation ref="Bp-line" text="The ordinate from B prime, shorter, ending on the line alpha beta."/>
+                                <annotation ref="B-beta" text="The ordinate B beta, from B, the shortest, representing the temperature b."><annotation ref="lab-beta"/></annotation>
+                              </annotation>
+                              <annotation ref="alpha-beta" text="The straight line alpha beta, slanting up and to the left from alpha to beta, joining the ends of all four ordinates."/>
+                            </annotation>
+                          </annotations>
+                        </diagram>
+                    </prefigure>
                 </image>
             </figure>
             <p>

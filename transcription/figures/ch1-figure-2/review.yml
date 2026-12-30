@@ -1,0 +1,21 @@
+figure: ch1-figure-2
+findings:
+  - kind: missing
+    severity: must-fix
+    where: "right drawing, just left of the uneven slanting side, a short horizontal stroke at y = 217 from about x = 526 to x = 555, below the vertical piece of the slant at x = 556, y = 230 to 257"
+    scan_shows: "A faint but distinct short horizontal stroke, as dark as the slant itself, running left from the foot of the vertical piece of the right drawing's slanting side (zoom 505 190 80 90). With the vertical piece it forms a small step or hook shape."
+    redraw_shows: "Nothing there. The slant polygon goes from (556,230) straight on to (568,170), and no stroke runs left at y = 217."
+    confidence: low
+  - kind: annotation
+    severity: must-fix
+    where: "annotation of side-2 (right drawing, left side)"
+    scan_shows: "The left side of the second solid is drawn only from the section L' (y = 132) up to the upper base (y = 362). It does not reach the lower base, so its length is e' minus epsilon, not e'."
+    redraw_shows: "The annotation says the side runs 'from the section L prime up to the upper base' and also that 'its height is the distance e prime between the bases'. The two statements contradict each other, and the second is wrong for the line as drawn. The distance e' is the gap between base-a2 and base-b2, not the length of this segment."
+    confidence: medium
+  - kind: annotation
+    severity: minor
+    where: "annotation stop 'height-eps' (epsilon) in the first group"
+    scan_shows: "Epsilon is only a label at the left of the stretch between the lower base and L. No drawn mark measures the height."
+    redraw_shows: "The annotation refers to an element 'height-eps' that the diagram does not define. The stop is read aloud with its label, but nothing is highlighted for it. Either drop the ref and attach the text to lab-eps, or add an element for it."
+    confidence: medium
+summary: "The geometry, the crossings and the labels (L, L', n, n', p, p', a, a', b, epsilon, Fig. 2.) match the faded scan closely, including L running past the slant in the left drawing and both left sides stopping at L. Open points: one faint short horizontal stroke beside the right drawing's slant is not drawn (doubtful, may be a blemish), and the side-2 annotation wrongly equates the drawn side with the distance e'."

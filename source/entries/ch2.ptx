@@ -1231,7 +1231,8 @@
             <figure xml:id="ch2-figure-4">
                 <!-- Original: Fig. 4, Plate I (PDF 673), at the end of the volume -->
                 <caption/>
-                <image source="ch2-figure-4" width="40%">
+                <image width="40%">
+                    <!-- Redrawn in PreFigure from the scan's crop, assets/ch2-figure-4.pdf, which stays beside it. -->
                     <description>
                         <p>
                             A long horizontal line, the trace of the plane <m>M</m>, lettered <m>M</m> at its right end.
@@ -1241,6 +1242,42 @@
                             faint, and only the letter <m>M</m> can be read.
                         </p>
                     </description>
+                    <prefigure xmlns="https://prefigure.org" label="ch2-figure-4-diagram">
+                        <diagram dimensions="(679,258)" margins="(0,0,0,0)">
+                          <coordinates bbox="(0,0,679,258)">
+                            <definition>m=(271,31.9)</definition>
+                            <definition>mp=(412.5,32.5)</definition>
+                            <definition>h=(341.8,32.2)</definition>
+                            <definition>mu=(341.8,176)</definition>
+                            <label at="lab-fig" anchor="(152,213)" alignment="c"><m>\Large\textit{Fig. 4.}</m></label>
+                            <line at="plane" endpoints="((89.8,108),(604,112.2))" thickness="1.5"/>
+                            <label at="lab-M" anchor="(631,115)" alignment="c"><m>\mathrm{M}</m></label>
+                            <point at="mu" p="mu" size="2.5" fill="black"/>
+                            <line at="mm" endpoints="(m,mp)" thickness="1.5"/>
+                            <point at="m" p="m" size="2.5" fill="black"/>
+                            <point at="mprime" p="mp" size="2.5" fill="black"/>
+                            <group at="perp">
+                              <line at="perp-h" endpoints="(h,(341.8,49))" thickness="1.5"/>
+                              <line at="perp-foot" endpoints="((341.8,107.4),(341.8,113))" thickness="1.5"/>
+                            </group>
+                          </coordinates>
+                          <annotations>
+                            <annotation ref="figure" text="Figure 4 : la trace du plan M, un point mu au-dessus, et au-dessous deux points m et m prime joints par un segment dont le milieu h est sous mu. Quatre parties.">
+                              <annotation ref="lab-fig"/>
+                              <annotation ref="plane" text="Le plan M, perpendiculaire à l'axe des z, vu de profil : une longue ligne horizontale, marquée M à son extrémité droite."><annotation ref="lab-M"/></annotation>
+                              <annotation ref="mu" text="Le point mu, au-dessus du plan M, à l'aplomb du milieu h de m m prime. Il n'est pas lettré sur la planche."/>
+                              <annotation ref="mm" text="Le segment m m prime, au-dessous du plan M, parallèle au plan tel que dessiné. Ses extrémités ne sont pas lettrées sur la planche.">
+                                <annotation ref="m" text="Le point m, extrémité gauche du segment, au-dessous du plan."/>
+                                <annotation ref="mprime" text="Le point m prime, extrémité droite du segment, au-dessous du plan."/>
+                              </annotation>
+                              <annotation ref="perp" text="La perpendiculaire abaissée de mu sur le plan M, indiquée par deux courts traits verticaux à l'aplomb de mu.">
+                                <annotation ref="perp-foot" text="Un petit trait qui coupe la ligne du plan M : le pied de la perpendiculaire abaissée de mu sur le plan."/>
+                                <annotation ref="perp-h" text="Un court trait vertical au milieu h de m m prime, où la perpendiculaire rencontre le segment. Le point h n'est pas lettré."/>
+                              </annotation>
+                            </annotation>
+                          </annotations>
+                        </diagram>
+                    </prefigure>
                 </image>
             </figure>
             <p>

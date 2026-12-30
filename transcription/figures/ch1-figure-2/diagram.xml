@@ -1,0 +1,72 @@
+<diagram dimensions="(642,400)" margins="(0,0,0,0)">
+  <coordinates bbox="(0,0,642,400)">
+    <definition>A1=(49,44.5)</definition>
+    <definition>A2=(238,44.5)</definition>
+    <definition>B1=(48,290)</definition>
+    <definition>B2=(144,290)</definition>
+    <definition>N=(80.5,106)</definition>
+    <definition>N2=(113,156.5)</definition>
+    <definition>C1=(368,46)</definition>
+    <definition>C2=(598,46)</definition>
+    <definition>D1=(365,361.5)</definition>
+    <definition>D2=(536,361.5)</definition>
+    <definition>P=(428.5,104.5)</definition>
+    <definition>P2=(464,163.5)</definition>
+
+    <label at="lab-fig" anchor="(86,352)" alignment="c">Fig. 2.</label>
+
+    <group at="first">
+      <line at="base-a" endpoints="(A1,A2)" thickness="2.5"/>
+      <line at="side-1" endpoints="((46.5,149),(46.5,288))" thickness="2.5"/>
+      <line at="base-b" endpoints="(B1,B2)" thickness="2.5"/>
+      <line at="slant-1" endpoints="(B2,A2)" thickness="2.5"/>
+      <line at="L" endpoints="((49,131.2),(312,131.2))" thickness="2.5"/>
+      <point at="n" p="N" size="2.5" fill="black"/>
+      <point at="n-prime" p="N2" size="2.5" fill="black"/>
+      <label at="lab-a" anchor="(143,33)" alignment="c"><m>a</m></label>
+      <label at="lab-b" anchor="(92,301)" alignment="c"><m>b</m></label>
+      <label at="lab-eps" anchor="(36,80)" alignment="c"><m>\varepsilon</m></label>
+      <label at="lab-L" anchor="(30,131)" alignment="c"><m>L</m></label>
+      <label at="lab-n" anchor="N" alignment="ne" offset="(1,0)"><m>n</m></label>
+      <label at="lab-n-prime" anchor="N2" alignment="se" offset="(1,0)"><m>n'</m></label>
+    </group>
+
+    <group at="second">
+      <line at="base-a2" endpoints="(C1,C2)" thickness="2.5"/>
+      <line at="side-2" endpoints="((365,130),D1)" thickness="2.5"/>
+      <line at="base-b2" endpoints="(D1,D2)" thickness="2.5"/>
+      <polygon at="slant-2" points="(D2,(556,258),(556,230),(568,170),(580,120),C2)" stroke="black" thickness="2.5"/>
+      <line at="L2" endpoints="((368,132.5),(580,132.5))" thickness="2.5"/>
+      <point at="p" p="P" size="2.5" fill="black"/>
+      <point at="p-prime" p="P2" size="2.5" fill="black"/>
+      <label at="lab-a2" anchor="(476,35)" alignment="c"><m>a'</m></label>
+      <label at="lab-L2" anchor="(350,140)" alignment="c"><m>L'</m></label>
+      <label at="lab-p" anchor="P" alignment="ne" offset="(8,-1)"><m>p</m></label>
+      <label at="lab-p-prime" anchor="P2" alignment="se" offset="(2,0)"><m>p'</m></label>
+    </group>
+  </coordinates>
+  <annotations>
+    <annotation ref="figure" text="Figure 2: two solids, each shown in section between a lower base and an upper base, with a horizontal section at the same height in each and two very close points, one below it and one above it. Two parts, one for each solid.">
+      <annotation ref="lab-fig"/>
+      <annotation ref="first" text="The first solid, on the left: lower base a, upper base b, distance e between them (e not lettered in the figure).">
+        <annotation ref="base-a" text="The lower base, at temperature a."><annotation ref="lab-a"/></annotation>
+        <annotation ref="base-b" text="The upper base, at temperature b, shorter as drawn."><annotation ref="lab-b"/></annotation>
+        <annotation ref="side-1" text="The vertical left side, drawn only from above the section L up to the upper base as printed."/>
+        <annotation ref="slant-1" text="A slanting line from the right end of the upper base down to the right end of the lower base."/>
+        <annotation ref="L" text="The intermediate section L, a horizontal line above the lower base, crossing the slanting line and running on past it."><annotation ref="lab-L"/></annotation>
+        <annotation ref="height-eps" text="Epsilon, the height of L above the lower base, marked at the left in the undrawn stretch between the lower base and L."><annotation ref="lab-eps"/></annotation>
+        <annotation ref="n" text="The point n, just below the section L."><annotation ref="lab-n"/></annotation>
+        <annotation ref="n-prime" text="The point n prime, just above the section L."><annotation ref="lab-n-prime"/></annotation>
+      </annotation>
+      <annotation ref="second" text="The second solid, on the right, taller: lower base a prime, upper base b prime, distance e prime between them.">
+        <annotation ref="base-a2" text="The lower base, at temperature a prime."><annotation ref="lab-a2"/></annotation>
+        <annotation ref="base-b2" text="The upper base, at temperature b prime (not lettered in the figure)."/>
+        <annotation ref="side-2" text="The vertical left side, from the section L prime up to the upper base as printed; its height is the distance e prime between the bases (not lettered in the figure)."/>
+        <annotation ref="slant-2" text="A slanting line, slightly uneven as drawn, from the right end of the upper base down to the right end of the lower base."/>
+        <annotation ref="L2" text="The section L prime, a horizontal line at the same height epsilon above its lower base as L."><annotation ref="lab-L2"/></annotation>
+        <annotation ref="p" text="The point p, just below the section L prime."><annotation ref="lab-p"/></annotation>
+        <annotation ref="p-prime" text="The point p prime, just above the section L prime."><annotation ref="lab-p-prime"/></annotation>
+      </annotation>
+    </annotation>
+  </annotations>
+</diagram>
