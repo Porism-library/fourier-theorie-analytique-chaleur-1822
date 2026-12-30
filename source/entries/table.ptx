@@ -573,7 +573,7 @@
                 fonction <m>-K\omega.\frac{dv}{dz}</m> exprime la quantité de chaleur qui traverse,
                 pendant l'instant <m>dt</m>, une aire infiniment petite <m>\omega</m>, perpendiculaire
                 à l'axe des <m>z</m>, au point dont les coordonnées sont <m>x</m>, <m>y</m>, <m>z</m>,
-                et dont la température est o<fn xml:id="table-reading-1">The original prints <q>o</q>, perhaps a misprint for <m>v</m>. The temperature at the point <m>x, y, z</m> after the time <m>t</m> is <m>v = f(x, y, z, t)</m>, named two lines above. <url href="https://github.com/Porism-library/fourier-theorie-analytique-chaleur-1822/issues/18" visual="the question on GitHub">See the question on GitHub</url></fn> après le temps écoulé <m>t</m>.
+                et dont la température est <m>v</m><fn xml:id="table-corrected-16">The original prints <q>o</q>, an apparent misprint. The temperature at the point <m>x, y, z</m> after the time <m>t</m> is <m>v = f(x, y, z, t)</m>, named two lines above.</fn> après le temps écoulé <m>t</m>.
             </p>
 
             <!-- page 612 (PDF 644) -->

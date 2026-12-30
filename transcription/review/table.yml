@@ -74,7 +74,8 @@ decisions:
     where: "Ch. II, section VI, p. 131, last line"
     reviewers: [claude]
     severity: meaning
-    verdict: question
+    verdict: misprint
+    settled: "Corrected and marked with a note, from the list of open questions. A second reviewer agreed on this correction."
     source: page
     printed: 'dont la température est o'
     corrected: 'dont la température est <m>v</m>'
@@ -169,7 +170,9 @@ decisions:
     where: "Ch. IV, section I, first group heading 'ARTICLE I.'"
     reviewers: [claude]
     severity: minor
-    verdict: question
+    verdict: rejected
+    cause: settled
+    settled: "Left as printed, with its comment: the page is clear and no single correction is certain."
     note: "The page clearly prints 'ARTICLE I.', but chapter IV begins with article 238 (p. 266). The group should probably read 'Art. 238, 239, 240, 241', since the next group begins with 242. No single correction is certain, so the text keeps the printed heading, unlinked, with its comment. The archive's full-size photograph (zoom p652-article) confirms 'ARTICLE I.' clearly. The I has the same shape as the book's figure 1 in 'ART. 179, 180, 181.' (zoom p647-art-179), so it is transcribed 'Article 1.'. The photograph settles what is printed, but not which articles the author meant. A person should decide whether to note it."
   - pdf_page: 652
     where: "Ch. IV, section I, second group heading"
