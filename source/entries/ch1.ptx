@@ -316,7 +316,7 @@
                 milieu donné, ou passe du milieu dans le solide. Cette dernière
                 propriété est modifiée par l'état plus ou moins poli de
                 <!-- page 9 (PDF 41) -->
-                la superficie<fn xml:id="ch1-corrected-1">The original prints <q>surperficie</q>, an apparent typo.</fn>; elle varie aussi selon le milieu dans lequel le
+                la superficie<fn xml:id="ch1-corrected-1">The original prints <q>surperficie</q>, an apparent typo for <q>superficie</q>.</fn>; elle varie aussi selon le milieu dans lequel le
                 corps est plongé; mais la conducibilité propre ne peut
                 changer qu'avec la nature du solide.
             </p>
@@ -1157,7 +1157,7 @@
         <subsection xml:id="ch1-art-43">
             <title/>
             <p>
-                Les rayons qui tendent à sortir des corps échauffés sont<fn xml:id="ch1-corrected-2">The original prints <q>échauffés sons</q>, an apparent typo.</fn>
+                Les rayons qui tendent à sortir des corps échauffés sont<fn xml:id="ch1-corrected-2">The original prints <q>échauffés sons</q>, an apparent typo for <q>échauffés sont</q>.</fn>
                 arrêtés vers la surface par une force qui en réfléchit une
                 partie dans l'intérieur de la masse. La cause qui empêche
                 les rayons incidents de traverser la superficie, et qui divise
@@ -1564,7 +1564,7 @@
                 sur les surfaces, elle ne s'oppose point au changement de
                 figure, mais seulement à celui du volume occupé.
                 L'emploi
-                du<fn xml:id="ch1-corrected-3">The original prints <q>L'emplo</q>, an apparent typo.</fn> calcul ferait mieux connaître comment la force répulsive
+                du<fn xml:id="ch1-corrected-3">The original prints <q>L'emplo</q>, an apparent typo for <q>L'emploi</q>.</fn> calcul ferait mieux connaître comment la force répulsive
                 de la chaleur, opposée à l'attraction des molécules ou à la
                 compression extérieure, concourt à la composition des corps
                 solides ou liquides, formés d'un ou plusieurs principes, et
@@ -1789,7 +1789,7 @@
                 <m>\delta'</m>, etc. qu'à la fin du deuxième instant elles soient <m>\alpha''</m>, <m>\beta''</m>,
                 <m>\gamma''</m>, <m>\delta''</m>, etc. ainsi de suite. On peut facilement conclure des
                 propositions énoncées, que si les températures initiales des
-                mêmes points avaient été <m>g\alpha</m>, <m>g\beta</m>, <m>g\gamma</m>, <m>g\delta</m>, etc. (<m>g</m><fn xml:id="ch1-corrected-4">The original prints <m>d\delta</m>, an apparent misprint. The other three temperatures are multiplied by <m>g</m>.</fn> étant un
+                mêmes points avaient été <m>g\alpha</m>, <m>g\beta</m>, <m>g\gamma</m>, <m>g\delta</m>, etc. (<m>g</m><fn xml:id="ch1-corrected-4">The original prints <m>d\delta</m>, an apparent misprint for <m>g\delta</m>. The other three temperatures are multiplied by <m>g</m>.</fn> étant un
                 nombre quelconque), elles seraient devenues, en vertu de
                 l'action des différents points à la fin du premier instant, <m>g\alpha'</m>,
                 <m>g\beta'</m>; <m>g\gamma'</m>, <m>g\delta'</m>, etc., à la fin du second instant <m>g\alpha''</m>, <m>g\beta''</m>, <m>g\gamma''</m>,
@@ -1900,7 +1900,7 @@
                 températures constantes <m>a</m> et <m>b</m> par les ordonnées <m>A\alpha</m> et <m>B\beta</m>,
                 (<em>Voy. fig.</em> <xref ref="ch1-figure-1" text="custom">1</xref>), élevées perpendiculairement sur la distance <m>AB</m>
                 des deux plans, les températures fixes des couches intermédiaires
-                seront représentées par les ordonnées de la droite <m>\alpha\beta</m><fn xml:id="ch1-corrected-5">The original prints <m>AB</m>, an apparent misprint. It is the line that joins the ends <m>\alpha</m> and <m>\beta</m> of the ordinates.</fn>,
+                seront représentées par les ordonnées de la droite <m>\alpha\beta</m><fn xml:id="ch1-corrected-5">The original prints <m>AB</m>, an apparent misprint for <m>\alpha\beta</m>. It is the line that joins the ends <m>\alpha</m> and <m>\beta</m> of the ordinates.</fn>,
                 qui joint les extrémités <m>\alpha</m> et <m>\beta</m>; ainsi, en désignant par <m>z</m> la
                 hauteur d'une section intermédiaire ou la distance perpendiculaire
                 au plan <m>A</m>, par <m>e</m> la hauteur totale ou la distance <m>AB</m>,
@@ -2017,7 +2017,7 @@
                 <m>n</m> sur celle du point <m>n'</m> a aussi pour expression <m>\frac{b-a}{e}\,(z - z')</m>.
                 Il suit de là que la quantité de chaleur envoyée par le point
                 <m>m</m> au point <m>m'</m> sera la même que la quantité de chaleur envoyée
-                par<fn xml:id="ch1-corrected-6">The original prints <q>envoyé</q>, an apparent typo.</fn> le point <m>n</m> au point <m>n'</m>, car tous les éléments qui
+                par<fn xml:id="ch1-corrected-6">The original prints <q>envoyé</q>, an apparent typo for <q>envoyée</q>.</fn> le point <m>n</m> au point <m>n'</m>, car tous les éléments qui
                 concourent à déterminer cette quantité de chaleur transmise
                 sont les mêmes.
             </p>
@@ -2250,7 +2250,7 @@
                 En substituant <m>v</m>, et ensuite <m>v'</m> dans l'équation qui convient
                 au premier solide, et retranchant on trouve <m>v - v' = \left(\frac{b-a}{e}\right)
                 (z - z')</m>, on a aussi, au moyen de la seconde équation,
-                <m>u - u' = \left(\frac{b'-a'}{e'}\right)(z - z')</m><fn xml:id="ch1-corrected-7">The original prints <m>\frac{b-a}{e}</m>, an apparent misprint. These are the quantities of the second solid.</fn>, donc le rapport des deux actions
+                <m>u - u' = \left(\frac{b'-a'}{e'}\right)(z - z')</m><fn xml:id="ch1-corrected-7">The original prints <m>\frac{b-a}{e}</m>, an apparent misprint for <m>\frac{b'-a'}{e'}</m>. These are the quantities of the second solid.</fn>, donc le rapport des deux actions
                 dont il s'agit est celui de <m>\frac{a-b}{e}</m> à <m>\frac{a'-b'}{e'}</m>.
             </p>
             <p>
@@ -2538,7 +2538,7 @@
             </p>
             <p>
                 Ce même flux de chaleur <m>h\,(\beta - b)</m> est égal à celui qui
-                traverse le prisme et dont la valeur est <m>K\,\frac{(a - \beta)}{e}</m><fn xml:id="ch1-corrected-8">The original prints <m>K\,(a - \beta)</m>, an apparent misprint. The equation that follows has the divisor <m>e</m>.</fn>, on a donc
+                traverse le prisme et dont la valeur est <m>K\,\frac{(a - \beta)}{e}</m><fn xml:id="ch1-corrected-8">The original prints <m>K\,(a - \beta)</m>, an apparent misprint for <m>K\,\frac{(a - \beta)}{e}</m>. The equation that follows has the divisor <m>e</m>.</fn>, on a donc
                 l'équation <m>h\,(\beta - b) = K.\frac{a-\beta}{e}</m>, qui donne la valeur de <m>\beta</m>.
             </p>
         </subsection>
@@ -3153,7 +3153,7 @@
                 En supposant qu'il y ait, outre le premier foyer <m>\sigma</m>, une
                 seconde surface échauffée <m>\pi</m> dont la température constante
                 soit <m>\beta</m>, et la conducibilité extérieure <m>j</m>, on trouvera, en
-                conservant toutes les autres dénominations, l'équation suivante<nbsp/>:<fn xml:id="ch1-corrected-9">The original prints <m>k</m> in the last term of the denominator, an apparent misprint. The numerator has <m>h</m>.</fn>
+                conservant toutes les autres dénominations, l'équation suivante<nbsp/>:<fn xml:id="ch1-corrected-9">The original prints <m>k</m> in the last term of the denominator, an apparent misprint for <m>h</m>. The numerator has <m>h</m>.</fn>
                 <!-- In the numerator the letter after β is printed as an ω, without the bar of the π of the -->
                 <!-- text and of the denominator (PDF 107, zoomed at 600 dpi): transcribed as it shows.     -->
                 <md>
@@ -3366,8 +3366,8 @@
                 La quantité de chaleur qui pénètre la surface inférieure
                 d'une tranche correspondante à l'indice quelconque <m>i</m> est
                 <m>H\,S\,(n_{i-1} - m_i)</m>, celle qui traverse cette tranche est
-                <m>\frac{KS}{e}\,(m_i - n_i)</m><fn xml:id="ch1-corrected-10">The original prints <m>n_i - n_{i+1}</m>, an apparent misprint. These are the temperatures of the two surfaces of the layer.</fn>, et la quantité qui en sort par la surface supérieure
-                est <m>H\,S\,(n_i - m_{i+1})</m><fn xml:id="ch1-corrected-11">The original prints <m>n_{i+1}</m>, an apparent misprint. The heat passes from the upper surface of one layer to the lower surface of the next.</fn>. Ces trois quantités, et toutes
+                <m>\frac{KS}{e}\,(m_i - n_i)</m><fn xml:id="ch1-corrected-10">The original prints <m>n_i - n_{i+1}</m>, an apparent misprint for <m>m_i - n_i</m>. These are the temperatures of the two surfaces of the layer.</fn>, et la quantité qui en sort par la surface supérieure
+                est <m>H\,S\,(n_i - m_{i+1})</m><fn xml:id="ch1-corrected-11">The original prints <m>n_{i+1}</m>, an apparent misprint for <m>m_{i+1}</m>. The heat passes from the upper surface of one layer to the lower surface of the next.</fn>. Ces trois quantités, et toutes
                 celles qui se rapportent aux autres tranches, sont égales;
                 on pourra donc former les équations en comparant toutes
                 les quantités dont il s'agit à la première d'entre elles, qui
@@ -3396,12 +3396,12 @@
                     <mrow>H.S\,(b - a)</mrow>
                 </md>
                 lorsque cette superficie envoie ses rayons à une surface fixe
-                entretenue à la température <m>a</m>. Cette<fn xml:id="ch1-corrected-12">The original prints <m>b</m>, an apparent misprint. The surface of the body has the temperature <m>b</m>; the fixed surface has <m>a</m>.</fn> dépense est
+                entretenue à la température <m>a</m>. Cette<fn xml:id="ch1-corrected-12">The original prints <m>b</m>, an apparent misprint for <m>a</m>. The surface of the body has the temperature <m>b</m>; the fixed surface has <m>a</m>.</fn> dépense est
                 <!-- UNREADABLE: PDF page 113, the end of this line fades at the right edge: "HS (b -" and a -->
                 <!-- trace of the next letter are visible; "m)" is supplied from the equation above.          -->
                 <m>H\,S\,(b - m)</m>
                 lorsque l'on place entre la superficie du corps <m>A</m> et la surface
-                fixe entretenue à la température <m>a</m> un<fn xml:id="ch1-corrected-13">The original prints <m>b</m>, an apparent misprint. The surface of the body has the temperature <m>b</m>; the fixed surface has <m>a</m>.</fn> nombre <m>j</m> de
+                fixe entretenue à la température <m>a</m> un<fn xml:id="ch1-corrected-13">The original prints <m>b</m>, an apparent misprint for <m>a</m>. The surface of the body has the temperature <m>b</m>; the fixed surface has <m>a</m>.</fn> nombre <m>j</m> de
                 tranches isolées; ainsi la quantité de chaleur que le foyer
                 doit fournir est beaucoup moindre dans la seconde hypothèse
                 que dans la première, et le rapport de ces deux quantités
@@ -3854,7 +3854,7 @@
                 et remplaçant les différentielles par <m>\xi</m>, <m>\eta</m>, <m>\zeta</m>, on aura, pour
                 exprimer la valeur de <m>w</m>, qui équivaut à <m>v + dv</m>, l'équation
                 linéaire <m>w = v' + \frac{dv'}{dx}\,\xi + \frac{dv'}{dy}\,\eta + \frac{dv'}{dz}\,\zeta</m>, les coëfficients
-                <m>v'</m>, <m>\frac{dv'}{dx}</m>, <m>\frac{dv'}{dy}</m>, <m>\frac{dv'}{dz}</m>, sont<fn xml:id="ch1-corrected-14">The original prints <m>\frac{dv'}{dz}</m> in the first place, an apparent misprint. These are the coefficients of the equation above.</fn> des fonctions de <m>x</m>, <m>y</m>, <m>z</m>, <m>t</m>, dans
+                <m>v'</m>, <m>\frac{dv'}{dx}</m>, <m>\frac{dv'}{dy}</m>, <m>\frac{dv'}{dz}</m>, sont<fn xml:id="ch1-corrected-14">The original prints <m>\frac{dv'}{dz}</m> in the first place, an apparent misprint for <m>\frac{dv'}{dx}</m>. These are the coefficients of the equation above.</fn> des fonctions de <m>x</m>, <m>y</m>, <m>z</m>, <m>t</m>, dans
                 <!-- page 93 (PDF 125) -->
                 lesquelles on a mis pour <m>x</m>, <m>y</m>, <m>z</m>, les valeurs données et constantes
                 <m>x'</m>, <m>y'</m>, <m>z'</m>, qui conviennent au point <m>m</m>.
@@ -3949,7 +3949,7 @@
             <title/>
             <p>
                 Supposons que les différents points d'une masse cubique
-                dont le côté est <m>\pi</m><fn xml:id="ch1-corrected-15">The original prints <m>\frac{1}{2}\pi</m>. The author's own list of errata corrects it.</fn>, aient actuellement des températures
+                dont le côté est <m>\pi</m><fn xml:id="ch1-corrected-15">The original prints <m>\frac{1}{2}\pi</m>. The author's own list of errata corrects it to <m>\pi</m>.</fn>, aient actuellement des températures
                 inégales représentées par l'équation <m>v = \cos.x.\cos.y.\cos.z</m>.
                 Les coordonnées <m>x</m>, <m>y</m>, <m>z</m>, sont mesurées sur trois axes rectangulaires
                 dont l'origine est au centre du cube, et qui sont

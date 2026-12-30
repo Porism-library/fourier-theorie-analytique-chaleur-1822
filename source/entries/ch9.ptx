@@ -101,7 +101,7 @@
                 les températures initiales des points compris entre <m>a</m> et <m>b</m> sont
                 inégales et représentées par les ordonnées d'une ligne quelconque,
                 que nous regarderons d'abord comme composée de
-                deux parties symétriques (voyez <xref ref="ch9-figure-16" text="custom">fig. 16</xref><fn xml:id="ch9-corrected-1">The original prints <q>fig. 15</q>. The author's own list of errata corrects it.</fn>); 2<degree/> qu'une partie de
+                deux parties symétriques (voyez <xref ref="ch9-figure-16" text="custom">fig. 16</xref><fn xml:id="ch9-corrected-1">The original prints <q>fig. 15</q>. The author's own list of errata corrects it to <q>fig. 16</q>.</fn>); 2<degree/> qu'une partie de
                 la chaleur se dissipe par la surface du solide, qui est un prisme
                 d'une très-petite épaisseur et d'une longueur infinie.
             </p>
@@ -158,13 +158,13 @@
                 de deux parties symétriques, en sorte que l'on a la condition
                 <m>Fx = F(-x)</m>. Soit
                 <m>\frac{K}{C.D} = k</m>, <m>\frac{H.L}{C.D.S} = h</m>; dans l'équation <m>\frac{dv}{dt} = k\frac{d^2v}{dx^2} - hv</m>,
-                on fera <m>v = e^{-ht}.u</m> et l'on aura <m>\frac{du}{dt} = k\frac{d^2u}{dx^2}</m><fn xml:id="ch9-corrected-2">The original prints <m>dz^2</m>, an apparent misprint.</fn>. On prendra
+                on fera <m>v = e^{-ht}.u</m> et l'on aura <m>\frac{du}{dt} = k\frac{d^2u}{dx^2}</m><fn xml:id="ch9-corrected-2">The original prints <m>dz^2</m>, an apparent misprint for <m>dx^2</m>.</fn>. On prendra
                 <!-- page 429 (PDF 461) -->
                 pour <m>u</m> la valeur particulière <m>a\cos.qx\,e^{-kq^2t}</m>; <m>a</m> et <m>q</m>
                 sont des constantes arbitraires. Soient <m>q_1, q_2, q_3, q_4\ldots</m> etc.
                 une suite de valeurs quelconques, et <m>a_1, a_2, a_3, a_4\ldots</m> etc.,
                 une suite de valeurs correspondantes du coëfficient <m>Q</m>, on
-                aura<fn xml:id="ch9-corrected-3">The original prints <m>q_3</m> in the second exponent, an apparent misprint.</fn>
+                aura<fn xml:id="ch9-corrected-3">The original prints <m>q_3</m> in the second exponent, an apparent misprint for <m>q_2</m>.</fn>
                 <md>
                     <mrow>u = a_1\cos.(q_1x)e^{-kq_1^2t} + a_2\cos.(q_2x)e^{-kq_2^2t} + a_3\cos.(q_3x)e^{-kq_3^2t} + \text{etc.}</mrow>
                 </md>
@@ -208,7 +208,7 @@
             </p>
             <p>
                 En développant le signe de l'intégrale, on écrira comme
-                il suit l'équation dont il faut déduire la valeur de <m>Q</m>:<fn xml:id="ch9-corrected-4">The original prints <m>q_2</m> in both terms, in the first two terms, an apparent misprint.</fn>
+                il suit l'équation dont il faut déduire la valeur de <m>Q</m>:<fn xml:id="ch9-corrected-4">The original prints <m>q_2</m> in both terms, in the first two terms, an apparent misprint for <m>q_1</m>.</fn>
                 <md>
                     <!-- The q of the first term seems to carry a 2 (q₂ where Q₁ stands); the q of the -->
                     <!-- second term shows no subscript, only a gap; the others read 3, 4, 5. Kept as seen. -->
@@ -223,7 +223,7 @@
                 <m>q_1, q_2, q_3, q_4\ldots</m> etc., ou ce qui est la même chose <m>dq, 2dq,
                 3dq, 4dq\ldots</m> etc. Soit <m>q_i</m> une valeur quelconque de la
                 variable <m>q</m>, et <m>q_j</m> une autre valeur qui est celle que l'on a
-                prise pour <m>r</m>; on aura <m>r = j.dq</m> et <m>q = i.dq</m><fn xml:id="ch9-corrected-5">The original prints <m>q'_j\,dq</m> and <m>q_i\,dq</m>. The author's own list of errata corrects it.</fn>. On considérera
+                prise pour <m>r</m>; on aura <m>r = j.dq</m> et <m>q = i.dq</m><fn xml:id="ch9-corrected-5">The original prints <m>q'_j\,dq</m> and <m>q_i\,dq</m>. The author's own list of errata corrects it to <m>j.dq</m> and <m>i.dq</m>.</fn>. On considérera
                 ensuite le nombre infini <m>n</m> comme exprimant combien l'unité
                 de longueur contient de fois l'élément <m>dq</m>, en sorte que
                 l'on aura <m>n = \frac{1}{dq}</m>. En procédant à l'intégration, on reconnaîtra
@@ -382,7 +382,7 @@
                 <!-- page 435 (PDF 467) -->
                 <m>y = e^{-x}</m>. On voit ici un second exemple d'une fonction
                 discontinue exprimée par une intégrale définie. Cette fonction
-                <m>\frac{2}{\pi}\int\frac{dq.\cos.qx}{1 + q^2}</m><fn xml:id="ch9-corrected-7">The original prints the integral without a factor, an apparent typo.</fn> équivaut à <m>e^{-x}</m> lorsque <m>x</m> est positive,
+                <m>\frac{2}{\pi}\int\frac{dq.\cos.qx}{1 + q^2}</m><fn xml:id="ch9-corrected-7">The original prints the integral without a factor, an apparent typo: <m>\frac{2}{\pi}</m> is missing.</fn> équivaut à <m>e^{-x}</m> lorsque <m>x</m> est positive,
                 mais elle est <m>e^{x}</m> lorsque <m>x</m> est négative.
             </p>
         </subsection>
@@ -400,7 +400,7 @@
                 d'une manière contraire; c'est-à-dire qu'en représentant
                 par <m>Fx</m> la température d'un point dont la distance au
                 milieu de la ligne est <m>x</m>, la température initiale du point
-                opposé pour lequel la distance est <m>-x</m>, a pour valeur <m>-Fx</m>.<fn xml:id="ch9-corrected-8">The original prints <m>Fx</m>, an apparent misprint. The author's list of errata asks for the minus sign.</fn>
+                opposé pour lequel la distance est <m>-x</m>, a pour valeur <m>-Fx</m>.<fn xml:id="ch9-corrected-8">The original prints <m>Fx</m>, an apparent misprint for <m>-Fx</m>. The author's list of errata asks for the minus sign.</fn>
                 Cette seconde question diffère très-peu de la précédente et
                 pourrait être résolue par une méthode semblable: mais
                 on peut aussi déduire la solution de l'analyse qui nous a
@@ -449,7 +449,7 @@
                 faisant ensuite <m>x = X</m>, ce qui doit rendre nulle la valeur de
                 <m>v</m>, on aura, pour déterminer la série des exposants <m>g</m>, la condition
                 <m>\sin.gX = 0</m>, ou <m>gX = i\pi</m>, <m>i</m> étant un nombre entier.
-                Donc<fn xml:id="ch9-corrected-10">The original prints <m>e^{-k^2\frac{\pi^2}{X^2}t}</m> in the second exponent, an apparent misprint. The equation on the next page has it.</fn>
+                Donc<fn xml:id="ch9-corrected-10">The original prints <m>e^{-k^2\frac{\pi^2}{X^2}t}</m> in the second exponent, an apparent misprint for <m>e^{-k\frac{\pi^2}{X^2}2^2t}</m>. The equation on the next page has it.</fn>
                 <md>
                     <!-- The second exponent prints k² (PDF 468, zoomed). -->
                     <mrow>u = a_1e^{-k\frac{\pi^2}{X^2}t}\sin.\left(x\frac{\pi}{X}\right) + a_2e^{-k\frac{\pi^2}{X^2}2^2t}\sin.\left(2x\frac{\pi}{X}\right) + \text{etc.}</mrow>
@@ -465,7 +465,7 @@
                     <mrow>fr = a_1\sin.r + a_2\sin.2r + a_3\sin.3r + a_4\sin.4r + \text{etc.}</mrow>
                 </md>
                 Or, on a trouvé précédemment <m>a_i = \frac{2}{\pi}\int dr\,fr.\sin.ir</m>, l'intégrale
-                étant prise de <m>r = 0</m> à <m>r = \pi</m>. Donc<fn xml:id="ch9-corrected-11">The original prints <m>\frac{X}{\pi}</m>, an apparent misprint.</fn>
+                étant prise de <m>r = 0</m> à <m>r = \pi</m>. Donc<fn xml:id="ch9-corrected-11">The original prints <m>\frac{X}{\pi}</m>, an apparent misprint for <m>\frac{\pi}{X}</m>.</fn>
                 <md>
                     <mrow>\frac{X}{2}a_i = \int dx\,Fx.\sin.\left(ix\frac{\pi}{X}\right).</mrow>
                 </md>
@@ -490,7 +490,7 @@
                 plus qu'à supposer la dimension <m>X</m> infinie. Soit <m>X = n\pi</m>,
                 <m>n</m> étant un nombre infini; soit aussi <m>q</m> une variable dont les
                 accroissements infiniment petits <m>dq</m> sont tous égaux; on
-                écrira <m>\frac{1}{dq}</m><fn xml:id="ch9-corrected-12">The original prints <m>\frac{qd}{1}</m>. The author's own list of errata corrects it.</fn> au lieu de <m>n</m>. Le terme général de la série qui entre
+                écrira <m>\frac{1}{dq}</m><fn xml:id="ch9-corrected-12">The original prints <m>\frac{qd}{1}</m>. The author's own list of errata corrects it to <m>\frac{1}{dq}</m>.</fn> au lieu de <m>n</m>. Le terme général de la série qui entre
                 dans l'équation <xref ref="ch9-eq-a-352" text="custom">(<m>a</m>)</xref> étant
                 <md>
                     <mrow>e^{-k\frac{\pi^2}{X^2}i^2t}\sin.\left(ix\frac{\pi}{X}\right)\int dx\,Fx\sin.\left(ix\frac{\pi}{X}\right).</mrow>
@@ -518,7 +518,7 @@
                 <md>
                     <mrow>\frac{\pi v}{2} = e^{-ht}\int_0^\infty dq\,e^{-kq^2t}\sin.qx\int_0^\infty d\alpha\,F\alpha\sin.q\alpha,</mrow>
                 </md>
-                ou<fn xml:id="ch9-corrected-13">The original prints <m>e^{-q^2t}</m>, an apparent misprint. The equation above has <m>k</m>.</fn>
+                ou<fn xml:id="ch9-corrected-13">The original prints <m>e^{-q^2t}</m>, an apparent misprint for <m>e^{-kq^2t}</m>. The equation above has <m>k</m>.</fn>
                 <md>
                     <mrow>\frac{\pi v}{2} = e^{-ht}\int_0^\infty d\alpha\,F\alpha\int_0^\infty dq\,e^{-kq^2t}\sin.qx\sin.q\alpha.</mrow>
                 </md>
@@ -540,7 +540,7 @@
                 manière que la ligne <m>FFFF</m> (<xref ref="ch9-figure-17" text="custom">fig. 17</xref>) qui représente cet état
                 initial soit formée de deux arcs égaux placés à droite et à
                 gauche du point fixe <m>o</m>, le mouvement variable de la chaleur
-                est exprimé par l'équation<fn xml:id="ch9-corrected-14">The original prints <m>da</m>, an apparent misprint.</fn>
+                est exprimé par l'équation<fn xml:id="ch9-corrected-14">The original prints <m>da</m>, an apparent misprint for <m>d\alpha</m>.</fn>
                 <md>
                     <!-- "da", with an italic a, then "Fα" (PDF 471, zoomed); the upper limits are faint, read as 1/0. -->
                     <mrow>\frac{\pi v}{2} = e^{-ht}\int_0^{\frac{1}{0}} d\alpha\,F\alpha\int_0^{\frac{1}{0}} dq\,e^{-kq^2t}\cos.qx\cos.q\alpha.</mrow>
@@ -620,7 +620,7 @@
                 </md>
                 <!-- page 441 (PDF 473) -->
                 <!-- The running head of this page misprints "CHAPITRE VII."; the page is faint. -->
-                On peut encore écrire<fn xml:id="ch9-corrected-15">The original prints <q>cos.</q> in the second integral, an apparent typo. The first integral has it, and the reason that follows shows it.</fn>
+                On peut encore écrire<fn xml:id="ch9-corrected-15">The original prints <q>cos.</q> in the second integral, an apparent typo for <q>sin.</q>. The first integral has it, and the reason that follows shows it.</fn>
                 <md>
                     <mrow>\int_{-\frac{1}{0}}^{+\frac{1}{0}} d\alpha\,\varphi\alpha\sin.q\alpha \quad\text{au lieu de}\quad \int_{-\frac{1}{0}}^{+\frac{1}{0}} d\alpha\,f\alpha\sin.q\alpha,</mrow>
                 </md>
@@ -681,7 +681,7 @@
                 <m>i</m> par <m>\frac{q}{dq}</m>. Si dans le terme général <m>\frac{1}{2i + 1}\sin.(2i + 1)\frac{x}{n}</m>
                 on met pour <m>i</m> et <m>n</m> leurs valeurs; ce terme deviendra
                 <m>\frac{dq}{2q}\sin.2qx</m>. Donc la somme de la série sera <m>\frac{1}{2}\int\frac{dq}{q}\sin.2qx</m>,
-                l'intégrale étant prise de <m>q = 0</m> à <m>q = \frac{1}{0}</m><fn xml:id="ch9-corrected-16">The original prints <m>-\frac{1}{0}</m>, an apparent misprint. The next step takes <m>r = 2qx</m> from 0 to infinity.</fn>; on a donc l'équation
+                l'intégrale étant prise de <m>q = 0</m> à <m>q = \frac{1}{0}</m><fn xml:id="ch9-corrected-16">The original prints <m>-\frac{1}{0}</m>, an apparent misprint for <m>\frac{1}{0}</m>. The next step takes <m>r = 2qx</m> from 0 to infinity.</fn>; on a donc l'équation
                 <m>\frac{1}{4}\pi = \frac{1}{2}\int\frac{dq}{q}\sin.2qx</m> qui a toujours lieu, quelle
                 que soit la valeur positive de <m>x</m>. Soit <m>2qx = r</m>, <m>r</m> étant une
                 nouvelle variable, on aura <m>\frac{dq}{q} = \frac{dr}{r}</m> et <m>\frac{1}{2}\pi = \int\frac{dr}{r}\sin.r</m>;
@@ -744,7 +744,7 @@
                 ces deux intégrales ont la même valeur, lorsque <m>x</m> est positive,
                 et ont des valeurs de signe contraire lorsque <m>x</m> est négative.
                 L'une est représentée par la ligne <m>eeee</m>, (<xref ref="ch9-figure-19" text="custom">fig. 19</xref>)
-                l'autre par la ligne <m>\varepsilon\varepsilon\varepsilon\varepsilon</m>, (<xref ref="ch9-figure-20" text="custom">fig. 20</xref><fn xml:id="ch9-corrected-17">The original prints <q>fig. 28</q>. The author's own list of errata corrects it.</fn>).
+                l'autre par la ligne <m>\varepsilon\varepsilon\varepsilon\varepsilon</m>, (<xref ref="ch9-figure-20" text="custom">fig. 20</xref><fn xml:id="ch9-corrected-17">The original prints <q>fig. 28</q>. The author's own list of errata corrects it to <q>fig. 20</q>.</fn>).
             </p>
             <figure xml:id="ch9-figure-19">
                 <!-- Original: Fig. 19, Plate II (PDF 675), at the end of the volume -->
@@ -904,13 +904,13 @@
                 on a donc les deux équations
                 <md>
                     <mrow>\pi fx = \int_0^\infty dq\sin.qx\int_{-\infty}^{+\infty} d\alpha\,f\alpha\sin.q\alpha</mrow>
-                </md><fn xml:id="ch9-corrected-18">The original prints <m>F\alpha</m> on the left, and <m>+\infty</m> as the lower limit, an apparent misprint. The equation in <m>fx</m> shows it.</fn>
+                </md><fn xml:id="ch9-corrected-18">The original prints <m>F\alpha</m> on the left, and <m>+\infty</m> as the lower limit, an apparent misprint for <m>Fx</m> and <m>-\infty</m>. The equation in <m>fx</m> shows it.</fn>
                 <md>
                     <mrow>\text{et}\quad \pi Fx = \int_0^\infty dq\cos.qx\int_{-\infty}^{+\infty} d\alpha\,F\alpha\cos.q\alpha.</mrow>
                 </md>
                 On a remarqué précédemment qu'une fonction quelconque
                 <m>\varphi x</m> se décompose toujours en deux autres, dont l'une, <m>Fx</m>
-                satisfait à la condition <m>Fx = F(-x)</m><fn xml:id="ch9-corrected-19">The original prints <m>fx</m>, an apparent misprint.</fn>, et dont l'autre <m>fx</m> satisfait
+                satisfait à la condition <m>Fx = F(-x)</m><fn xml:id="ch9-corrected-19">The original prints <m>fx</m>, an apparent misprint for <m>Fx</m>.</fn>, et dont l'autre <m>fx</m> satisfait
                 à la condition <m>fx = -f(-x)</m>. On a aussi les deux
                 équations
                 <md>
@@ -1030,7 +1030,7 @@
                 <md>
                     <mrow>u' = e^{-ht}u \quad\text{on a}\quad \frac{du}{dt} = k\frac{d^2u}{dx^2};</mrow>
                 </md>
-                la valeur de <m>u</m> ou <m>v - e^{-x\sqrt{\frac{HL}{K.S}}}</m> est celle de la différence<fn xml:id="ch9-corrected-21">The original prints <q>en</q>, an apparent typo.</fn>
+                la valeur de <m>u</m> ou <m>v - e^{-x\sqrt{\frac{HL}{K.S}}}</m> est celle de la différence<fn xml:id="ch9-corrected-21">The original prints <q>en</q>, an apparent typo for <q>est</q>.</fn>
                 entre la température actuelle et la température finale; cette
                 différence <m>u</m>, qui tend de plus en plus à s'évanouir, et dont
                 la dernière valeur est nulle équivaut d'abord à
@@ -1049,7 +1049,7 @@
                 le prisme, et qui ensuite s'évanouit, soit en se propageant à
                 l'infini, soit en se dissipant dans le milieu. Ainsi pour représenter
                 l'effet qui résulte de l'échauffement uniforme de
-                l'extrémité <m>A</m> d'une ligne infiniment prolongée, il faut concevoir<fn xml:id="ch9-corrected-22">The original prints <q>convoir</q>, an apparent typo.</fn>
+                l'extrémité <m>A</m> d'une ligne infiniment prolongée, il faut concevoir<fn xml:id="ch9-corrected-22">The original prints <q>convoir</q>, an apparent typo for <q>concevoir</q>.</fn>
                 1<degree/> que cette ligne est aussi prolongée à la gauche du
                 point <m>A</m>, et que chaque point situé à droite est présentement
                 affecté de la température initiale excédente; 2<degree/> que l'autre
@@ -1107,7 +1107,7 @@
                 </md>
                 <!-- page 454 (PDF 486) -->
                 On peut donc prendre en général pour valeur de <m>u</m> la somme
-                d'une infinité de valeurs semblables, et l'on aura<fn xml:id="ch9-corrected-23">The original prints no closing parenthesis in the third exponent, an apparent typo.</fn><fn xml:id="ch9-corrected-24">The original prints <m>a^1</m> in the first term, an apparent misprint.</fn>
+                d'une infinité de valeurs semblables, et l'on aura<fn xml:id="ch9-corrected-23">The original prints no closing parenthesis in the third exponent, an apparent typo.</fn><fn xml:id="ch9-corrected-24">The original prints <m>a^1</m> in the first term, an apparent misprint for <m>a_1</m>.</fn>
                 <md>
                     <mrow>u = \int dq\,e^{-q^2}\left(a_1e^{-n_1(x + 2q\sqrt{kt})} + a_2e^{-n_2(x + 2q\sqrt{kt})}\right.</mrow>
                     <mrow>\qquad\left. + a_3e^{-n_3(x + 2q\sqrt{kt})} + \text{etc.}\right)</mrow>
@@ -1203,7 +1203,7 @@
                     <mrow>\text{ou}\quad \frac{1}{\sqrt{\pi}}e^{x\sqrt{\frac{H.L}{KS}}}.e^{\frac{H.L}{C.D.S}.t}\int dr\,e^{-r^2},</mrow>
                 </md>
                 en désignant par <m>r</m> la quantité <m>q - \sqrt{\frac{HL}{C.D.S}}.t</m>. L'intégrale
-                <m>\int dr\,e^{-r^2}</m> doit être prise d'après l'hypothèse depuis<fn xml:id="ch9-corrected-26">The original prints <m>-\frac{1}{0}</m>, as in the first, in the second limit, an apparent misprint. The limits of <m>q</m> that follow need it.</fn>
+                <m>\int dr\,e^{-r^2}</m> doit être prise d'après l'hypothèse depuis<fn xml:id="ch9-corrected-26">The original prints <m>-\frac{1}{0}</m>, as in the first, in the second limit, an apparent misprint for <m>0</m>. The limits of <m>q</m> that follow need it.</fn>
                 <md>
                     <!-- The second limit prints "= −1/0" (PDF 489, zoomed). -->
                     <mrow>x + 2q\sqrt{\frac{Kt}{C.D}} = -\frac{1}{0} \text{ jusqu'à } x + 2q\sqrt{\frac{Kt}{C.D}} = 0,</mrow>
@@ -1236,7 +1236,7 @@
                     <mrow>u = e^{\frac{HL}{C.D.S}t}.e^{x\sqrt{\frac{HL}{KS}}}\psi\left(\sqrt{\frac{HL}{C.D.S}}t + \frac{x}{2\sqrt{\frac{Kt}{C.D}}}\right)</mrow>
                     <mrow>\qquad - e^{\frac{HL}{C.D.S}t}.e^{-x\sqrt{\frac{HL}{KS}}}\psi\left(\sqrt{\frac{H.L}{C.D.S}}t - \frac{x}{2\sqrt{\frac{Kt}{C.D}}}\right).</mrow>
                 </md>
-                donc <m>u'</m> qui équivaut à <m>e^{-\frac{HL}{C.D.S}t}.u</m> a pour expression<fn xml:id="ch9-corrected-27">The original prints <m>Ht</m> in the last radical, an apparent misprint.</fn>
+                donc <m>u'</m> qui équivaut à <m>e^{-\frac{HL}{C.D.S}t}.u</m> a pour expression<fn xml:id="ch9-corrected-27">The original prints <m>Ht</m> in the last radical, an apparent misprint for <m>Kt</m>.</fn>
                 <md>
                     <mrow>e^{x\sqrt{\frac{HL}{KS}}}\psi\left(\sqrt{\frac{H.L}{C.D.S}}t + \frac{x}{2\sqrt{\frac{Kt}{C.D}}}\right) - e^{-x\sqrt{\frac{HL}{KS}}}\psi\left(\sqrt{\frac{HL}{C.D.S}}t - \frac{x}{2\sqrt{\frac{Kt}{C.D}}}\right),</mrow>
                 </md>
@@ -1271,7 +1271,7 @@
                 infiniment grande. Cette dernière valeur de <m>v</m> fait donc connaître
                 la loi suivant laquelle la chaleur se propage dans un
                 solide terminé par un plan infini, en supposant que ce mur
-<fn xml:id="ch9-corrected-28">The original prints <q>mu</q>, an apparent typo.</fn>infiniment épais, a d'abord dans toutes ses parties une température
+<fn xml:id="ch9-corrected-28">The original prints <q>mu</q>, an apparent typo for <q>mur</q>.</fn>infiniment épais, a d'abord dans toutes ses parties une température
                 constante initiale <m>0</m>, et que l'on assujettit la surface
                 à une température constante <m>1</m>. Il ne sera point inutile de
                 faire observer quelques résultats de cette solution.
@@ -1303,7 +1303,7 @@
                 <m>v</m> est nulle; 3<degree/> différents points du solide placés à des profondeurs
                 différentes <m>x_1\,x_2\,x_3</m> etc., parviennent à une même
                 <!-- The times print "x₁ x₂ x₃", like the depths (PDF 492, zoomed). -->
-                température après des temps différents <m>t_1\,t_2\,t_3</m><fn xml:id="ch9-corrected-29">The original prints <m>x_1\,x_2\,x_3</m>, as for the depths, an apparent misprint. They are times.</fn> etc., qui
+                température après des temps différents <m>t_1\,t_2\,t_3</m><fn xml:id="ch9-corrected-29">The original prints <m>x_1\,x_2\,x_3</m>, as for the depths, an apparent misprint for <m>t_1\,t_2\,t_3</m>. They are times.</fn> etc., qui
                 sont proportionnels aux quarrés des longueurs <m>x_1\,x_2\,x_3</m> etc.;
                 4<degree/> Pour comparer les quantités de chaleur qui traversent
                 pendant un instant infiniment petit une section <m>S</m> placée
@@ -1382,7 +1382,7 @@
                 que la variable <m>x</m> qui est sous le signe de fonction est positive,
                 et que cette même fonction équivaut à <m>e^{x\sqrt{\frac{h}{k}}}</m> lorsque
                 la variable qui est affectée du signe <m>f</m> est moindre que
-                <m>0</m>. Donc<fn xml:id="ch9-corrected-31">The original prints <m>e^{-x\sqrt{\frac{h}{k}}}</m> in the second exponent, an apparent misprint. In the second integral the variable has the other sign.</fn>
+                <m>0</m>. Donc<fn xml:id="ch9-corrected-31">The original prints <m>e^{-x\sqrt{\frac{h}{k}}}</m> in the second exponent, an apparent misprint for <m>e^{x\sqrt{\frac{h}{k}}}</m>. In the second integral the variable has the other sign.</fn>
                 <md>
                     <!-- Both exponents print "−x√(h/k)" (PDF 495, zoomed). -->
                     <mrow>v = \frac{e^{-ht}}{\sqrt{\pi}}\left(\int dq\,e^{-q^2}e^{-x\sqrt{\frac{h}{k}}}e^{-2q\sqrt{ht}}\right.</mrow>
@@ -1431,7 +1431,7 @@
         <subsection xml:id="ch9-art-369">
             <title/>
             <p>
-                On a obtenu art. (<xref ref="ch9-art-367" text="custom">367</xref>) l'équation<fn xml:id="ch9-corrected-32">The original prints <m>-x + \alpha</m> in both arguments, in the first argument, an apparent misprint. With <m>x = 0</m> it must give the formula on the next page.</fn>
+                On a obtenu art. (<xref ref="ch9-art-367" text="custom">367</xref>) l'équation<fn xml:id="ch9-corrected-32">The original prints <m>-x + \alpha</m> in both arguments, in the first argument, an apparent misprint for <m>-x - \alpha</m>. With <m>x = 0</m> it must give the formula on the next page.</fn>
                 <md>
                     <!-- Both arguments print "−x + α" (PDF 496, zoomed at 400 dpi). -->
                     <mrow>v = e^{-ht}\left\{\psi\left(\frac{-x - \alpha}{2\sqrt{kt}}\right) - \psi\left(\frac{-x + \alpha}{2\sqrt{kt}}\right)\right\}.</mrow>
@@ -1512,7 +1512,7 @@
                 </md>
                 <!-- page 467 (PDF 499) -->
                 De l'équation connue <m>\sqrt{\pi} = \int_{-\frac{1}{0}}^{+\frac{1}{0}} dq\,e^{-q^2}</m> on conclut celle-ci
-                <m>\sqrt{\pi} = \int_{-\frac{1}{0}}^{+\frac{1}{0}} dq\,e^{-(q + a)^2}</m>, <m>a</m> étant une constante quelconque;<fn xml:id="ch9-corrected-34">The original prints <m>e^{-2aq^2}</m>, an apparent misprint. The series in the next line develops it.</fn>
+                <m>\sqrt{\pi} = \int_{-\frac{1}{0}}^{+\frac{1}{0}} dq\,e^{-(q + a)^2}</m>, <m>a</m> étant une constante quelconque;<fn xml:id="ch9-corrected-34">The original prints <m>e^{-2aq^2}</m>, an apparent misprint for <m>e^{-2aq}</m>. The series in the next line develops it.</fn>
                 <md>
                     <mrow>\text{on a donc}\quad e^{a^2} = \frac{1}{\sqrt{\pi}}\int dq\,e^{-q^2}e^{-2aq}, \quad\text{ou}</mrow>
                 </md>
@@ -1522,7 +1522,7 @@
                 Cette équation a lieu, quelle que soit la valeur de <m>a</m>. On peut
                 développer le premier membre; et, par la comparaison des
                 termes, on obtiendra les valeurs déja connues de l'intégrale
-                <m>\int dq\,e^{-q^2}q^{n}</m><fn xml:id="ch9-corrected-35">The original prints <m>q^{2n}</m>. The author's own list of errata corrects it.</fn>. Cette valeur est nulle lorsque <m>n</m> est impair,
+                <m>\int dq\,e^{-q^2}q^{n}</m><fn xml:id="ch9-corrected-35">The original prints <m>q^{2n}</m>. The author's own list of errata corrects it to <m>q^{n}</m>.</fn>. Cette valeur est nulle lorsque <m>n</m> est impair,
                 et l'on trouve, lorsque <m>n</m> est un nombre pair <m>2m</m>,
                 <md>
                     <mrow>\int dq\,e^{-q^2}q^{2m} = \frac{1}{2}.\frac{3}{2}.\frac{5}{2}.\frac{7}{2}\ldots\frac{2m - 1}{2}.\sqrt{\pi}.</mrow>
@@ -1535,7 +1535,7 @@
             <title/>
             <p>
                 On a employé précédemment pour l'intégrale de l'équation
-                <m>\frac{du}{dt} = k\frac{d^2u}{dx^2}</m> l'expression<fn xml:id="ch9-corrected-36">The original prints <m>n_1^2</m> and <m>n_1^3</m> in the second and third exponents, and <m>\cos.u_3</m>, an apparent misprint. The next expression shows it.</fn>
+                <m>\frac{du}{dt} = k\frac{d^2u}{dx^2}</m> l'expression<fn xml:id="ch9-corrected-36">The original prints <m>n_1^2</m> and <m>n_1^3</m> in the second and third exponents, and <m>\cos.u_3</m>, an apparent misprint for <m>n_2^2</m>, <m>n_3^2</m> and <m>\cos.n_3x</m>. The next expression shows it.</fn>
                 <md>
                     <!-- Exponents read "n₁², n₁², n₁³" (the subscripts are faint ticks, the third superscript a 3), -->
                     <!-- and "cos. u₃" in the third term (PDF 499, zoomed at 464 dpi). -->
@@ -1560,7 +1560,7 @@
                 <md>
                     <mrow>\int dq\,e^{-q^2}\sin.x\cos.2q\sqrt{kt} + \int dq\,e^{-q^2}\cos.x\sin.2q\sqrt{kt};</mrow>
                 </md>
-                ou celle-ci,<fn xml:id="ch9-corrected-37">The original prints <m>e^{2q\sqrt{-kt}}</m> twice in the first line, an apparent misprint. It is the value of a cosine.</fn>
+                ou celle-ci,<fn xml:id="ch9-corrected-37">The original prints <m>e^{2q\sqrt{-kt}}</m> twice in the first line, an apparent misprint for <m>e^{2q\sqrt{-kt}}</m> and <m>e^{-2q\sqrt{-kt}}</m>. It is the value of a cosine.</fn>
                 <md>
                     <!-- Both exponents of the first line print "2q√(−kt)" (PDF 500, zoomed at 400 dpi). -->
                     <mrow>\int dq\,e^{-q^2}\sin.x\left(\frac{e^{2q\sqrt{-kt}}}{2} + \frac{e^{-2q\sqrt{-kt}}}{2}\right)</mrow>
@@ -1593,7 +1593,7 @@
                     <mrow>e^{-n_1^2kt}(a_1\sin.n_1x + b_1\cos.n_1x) + e^{-n_2^2kt}(a_2\sin.n_2x + b_2\cos.n_2x)</mrow>
                     <mrow>\qquad + e^{-n_3^2kt}(a_3\sin.n_3x + b_3\cos.n_3x) + \text{etc.}</mrow>
                 </md>
-                équivaut à<fn xml:id="ch9-corrected-38">The original prints <m>h_2</m> and <m>v</m> in the first line, an apparent misprint.</fn>
+                équivaut à<fn xml:id="ch9-corrected-38">The original prints <m>h_2</m> and <m>v</m> in the first line, an apparent misprint for <m>a_2</m> and <m>x</m>.</fn>
                 <md>
                     <mrow>\int dq\,e^{-q^2}\left\{\begin{array}{l} a_1\sin.n_1(x + 2q\sqrt{kt}) + a_2\sin.n_2(x + 2q\sqrt{kt}) + \text{etc.} \\ b_1\cos.n_1(x + 2q\sqrt{kt}) + b_2\cos.n_2(x + 2q\sqrt{kt}) + \text{etc.} \end{array}\right\}.</mrow>
                 </md>
@@ -1688,7 +1688,7 @@
                 <md>
                     <mrow>\frac{dn}{\sqrt{\pi}}e^{-n^2t},\quad \frac{dp}{\sqrt{\pi}}e^{-p^2t},\quad \frac{dq}{\sqrt{\pi}}e^{-q^2t}.</mrow>
                 </md>
-                En effet, la fonction que l'on forme ainsi,<fn xml:id="ch9-corrected-39">The original prints <m>2\sqrt{t}</m>, an apparent misprint.</fn>
+                En effet, la fonction que l'on forme ainsi,<fn xml:id="ch9-corrected-39">The original prints <m>2\sqrt{t}</m>, an apparent misprint for <m>2q\sqrt{t}</m>.</fn>
                 <md>
                     <mrow>\frac{1}{\pi^{\frac{3}{2}}}\int dn\int dp\int dq\,e^{-(n^2 + p^2 + q^2)}f(x + 2n\sqrt{t}, y + 2p\sqrt{t}, z + 2q\sqrt{t}),</mrow>
                 </md>
@@ -1957,7 +1957,7 @@
                 fonctions <m>\varphi(x, y, z, t)</m> sont les mêmes lorsqu'elles satisfont
                 l'une et l'autre à l'équation différentielle <xref ref="ch9-eq-A-372" text="custom">(A)</xref>, et lorsqu'elles
                 sont égales pour une valeur déterminée du temps. Il suit de
-                ce principe que les intégrales, qui se réduisent, lorsqu'on y fait<fn xml:id="ch9-corrected-40">The original prints <q>lorsque <m>y</m> fait</q>, an apparent misprint.</fn>
+                ce principe que les intégrales, qui se réduisent, lorsqu'on y fait<fn xml:id="ch9-corrected-40">The original prints <q>lorsque <m>y</m> fait</q>, an apparent misprint for <q>lorsqu'on <m>y</m> fait</q>.</fn>
                 <m>t = 0</m>, à une fonction arbitraire <m>F(x, y, z)</m>, ont toutes le
                 même degré de généralité; elles sont nécessairement identiques.
             </p>
@@ -2183,7 +2183,7 @@
                 on pourrait craindre de commettre une erreur égale à la
                 valeur calculée, ou à la moitié de cette valeur. Soit donc
                 <m>e^{\frac{2\alpha x - \alpha^2}{4kt}} = 1 + \omega</m>, <m>\omega</m> étant une petite fraction, comme <m>\frac{1}{100}</m> ou
-                <m>\frac{1}{1000}</m> on en conclura la condition<fn xml:id="ch9-corrected-41">The original prints <m>4kt</m> in the second form, an apparent misprint. It is solved for <m>t</m>.</fn>
+                <m>\frac{1}{1000}</m> on en conclura la condition<fn xml:id="ch9-corrected-41">The original prints <m>4kt</m> in the second form, an apparent misprint for <m>4k</m>. It is solved for <m>t</m>.</fn>
                 <!-- page 487 (PDF 519) -->
                 <md>
                     <mrow>\frac{2\alpha x - \alpha^2}{4kt} = \omega \quad\text{ou}\quad t = \frac{1}{\omega}\left(\frac{2\alpha x - \alpha^2}{4k}\right),</mrow>
@@ -2220,7 +2220,7 @@
                 veut connaître quelle sera, après un temps donné, la température
                 d'un point <m>m</m> dont la distance à l'origine est un
                 mètre, et si l'on emploie pour ce calcul l'intégrale approchée
-                <xref ref="ch9-eq-y-381" text="custom">(<m>y</m>)</xref>, on commettra<fn xml:id="ch9-corrected-42">The original prints <q>ou commettra</q>, an apparent typo.</fn> une erreur d'autant plus grande
+                <xref ref="ch9-eq-y-381" text="custom">(<m>y</m>)</xref>, on commettra<fn xml:id="ch9-corrected-42">The original prints <q>ou commettra</q>, an apparent typo for <q>on commettra</q>.</fn> une erreur d'autant plus grande
                 que la valeur du temps sera moindre. Cette erreur sera plus
                 <!-- page 488 (PDF 520) -->
                 petite que la centième partie de la quantité cherchée, si le
@@ -2540,7 +2540,7 @@
                 d'un prisme infini dont une portion déterminée était affectée
                 dans tous les points d'une température initiale <m>f</m>. On supposait
                 que la chaleur initiale était distribuée dans une étendue
-                finie depuis<fn xml:id="ch9-corrected-44">The original prints <q>infinie</q>, an apparent typo.</fn> <m>x = 0</m> jusqu'à <m>x = b</m>. On suppose maintenant
+                finie depuis<fn xml:id="ch9-corrected-44">The original prints <q>infinie</q>, an apparent typo for <q>finie</q>.</fn> <m>x = 0</m> jusqu'à <m>x = b</m>. On suppose maintenant
                 que la même quantité de chaleur <m>bf</m> est contenue
                 dans un élément infiniment petit, depuis <m>x = 0</m> jusqu'à
                 <m>x = \omega</m>. La température de la tranche échauffée sera donc <m>\frac{fb}{\omega}</m>,
@@ -2579,7 +2579,7 @@
                 </md>
                 donc la valeur <m>\theta</m>, du temps qui doit s'écouler pour que le
                 point placé à la distance <m>x</m> atteigne sa plus haute température,
-                est exprimé par l'équation<fn xml:id="ch9-corrected-45">The original prints <m>\frac{1}{x^2}</m> as the first term under the radical in (c), an apparent misprint. It is the root of equation (<m>b</m>).</fn>
+                est exprimé par l'équation<fn xml:id="ch9-corrected-45">The original prints <m>\frac{1}{x^2}</m> as the first term under the radical in (c), an apparent misprint for <m>\frac{1}{x^4}</m>. It is the root of equation (<m>b</m>).</fn>
                 <md>
                     <!-- Original: (c). The last denominator is printed "h x²" (PDF 530, zoomed at 500 dpi). -->
                     <mrow xml:id="ch9-eq-c-388">\theta k = \frac{1}{\frac{1}{x^2} + \sqrt{\frac{1}{x^4} + \frac{4h}{kx^2}}}. \tag{c}</mrow>
@@ -2595,14 +2595,14 @@
                 </md>
                 <!-- page 499 (PDF 531) -->
                 et remplaçant <m>\sqrt{\theta}.k</m> par sa valeur connue, on trouve, pour
-                l'expression du maximum <m>V</m><fn xml:id="ch9-corrected-47">The original prints <m>h</m> alone in the exponent, and <m>\frac{1}{x}</m> as the first term and as the last under the radicals, in (d), an apparent misprint. It follows from the value of <m>V</m> and from equation (<m>c</m>).</fn>
+                l'expression du maximum <m>V</m><fn xml:id="ch9-corrected-47">The original prints <m>h</m> alone in the exponent, and <m>\frac{1}{x}</m> as the first term and as the last under the radicals, in (d), an apparent misprint for <m>\frac{h}{k}</m>, <m>\frac{1}{x^2}</m> and <m>\frac{1}{x^4}</m>. It follows from the value of <m>V</m> and from equation (<m>c</m>).</fn>
                 <md>
                     <!-- Original: (d). The exponent prints "h" set high with no denominator, and the second radical -->
                     <!-- "4h/h · 1/r² + 1/r" (PDF 531, zoomed at 600 dpi): transcribed by the shapes of the glyphs. -->
                     <mrow xml:id="ch9-eq-d-388">V = \frac{bf}{2\sqrt{\pi}}e^{-\sqrt{\frac{h}{k}\,x^2 + \frac{1}{4}}}\cdot\sqrt{\frac{1}{x^2} + \sqrt{\frac{4h}{k}\,\frac{1}{x^2} + \frac{1}{x^4}}}. \tag{d}</mrow>
                 </md>
                 Les équations <xref ref="ch9-eq-c-388" text="custom">(<m>c</m>)</xref> et <xref ref="ch9-eq-d-388" text="custom">(<m>d</m>)</xref> contiennent la solution de la question;
-                on remplacera <m>h</m><fn xml:id="ch9-corrected-48">The original prints <q>on remplacer</q>, an apparent typo.</fn> et <m>k</m> par leurs valeurs <m>\frac{H.L}{C.D.S}</m> et <m>\frac{K}{C.D}</m>;
+                on remplacera <m>h</m><fn xml:id="ch9-corrected-48">The original prints <q>on remplacer</q>, an apparent typo for <q>on remplacera</q>.</fn> et <m>k</m> par leurs valeurs <m>\frac{H.L}{C.D.S}</m> et <m>\frac{K}{C.D}</m>;
                 on peut aussi écrire <m>\frac{1}{2}g</m> au lieu de <m>\frac{s}{l}</m>, en représentant par <m>g</m>
                 la demi-épaisseur du prisme dont la base est un quarré. On
                 aura, pour déterminer <m>V</m> et <m>\theta</m>, les équations
@@ -2644,7 +2644,7 @@
                 de <m>H, K</m>; celles de <m>C</m> et <m>D</m> étaient déja connues. En
                 prenant le mètre pour unité de longueur, et la minute sexagésimale
                 pour unité de temps, et employant les valeurs approchées
-                de <m>H, K, C.D</m>, on déterminera les valeurs de <m>V</m> et<fn xml:id="ch9-corrected-49">The original prints <m>Y</m>, an apparent misprint.</fn>
+                de <m>H, K, C.D</m>, on déterminera les valeurs de <m>V</m> et<fn xml:id="ch9-corrected-49">The original prints <m>Y</m>, an apparent misprint for <m>V</m>.</fn>
                 de <m>\theta</m> relatives à une distance donnée. Pour l'examen des conséquences
                 que nous avons en vue, il n'est pas nécessaire de
                 connaître les coëfficients avec une grande précision.
@@ -2733,7 +2733,7 @@
             <title/>
             <p>
                 Si l'on regardait comme nulle la conducibilité de la surface
-                extérieure du prisme, ou si la conducibilité <m>K</m><fn xml:id="ch9-corrected-50">The original prints <m>X</m>, an apparent misprint. The outer conductibility <m>H</m> has just been named; the term has <m>K</m> and <m>g</m> in its denominator.</fn> ou
+                extérieure du prisme, ou si la conducibilité <m>K</m><fn xml:id="ch9-corrected-50">The original prints <m>X</m>, an apparent misprint for <m>K</m>. The outer conductibility <m>H</m> has just been named; the term has <m>K</m> and <m>g</m> in its denominator.</fn> ou
                 l'épaisseur <m>2g</m> étaient supposées infinies, on obtiendrait des
                 résultats très-différents. On omettrait alors le terme <m>\frac{2H}{Kg}x^2</m>,
                 et l'on aurait
@@ -2753,7 +2753,7 @@
                 que celles de <m>K</m> et <m>g</m>, et si l'on suppose que la distance <m>x</m> augmente
                 sans limite, le terme <m>\frac{2H}{Kg}x^2</m> deviendra toujours beaucoup
                 plus grand que <m>\frac{1}{4}</m>. Les distances peuvent d'abord être
-                assez petites pour que ce terme <m>\frac{2H}{Kg}x^2</m> doive être omis<fn xml:id="ch9-corrected-77">The original prints <q>conservé seul</q>. The author's own list of errata corrects it.</fn>
+                assez petites pour que ce terme <m>\frac{2H}{Kg}x^2</m> doive être omis<fn xml:id="ch9-corrected-77">The original prints <q>conservé seul</q>. The author's own list of errata corrects it to <q>omis</q>.</fn>
                 sous le radical. Alors les temps sont proportionnels aux
                 quarrés des distances: mais à mesure que la chaleur s'écoule
                 dans le sens de la longueur infinie, la loi de la propagation
@@ -2822,7 +2822,7 @@
                     <mrow>v = \int da\int db\int dc\,P.f(a, b, c),</mrow>
                 </md>
                 en désignant par <m>P</m> le produit des trois fonctions semblables,
-                on aura ensuite<fn xml:id="ch9-corrected-51">The original prints <m>h</m> in (e), an apparent misprint.</fn>
+                on aura ensuite<fn xml:id="ch9-corrected-51">The original prints <m>h</m> in (e), an apparent misprint for <m>b</m>.</fn>
                 <md>
                     <!-- Original: (e). "(h - y)^2" in the numerator, a misprint for (b - y)^2, kept as printed (PDF 537, zoomed). -->
                     <mrow xml:id="ch9-eq-e-392">\frac{dv}{dt} = -\frac{3}{2}\cdot\frac{1}{t}v + \int da\int db\int dc\left(\frac{(a - x)^2 + (b - y)^2 + (c - z)^2}{4t^2}\right)P.f(a, b, c). \tag{e}</mrow>
@@ -2956,7 +2956,7 @@
                 plus simple que celle des chapitres précédents, parce qu'en
                 attribuant au solide des dimensions infinies, on fait disparaître
                 les conditions relatives à la surface, et que la principale
-                difficulté consiste dans l'emploi de ces mêmes conditions<fn xml:id="ch9-corrected-52">The original prints <q>conditious</q>, an apparent typo.</fn>.
+                difficulté consiste dans l'emploi de ces mêmes conditions<fn xml:id="ch9-corrected-52">The original prints <q>conditious</q>, an apparent typo for <q>conditions</q>.</fn>.
                 Les conséquences générales du mouvement de la
                 chaleur dans une masse solide non terminée sont très-remarquables,
                 parce que le mouvement n'est point troublé par
@@ -3092,7 +3092,7 @@
                     <mrow xml:id="ch9-eq-gamma-398">v = \int_{-\infty}^{+\infty}\frac{d\alpha.F\alpha}{2\sqrt{\pi}\sqrt{t}}.e^{-\left(\frac{\alpha - x}{2\sqrt{t}}\right)^2}. \tag{$\gamma$}</mrow>
                 </md>
                 Si l'on emploie au lieu de <m>\alpha</m> une autre indéterminée <m>\beta</m>, en
-                faisant <m>\frac{x - \alpha}{2\sqrt{t}} = \beta</m>, on trouve<fn xml:id="ch9-corrected-53">The original prints <m>\alpha</m> in (δ), an apparent misprint. The substitution gives it.</fn>
+                faisant <m>\frac{x - \alpha}{2\sqrt{t}} = \beta</m>, on trouve<fn xml:id="ch9-corrected-53">The original prints <m>\alpha</m> in (δ), an apparent misprint for <m>x</m>. The substitution gives it.</fn>
                 <md>
                     <!-- Original: (δ). "e^(−β)", with a gap after β, and "F(α + 2β√t", so printed (PDF 545, zoomed). -->
                     <mrow xml:id="ch9-eq-delta-398">v = \frac{1}{\sqrt{\pi}}\int d\beta\,e^{-\beta^2}.F(x + 2\beta\sqrt{t}). \tag{$\delta$}</mrow>
@@ -3129,14 +3129,14 @@
                 </md>
                 la constante représente ici une fonction quelconque de <m>x</m>.
                 En mettant pour <m>v''</m> sa valeur <m>c'' + \int dt\,v^{\mathrm{iv}}</m>, et continuant
-                toujours des substitutions semblables, on trouve<fn xml:id="ch9-corrected-54">The original prints <m>c''</m> in the last line, an apparent misprint.</fn>
+                toujours des substitutions semblables, on trouve<fn xml:id="ch9-corrected-54">The original prints <m>c''</m> in the last line, an apparent misprint for <m>c^{\mathrm{iv}}</m>.</fn>
                 <md>
                     <mrow>v = c + \int dt.v''</mrow>
                     <mrow>\phantom{v} = c + \int dt\left(c'' + \int dt.v^{\mathrm{iv}}\right)</mrow>
                     <!-- The inner c prints two primes again (PDF 546, zoomed). -->
                     <mrow>\phantom{v} = c + \int dt\left(c'' + \int dt\left(c^{\mathrm{iv}} + \int dt\,v^{\mathrm{vi}}\right)\right),</mrow>
                 </md>
-                ou<fn xml:id="ch9-corrected-55">The original prints <m>\frac{t^4}{2.3.4}</m> and <m>\frac{t^6}{2.3.4.5.6}</m> in (T). The author's own list of errata corrects it.</fn>
+                ou<fn xml:id="ch9-corrected-55">The original prints <m>\frac{t^4}{2.3.4}</m> and <m>\frac{t^6}{2.3.4.5.6}</m> in (T). The author's own list of errata corrects it to <m>\frac{t^3}{2.3}</m> and <m>\frac{t^4}{2.3.4}</m>.</fn>
                 <md>
                     <!-- Original: (T) -->
                     <mrow xml:id="ch9-eq-T-399">v = c + tc'' + \frac{t^2}{2}c^{\mathrm{iv}} + \frac{t^3}{2.3}c^{\mathrm{vi}} + \frac{t^4}{2.3.4}c^{\mathrm{viii}} + \text{etc.} \tag{T}</mrow>
@@ -3152,7 +3152,7 @@
                 <md>
                     <mrow>\frac{d}{dt}\varphi,\quad \frac{d^2}{dt^2}\varphi,\quad \frac{d^3}{dt^3}\varphi,\quad \text{etc.},</mrow>
                 </md>
-                on aura d'abord <m>v = a + bx + \int dx\int dx\,v_{\prime}</m><fn xml:id="ch9-corrected-56">The original prints <m>v</m> under the integral signs. The author's own list of errata corrects it.</fn>; <m>a</m> et <m>b</m> représentent
+                on aura d'abord <m>v = a + bx + \int dx\int dx\,v_{\prime}</m><fn xml:id="ch9-corrected-56">The original prints <m>v</m> under the integral signs. The author's own list of errata corrects it to <m>v_{\prime}</m>.</fn>; <m>a</m> et <m>b</m> représentent
                 ici deux fonctions quelconques de <m>t</m>. On mettra
                 ensuite pour <m>v_{\prime}</m> sa valeur <m>a_{\prime} + b_{\prime}x + \int dx\int dx\,v_{\prime\prime}</m>; et, pour
                 <m>v_{\prime\prime}</m>, sa valeur <m>a_{\prime\prime} + b_{\prime\prime}x + \int dx\int dx\,v_{\prime\prime\prime}</m>, et ainsi de suite. On
@@ -3246,7 +3246,7 @@
                     <mrow>\frac{dv}{dt} = \frac{d^2v}{dx^2}, \tag{a}</mrow>
                 </md>
                 <!-- The exponent prints "−tD²" here, against "tD²" on PDF 550 (zoomed). -->
-                peut être mise sous cette forme <m>v = e^{tD^2}.\varphi x</m><fn xml:id="ch9-corrected-58">The original prints <m>-tD^2</m>. The author's own list of errata corrects it.</fn>. On développera
+                peut être mise sous cette forme <m>v = e^{tD^2}.\varphi x</m><fn xml:id="ch9-corrected-58">The original prints <m>-tD^2</m>. The author's own list of errata corrects it to <m>tD^2</m>.</fn>. On développera
                 l'exponentielle selon les puissances de <m>D</m>, et l'on
                 écrira <m>\frac{d^i}{dx^i}</m> au lieu de <m>D^i</m>, en considérant <m>i</m> comme indice de
                 différentiation. On aura ainsi
@@ -3274,7 +3274,7 @@
                 les séries, et de les vérifier sans aucun développement. Il
                 suffit de différentier sous les signes que cette notation emploie.
                 Par exemple, de l'équation <m>v = e^{tD^2}\varphi x</m>, on déduit,
-                en différentiant par rapport à <m>t</m> seulement,<fn xml:id="ch9-corrected-59">The original prints <m>\varphi</m>. The author's own list of errata corrects it.</fn>
+                en différentiant par rapport à <m>t</m> seulement,<fn xml:id="ch9-corrected-59">The original prints <m>\varphi</m>. The author's own list of errata corrects it to <m>v</m>.</fn>
                 <md>
                     <mrow>\frac{dv}{dt} = D^2.e^{tD^2}\varphi x = D^2v = \frac{d^2}{dx^2}\cdot v;</mrow>
                 </md>
@@ -3693,7 +3693,7 @@
                 </md>
                 Cette valeur <m>W</m> devient nulle lorsque <m>t = 0</m>; et si l'on prend
                 <!-- page 529 (PDF 561) -->
-                l'expression<fn xml:id="ch9-corrected-61">The original prints <m>D</m>, an apparent misprint.</fn>
+                l'expression<fn xml:id="ch9-corrected-61">The original prints <m>D</m>, an apparent misprint for <m>d</m>.</fn>
                 <md>
                     <mrow>\frac{dW}{dt} = \frac{1}{2\pi}\int_{-\infty}^{+\infty} d\alpha\,\psi\alpha\int_{-\infty}^{+\infty} dq\cos.(q^2t)\cos.(qx - q\alpha),</mrow>
                 </md>
@@ -3757,7 +3757,7 @@
                 <md>
                     <mrow>\text{sa valeur}\quad \sqrt{\frac{1}{2}}\cdot\sin.\mu^2 + \sqrt{\frac{1}{2}}\cdot\cos.\mu^2,</mrow>
                 </md>
-                on aura<fn xml:id="ch9-corrected-62">The original prints <m>\alpha</m> in (δ'), an apparent misprint. The variable <m>\alpha</m> has been replaced.</fn>
+                on aura<fn xml:id="ch9-corrected-62">The original prints <m>\alpha</m> in (δ'), an apparent misprint for <m>x</m>. The variable <m>\alpha</m> has been replaced.</fn>
                 <md>
                     <!-- Original: (δ'). "φ(α + 2μ√t)", with α, so printed (PDF 562). -->
                     <mrow xml:id="ch9-eq-delta-prime-406">u = \frac{1}{\sqrt{2\pi}}\int_{-\infty}^{+\infty} d\mu\,(\sin.\mu^2 + \cos.\mu^2)\varphi(x + 2\mu\sqrt{t}). \tag{$\delta'$}</mrow>
@@ -3833,7 +3833,7 @@
                 <md>
                     <mrow>y^2 = p^2t, \qquad\text{et}\quad 2by = pz, \qquad\text{ou}\quad y = p\sqrt{t},\ b = \frac{z}{2\sqrt{t}}.</mrow>
                 </md>
-                On a donc<fn xml:id="ch9-corrected-63">The original prints a sign of equality after <m>\sqrt{t}</m>, an apparent misprint. The first equation has it.</fn>
+                On a donc<fn xml:id="ch9-corrected-63">The original prints a sign of equality after <m>\sqrt{t}</m>, an apparent misprint for a sign of multiplication. The first equation has it.</fn>
                 <md>
                     <mrow>\sqrt{t}.\int dp\cos.p^2t.\cos.pz = A, \qquad \sqrt{t}.\int dp.\sin.p^2t.\cos.pz = B.</mrow>
                 </md>
@@ -3864,7 +3864,7 @@
                     <mrow>\text{ou}\quad \int_{-\infty}^{+\infty} dy\cos.y^2 = g = \sqrt{\frac{1}{2}\pi}, \quad \int dy\sin.y^2 = h = \sqrt{\frac{1}{2}\pi}.</mrow>
                 </md>
                 Il ne reste plus qu'à déterminer, au moyen des équations
-                <xref ref="ch9-eq-a-407" text="custom">(<m>a</m>)</xref> et <xref ref="ch9-eq-b-407" text="custom">(<m>b</m>)</xref>, les valeurs des deux intégrales<fn xml:id="ch9-corrected-64">The original prints <m>\sin.2by</m> in the second integral, an apparent misprint. The value found below is that of the integral with the cosine.</fn>
+                <xref ref="ch9-eq-a-407" text="custom">(<m>a</m>)</xref> et <xref ref="ch9-eq-b-407" text="custom">(<m>b</m>)</xref>, les valeurs des deux intégrales<fn xml:id="ch9-corrected-64">The original prints <m>\sin.2by</m> in the second integral, an apparent misprint for <m>\cos.2by</m>. The value found below is that of the integral with the cosine.</fn>
                 <md>
                     <mrow>\int dy\cos.y^2\cos.2by, \qquad\text{et}\quad \int dy\sin.y^2.\cos.2by.</mrow>
                 </md>
@@ -3912,7 +3912,7 @@
                 <m>x</m> et <m>y</m>. La fonction <m>f\alpha</m> sera donc une fonction de <m>\alpha</m> et <m>y</m>. On
                 regardera maintenant cette fonction <m>f(\alpha, y)</m> comme une
                 fonction de la variable <m>y</m>, et l'on conclura du même théorème
-                <xref ref="ch9-eq-B-404" text="custom">(B)</xref>, <xref ref="ch9-eq-B-404" text="custom">page 525</xref>,<fn xml:id="ch9-corrected-65">The original prints <m>d\alpha</m>, an apparent misprint.</fn>
+                <xref ref="ch9-eq-B-404" text="custom">(B)</xref>, <xref ref="ch9-eq-B-404" text="custom">page 525</xref>,<fn xml:id="ch9-corrected-65">The original prints <m>d\alpha</m>, an apparent misprint for <m>d\beta</m>.</fn>
                 <md>
                     <mrow>f(\alpha, y) = \frac{1}{2\pi}\int_{-\infty}^{+\infty} d\beta\,f(\alpha, \beta)\int dq\cos.(qy - q\beta).</mrow>
                 </md>
@@ -4242,7 +4242,7 @@
             </p>
             <p>
                 La valeur de <m>v</m>, développée selon les puissances de <m>x</m>,
-                contient deux fonctions arbitraires <m>ft</m> et <m>Ft</m>, et est ainsi exprimée:<fn xml:id="ch9-corrected-66">The original prints <m>Ft</m> in the second term, an apparent misprint. The other terms of the line have <m>ft</m>.</fn>
+                contient deux fonctions arbitraires <m>ft</m> et <m>Ft</m>, et est ainsi exprimée:<fn xml:id="ch9-corrected-66">The original prints <m>Ft</m> in the second term, an apparent misprint for <m>ft</m>. The other terms of the line have <m>ft</m>.</fn>
                 <md>
                     <mrow>v = ft + \frac{x^2}{2}\cdot\frac{d}{dt}ft + \frac{x^4}{2.3.4}\cdot\frac{d^2}{dt^2}ft + \frac{x^6}{2.3.4.5.6}\cdot\frac{d^3}{dt^3}ft + \text{etc.}</mrow>
                     <!-- Original: (X) -->
@@ -4276,7 +4276,7 @@
                     <!-- Original: (B), the equation (B) of art. 404 written again -->
                     <mrow>ft = \frac{1}{2\pi}\int d\alpha\,f\alpha\int dp\cos.(pt - p\alpha). \tag{B}</mrow>
                 </md>
-                Il est facile d'en déduire les valeurs des fonctions<fn xml:id="ch9-corrected-67">The original prints <m>dx^6</m>, an apparent misprint.</fn>
+                Il est facile d'en déduire les valeurs des fonctions<fn xml:id="ch9-corrected-67">The original prints <m>dx^6</m>, an apparent misprint for <m>dt^6</m>.</fn>
                 <md>
                     <mrow>\frac{d^2}{dt^2}ft,\quad \frac{d^4}{dt^4}ft,\quad \frac{d^6}{dt^6}ft,\quad \text{etc.}</mrow>
                 </md>
@@ -4308,7 +4308,7 @@
                 </md>
                 Il serait inutile de rapporter le détail de ce calcul; il
                 suffit d'en énoncer le résultat, qui donne pour l'intégrale
-                cherchée,<fn xml:id="ch9-corrected-68">The original prints <m>da\,fa</m>, an apparent misprint. The variable is <m>\alpha</m> within the brackets.</fn>
+                cherchée,<fn xml:id="ch9-corrected-68">The original prints <m>da\,fa</m>, an apparent misprint for <m>d\alpha\,f\alpha</m>. The variable is <m>\alpha</m> within the brackets.</fn>
                 <md>
                     <!-- "da fa" with italic a, against α inside the brackets; the first argument "2q²t − α" shows no bar, -->
                     <!-- the second "2q² t−α" a bar over t − α (PDF 576, zoomed). -->
@@ -4486,7 +4486,7 @@
         <subsection xml:id="ch9-art-416">
             <title/>
             <p>
-                Cela posé, reprenons l'équation<fn xml:id="ch9-corrected-69">The original prints <m>da\,fa</m>, an apparent misprint. The variable is <m>\alpha</m> in the fraction.</fn>
+                Cela posé, reprenons l'équation<fn xml:id="ch9-corrected-69">The original prints <m>da\,fa</m>, an apparent misprint for <m>d\alpha\,f\alpha</m>. The variable is <m>\alpha</m> in the fraction.</fn>
                 <md>
                     <mrow>fx = \frac{1}{\pi}\int d\alpha\,f\alpha\frac{\sin.(p.\overline{\alpha - x})}{\alpha - x}.</mrow>
                 </md>
@@ -5331,7 +5331,7 @@
                 nulle lorsque <m>i</m> et <m>j</m> sont des nombres différents.
             </p>
             <p>
-                Si l'on propose de développer <m>fx</m> sous cette forme:<fn xml:id="ch9-corrected-71">The original prints <m>b^2</m>, an apparent misprint.</fn>
+                Si l'on propose de développer <m>fx</m> sous cette forme:<fn xml:id="ch9-corrected-71">The original prints <m>b^2</m>, an apparent misprint for <m>b_2</m>.</fn>
                 <md>
                     <mrow>fx = a + \begin{array}{l} a_1\cos.x \\ b_1\sin.x \end{array} + \begin{array}{l} a_2\cos.2x \\ b_2\sin.2x \end{array} + \ldots\begin{array}{l} a_i\cos.(ix) \\ b_i\sin.(ix) \end{array} + \text{etc.}</mrow>
                 </md>
@@ -5817,7 +5817,7 @@
                 décroissent en conservant leurs rapports primitifs.
                 On ne doit pas voir dans cette composition un résultat de
                 l'analyse dû à la seule forme linéaire des équations différentielles,
-                mais un effet<fn xml:id="ch9-corrected-72">The original prints <q>uu effet</q>, an apparent typo.</fn> subsistant qui devient sensible dans les
+                mais un effet<fn xml:id="ch9-corrected-72">The original prints <q>uu effet</q>, an apparent typo for <q>un effet</q>.</fn> subsistant qui devient sensible dans les
                 expériences. Il se présente aussi dans les questions dynamiques
                 où l'on considère les causes qui anéantissent le mouvement;
                 mais il appartient nécessairement à toutes les questions
@@ -5944,7 +5944,7 @@
                 réellement l'objet de la question, sans faire dépendre
                 cette connaissance d'intégrations ou d'éliminations qu'on
                 ne peut effectuer. Nous regardons comme superflue toute
-                transformation des résultats du calcul<fn xml:id="ch9-corrected-73">The original prints <q>du résultat</q>. The author's own list of errata corrects it.</fn> qui ne satisfait point
+                transformation des résultats du calcul<fn xml:id="ch9-corrected-73">The original prints <q>du résultat</q>. The author's own list of errata corrects it to <q>des résultats</q>.</fn> qui ne satisfait point
                 à cette condition principale.
             </p>
         </subsection>
@@ -6136,7 +6136,7 @@
                 de points matériels, très-voisins de la surface, et nous
                 avons démontré autrefois, que ce concours détermine la loi
                 du rayonnement extérieur. Cependant la quantité de chaleur
-                émise, pendant<fn xml:id="ch9-corrected-74">The original prints <q>pandant</q>, an apparent typo.</fn> l'unité de temps, serait infiniment petite,
+                émise, pendant<fn xml:id="ch9-corrected-74">The original prints <q>pandant</q>, an apparent typo for <q>pendant</q>.</fn> l'unité de temps, serait infiniment petite,
                 si la différence des températures n'avait point une valeur
                 finie. Dans l'intérieur des masses, la faculté conductrice est
                 incomparablement plus grande que celle qui s'exerce à la
@@ -6382,7 +6382,7 @@
                 La chaleur lumineuse, ou celle qui accompagne les rayons
                 de lumière envoyés par les corps enflammés, pénètre les
                 solides et les liquides diaphanes, et s'y éteint progressivement
-                en parcourant<fn xml:id="ch9-corrected-75">The original prints <q>parconrant</q>, an apparent typo.</fn> un intervalle de grandeur sensible.
+                en parcourant<fn xml:id="ch9-corrected-75">The original prints <q>parconrant</q>, an apparent typo for <q>parcourant</q>.</fn> un intervalle de grandeur sensible.
             </p>
             <p>
                 On ne pourrait donc point supposer, dans l'examen de ces
@@ -6393,7 +6393,7 @@
                 présenterait des applications utiles qu'en se fondant sur des
                 <!-- page 601 (PDF 633) -->
                 connaissances expérimentales que nous n'avons point encore
-                acquises<fn xml:id="ch9-corrected-76">The original prints <q>aequises</q>, an apparent typo.</fn>.
+                acquises<fn xml:id="ch9-corrected-76">The original prints <q>aequises</q>, an apparent typo for <q>acquises</q>.</fn>.
             </p>
             <p>
                 Les expériences indiquent que, pour les températures

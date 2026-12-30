@@ -289,7 +289,7 @@
                 constant <m>q</m> ou <m>\frac{v_1 + v_3}{v_2}</m>, on en conclut la valeur de <m>\alpha^{\lambda}</m>, au
                 moyen de l'équation <m>\alpha^{\lambda} + \alpha^{-\lambda} = q</m>. L'une des racines est <m>\alpha^{\lambda}</m>,
                 et l'autre racine est <m>\alpha^{-\lambda}</m>. Cette quantité étant déterminée, on
-                en conclut la valeur du rapport <m>\frac{h}{K}</m>, qui est <m>\frac{s}{l}\left(\log.\alpha\right)^2</m><fn xml:id="ch2-corrected-1">The original prints <m>\alpha^{\lambda}</m>. The author's own list of errata corrects it.</fn>.
+                en conclut la valeur du rapport <m>\frac{h}{K}</m>, qui est <m>\frac{s}{l}\left(\log.\alpha\right)^2</m><fn xml:id="ch2-corrected-1">The original prints <m>\alpha^{\lambda}</m>. The author's own list of errata corrects it to <m>\alpha</m>.</fn>.
                 <!-- The exponent 2 of the first ω² is faint (PDF 137). -->
                 Désignant <m>\alpha^{\lambda}</m> par <m>\omega</m>, on aura <m>\omega^2 - q\omega + 1 = 0</m>. Ainsi le rapport
                 des deux conducibilités se trouve en multipliant <m>\frac{s}{l}</m> par le
@@ -509,7 +509,7 @@
             <title/>
             <p>
                 Il suit de là que les trois équations qui doivent déterminer
-                la fonction <m>\varphi(x,t)</m> ou <m>v</m> sont les suivantes,<fn xml:id="ch2-corrected-2">The original prints <m>4V</m>. The author's own list of errata corrects it.</fn>
+                la fonction <m>\varphi(x,t)</m> ou <m>v</m> sont les suivantes,<fn xml:id="ch2-corrected-2">The original prints <m>4V</m>. The author's own list of errata corrects it to <m>hV</m>.</fn>
                 <md>
                     <mrow>\frac{dv}{dt} = \frac{K}{C.D}\left(\frac{d^2v}{dx^2} + \frac{2}{x}.\frac{dv}{dx}\right),\ K\frac{dV}{dx} + hV = 0,\ \varphi(x,0) = 1.</mrow>
                 </md>
@@ -613,7 +613,7 @@
             <p>
                 La quantité de chaleur qui traverse, pendant l'instant <m>dt</m>,
                 la surface cylindrique dont le rayon est <m>x</m>, étant généralement
-                exprimée<fn xml:id="ch2-corrected-3">The original prints <q>exprimeé</q>, an apparent typo.</fn> par <m>2K\pi x\frac{dv}{dx}\,dt</m>, il s'ensuit que l'on
+                exprimée<fn xml:id="ch2-corrected-3">The original prints <q>exprimeé</q>, an apparent typo for <q>exprimée</q>.</fn> par <m>2K\pi x\frac{dv}{dx}\,dt</m>, il s'ensuit que l'on
                 <!-- page 114 (PDF 146) -->
                 trouvera celle qui sort pendant le même temps de la superficie
                 du solide, en faisant, dans la valeur précédente, <m>x = X</m>;
@@ -924,7 +924,7 @@
                 Il reste à former les équations qui se rapportent à l'état
                 de la surface, ce qui ne présente aucune difficulté, d'après les
                 principes que nous avons établis. En effet, la quantité de
-                chaleur qui traverse, pendant l'instant <m>dt</m>, le rectangle <m>dy\,dz</m>,<fn xml:id="ch2-corrected-4">The original prints <m>dx\,dy</m>, an apparent misprint. The plane is perpendicular to the <m>x</m>, and the formula has <m>dy\,dz</m>.</fn>
+                chaleur qui traverse, pendant l'instant <m>dt</m>, le rectangle <m>dy\,dz</m>,<fn xml:id="ch2-corrected-4">The original prints <m>dx\,dy</m>, an apparent misprint for <m>dy\,dz</m>. The plane is perpendicular to the <m>x</m>, and the formula has <m>dy\,dz</m>.</fn>
                 tracé sur un plan perpendiculaire aux <m>x</m>, est <m>-K\,dy\,dz\frac{dv}{dx}\,dt</m>.
                 Ce résultat, qui s'applique à tous les points du solide, doit
                 avoir lieu aussi lorsque la valeur de <m>x</m> est égale à <m>l</m>, demi-épaisseur
@@ -1037,7 +1037,7 @@
                 Pour démontrer cette proposition, considérons dans le
                 solide trois points quelconques <m>m\,M\,\mu</m>, placés sur une même
                 droite <m>m\mu</m>, que le point <m>M</m> divise en deux parties égales;
-                désignons par <m>x, y, z</m>, les coordonnées du point <m>M</m>, et par <m>v</m><fn xml:id="ch2-corrected-5">The original prints <m>m</m>, an apparent misprint. The point <m>M</m> is the middle of the three.</fn>
+                désignons par <m>x, y, z</m>, les coordonnées du point <m>M</m>, et par <m>v</m><fn xml:id="ch2-corrected-5">The original prints <m>m</m>, an apparent misprint for <m>M</m>. The point <m>M</m> is the middle of the three.</fn>
                 sa température, par <m>x+\alpha, y+\beta, z+\gamma</m> les coordonnées
                 du point <m>\mu</m>, et par <m>w</m> sa température, par <m>x-\alpha, y-\beta, z-\gamma</m>,
                 les coordonnées du point <m>m</m>, et par <m>u</m> sa température, on
@@ -1647,7 +1647,7 @@
                 0, on aura, en désignant la fonction inconnue <m>v</m> par
                 <m>\varphi(x,y,z,t)</m>, l'équation de condition <m>\varphi(x,y,z,t) = 0</m>; il
                 est nécessaire qu'elle soit satisfaite pour toutes les valeurs
-                de <m>x, y, z</m>, qui appartiennent aux points de la surface extérieure<fn xml:id="ch2-corrected-6">The original prints <q>extétérieure</q>, an apparent typo.</fn>,
+                de <m>x, y, z</m>, qui appartiennent aux points de la surface extérieure<fn xml:id="ch2-corrected-6">The original prints <q>extétérieure</q>, an apparent typo for <q>extérieure</q>.</fn>,
                 et pour une valeur quelconque de <m>t</m>.
             </p>
             <p>
@@ -1684,7 +1684,7 @@
                 toutes ses dimensions infinies; alors aucune condition spéciale
                 ne trouble la diffusion de la chaleur, et la loi à laquelle
                 ce principe est soumis, devient plus manifeste<nbsp/>: elle
-                est exprimée par l'équation générale<fn xml:id="ch2-corrected-7">The original prints <m>\frac{d^2v}{dz^2}</m> in the first place, an apparent misprint. The three terms belong to <m>x</m>, <m>y</m> and <m>z</m>.</fn>
+                est exprimée par l'équation générale<fn xml:id="ch2-corrected-7">The original prints <m>\frac{d^2v}{dz^2}</m> in the first place, an apparent misprint for <m>\frac{d^2v}{dx^2}</m>. The three terms belong to <m>x</m>, <m>y</m> and <m>z</m>.</fn>
                 <md>
                     <mrow>\frac{dv}{dt} = \frac{K}{C.D}\left(\frac{d^2v}{dx^2} + \frac{d^2v}{dy^2} + \frac{d^2v}{dz^2}\right),</mrow>
                 </md>
@@ -1777,7 +1777,7 @@
             <p>
                 On a <m>w = v + \delta v = v + \frac{dv}{dx}\,\delta x + \frac{dv}{dy}\,\delta y + \frac{dv}{dz}\,\delta z</m>. Or, il
                 suit des principes de la géométrie, que les coordonnées
-                <m>\delta x, \delta y, \delta z</m><fn xml:id="ch2-corrected-8">The original prints <m>dz</m>, an apparent misprint. The two others have <m>\delta</m>.</fn>, qui fixent la position du point <m>\nu</m> de la normale
+                <m>\delta x, \delta y, \delta z</m><fn xml:id="ch2-corrected-8">The original prints <m>dz</m>, an apparent misprint for <m>\delta z</m>. The two others have <m>\delta</m>.</fn>, qui fixent la position du point <m>\nu</m> de la normale
                 par rapport au point <m>\mu</m>, satisfont aux conditions suivantes<nbsp/>:
                 <md>
                     <mrow>p\,\delta x = m\,\delta z,\ p\,\delta y = n\,\delta z.</mrow>
@@ -1871,12 +1871,12 @@
                 <md>
                     <mrow>w = v + \delta v = v + \frac{dv}{dx}\,\delta x + \frac{dv}{dy}\,\delta y + \frac{dv}{dz}\,\delta z;</mrow>
                 </md>
-                donc le quotient<fn xml:id="ch2-corrected-9">The original prints <m>\frac{dv}{dx}</m> in the second term, an apparent misprint.</fn>
+                donc le quotient<fn xml:id="ch2-corrected-9">The original prints <m>\frac{dv}{dx}</m> in the second term, an apparent misprint for <m>\frac{dv}{dy}</m>.</fn>
                 <md>
                     <mrow>\frac{\delta v}{\delta\varepsilon} = \frac{dv}{dx}\,\frac{\delta x}{\delta\varepsilon} + \frac{dv}{dy}\,\frac{\delta y}{\delta\varepsilon} + \frac{dv}{dz}\,\frac{\delta z}{\delta\varepsilon} \text{ et } \delta\varepsilon = \sqrt{\delta x^2 + \delta y^2 + \delta z^2};</mrow>
                 </md>
                 ainsi la quantité de chaleur qui s'écoule à travers la surface
-                <m>\omega</m> placée au point <m>p</m>, perpend<fn xml:id="ch2-corrected-10">The original prints <m>m</m>, an apparent misprint. The point is called <m>p</m> before and after.</fn>iculairement à la droite, est
+                <m>\omega</m> placée au point <m>p</m>, perpend<fn xml:id="ch2-corrected-10">The original prints <m>m</m>, an apparent misprint for <m>p</m>. The point is called <m>p</m> before and after.</fn>iculairement à la droite, est
                 <md>
                     <mrow>-K\omega\,dt\left\{\frac{dv}{dx}.\frac{\delta x}{\delta\varepsilon} + \frac{dv}{dy}.\frac{\delta y}{\delta\varepsilon} + \frac{dv}{dz}.\frac{\delta z}{\delta\varepsilon}\right\}.</mrow>
                 </md>
@@ -2234,7 +2234,7 @@
                 <md>
                     <mrow>r^2 = x^2 + y^2 + z^2,</mrow>
                 </md>
-                <m>r</m> étant le rayon variable d'une enveloppe. On aura ensuite<fn xml:id="ch2-corrected-11">The original prints <m>\frac{dr}{dv}</m> in the first line, an apparent misprint.</fn>
+                <m>r</m> étant le rayon variable d'une enveloppe. On aura ensuite<fn xml:id="ch2-corrected-11">The original prints <m>\frac{dr}{dv}</m> in the first line, an apparent misprint for <m>\frac{dr}{dx}</m>.</fn>
                 <md>
                     <mrow>\frac{dv}{dx} = \frac{dv}{dr}.\frac{dr}{dx} \text{ et } \frac{d^2v}{dx^2} = \frac{d^2v}{dr^2}\left(\frac{dr}{dx}\right)^2 + \frac{dv}{dr}.\frac{d^2r}{dx^2}</mrow>
                     <mrow>\frac{dv}{dy} = \frac{dv}{dr}.\frac{dr}{dy} \text{ et } \frac{d^2v}{dy^2} = \frac{d^2v}{dr^2}\left(\frac{dr}{dy}\right)^2 + \frac{dv}{dr}.\frac{d^2r}{dy^2}</mrow>
@@ -2242,7 +2242,7 @@
                 </md>
             </p>
             <p>
-                En faisant les substitutions dans l'équation<fn xml:id="ch2-corrected-12">The original prints <m>dz^2</m> in the first denominator, an apparent misprint. The three terms belong to <m>x</m>, <m>y</m> and <m>z</m>.</fn>
+                En faisant les substitutions dans l'équation<fn xml:id="ch2-corrected-12">The original prints <m>dz^2</m> in the first denominator, an apparent misprint for <m>dx^2</m>. The three terms belong to <m>x</m>, <m>y</m> and <m>z</m>.</fn>
                 <md>
                     <mrow>\frac{dv}{dt} = \frac{K}{C.D}\left(\frac{d^2v}{dx^2} + \frac{d^2v}{dy^2} + \frac{d^2v}{dz^2}\right),</mrow>
                 </md>
@@ -2387,7 +2387,7 @@
                 n'entrera dans les expressions analytiques aucune grandeur
                 mesurée par l'unité de poids<nbsp/>: on aura seulement à considérer,
                 1<degree/> la dimension linéaire <m>x</m>, la température <m>v</m>, et le temps <m>t</m>;
-                2<degree/> les coëfficients <m>c</m><fn xml:id="ch2-corrected-13">The original prints <q>les coëfficient</q>, an apparent typo.</fn>, <m>h</m>, et <m>k</m>. Les trois premières quantités sont
+                2<degree/> les coëfficients <m>c</m><fn xml:id="ch2-corrected-13">The original prints <q>les coëfficient</q>, an apparent typo for <q>les coëfficients</q>.</fn>, <m>h</m>, et <m>k</m>. Les trois premières quantités sont
                 des indéterminées, et les trois autres sont, pour chaque
                 substance, des éléments constants que l'expérience fait connaître.
                 Quant à l'unité de surface et à l'unité de volume,

@@ -394,7 +394,7 @@
                 Pour que cette équation subsiste, il est nécessaire que les
                 constantes satisfassent aux équations que l'on obtient par
                 des différentiations successives, ce qui donne les résultats
-                suivants<nbsp/>:<fn xml:id="ch3-corrected-1">The original prints <q>cos.</q> in the last three terms, in the fourth equation, an apparent typo. The fourth equation is the third derivative of the first, up to its sign.</fn>
+                suivants<nbsp/>:<fn xml:id="ch3-corrected-1">The original prints <q>cos.</q> in the last three terms, in the fourth equation, an apparent typo for <q>sin.</q>. The fourth equation is the third derivative of the first, up to its sign.</fn>
                 <!-- In the fourth line a reader has struck out each printed "cos." after 3³b, 5³c, 7³d and -->
                 <!-- written "sin." under it in ink (PDF 200); the printed "cos." is transcribed.          -->
                 <md>
@@ -466,7 +466,7 @@
             </p>
             <!-- page 170 (PDF 202) -->
             <p>
-                Les six équations qui ne contiennent plus <m>g</m>, sont<nbsp/>:<fn xml:id="ch3-corrected-2">The original prints <m>5^4</m>, an apparent misprint. The coefficients are <m>1</m>, <m>3^4</m>, <m>5^4</m>, <m>7^4</m> and so on.</fn>
+                Les six équations qui ne contiennent plus <m>g</m>, sont<nbsp/>:<fn xml:id="ch3-corrected-2">The original prints <m>5^4</m>, an apparent misprint for <m>3^4</m>. The coefficients are <m>1</m>, <m>3^4</m>, <m>5^4</m>, <m>7^4</m> and so on.</fn>
                 <!-- Third line: the page prints "+5⁴b" where the pattern has 3⁴b (confirmed at 600 dpi, PDF 202); -->
                 <!-- kept as printed. Several exponents 2 inside the brackets are faint and read as 2.             -->
                 <md>
@@ -568,7 +568,7 @@
                     <mrow>\frac{7^2}{7^2 - 5^2}.\frac{9^2}{9^2 - 5^2}.\frac{11^2}{11^2 - 5^2}\ldots \text{ etc.}</mrow>
                 </md>
                 on calculera de même la valeur de <m>d</m> par le cas de quatre
-                inconnues seulement, et on multipliera cette valeur par<fn xml:id="ch3-corrected-3">The original prints <m>9^2 - 5^2</m> in the first denominator, an apparent misprint. The other factors have <m>7^2</m>.</fn>
+                inconnues seulement, et on multipliera cette valeur par<fn xml:id="ch3-corrected-3">The original prints <m>9^2 - 5^2</m> in the first denominator, an apparent misprint for <m>9^2 - 7^2</m>. The other factors have <m>7^2</m>.</fn>
                 <md>
                     <mrow>\frac{9^2}{9^2 - 7^2}.\frac{11^2}{11^2 - 7^2}.\frac{13^2}{13^2 - 7^2}.\frac{15^2}{15^2 - 7^2}\ldots \text{ etc.}</mrow>
                 </md>
@@ -625,7 +625,7 @@
                     <mrow>d = \frac{1^2}{1^2 - 7^2}.\frac{3^2}{3^2 - 7^2}.\frac{5^2}{5^2 - 7^2}.\quad \frac{9^2}{9^2 - 7^2}.\frac{11^2}{11^2 - 7^2} \text{ etc.}</mrow>
                     <mrow>e = \frac{1^2}{1^2 - 9^2}.\frac{3^2}{3^2 - 9^2}.\frac{5^2}{5^2 - 9^2}.\frac{7^2}{7^2 - 9^2}.\quad \frac{11^2}{11^2 - 9^2}.\frac{13^2}{13^2 - 9^2} \text{ etc.}</mrow>
                     <mrow>f = \frac{1^2}{1^2 - 11^2}.\frac{3^2}{3^2 - 11^2}.\frac{5^2}{5^2 - 11^2}.\frac{7^2}{7^2 - 11^2}.\frac{9^2}{9^2 - 11^2}.\quad \frac{13^2}{13^2 - 11^2}.\frac{15^2}{15^2 - 11^2} \text{ etc.}</mrow>
-                </md><fn xml:id="ch3-corrected-4">The original prints <m>1.12</m> in the value of <m>c</m>, an apparent misprint. It is <m>7^2 - 5^2</m>.</fn><fn xml:id="ch3-corrected-5">The original prints <m>2.3</m> in the value of <m>a</m>, an apparent misprint. It is <m>3^2 - 1^2</m>.</fn>
+                </md><fn xml:id="ch3-corrected-4">The original prints <m>1.12</m> in the value of <m>c</m>, an apparent misprint for <m>2.12</m>. It is <m>7^2 - 5^2</m>.</fn><fn xml:id="ch3-corrected-5">The original prints <m>2.3</m> in the value of <m>a</m>, an apparent misprint for <m>2.4</m>. It is <m>3^2 - 1^2</m>.</fn>
                 <!-- page 174 (PDF 206) -->
                 <!-- of c is 1.12 (for 2.12).                                                                          -->
                 <md>
@@ -639,7 +639,7 @@
             </p>
             <p>
                 La quantité <m>\frac{1}{2}\pi</m> ou le quart de la circonférence équivaut,
-                suivant le théorême de Wallis, à<fn xml:id="ch3-corrected-6">The original prints <m>\frac{2.2}{1.2}</m> in the first fraction. The author's own list of errata corrects it.</fn>
+                suivant le théorême de Wallis, à<fn xml:id="ch3-corrected-6">The original prints <m>\frac{2.2}{1.2}</m> in the first fraction. The author's own list of errata corrects it to <m>\frac{2.2}{1.3}</m>.</fn>
                 <md>
                     <mrow>\frac{2.2}{1.3}.\frac{4.4}{3.5}.\frac{6.6}{5.7}.\frac{8.8}{7.9}.\frac{10.10}{9.11}.\frac{12.12}{11.13}.\frac{14.14}{13.15} \text{ etc.}</mrow>
                 </md>
@@ -649,7 +649,7 @@
                 de <m>a, b, c, d, e</m>, etc., les facteurs que l'on doit écrire aux
                 numérateurs et aux dénominateurs, pour y compléter la
                 double série des nombres impairs et des nombres pairs, on
-                trouvera que les facteurs à suppléer sont<nbsp/>:<fn xml:id="ch3-corrected-7">The original prints <m>\frac{\pi}{2}</m> in the value of <m>a</m>, an apparent misprint. The values below follow the same rule.</fn>
+                trouvera que les facteurs à suppléer sont<nbsp/>:<fn xml:id="ch3-corrected-7">The original prints <m>\frac{\pi}{2}</m> in the value of <m>a</m>, an apparent misprint for <m>\frac{2}{\pi}</m>. The values below follow the same rule.</fn>
                 <!-- Set as two columns joined by braces: the factors on the left, the results on the right. -->
                 <md>
                     <mrow>\left.\begin{array}{ll} \text{pour } b &amp; \frac{3.3}{6} \\[4pt] \text{pour } c &amp; \frac{5.5}{10} \\[4pt] \text{pour } d &amp; \frac{7.7}{14} \\[4pt] \text{pour } e &amp; \frac{9.9}{18} \\[4pt] \text{pour } f &amp; \frac{11.11}{22} \end{array}\right\} \text{ et l'on en conclut } \left\{\begin{array}{l} a = 2.\ \frac{2}{\pi} \\[4pt] b = -2.\ \frac{2}{3\pi} \\[4pt] c = 2.\ \frac{2}{5\pi} \\[4pt] d = -2.\ \frac{2}{7\pi} \\[4pt] e = 2.\ \frac{2}{9\pi} \\[4pt] f = -2.\ \frac{2}{11\pi} \end{array}\right.</mrow>
@@ -720,7 +720,7 @@
                 <md>
                     <mrow>\cos.\,x - \frac{1}{3}\cos.\,3x + \frac{1}{5}\cos.\,5x - \text{etc.}</mrow>
                 </md>
-                reçoit d'abord une valeur déterminée. Dans ce dernier<fn xml:id="ch3-corrected-8">The original prints <q>derner</q>, an apparent typo.</fn> cas
+                reçoit d'abord une valeur déterminée. Dans ce dernier<fn xml:id="ch3-corrected-8">The original prints <q>derner</q>, an apparent typo for <q>dernier</q>.</fn> cas
                 l'équation
                 <md>
                     <mrow>y = \cos\,x - \frac{1}{3}\cos.\,3x + \frac{1}{5}\cos.\,5x - \text{etc.}</mrow>
@@ -1146,7 +1146,7 @@
                 <!-- writes K/2m. Second line: "sec. o" without a prime, as printed.                           -->
                 <md>
                     <mrow>2y = c - \frac{1}{2m}.\sec.\,x\cos.\,2m\,x\ \frac{+K}{2^2.m^2}(\sec.\,x - \sec.\,0)</mrow>
-                </md><fn xml:id="ch3-corrected-9">The original prints <m>\sec. 0</m> in the second line, an apparent misprint. So it stands in the equation of art. 187.</fn>
+                </md><fn xml:id="ch3-corrected-9">The original prints <m>\sec. 0</m> in the second line, an apparent misprint for <m>\sec.'0</m>. So it stands in the equation of art. 187.</fn>
                 <md>
                     <mrow>2y = c - \frac{1}{2m}\sec.\,x\cos.\,2m\,x + \frac{1}{2^2m^2}\sec.'x\sin.\,2m\,x</mrow>
                     <mrow>\qquad + \frac{K}{2^2.m^2}(\sec.'x - \sec.'0).</mrow>
@@ -1333,7 +1333,7 @@
                 La surface courbe, dont l'ordonnée verticale mesure la
                 température fixe <m>v</m>, se forme en ajoutant les ordonnées
                 d'une multitude de surfaces particulières, qui ont pour
-                équations<fn xml:id="ch3-corrected-10">The original prints no factor before <m>e^{-5x}</m>, an apparent misprint. The coefficients are <m>1</m>, <m>\frac{1}{3}</m>, <m>\frac{1}{5}</m> and so on.</fn>
+                équations<fn xml:id="ch3-corrected-10">The original prints no factor before <m>e^{-5x}</m>, an apparent misprint: <m>\frac{1}{5}</m> is missing. The coefficients are <m>1</m>, <m>\frac{1}{3}</m>, <m>\frac{1}{5}</m> and so on.</fn>
                 <!-- A stray point after the e of the second equation ("e.^{-3x}", PDF 224) is left out; the third -->
                 <md>
                     <mrow>\frac{\pi v_1}{4} = e^{-x}\cos.\,y,\ \frac{\pi v_2}{4} = -\frac{1}{3}e^{-3x}\cos.\,3y,\ \frac{\pi v_3}{4} = \frac{1}{5}e^{-5x}\cos.\,5y \text{ etc.}</mrow>
@@ -1440,7 +1440,7 @@
                     <mrow>-K\frac{dv}{dx} = \frac{4K}{\pi}\left(e^{-x}.\cos.\,y - e^{-3x}\cos.\,3y + e^{-5x}\cos.\,5y\right.</mrow>
                     <mrow>\qquad \left.- e^{-7x}\cos.\,7y + \text{etc.}\right)</mrow>
                 </md>
-                multipliant par <m>dy</m>, intégrant depuis <m>y = 0</m>, on a<fn xml:id="ch3-corrected-11">The original prints <m>e^{-3x}</m> in the third term, an apparent misprint.</fn>
+                multipliant par <m>dy</m>, intégrant depuis <m>y = 0</m>, on a<fn xml:id="ch3-corrected-11">The original prints <m>e^{-3x}</m> in the third term, an apparent misprint for <m>e^{-5x}</m>.</fn>
                 <md>
                     <mrow>\frac{4K}{\pi}\left(e^{-x}\sin.\,y - \frac{1}{3}e^{-3x}\sin.\,3y + \frac{1}{5}e^{-5x}\sin.\,5y\right.</mrow>
                     <mrow>\qquad \left.- \frac{1}{7}e^{-7x}\sin.\,7y + \text{etc.}\right).</mrow>
@@ -1521,7 +1521,7 @@
                 <m>\frac{1}{2}\pi.\frac{y}{l}</m>, et multipliant aussi les valeurs de <m>x</m> par <m>\frac{\pi}{2l}</m>, on écrira
                 <m>\frac{1}{2}\pi\frac{x}{l}</m> au lieu de <m>x</m>. Désignant par A la température constante
                 de la base, on remplacera <m>v</m> par <m>\frac{v}{A}</m>. Ces substitutions étant
-                faites dans l'équation (<xref ref="ch3-eq-alpha-190" text="custom"><m>\alpha</m></xref>) on a<fn xml:id="ch3-corrected-12">The original prints <m>\pi y</m> in the exponent of the fourth term, an apparent misprint. The other exponents have <m>x</m>.</fn><fn xml:id="ch3-corrected-13">The original prints <m>\omega y</m> in the fifth term, an apparent misprint. The other terms have <m>\pi</m>.</fn>
+                faites dans l'équation (<xref ref="ch3-eq-alpha-190" text="custom"><m>\alpha</m></xref>) on a<fn xml:id="ch3-corrected-12">The original prints <m>\pi y</m> in the exponent of the fourth term, an apparent misprint for <m>\pi x</m>. The other exponents have <m>x</m>.</fn><fn xml:id="ch3-corrected-13">The original prints <m>\omega y</m> in the fifth term, an apparent misprint for <m>\pi y</m>. The other terms have <m>\pi</m>.</fn>
                 <!-- page 198 (PDF 230) -->
                 <!-- exponent reads 7πy/2l (y for x).                                                          -->
                 <md>
@@ -1805,7 +1805,7 @@
                 Soit maintenant <m>v = \varphi(x,y)</m> l'équation (<xref ref="ch3-eq-alpha-190" text="custom"><m>\alpha</m></xref>), qui exprime
                 l'état permanent de la lame solide B<nbsp/>A<nbsp/>C, échauffée par son
                 extrémité A, et dont les arêtes B et C conservent la température
-                0; l'état<fn xml:id="ch3-corrected-14">The original prints 1, an apparent typo. The edges B and C are kept at the temperature 0 throughout the chapter.</fn> initial de cette lame est tel, d'après l'hypothèse,
+                0; l'état<fn xml:id="ch3-corrected-14">The original prints 1, an apparent typo for 0. The edges B and C are kept at the temperature 0 throughout the chapter.</fn> initial de cette lame est tel, d'après l'hypothèse,
                 que tous ses points ont une température nulle, excepté
                 ceux de la base A, dont la température est 1. Cet état initial
                 <!-- page 205 (PDF 237) -->
@@ -1868,7 +1868,7 @@
                 consiste à former d'abord des valeurs particulières très-simples,
                 qui conviennent à la question, et à rendre la solution
                 plus générale, jusqu'à ce que la fonction <m>v</m> ou <m>\varphi(x,y)</m> satisfasse
-                à trois conditions, savoir<nbsp/>:<fn xml:id="ch3-corrected-15">The original prints <m>\varphi(x,0) = 1</m>, an apparent misprint. The base has the temperature 1; it is the line where <m>x = 0</m>.</fn>
+                à trois conditions, savoir<nbsp/>:<fn xml:id="ch3-corrected-15">The original prints <m>\varphi(x,0) = 1</m>, an apparent misprint for <m>\varphi(0,y) = 1</m>. The base has the temperature 1; it is the line where <m>x = 0</m>.</fn>
                 <md>
                     <mrow>\frac{d^2v}{dx^2} + \frac{d^2v}{dy^2} = 0,\ \varphi(0,y) = 1,\ \varphi(x, \pm\tfrac{1}{2}\pi) = 0.</mrow>
                 </md>
@@ -2100,11 +2100,11 @@
                 si le nombre des équations et celui des inconnues
                 était plus grand d'une unité. Ainsi la valeur des coëfficients
                 varie à mesure que l'on augmente le nombre de ces coëfficients
-                et celui des équations<fn xml:id="ch3-corrected-16">The original prints <q>dss</q>, an apparent typo.</fn> qui doivent les déterminer.
+                et celui des équations<fn xml:id="ch3-corrected-16">The original prints <q>dss</q>, an apparent typo for <q>des</q>.</fn> qui doivent les déterminer.
                 Il s'agit de chercher quelles sont les limites vers lesquelles
                 les valeurs des inconnues convergent continuellement à
                 mesure que le nombre des équations devient plus grand.
-                Ces limites<fn xml:id="ch3-corrected-17">The original prints <q>Css</q>, an apparent typo.</fn> sont les véritables valeurs des inconnues qui
+                Ces limites<fn xml:id="ch3-corrected-17">The original prints <q>Css</q>, an apparent typo for <q>Ces</q>.</fn> sont les véritables valeurs des inconnues qui
                 satisfont aux équations précédentes lorsque leur nombre
                 est infini.
             </p>
@@ -2152,7 +2152,7 @@
             <p>
                 On aurait pu déduire ces quatre équations des quatre
                 qui forment le système précédent, en mettant dans ces
-                dernières au lieu de<fn xml:id="ch3-corrected-18">The original prints <m>c^5</m>, an apparent misprint.</fn>
+                dernières au lieu de<fn xml:id="ch3-corrected-18">The original prints <m>c^5</m>, an apparent misprint for <m>c_5</m>.</fn>
                 <!-- "c⁵" (raised) as printed in the third line (zoomed at 600 dpi, PDF 246). -->
                 <md>
                     <mrow>a_4 \amp\qquad (5^2 - 1)\,a_5</mrow>
@@ -2173,7 +2173,7 @@
                 celui qui répond à un nombre <m>m + 1</m>. En écrivant par ordre
                 <!-- page 215 (PDF 247) -->
                 toutes ces relations entre les quantités qui répondent à l'un
-                des cas et celles qui répondent au cas suivant, on aura<fn xml:id="ch3-corrected-19">The original prints <m>2^2 - 1</m>, an apparent misprint.</fn>
+                des cas et celles qui répondent au cas suivant, on aura<fn xml:id="ch3-corrected-19">The original prints <m>2^2 - 1</m>, an apparent misprint for <m>3^2 - 1</m>.</fn>
                 <md>
                     <mrow xml:id="ch3-eq-c-208">a_1 = a_2(2^2 - 1) \tag{c}</mrow>
                     <mrow>a_2 = a_3(3^2 - 1) \quad b_2 = b_3(3^2 - 2^2)</mrow>
@@ -2183,7 +2183,7 @@
                     <mrow>a_6 = a_7(7^2 - 1) \quad b_6 = b_7(7^2 - 2^2) \quad c_6 = c_7(7^2 - 3^2) \quad d_6 = d_7(7^2 - 4^2) \quad e_6 = e_7(7^2 - 5^2) \quad f_6 = f_7(7^2 - 6^2);</mrow>
                     <mrow>\text{etc.}</mrow>
                 </md>
-                on aura aussi<fn xml:id="ch3-corrected-20">The original prints <m>B_3 - 4 B_4 - C_4</m>, an apparent misprint.</fn>
+                on aura aussi<fn xml:id="ch3-corrected-20">The original prints <m>B_3 - 4 B_4 - C_4</m>, an apparent misprint for <m>B_3 = 4\,B_4 - C_4</m>.</fn>
                 <!-- Third line: "B_3 - 4 B_4 - C_4", a dash for =, as printed (PDF 247). -->
                 <md>
                     <mrow xml:id="ch3-eq-d-208">A_1 = 2\,A_2 - B_2 \tag{d}</mrow>
@@ -2294,7 +2294,7 @@
             <p>
                 En effectuant le calcul, on trouvera, à la seule inspection
                 des équations, pour les valeurs de <m>b_2\,c_3\,d_4\,e_5\ldots</m> etc, les résultats
-                suivants<nbsp/>:<fn xml:id="ch3-corrected-21">The original prints <m>1^3</m>, an apparent misprint.</fn>
+                suivants<nbsp/>:<fn xml:id="ch3-corrected-21">The original prints <m>1^3</m>, an apparent misprint for <m>1^2</m>.</fn>
                 <!-- The first factor of the last line reads 1³ − 5² (exponent faint, PDF 250); kept as printed. -->
                 <md>
                     <mrow>2\,b_2(1^2 - 2^2) = A_2\,1^2 - B_2</mrow>
@@ -2363,7 +2363,7 @@
                 toutes les fractions <m>\frac{1}{1^2}\,\frac{1}{2^2}\,\frac{1}{3^2}\,\frac{1}{4^2}\,\frac{1}{5^2}\ldots..</m> à l'infini,
                 après avoir seulement omis la fraction <m>\frac{1}{n^2}</m>; on aura en général,
                 pour déterminer les quantités <m>a_1\,b_2\,c_3\,d_4\,e_5\ldots</m> etc., les
-                équations suivantes<nbsp/>:<fn xml:id="ch3-corrected-22">The original prints <m>1^3</m> in the second equation, an apparent misprint.</fn><fn xml:id="ch3-corrected-23">The original prints <m>3b_2</m> in the second equation, an apparent misprint. The coefficients run <m>1</m>, <m>2</m>, <m>3</m> and so on.</fn>
+                équations suivantes<nbsp/>:<fn xml:id="ch3-corrected-22">The original prints <m>1^3</m> in the second equation, an apparent misprint for <m>1^2</m>.</fn><fn xml:id="ch3-corrected-23">The original prints <m>3b_2</m> in the second equation, an apparent misprint for <m>2b_2</m>. The coefficients run <m>1</m>, <m>2</m>, <m>3</m> and so on.</fn>
                 <md>
                     <mrow>A_1 - BP_1 + CQ_1 - DR_1 + ES_1 - \text{etc.} = a_1\,\frac{1}{2^2.3^2.4^2.5^2\ldots}</mrow>
                     <mrow>A_2 - BP_2 + CQ_2 - DR_2 + ES_2 - \text{etc.} = 2b_2\,\frac{(1^2 - 2^2)}{1^2.3^2.4^2.5^2\ldots}</mrow>
@@ -2380,7 +2380,7 @@
             <p>
                 Si l'on considère maintenant les équations (<xref ref="ch3-eq-e-208" text="custom"><m>e</m></xref>) qui donnent
                 les valeurs des coëfficients <m>a\,b\,c\,d\ldots</m> etc., on aura les
-                résultats suivants<nbsp/>:<fn xml:id="ch3-corrected-24">The original prints <m>ES</m> in the second equation, an apparent misprint.</fn><fn xml:id="ch3-corrected-25">The original prints the numerator <m>(1^2 - 2^2)(3^2 - 2^2)(4^2 - 2^2)(5^2 - 2^2)</m>, as in the second equation, in the third equation, an apparent misprint. The pattern of the other equations requires it.</fn>
+                résultats suivants<nbsp/>:<fn xml:id="ch3-corrected-24">The original prints <m>ES</m> in the second equation, an apparent misprint for <m>ES_2</m>.</fn><fn xml:id="ch3-corrected-25">The original prints the numerator <m>(1^2 - 2^2)(3^2 - 2^2)(4^2 - 2^2)(5^2 - 2^2)</m>, as in the second equation, in the third equation, an apparent misprint for <m>(1^2 - 3^2)(2^2 - 3^2)(4^2 - 3^2)(5^2 - 3^2)</m>. The pattern of the other equations requires it.</fn>
                 <!-- page 221 (PDF 253) -->
                 <!-- As printed (zoomed at 850 dpi, PDF 253): the third line has (… − 2²) throughout its numerator, -->
                 <!-- and "ES" has no subscript in the second line.                                               -->
@@ -2424,7 +2424,7 @@
                 </md>
                 ainsi de suite.
             </p>
-            <p><fn xml:id="ch3-corrected-26">The original prints a plus sign before <m>x^7</m>, an apparent misprint. The signs of the series alternate.</fn>
+            <p><fn xml:id="ch3-corrected-26">The original prints a plus sign before <m>x^7</m>, an apparent misprint for a minus sign. The signs of the series alternate.</fn>
                 <!-- As printed (zoomed, PDF 254): "+" before the x⁷ term of the sine series; in the product the  -->
                 <!-- last factor of the first line has 5².π, and the second line repeats 2².π² in its last three   -->
                 <!-- factors (zoomed at 590 dpi).                                                                  -->
@@ -2432,16 +2432,16 @@
                     <mrow>\text{La série } \sin.\,x = x - \frac{x^3}{2.3} + \frac{x^5}{2.3.4.5} - \frac{x^7}{2.3.4.5.6.7} + \text{etc.};</mrow>
                 </md>
                 nous fournira les quantités P<nbsp/>Q<nbsp/>R<nbsp/>S<nbsp/>T etc. En effet, la valeur
-                du sinus étant exprimée par l'équation<fn xml:id="ch3-corrected-27">The original prints <m>5^2.\pi</m> in the last factor, an apparent misprint.</fn>
+                du sinus étant exprimée par l'équation<fn xml:id="ch3-corrected-27">The original prints <m>5^2.\pi</m> in the last factor, an apparent misprint for <m>5^2.\pi^2</m>.</fn>
                 <md>
                     <mrow>\sin.\,x = x\left(1 - \frac{x^2}{1^2.\pi^2}\right)\left(1 - \frac{x^2}{2^2.\pi^2}\right)\left(1 - \frac{x^2}{3^2.\pi^2}\right)\left(1 - \frac{x^2}{4^2.\pi^2}\right)\left(1 - \frac{x^2}{5^2.\pi^2}\right) \text{ etc.}</mrow>
                 </md>
-                on aura<fn xml:id="ch3-corrected-28">The original prints <m>2^2.\pi^2</m> three times, an apparent misprint.</fn>
+                on aura<fn xml:id="ch3-corrected-28">The original prints <m>2^2.\pi^2</m> three times, an apparent misprint for <m>2^2.\pi^2</m>, <m>3^2.\pi^2</m>, <m>4^2.\pi^2</m>.</fn>
                 <md>
                     <mrow>1 - \frac{x^2}{2.3} + \frac{x^4}{2.3.4.5} - \frac{x^6}{2.3.4.5.6.7} + \text{etc.}</mrow>
                     <mrow>\qquad = \left(1 - \frac{x^2}{1^2.\pi^2}\right)\left(1 - \frac{x^2}{2^2.\pi^2}\right)\left(1 - \frac{x^2}{3^2.\pi^2}\right)\left(1 - \frac{x^2}{4^2.\pi^2}\right)\ldots \text{ etc.},</mrow>
                 </md>
-                d'où l'on conclut immédiatement<fn xml:id="ch3-corrected-29">The original prints <m>\pi^7</m> in the value of <m>S</m>, an apparent misprint.</fn>
+                d'où l'on conclut immédiatement<fn xml:id="ch3-corrected-29">The original prints <m>\pi^7</m> in the value of <m>S</m>, an apparent misprint for <m>\pi^8</m>.</fn>
                 <!-- page 223 (PDF 255) -->
                 <!-- "S = π⁷/…" as printed (zoomed at 500 dpi, PDF 255), where the run gives π⁸. -->
                 <md>
@@ -2503,7 +2503,7 @@
             <title/>
             <p>
                 Il résulte de tout ce qui précède que les valeurs de
-                <m>a\,b\,c\,d\,e\ldots</m> etc., déduites des équations<fn xml:id="ch3-corrected-30">The original prints <m>4 d^9 + 5 e^9</m> in the fifth equation, an apparent misprint.</fn>
+                <m>a\,b\,c\,d\,e\ldots</m> etc., déduites des équations<fn xml:id="ch3-corrected-30">The original prints <m>4 d^9 + 5 e^9</m> in the fifth equation, an apparent misprint for <m>4^9d + 5^9e</m>.</fn>
                 <!-- Last line as printed (zoomed at 420 dpi, PDF 256): "4 d⁹ + 5 e⁹", the exponents on the letters. -->
                 <!-- Second line: the exponent of 5 is a broken glyph like an ε (PDF 256); read 3, as the run requires. -->
                 <md>
@@ -2515,7 +2515,7 @@
                     <mrow>\text{etc.}</mrow>
                 </md>
                 <!-- page 225 (PDF 257) -->
-                sont exprimées ainsi,<fn xml:id="ch3-corrected-31">The original prints the fraction upside down, <m>\frac{2.3.4.5.6.7}{\pi^6}</m> in the value of <m>d</m>, an apparent misprint.</fn><fn xml:id="ch3-corrected-32">The original prints <m>\pi^4</m> in the value of <m>d</m>, an apparent misprint.</fn><fn xml:id="ch3-corrected-33">The original prints <m>3.3.4.5</m> in the value of <m>d</m>, an apparent misprint.</fn><fn xml:id="ch3-corrected-34">The original prints <m>1.3.4.5</m> in the value of <m>b</m>, an apparent misprint.</fn><fn xml:id="ch3-corrected-35">The original prints <m>\pi^4</m> in the value of <m>b</m>, an apparent misprint.</fn><fn xml:id="ch3-corrected-36">The original prints <m>2.3.4.5.7</m> in the term in <m>E</m>, an apparent misprint. The factor 6 is missing.</fn><fn xml:id="ch3-corrected-37">The original prints <m>2.3.4.5.7</m> in the term in <m>E</m>, an apparent misprint. The factor 6 is missing.</fn><fn xml:id="ch3-corrected-38">The original prints <m>2.3.4.5.7</m> in the term in <m>E</m>, an apparent misprint. The factor 6 is missing.</fn><fn xml:id="ch3-corrected-39">The original prints <m>2.3.4.5.7</m> in the term in <m>E</m>, an apparent misprint. The factor 6 is missing.</fn>
+                sont exprimées ainsi,<fn xml:id="ch3-corrected-31">The original prints the fraction upside down, <m>\frac{2.3.4.5.6.7}{\pi^6}</m> in the value of <m>d</m>, an apparent misprint for <m>\frac{\pi^6}{2.3.4.5.6.7}</m>.</fn><fn xml:id="ch3-corrected-32">The original prints <m>\pi^4</m> in the value of <m>d</m>, an apparent misprint for <m>\pi^2</m>.</fn><fn xml:id="ch3-corrected-33">The original prints <m>3.3.4.5</m> in the value of <m>d</m>, an apparent misprint for <m>2.3.4.5</m>.</fn><fn xml:id="ch3-corrected-34">The original prints <m>1.3.4.5</m> in the value of <m>b</m>, an apparent misprint for <m>2.3.4.5</m>.</fn><fn xml:id="ch3-corrected-35">The original prints <m>\pi^4</m> in the value of <m>b</m>, an apparent misprint for <m>\pi^2</m>.</fn><fn xml:id="ch3-corrected-36">The original prints <m>2.3.4.5.7</m> in the term in <m>E</m>, an apparent misprint for <m>2.3.4.5.6.7</m>. The factor 6 is missing.</fn><fn xml:id="ch3-corrected-37">The original prints <m>2.3.4.5.7</m> in the term in <m>E</m>, an apparent misprint for <m>2.3.4.5.6.7</m>. The factor 6 is missing.</fn><fn xml:id="ch3-corrected-38">The original prints <m>2.3.4.5.7</m> in the term in <m>E</m>, an apparent misprint for <m>2.3.4.5.6.7</m>. The factor 6 is missing.</fn><fn xml:id="ch3-corrected-39">The original prints <m>2.3.4.5.7</m> in the term in <m>E</m>, an apparent misprint for <m>2.3.4.5.6.7</m>. The factor 6 is missing.</fn>
                 <!-- As printed (zoomed, PDF 257): every E term has π⁶/(2.3.4.5.7); in the second group π⁴ in   -->
                 <!-- 1/2².π⁴/2.3 and 1.3.4.5 in the D term; in the fourth group 3.3.4.5 and π⁴/2.3 in the C term, -->
                 <!-- and the first D term inverted, 2.3.4.5.6.7/π⁶. The exponent 8 of each last term is faint; the -->
@@ -2548,13 +2548,13 @@
             <title/>
             <p>
                 Connaissant les valeurs de <m>a\,b\,c\,d\,e\,f\ldots</m> etc., on les substituera
-                dans l'équation proposée<fn xml:id="ch3-corrected-40">The original prints <m>d \sin.3x + e \sin.4x</m>, an apparent misprint. These are the coefficients just found.</fn>
+                dans l'équation proposée<fn xml:id="ch3-corrected-40">The original prints <m>d \sin.3x + e \sin.4x</m>, an apparent misprint for <m>c\sin.\,3x + d\sin.\,4x</m>. These are the coefficients just found.</fn>
                 <md>
                     <mrow>\varphi x = a\sin.\,x + b\sin.\,2x + c\sin.\,3x + d\sin.\,4x + \text{etc.};</mrow>
                 </md>
                 et mettant aussi au lieu des quantités A<nbsp/>B<nbsp/>C<nbsp/>D<nbsp/>E, etc. leurs
                 valeurs <m>\varphi'0</m>, <m>\varphi'''0</m>, <m>\varphi^{\text{v}}0</m>, <m>\varphi^{\text{vii}}0</m>, <m>\varphi^{\text{ix}}0\ldots</m> etc., on aura l'équation
-                générale<fn xml:id="ch3-corrected-41">The original prints <m>\frac{1}{4^2}</m> in the last term of the factor of <m>\varphi^{\text{v}}0</m>, for <m>\sin.4 x</m>, an apparent misprint. So it stands in the values of the coefficients.</fn><fn xml:id="ch3-corrected-42">The original prints <m>\frac{1}{3^2}</m> in the last term of the factor of <m>\varphi^{\text{v}}0</m>, for <m>\sin.3 x</m>, an apparent misprint. So it stands in the values of the coefficients.</fn><fn xml:id="ch3-corrected-43">The original prints <m>\frac{1}{2^2}</m> in the last term of the factor of <m>\varphi^{\text{v}}0</m>, for <m>\sin.2 x</m>, an apparent misprint. So it stands in the values of the coefficients.</fn><fn xml:id="ch3-corrected-44">The original prints <m>\frac{1}{1^2}</m> in the last term of the factor of <m>\varphi^{\text{v}}0</m>, for <m>\sin. x</m>, an apparent misprint. So it stands in the values of the coefficients.</fn>
+                générale<fn xml:id="ch3-corrected-41">The original prints <m>\frac{1}{4^2}</m> in the last term of the factor of <m>\varphi^{\text{v}}0</m>, for <m>\sin.4 x</m>, an apparent misprint for <m>\frac{1}{4^4}</m>. So it stands in the values of the coefficients.</fn><fn xml:id="ch3-corrected-42">The original prints <m>\frac{1}{3^2}</m> in the last term of the factor of <m>\varphi^{\text{v}}0</m>, for <m>\sin.3 x</m>, an apparent misprint for <m>\frac{1}{3^4}</m>. So it stands in the values of the coefficients.</fn><fn xml:id="ch3-corrected-43">The original prints <m>\frac{1}{2^2}</m> in the last term of the factor of <m>\varphi^{\text{v}}0</m>, for <m>\sin.2 x</m>, an apparent misprint for <m>\frac{1}{2^4}</m>. So it stands in the values of the coefficients.</fn><fn xml:id="ch3-corrected-44">The original prints <m>\frac{1}{1^2}</m> in the last term of the factor of <m>\varphi^{\text{v}}0</m>, for <m>\sin. x</m>, an apparent misprint for <m>\frac{1}{1^4}</m>. So it stands in the values of the coefficients.</fn>
                 <md>
                     <mrow xml:id="ch3-eq-A-215">\frac{1}{2}\pi\varphi x = \sin.\,x\left\{\varphi'0 + \varphi'''0\left(\frac{\pi^2}{2.3} - \frac{1}{1^2}\right) + \varphi^{\text{v}}0\left(\frac{\pi^4}{2.3.4.5} - \frac{1}{1^2}.\frac{\pi^2}{2.3} + \frac{1}{1^4}\right)\right.</mrow>
                     <mrow>\qquad \left.+ \varphi^{\text{vii}}0\left(\frac{\pi^6}{2.3.4.5.6.7} - \frac{1}{1^2}.\frac{\pi^4}{2.3.4.5} + \frac{1}{1^4}.\frac{\pi^2}{2.3} - \frac{1}{1^6}\right) + \text{etc.}\right\}</mrow>
@@ -2605,7 +2605,7 @@
                 </md>
                 En effet, en multipliant chaque membre par <m>dx</m>, et intégrant,
                 on aura
-<fn xml:id="ch3-corrected-45">The original prints <q>ou aura</q>, an apparent typo.</fn><md>
+<fn xml:id="ch3-corrected-45">The original prints <q>ou aura</q>, an apparent typo for <q>on aura</q>.</fn><md>
                     <mrow>C - \frac{x^2}{4} = \cos.\,x - \frac{1}{2^2}\cos.\,2x + \frac{1}{3^2}\cos.\,3x - \frac{1}{4^2}\cos.\,4x + \text{etc.};</mrow>
                 </md>
                 la valeur de la constante <m>c</m> est
@@ -2622,11 +2622,11 @@
                 <md>
                     <mrow>\frac{1}{2}\frac{\pi^2.x}{2.3} - \frac{1}{2}.\frac{x^3}{2.3} = \sin.\,x - \frac{1}{2^3}.\sin.\,2x + \frac{1}{3^3}\sin.\,3x - \text{etc.}</mrow>
                 </md>
-                Si maintenant on met au lieu de <m>x</m>, sa valeur tirée de l'équation<fn xml:id="ch3-corrected-46">The original prints a minus sign before <m>\frac{1}{3}\sin.3x</m>, an apparent misprint. The signs of the series alternate.</fn>
+                Si maintenant on met au lieu de <m>x</m>, sa valeur tirée de l'équation<fn xml:id="ch3-corrected-46">The original prints a minus sign before <m>\frac{1}{3}\sin.3x</m>, an apparent misprint for a plus sign. The signs of the series alternate.</fn>
                 <md>
                     <mrow>\frac{1}{2}x = \sin.\,x - \frac{1}{2}\sin.\,2x + \frac{1}{3}\sin.\,3x - \frac{1}{4}\sin.\,4x + \text{etc.},</mrow>
                 </md>
-                on obtiendra la même équation que ci-dessus, savoir<nbsp/>:<fn xml:id="ch3-corrected-47">The original prints a plus sign before <m>\frac{1}{4}\sin.4x</m>, an apparent misprint. The signs of the series alternate.</fn><fn xml:id="ch3-corrected-48">The original prints <m>x^8</m>, an apparent misprint.</fn>
+                on obtiendra la même équation que ci-dessus, savoir<nbsp/>:<fn xml:id="ch3-corrected-47">The original prints a plus sign before <m>\frac{1}{4}\sin.4x</m>, an apparent misprint for a minus sign. The signs of the series alternate.</fn><fn xml:id="ch3-corrected-48">The original prints <m>x^8</m>, an apparent misprint for <m>x^3</m>.</fn>
                 <md>
                     <mrow>\frac{1}{2}\frac{x^3}{2.3} =\sin.\,x\left(\frac{\pi^2}{2.3} - \frac{1}{1^2}\right) - \frac{1}{2}\sin.\,2x\left(\frac{\pi^2}{2.3} - \frac{1}{2^2}\right)</mrow>
                     <mrow>\qquad + \frac{1}{3}\sin.\,3x\left(\frac{\pi^2}{2.3} - \frac{1}{3^2}\right) - \frac{1}{4}\sin.\,4x\left(\frac{\pi^2}{2.3} - \frac{1}{4^2}\right) - \text{etc.}</mrow>
@@ -2660,14 +2660,14 @@
                     <mrow>\varphi x = x\varphi'0 + \frac{x^3}{2.3}\varphi'''0 + \frac{x^5}{2.3.4.5}\varphi^{\text{v}}0 + \text{etc.};</mrow>
                 </md>
                 une seconde partie du coëfficient de <m>\sin.\,x</m> se trouve, en
-                multipliant par <m>-\frac{1}{2}</m>, la série<fn xml:id="ch3-corrected-49">The original prints <m>\pi^3</m> in the second term, and <m>\varphi^{\text{v}}</m> and <m>\varphi^{\text{vii}}</m> in the last two, an apparent misprint. So it stands in the equations below.</fn>
+                multipliant par <m>-\frac{1}{2}</m>, la série<fn xml:id="ch3-corrected-49">The original prints <m>\pi^3</m> in the second term, and <m>\varphi^{\text{v}}</m> and <m>\varphi^{\text{vii}}</m> in the last two, an apparent misprint for <m>\pi^2</m>, <m>\varphi^{\text{vii}}</m> and <m>\varphi^{\text{ix}}</m>. So it stands in the equations below.</fn>
                 <md>
                     <mrow>\varphi'''0 + \frac{\pi^2}{2.3}\varphi^{\text{v}}0 + \frac{\pi^4}{2.3.4.5}\varphi^{\text{vii}}0 + \frac{\pi^6}{2.3.4.5.6.7}.\varphi^{\text{ix}}0 + \text{etc.},</mrow>
                 </md>
                 dont la valeur est <m>\frac{1}{\pi}\varphi''\pi</m>. On déterminera de cette manière les
                 différentes parties du coëfficient de <m>\sin.\,x</m>, et celles qui composent
                 les coëfficients de <m>\sin.\,2x</m>, <m>\sin.\,3x</m>, <m>\sin.\,4x</m>, <m>\sin.\,5x</m>.
-                etc. On emploiera pour cela les équations<nbsp/>:<fn xml:id="ch3-corrected-50">The original prints <m>\varphi''</m> in the second equation, first term, an apparent misprint.</fn><fn xml:id="ch3-corrected-51">The original prints <m>\varphi^{\text{vii}}</m> in the first equation, second term, an apparent misprint.</fn>
+                etc. On emploiera pour cela les équations<nbsp/>:<fn xml:id="ch3-corrected-50">The original prints <m>\varphi''</m> in the second equation, first term, an apparent misprint for <m>\varphi'''</m>.</fn><fn xml:id="ch3-corrected-51">The original prints <m>\varphi^{\text{vii}}</m> in the first equation, second term, an apparent misprint for <m>\varphi'''</m>.</fn>
                 <!-- in the first line, φ'' and φ^{v} at the head of the second, φ^{v} at the head of the third. -->
                 <md>
                     <mrow>\varphi'0 + \frac{\pi^2}{2.3}\varphi'''0 + \frac{\pi^4}{2.3.4.5}\varphi^{\text{v}}0 + \frac{\pi^6}{2.3.4.5.6.7}\varphi^{\text{vii}}0 + \text{etc.} \amp = \frac{1}{\pi}\varphi\,\pi</mrow>
@@ -2677,7 +2677,7 @@
                 </md>
                 <!-- page 230 (PDF 262) -->
                 au moyen de cette réduction on donnera à l'équation (<xref ref="ch3-eq-A-215" text="custom">A</xref>)
-                la forme suivante<nbsp/>:<fn xml:id="ch3-corrected-52">The original prints <m>\frac{1}{6^6}</m>, an apparent misprint.</fn>
+                la forme suivante<nbsp/>:<fn xml:id="ch3-corrected-52">The original prints <m>\frac{1}{6^6}</m>, an apparent misprint for <m>\frac{1}{1^6}</m>.</fn>
                 <md>
                     <mrow xml:id="ch3-eq-B-217">\frac{1}{2}\pi\varphi x = \sin.\,x\left\{\varphi\pi - \frac{1}{1^2}\varphi''\pi + \frac{1}{1^4}\varphi^{\text{iv}}\pi - \frac{1}{1^6}\varphi^{\text{vi}}\pi + \text{etc.}\right\}</mrow>
                     <mrow>\qquad - \frac{1}{2}\sin.\,2x\left\{\varphi\pi - \frac{1}{2^2}\varphi''\pi + \frac{1}{2^4}\varphi^{\text{iv}}\pi - \frac{1}{2^6}\varphi^{\text{vi}}\pi + \text{etc.}\right\}</mrow>
@@ -2685,7 +2685,7 @@
                     <mrow>\qquad - \frac{1}{4}\sin.\,4x\left\{\varphi\pi - \frac{1}{4^2}\varphi''\pi + \frac{1}{4^4}\varphi^{\text{iv}}\pi - \frac{1}{4^6}\varphi^{\text{vi}}\pi + \text{etc.}\right\}</mrow>
                     <mrow>\qquad + \text{etc.} \tag{B}</mrow>
                 </md>
-                ou celle-ci<fn xml:id="ch3-corrected-53">The original prints a minus sign before <m>\frac{1}{3^7}</m> in the fourth line, an apparent misprint. The signs of the series alternate.</fn>
+                ou celle-ci<fn xml:id="ch3-corrected-53">The original prints a minus sign before <m>\frac{1}{3^7}</m> in the fourth line, an apparent misprint for a plus sign. The signs of the series alternate.</fn>
                 <!-- The sign before 1/3⁷ in the fourth line is as printed (PDF 262). -->
                 <md>
                     <mrow xml:id="ch3-eq-C-217">\frac{1}{2}\pi\varphi x = \varphi\,\pi\left\{\sin.\,x - \frac{1}{2}\sin.\,2x + \frac{1}{3}\sin.\,3x - \text{etc.}\right\}</mrow>
@@ -2705,7 +2705,7 @@
                 les fois que l'on aura à développer une fonction proposée,
                 en une série de sinus d'arcs multiples. Si par exemple la
                 fonction proposée est <m>e^x - e^{-x}</m>, dont le développement ne
-                contient que des puissances impaires de <m>x</m>, on aura<fn xml:id="ch3-corrected-54">The original prints the exponent 6 twice in the fourth line, an apparent typo. The exponents run 1, 3, 5, 7, 9.</fn><fn xml:id="ch3-corrected-55">The original prints <m>2^2</m> and <m>3^2</m> in the second line, an apparent misprint. The exponents run 1, 3, 5, 7, 9.</fn>
+                contient que des puissances impaires de <m>x</m>, on aura<fn xml:id="ch3-corrected-54">The original prints the exponent 6 twice in the fourth line, an apparent typo for 7. The exponents run 1, 3, 5, 7, 9.</fn><fn xml:id="ch3-corrected-55">The original prints <m>2^2</m> and <m>3^2</m> in the second line, an apparent misprint for <m>2^3</m> and <m>3^3</m>. The exponents run 1, 3, 5, 7, 9.</fn>
                 <!-- page 231 (PDF 263) -->
                 <!-- Exponents as read at 800 dpi (PDF 263): 2³ and 3² in the second line, 2⁵ and 3⁵ in the third, -->
                 <!-- 2⁶ and 3⁶ in the fourth. UNREADABLE: PDF page 263, the exponents of 2 and 3 in the fifth line -->
@@ -2744,7 +2744,7 @@
                 qui seraient discontinues et entièrement arbitraires. Pour
                 établir clairement la vérité de cette proposition, il est nécessaire
                 de poursuivre l'analyse qui fournit l'équation précédente
-                (<xref ref="ch3-eq-B-217" text="custom">B</xref>) et d'examiner quelle est la nature des coëfficients<fn xml:id="ch3-corrected-56">The original prints <q>coëfficents</q>, an apparent typo.</fn>
+                (<xref ref="ch3-eq-B-217" text="custom">B</xref>) et d'examiner quelle est la nature des coëfficients<fn xml:id="ch3-corrected-56">The original prints <q>coëfficents</q>, an apparent typo for <q>coëfficients</q>.</fn>
                 qui multiplient <m>\sin.\,x</m>, <m>\sin.\,2x</m>, <m>\sin.\,3x</m>, <m>\sin.\,4x</m>. En désignant
                 par <m>\frac{s}{n}</m> la quantité qui multiplie dans cette équation <m>\frac{1}{n}\sin.\,nx</m>,
                 si <m>n</m> est impair, et <m>-\frac{1}{n}\sin.\,nx</m>, si <m>n</m> est pair; on aura
@@ -2764,7 +2764,7 @@
                 on a <m>s = \pm n\int\varphi x.\sin.\,nx\,dx</m>. Le signe <m>+</m> doit être choisi lorsque
                 <m>n</m> est impair, et le signe <m>-</m> lorsque ce nombre est pair.
                 On doit supposer <m>x</m> égal à la demi-circonférence <m>\pi</m>, après
-                l'intégration indiquée; ce résultat se vérifie, lorsqu'on<fn xml:id="ch3-corrected-57">The original prints <q>lorqu'on</q>, an apparent typo.</fn> développe
+                l'intégration indiquée; ce résultat se vérifie, lorsqu'on<fn xml:id="ch3-corrected-57">The original prints <q>lorqu'on</q>, an apparent typo for <q>lorsqu'on</q>.</fn> développe
                 au moyen de l'intégration par parties, le terme
                 <md>
                     <mrow>\int\varphi x\sin.\,nx.dx</mrow>
@@ -2866,7 +2866,7 @@
         <subsection xml:id="ch3-art-221">
             <title/>
             <p>
-                On peut aussi vérifier l'équation précédente (<xref ref="ch3-eq-D-219" text="custom">D</xref>) (<xref ref="ch3-art-219" text="custom">art. 219</xref><fn xml:id="ch3-corrected-58">The original prints <q>art. 220</q>. The author's own list of errata corrects it.</fn>),
+                On peut aussi vérifier l'équation précédente (<xref ref="ch3-eq-D-219" text="custom">D</xref>) (<xref ref="ch3-art-219" text="custom">art. 219</xref><fn xml:id="ch3-corrected-58">The original prints <q>art. 220</q>. The author's own list of errata corrects it to <q>art. 219</q>.</fn>),
                 en déterminant immédiatement les quantités <m>a_1\,a_2\,a_3\ldots a_j</m> etc.,
                 dans l'équation
                 <md>
@@ -2931,7 +2931,7 @@
                 une valeur constante pour toutes les valeurs de la variable <m>x</m>
                 comprises entre 0 et <m>\pi</m>; dans ce cas, l'intégrale <m>\int\sin.\,ix\,dx</m>
                 est égale à <m>\frac{2}{i}</m> si le nombre <m>i</m> est impair, et égal à 0 si le
-                nombre <m>i</m> est pair. On en déduit l'équation<fn xml:id="ch3-corrected-59">The original prints <m>\frac{1}{2}\pi</m>. The author's own list of errata corrects it.</fn>
+                nombre <m>i</m> est pair. On en déduit l'équation<fn xml:id="ch3-corrected-59">The original prints <m>\frac{1}{2}\pi</m>. The author's own list of errata corrects it to <m>\frac{1}{4}\pi</m>.</fn>
                 <md>
                     <mrow>\frac{1}{4}\pi = \sin.\,x + \frac{1}{3}\sin.\,3x + \frac{1}{5}\sin.\,5x + \frac{1}{7}\sin.\,7x + \frac{1}{9}\sin.\,9x + \text{etc.}</mrow>
                 </md>
@@ -3079,7 +3079,7 @@
                 </md>
                 et l'on aura, pour déterminer un coëfficient quelconque <m>a_i</m>,
                 l'équation <m>a_i = \int_0^\pi x\cos.\,ix\,dx</m>. Cette intégrale a une valeur
-                nulle lorsque <m>i</m> est un nombre pair, et est égal à <m>-\frac{2}{i^2}</m><fn xml:id="ch3-corrected-60">The original prints <m>\frac{i^2}{2}</m>, an apparent misprint. The coefficients of the series below follow from it.</fn> lorsque
+                nulle lorsque <m>i</m> est un nombre pair, et est égal à <m>-\frac{2}{i^2}</m><fn xml:id="ch3-corrected-60">The original prints <m>\frac{i^2}{2}</m>, an apparent misprint for <m>\frac{2}{i^2}</m>. The coefficients of the series below follow from it.</fn> lorsque
                 <m>i</m> est impair. On a en même temps <m>a_0 = \frac{1}{4}\pi^2</m>. On formera
                 donc la série suivante,
                 <md>
@@ -3134,7 +3134,7 @@
                 <md>
                     <mrow>\frac{1}{8}\pi = \frac{1}{1.3} + \frac{1}{5.7} + \frac{1}{9.11} + \frac{1}{13.15} + \text{etc.}</mrow>
                 </md>
-                et aussi<fn xml:id="ch3-corrected-61">The original prints <m>\frac{1}{13.15}</m> in the last fraction, an apparent misprint. The denominators are 3.5, 7.9, 11.13, 15.17.</fn>
+                et aussi<fn xml:id="ch3-corrected-61">The original prints <m>\frac{1}{13.15}</m> in the last fraction, an apparent misprint for <m>\frac{1}{15.17}</m>. The denominators are 3.5, 7.9, 11.13, 15.17.</fn>
                 <md>
                     <mrow>\frac{1}{8}\pi = \frac{1}{2} - \frac{1}{3.5} - \frac{1}{7.9} - \frac{1}{11.13} - \frac{1}{15.17} - \text{etc.}</mrow>
                 </md>
@@ -3599,7 +3599,7 @@
                 partagera en deux parties égales la différence de chaque
                 ordonnée <m>xF</m> ou <m>x'f'</m> à l'ordonnée correspondante <m>xf</m> ou
                 <m>x'F'</m>. On tracera aussi la ligne <m>\psi'\psi'o\psi\psi</m>, dont l'ordonnée
-                mesure la demi-différence de l'ordonnée<fn xml:id="ch3-corrected-62">The original prints <q>la différence</q>. The author's own list of errata corrects it.</fn> de <m>F'F'mFF</m> à celle de
+                mesure la demi-différence de l'ordonnée<fn xml:id="ch3-corrected-62">The original prints <q>la différence</q>. The author's own list of errata corrects it to <q>la demi-différence</q>.</fn> de <m>F'F'mFF</m> à celle de
                 <m>f'f'mff</m>. Cela posé, les ordonnées de la ligne <m>F'F'mFF</m>
                 et de la ligne <m>ff'mff</m> étant désignées l'une par <m>Fx</m> et la
                 seconde par <m>fx</m>, on aura évidemment <m>fx = F(-x)</m>; désignant
@@ -3642,7 +3642,7 @@
                 Si l'on applique à la première fonction l'équation (<xref ref="ch3-eq-nu-231b" text="custom"><m>\nu</m></xref>), et à
                 la seconde l'équation (<xref ref="ch3-eq-mu-232" text="custom"><m>\mu</m></xref>), en prenant dans l'une et l'autre les
                 intégrales depuis <m>x = -\pi</m> jusqu'à <m>x = \pi</m>, et si l'on ajoute les
-                deux résultats, on aura<fn xml:id="ch3-corrected-64">The original prints <m>\sin.x\int\psi x\,dx</m>, an apparent misprint.</fn><fn xml:id="ch3-corrected-65">The original prints <m>\cos.x\int\varphi x\,dx</m>, an apparent misprint.</fn>
+                deux résultats, on aura<fn xml:id="ch3-corrected-64">The original prints <m>\sin.x\int\psi x\,dx</m>, an apparent misprint for <m>\sin.\,x\int\psi x\sin.\,x\,dx</m>.</fn><fn xml:id="ch3-corrected-65">The original prints <m>\cos.x\int\varphi x\,dx</m>, an apparent misprint for <m>\cos.\,x\int\varphi x\cos.\,x\,dx</m>.</fn>
                 <md>
                     <mrow>\pi(\varphi x + \psi x) = \pi Fx = \frac{1}{2}\int\varphi x\,dx\ \begin{array}{l} + \cos.\,x\int\varphi x\cos.\,x\,dx + \cos.\,2x\int\varphi x\cos.\,2x\,dx + \text{etc.} \\ + \sin.\,x\int\psi x\sin.\,x\,dx + \sin.\,2x\int\psi x\sin.\,2x\,dx + \text{etc.} \end{array}</mrow>
                 </md>
@@ -3657,7 +3657,7 @@
                 <m>\cos.\,ix</m> au lieu de <m>\cos.\,x</m>, <m>i</m> étant un des nombres entiers depuis
                 0 jusqu'à l'infini. Ainsi l'intégrale <m>\int_{-\pi}^{+\pi}\varphi x\cos\,ix\,dx</m> est la
                 <!-- page 256 (PDF 288) -->
-                même que l'intégrale<fn xml:id="ch3-corrected-66">The original prints <m>\psi x</m>, an apparent misprint. The sum is <m>Fx</m>.</fn>
+                même que l'intégrale<fn xml:id="ch3-corrected-66">The original prints <m>\psi x</m>, an apparent misprint for <m>\varphi x</m>. The sum is <m>Fx</m>.</fn>
                 <md>
                     <mrow>\int_{-\pi}^{+\pi}(\varphi x + \psi x)\cos.\,ix\,dx \text{ ou } \int_{-\pi}^{+\pi}Fx\cos.\,ix\,dx;</mrow>
                 </md>
@@ -3716,7 +3716,7 @@
                 </md>
                 toutes les intégrales doivent être prises comme la première,
                 de <m>x = -r</m> à <m>x = +r</m>. Si l'on fait la même substitution dans
-                les équations (<xref ref="ch3-eq-n-224" text="custom"><m>n</m></xref>) et (<xref ref="ch3-eq-m-224" text="custom"><m>m</m></xref>), on aura<fn xml:id="ch3-corrected-67">The original prints the first integral without a factor in (N), an apparent typo. Equation (P) has it, and so has the series in <m>\varphi x</m> from which this one comes.</fn>
+                les équations (<xref ref="ch3-eq-n-224" text="custom"><m>n</m></xref>) et (<xref ref="ch3-eq-m-224" text="custom"><m>m</m></xref>), on aura<fn xml:id="ch3-corrected-67">The original prints the first integral without a factor in (N), an apparent typo: <m>\frac{1}{2}</m> is missing. Equation (P) has it, and so has the series in <m>\varphi x</m> from which this one comes.</fn>
                 <md>
                     <mrow xml:id="ch3-eq-N-234">\frac{1}{2}rfx = \frac{1}{2}\int_0^r fx\,dx + \cos.\,\left(\pi\frac{x}{r}\right)\int fx\cos.\,\left(\pi\frac{x}{r}\right)dx + \cos.\,\left(2\pi\frac{x}{r}\right)\int fx\cos.\,\left(2\pi\frac{x}{r}\right)dx + \text{etc.} \tag{N}</mrow>
                 </md>
@@ -3806,7 +3806,7 @@
                     <mrow>\pi Fx = \frac{1}{2}\int F\alpha\,d\alpha\ \begin{array}{l} + \cos.\,x\int F\alpha\cos.\,\alpha\,d\alpha + \cos.\,2x\int F\alpha\cos.\,2\alpha\,d\alpha + \text{etc.} \\ + \sin.\,x\int F\alpha\sin.\,\alpha\,d\alpha + \sin.\,2x\int F\alpha\sin.\,2\alpha\,d\alpha + \text{etc.} \end{array}</mrow>
                 </md>
                 <m>\alpha</m> étant une nouvelle variable qui disparaît après les intégrations.
-                On a donc<fn xml:id="ch3-corrected-68">The original prints <m>2x</m> in the last term, an apparent misprint.</fn>
+                On a donc<fn xml:id="ch3-corrected-68">The original prints <m>2x</m> in the last term, an apparent misprint for <m>3x</m>.</fn>
                 <md>
                     <mrow>\pi Fx = \int_{-\pi}^{+\pi}F\alpha\,d\alpha\left\{\frac{1}{2}\ \begin{array}{l} + \cos.\,x\cos.\,\alpha + \cos.\,2x\cos.\,2\alpha + \cos.\,3x\cos.\,3\alpha + \text{etc.} \\ + \sin.\,x\sin.\,\alpha + \sin.\,2x\sin.\,2\alpha + \sin.\,3x\sin.\,3\alpha + \text{etc.} \end{array}\right\}</mrow>
                 </md>
@@ -3925,7 +3925,7 @@
                     <mrow>e^{-y}\left(\cos.\,\overline{x-\alpha} - \cos.\,\overline{x+\alpha}\right) + e^{-2y}\left(\cos.\,2\overline{x-\alpha} - \cos.\,2\overline{x+\alpha}\right)</mrow>
                     <mrow>\qquad + e^{-3y}\left(\cos.\,3\overline{x-\alpha} - \cos.\,3\overline{x+\alpha}\right) + \text{etc.}</mrow>
                 </md>
-                désignant par <m>F(y,p)</m> la somme de la série infinie<fn xml:id="ch3-corrected-71">The original prints <m>e^{-4y}\cos.4p</m>, an apparent misprint. It is the third term of the series.</fn>
+                désignant par <m>F(y,p)</m> la somme de la série infinie<fn xml:id="ch3-corrected-71">The original prints <m>e^{-4y}\cos.4p</m>, an apparent misprint for <m>e^{-3y}\cos.\,3p</m>. It is the third term of the series.</fn>
                 <md>
                     <mrow>e^{-y}\cos.\,p + e^{-2y}\cos.\,2p + e^{-3y}\cos.\,3p + \text{etc.}</mrow>
                 </md>
