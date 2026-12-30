@@ -2,7 +2,7 @@
 # Written by porism-worker's figures job; the catalog reads it.  A figure is settled
 # when it is redrawn, or after 2 jobs without a redraw that passed its review.
 count: 20
-settled: 19
+settled: 20
 figures:
   ch1-figure-1:
     entry: ch1
@@ -25,18 +25,18 @@ figures:
     note: "Faithful. The vertical segment A B, the four ordinates from A, A', B', B, and the line alpha beta all match the scan within a line's width: the ends of the ordinates fall on the slant at (330,287) and (376,153), as the scan shows. Labels and caption match the scan and the text, and the annotation tree is correct and complete. The only note is a low-confidence doubt about faint marks to the right that are probably show-through."
   ch1-figure-2:
     entry: ch1
-    status: crop
-    jobs: 1
+    status: redrawn
+    jobs: 2
     last_try:
       date: '2026-12-30'
       worker: porism-worker 2026.12.29.1947+g5046cae
       agent: Claude Code 2.1.332
       model: claude-opus-5-5
-      agent_runs: 6
-      cost_usd: 2.16
+      agent_runs: 4
+      cost_usd: 1.92
     review:
-      findings: 3
-      must_fix: 2
+      findings: 1
+      must_fix: 0
       caught:
         - job: 1
           round: 1
@@ -63,11 +63,31 @@ figures:
           kind: annotation
           where: annotation of side-2 (right drawing, left side)
           what: "scan shows: The left side of the second solid is drawn only from the section L' (y = 132) up to the upper base (y = 362). It does not reach the lower base, so its length is e' minus epsilon, not e'. redraw shows: The annotation says the side runs 'from the section L prime up to the upper base' and also that 'its height is the distance e prime between the bases'. The two statements contradict each "
+        - job: 2
+          round: 1
+          kind: missing
+          where: left of the first solid's left side, x = 36, y = 80 (between the lower base and L)
+          what: "scan shows: A printed letter mark (a curved '<'-like glyph), set where a label for the height between the lower base and the section L would go; the text calls this common height epsilon. redraw shows: Nothing there. No label marks the height."
+        - job: 2
+          round: 1
+          kind: missing
+          where: under the middle of the first solid's lower base, x = 143, y = 33
+          what: "scan shows: A label mark (a slanted stroke with faint ink around it) just below the lower base. Probably the base's letter (a, or the thickness e); it is too faint to read. redraw shows: No label below the lower base."
+        - job: 2
+          round: 1
+          kind: missing
+          where: above the first solid's top, x = 93, y = 300-310
+          what: "scan shows: A label mark (a short vertical and slanted stroke) just above the upper base, probably the upper base's letter (b?). redraw shows: No label above the upper base."
+        - job: 2
+          round: 1
+          kind: missing
+          where: under the second solid's lower base, x = 470-480, y = 35
+          what: "scan shows: A label mark made of two slanted strokes (a letter with a prime, probably a' or e') just below the lower base. redraw shows: No label below the second lower base."
     match:
-      scan_ink_matched: 0.696
-      redraw_ink_matched: 0.127
+      scan_ink_matched: 0.713
+      redraw_ink_matched: 0.137
       renderer: rsvg-convert
-    note: "The geometry, the crossings and the labels (L, L', n, n', p, p', a, a', b, epsilon, Fig. 2.) match the faded scan closely, including L running past the slant in the left drawing and both left sides stopping at L. Open points: one faint short horizontal stroke beside the right drawing's slant is not drawn (doubtful, may be a blemish), and the side-2 annotation wrongly equates the drawn side with the distance e'."
+    note: The redraw is faithful as far as the very faint scan shows. Outlines, the slanted sides, L running on past the first solid, L' stopping at the second solid's right side, the short stroke, the four dots and all labels sit where the scan's do, and the annotations are correct. The only open question is the p / p' lettering, where the transcription's description disagrees with the redraw. The scan seems to favour the redraw.
   ch2-figure-3:
     entry: ch2
     status: crop

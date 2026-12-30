@@ -2110,7 +2110,8 @@
             <figure xml:id="ch1-figure-2">
                 <!-- Original: Fig. 2, Plate I (PDF 673), at the end of the volume; the plate is very faint. -->
                 <caption/>
-                <image source="ch1-figure-2" width="36%">
+                <image width="36%">
+                    <!-- Redrawn in PreFigure from the scan's crop, assets/ch1-figure-2.pdf, which stays beside it. -->
                     <description>
                         <p>
                             Two drawings side by side, each the cross-section of a slab between two
@@ -2124,6 +2125,92 @@
                             in the scan.
                         </p>
                     </description>
+                    <prefigure xmlns="https://prefigure.org" label="ch1-figure-2-diagram">
+                        <diagram dimensions="(642,400)" margins="(0,0,0,0)">
+                          <coordinates bbox="(0,0,642,400)">
+                            <definition>n=(80,106)</definition>
+                            <definition>nprime=(113.5,157)</definition>
+                            <definition>p=(428,104)</definition>
+                            <definition>pprime=(464.5,163)</definition>
+
+                            <label at="title" anchor="(88,351)" alignment="c">Fig. 2.</label>
+
+                            <group at="first">
+                              <line at="first-bottom" endpoints="((47,44),(238,44))" thickness="2.5"/>
+                              <line at="first-left" endpoints="((47,44),(46,290))" thickness="2.5"/>
+                              <line at="first-top" endpoints="((46,290),(144,290))" thickness="2.5"/>
+                              <polygon at="first-slant" points="((144,290),(148,269),(155,254),(161,237),(172,212),(185,177),(196,156),(205,131),(226,75),(238,44))" stroke="black" thickness="2.5"/>
+                            </group>
+                            <label at="lab-a" anchor="(144,33)" alignment="c"><m>a</m></label>
+                            <label at="lab-b" anchor="(92,302)" alignment="c"><m>b</m></label>
+                            <label at="lab-eps" anchor="(36,81)" alignment="c"><m>\varepsilon</m></label>
+                            <line at="L" endpoints="((49,131),(312,131))" thickness="2.5"/>
+                            <label at="lab-L" anchor="(31,130)" alignment="c"><m>L</m></label>
+                            <point at="n" p="n" size="3" fill="black"/>
+                            <label at="lab-n" anchor="n" alignment="ne" offset="(1,-2)"><m>n</m></label>
+                            <point at="nprime" p="nprime" size="3" fill="black"/>
+                            <label at="lab-nprime" anchor="nprime" alignment="se" offset="(-2,0)"><m>n'</m></label>
+
+                            <group at="second">
+                              <line at="second-bottom" endpoints="((365,45),(598,45))" thickness="2.5"/>
+                              <line at="second-left" endpoints="((365,45),(365,361))" thickness="2.5"/>
+                              <line at="second-top" endpoints="((365,361),(535,361))" thickness="2.5"/>
+                              <polygon at="second-slant" points="((535,361),(554,257),(556,229),(568,174),(580,135),(579,102),(598,45))" stroke="black" thickness="2.5"/>
+                              <line at="second-stroke" endpoints="((528,217),(557,217))" thickness="2.5"/>
+                            </group>
+                            <label at="lab-aprime" anchor="(478,35)" alignment="c"><m>a'</m></label>
+                            <line at="Lprime" endpoints="((367,132),(580,132))" thickness="2.5"/>
+                            <label at="lab-Lprime" anchor="(351,141)" alignment="c"><m>L'</m></label>
+                            <point at="p" p="p" size="3" fill="black"/>
+                            <label at="lab-p" anchor="p" alignment="ne" offset="(2,0)"><m>p</m></label>
+                            <point at="pprime" p="pprime" size="3" fill="black"/>
+                            <label at="lab-pprime" anchor="pprime" alignment="se" offset="(0,2)"><m>p'</m></label>
+                          </coordinates>
+                          <annotations>
+                            <annotation ref="figure" text="Figure 2. Cross-sections of two slabs of the same substance, each between two horizontal bases, with a section at the same height in each and two very close points on either side of it. Three parts.">
+                              <annotation ref="heading" text="The heading, Fig. 2., above the first solid."><annotation ref="title"/></annotation>
+                              <annotation ref="first-solid" text="The first solid, on the left, with its section L and the points n and n prime.">
+                                <annotation ref="first" text="The outline of the first solid: a bottom base, a vertical side on the left, a short top, and a long side slanting down to the right end of the bottom base.">
+                                  <annotation ref="first-bottom" text="The lower base, marked a, its fixed temperature."><annotation ref="lab-a"/></annotation>
+                                  <annotation ref="first-top" text="The upper base, marked b, its fixed temperature; shorter as drawn. The two bases are a distance e apart."><annotation ref="lab-b"/></annotation>
+                                  <annotation ref="first-left" text="The left side, vertical."/>
+                                  <annotation ref="first-slant" text="The slanting right side, from the right end of the top to the right end of the bottom base."/>
+                                </annotation>
+                                <annotation ref="L" text="The section L, a horizontal line at height epsilon above the lower base; it crosses the slanting side and runs on to the right.">
+                                  <annotation ref="lab-L"/>
+                                </annotation>
+                                <annotation ref="eps" text="Epsilon, printed left of the left side between the lower base and L: the height of L above the lower base, common to both sections.">
+                                  <annotation ref="lab-eps"/>
+                                </annotation>
+                                <annotation ref="nprime" text="n prime, just above the plane L.">
+                                  <annotation ref="lab-nprime"/>
+                                </annotation>
+                                <annotation ref="n" text="n, just below the plane L, a little to the left of n prime as drawn.">
+                                  <annotation ref="lab-n"/>
+                                </annotation>
+                              </annotation>
+                              <annotation ref="second-solid" text="The second solid, on the right, taller, with its section L prime and the points p and p prime.">
+                                <annotation ref="second" text="The outline of the second solid: a bottom base, a tall vertical left side, a top, and a right side that slants slightly down to the right end of the bottom base.">
+                                  <annotation ref="second-bottom" text="The lower base, marked a prime, its fixed temperature."><annotation ref="lab-aprime"/></annotation>
+                                  <annotation ref="second-top" text="The upper base, at temperature b prime in the text; no letter is legible above it. The two bases are a distance e prime apart."/>
+                                  <annotation ref="second-left" text="The left side, vertical."/>
+                                  <annotation ref="second-slant" text="The right side, falling slightly to the right, a little irregular as drawn."/>
+                                  <annotation ref="second-stroke" text="A short horizontal stroke against the right side, above L prime; its meaning is not clear in the scan."/>
+                                </annotation>
+                                <annotation ref="Lprime" text="The section L prime, a horizontal line across the second solid at the same height epsilon as L.">
+                                  <annotation ref="lab-Lprime"/>
+                                </annotation>
+                                <annotation ref="pprime" text="p prime, just above L prime.">
+                                  <annotation ref="lab-pprime"/>
+                                </annotation>
+                                <annotation ref="p" text="p, just below L prime, a little to the left as drawn.">
+                                  <annotation ref="lab-p"/>
+                                </annotation>
+                              </annotation>
+                            </annotation>
+                          </annotations>
+                        </diagram>
+                    </prefigure>
                 </image>
             </figure>
             <p>
