@@ -27,7 +27,7 @@
             </md>
             On choisira donc pour <m>u</m> une fonction de <m>x</m> qui satisfasse
             à cette équation différentielle. Il est facile de voir que cette
-            fonction peut être exprimée par la série suivante<nbsp/>:<fn xml:id="ch6-corrected-1">The original prints a plus sign in the fourth term, an apparent typo. The signs of the series alternate.</fn>
+            fonction peut être exprimée par la série suivante<nbsp/>:<fn xml:id="ch6-corrected-1">The original prints a plus sign in the fourth term, an apparent typo for a minus sign. The signs of the series alternate.</fn>
             <!-- page 370 (PDF 402) -->
             <md>
                 <mrow>u = 1 - \frac{gx^2}{2^2} + \frac{g^2x^4}{2^2.4^2} - \frac{g^3x^6}{2^2.4^2.6^2} + \frac{g^4x^8}{2^2.4^2.6^2.8^2} \ldots \text{etc.},</mrow>
@@ -41,7 +41,7 @@
             L'état de la surface convexe du cylindre est assujéti à une
             condition exprimée par l'équation déterminée <m>hV + \frac{dV}{dx} = 0</m>,
             qui doit être satisfaite lorsque le rayon <m>x</m> a sa valeur totale
-            <m>X</m>; on en conclura l'équation déterminée<fn xml:id="ch6-corrected-2">The original prints <m>X^4</m> in the last term, an apparent misprint. It is the derivative of the term in <m>X^6</m>.</fn><fn xml:id="ch6-corrected-3">The original prints a plus sign in the fourth term on the left, an apparent typo. The signs of the series alternate.</fn>
+            <m>X</m>; on en conclura l'équation déterminée<fn xml:id="ch6-corrected-2">The original prints <m>X^4</m> in the last term, an apparent misprint for <m>X^5</m>. It is the derivative of the term in <m>X^6</m>.</fn><fn xml:id="ch6-corrected-3">The original prints a plus sign in the fourth term on the left, an apparent typo for a minus sign. The signs of the series alternate.</fn>
             <md>
                 <mrow>h\left(1 - \frac{gX^2}{2^2} + \frac{g^2X^4}{2^2.4^2} - \frac{g^3X^6}{2^2.4^2.6^2} + \text{etc.}\right) = \frac{2gX}{2^2} - \frac{4g^2X^3}{2^2.4^2} + \frac{6g^3X^5}{2^2.4^2.6^2} + \text{etc.}</mrow>
             </md>
@@ -62,7 +62,7 @@
                 <mrow>v = a_1\,e^{-g_1kt}.\,u_1 + a_2\,e^{-g_2kt}.\,u_2 + a_3\,e^{-g_3kt}.\,u_3 + \text{etc.}</mrow>
             </md>
             <!-- page 371 (PDF 403) -->
-            <m>g_1g_2g_3 \ldots</m> etc. désignent toutes les valeurs de <m>g</m> qui satisfont<fn xml:id="ch6-corrected-4">The original prints <m>u</m>, an apparent misprint. The equation determines <m>g</m>.</fn>
+            <m>g_1g_2g_3 \ldots</m> etc. désignent toutes les valeurs de <m>g</m> qui satisfont<fn xml:id="ch6-corrected-4">The original prints <m>u</m>, an apparent misprint for <m>g</m>. The equation determines <m>g</m>.</fn>
             à l'équation déterminée; <m>u_1u_2u_3</m> etc. désignent les valeurs de
             <m>u</m> qui correspondent à ces différentes racines; <m>a_1a_2a_3</m> etc.,
             sont des coëfficients arbitraires qui ne peuvent être déterminés
@@ -120,7 +120,7 @@
                 <mrow>y + \frac{dy}{d\theta} + \theta\,\frac{d^2y}{d\theta^2} = 0.</mrow>
             </md>
             On écrira comme il suit cette équation, et toutes celles que
-            l'on en déduit par la différentiation,<fn xml:id="ch6-corrected-5">The original prints <m>dt</m> in the first term of the second equation, an apparent misprint.</fn>
+            l'on en déduit par la différentiation,<fn xml:id="ch6-corrected-5">The original prints <m>dt</m> in the first term of the second equation, an apparent misprint for <m>d\theta</m>.</fn>
             <md>
                 <mrow>y + \frac{dy}{d\theta} + \theta\,\frac{d^2y}{d\theta^2} = 0</mrow>
                 <mrow>\frac{dy}{d\theta} + 2\,\frac{d^2y}{d\theta^2} + \theta\,\frac{d^3y}{d\theta^3} = 0</mrow>
@@ -142,7 +142,7 @@
             et dans celle qui la suit, donne deux résultats de signe contraire;
             il est certain que la proposée <m>X = 0</m> a toutes ses racines
             réelles, et que par conséquent il en est de même de
-            toutes ses équations subordonnées<fn xml:id="ch6-corrected-6">The original prints <m>dx</m>, an apparent misprint.</fn>
+            toutes ses équations subordonnées<fn xml:id="ch6-corrected-6">The original prints <m>dx</m>, an apparent misprint for <m>dx^3</m>.</fn>
             <md>
                 <mrow>\frac{dX}{dx} = 0,\quad \frac{d^2X}{dx^2} = 0,\quad \frac{d^3X}{dx^3} = 0, \text{ etc.}</mrow>
             </md>
@@ -153,12 +153,12 @@
                 <mrow>y = 0,\quad \frac{dy}{d\theta} = 0,\quad \frac{d^2y}{d\theta^2} = 0 \text{ etc.}</mrow>
             </md>
             remplissent la condition précédente. Or cela suit de l'équation
-            générale<fn xml:id="ch6-corrected-7">The original prints <m>d\theta^{i+2}</m> in the second term, an apparent misprint.</fn>
+            générale<fn xml:id="ch6-corrected-7">The original prints <m>d\theta^{i+2}</m> in the second term, an apparent misprint for <m>d\theta^{i+1}</m>.</fn>
             <md>
                 <mrow>\frac{d^iy}{d\theta^i} + (i+1)\,\frac{d^{i+1}y}{d\theta^{i+1}} + \theta\,\frac{d^{i+2}y}{d\theta^{i+2}} = 0:</mrow>
             </md>
             car si l'on donne a <m>\theta</m> une valeur positive qui rende nulle la
-            fluxion <m>\frac{d^{i+1}y}{d\theta^{i+1}}</m>, les deux autres termes <m>\frac{d^iy}{d\theta^i}</m> et <m>\frac{d^{i+2}y}{d\theta^{i+2}}</m> recevront<fn xml:id="ch6-corrected-8">The original prints <m>\frac{d^{i+1}y}{d\theta^{i+1}}</m>, an apparent misprint. These are the other two terms of the equation.</fn>
+            fluxion <m>\frac{d^{i+1}y}{d\theta^{i+1}}</m>, les deux autres termes <m>\frac{d^iy}{d\theta^i}</m> et <m>\frac{d^{i+2}y}{d\theta^{i+2}}</m> recevront<fn xml:id="ch6-corrected-8">The original prints <m>\frac{d^{i+1}y}{d\theta^{i+1}}</m>, an apparent misprint for <m>\frac{d^{i+2}y}{d\theta^{i+2}}</m>. These are the other two terms of the equation.</fn>
             des valeurs de signe opposé. A l'égard des valeurs
             négatives de <m>\theta</m> il est visible, d'après la nature de la fonction
             <m>f\theta</m>, qu'aucune quantité négative mise à la place de <m>\theta</m> ne pourrait
@@ -245,7 +245,7 @@
             <!-- As printed: "etc.." with two full stops; and 2^2 3^2 (not 2^2 4^2) in the second display. -->
             <md>
                 <mrow>u = 1 - \theta + \frac{\theta^2}{2^2} - \frac{\theta^3}{2^2 3^2} + \frac{\theta^4}{2^2 3^2 4^2} + \text{etc..}</mrow>
-            </md><fn xml:id="ch6-corrected-9">The original prints <m>2^2 3^2</m>, an apparent misprint. It is <m>\frac{\theta^2}{2^2}</m> with <m>\theta = \frac{gx^2}{2^2}</m>.</fn>
+            </md><fn xml:id="ch6-corrected-9">The original prints <m>2^2 3^2</m>, an apparent misprint for <m>2^24^2</m>. It is <m>\frac{\theta^2}{2^2}</m> with <m>\theta = \frac{gx^2}{2^2}</m>.</fn>
             <md>
                 <mrow>\text{ou } u = 1 - \frac{gx^2}{2^2} + \frac{g^2x^4}{2^2 4^2} + \text{etc.}</mrow>
             </md>
@@ -307,7 +307,7 @@
             valeurs des coëfficients suivants <m>B</m>, <m>C</m> etc.; on a indiqué ces
             résultats, parce qu'ils sont utiles dans d'autres recherches
             qui dépendent de la même théorie. Il suit de là que la valeur
-            particulière de <m>u</m> qui satisfait à l'équation<fn xml:id="ch6-corrected-10">The original prints <m>\cos.(\sqrt{g}.\sin.\,r)\,dx</m>. The author's own list of errata corrects it.</fn>
+            particulière de <m>u</m> qui satisfait à l'équation<fn xml:id="ch6-corrected-10">The original prints <m>\cos.(\sqrt{g}.\sin.\,r)\,dx</m>. The author's own list of errata corrects it to <m>\cos.\,(x\sqrt{g}.\sin.\,r)\,dr</m>.</fn>
             <md>
                 <mrow>gu + \frac{d^2u}{dx^2} + \frac{1}{x}\,\frac{du}{dx} = 0 \text{ est } \frac{1}{\pi}\int\cos.\,(x\sqrt{g}.\sin.\,r)\,dr,</mrow>
             </md>
@@ -355,7 +355,7 @@
             en multipliant par <m>du</m> et intégrant entre les limites <m>u = 0</m>
             et <m>u = \pi</m>, on aura seulement <m>\int(du\sin.^n u) = A_n\pi</m>, les autres
             termes s'évanouissent. On a, d'après la formule connue pour
-            le développement des puissances entières du sinus,<fn xml:id="ch6-corrected-12">The original prints <m>2^2</m> in the second coefficient, an apparent misprint. The other coefficients follow the same rule.</fn><fn xml:id="ch6-corrected-13">The original prints <m>3.6</m> in the last denominator, an apparent misprint.</fn><fn xml:id="ch6-corrected-14">The original prints <m>A_4</m> in the last coefficient, an apparent misprint.</fn>
+            le développement des puissances entières du sinus,<fn xml:id="ch6-corrected-12">The original prints <m>2^2</m> in the second coefficient, an apparent misprint for <m>2^4</m>. The other coefficients follow the same rule.</fn><fn xml:id="ch6-corrected-13">The original prints <m>3.6</m> in the last denominator, an apparent misprint for <m>3.4</m>.</fn><fn xml:id="ch6-corrected-14">The original prints <m>A_4</m> in the last coefficient, an apparent misprint for <m>A_8</m>.</fn>
             <md>
                 <mrow>A_2 = \frac{1}{2^2}.\,\frac{2}{1},\quad A_4 = \frac{1}{2^4}.\,\frac{3.4}{1.2},\quad A_6 = \frac{1}{2^6}.\,\frac{4.5.6}{1.2.3},\quad A_8 = \frac{1}{2^8}.\,\frac{5.6.7.8}{1.2.3.4} \text{ etc.}</mrow>
             </md>
@@ -428,12 +428,12 @@
     <section xml:id="ch6-art-313">
         <title/>
         <p>
-            L'indéterminée <m>y</m> ou <m>f\theta</m> satisfait à l'équation<fn xml:id="ch6-corrected-15">The original prints <m>dy</m>, an apparent misprint.</fn>
+            L'indéterminée <m>y</m> ou <m>f\theta</m> satisfait à l'équation<fn xml:id="ch6-corrected-15">The original prints <m>dy</m>, an apparent misprint for <m>d^2y</m>.</fn>
             <md>
                 <mrow>y + \frac{dy}{d\theta} + \theta\,\frac{d^2y}{d\theta^2} = 0</mrow>
             </md>
             d'où l'on déduit, en désignant par <m>y', y'', y''', y^{\mathrm{IV}}</m> etc. les fonctions
-            <m>\frac{dy}{d\theta}, \frac{d^2y}{d\theta^2}, \frac{d^3y}{d\theta^3}, \frac{d^4y}{d\theta^4}</m> etc.<fn xml:id="ch6-corrected-16">The original prints <m>\theta</m> after <m>y</m>, with the primes on it, in each last term, in the four equations, an apparent misprint. The fractions that follow have them so.</fn>
+            <m>\frac{dy}{d\theta}, \frac{d^2y}{d\theta^2}, \frac{d^3y}{d\theta^3}, \frac{d^4y}{d\theta^4}</m> etc.<fn xml:id="ch6-corrected-16">The original prints <m>\theta</m> after <m>y</m>, with the primes on it, in each last term, in the four equations, an apparent misprint for <m>\theta</m> before <m>y</m>, with the primes on <m>y</m>. The fractions that follow have them so.</fn>
             <!-- The original sets the next three groups side by side: the four equations -y = ... at the left, "ou" and the four chains of fractions in the middle, "d'où l'on conclut" and the continued fraction at the right. They are set here one after another. -->
             <md>
                 <mrow>-y = y' + \theta y''</mrow>
@@ -442,7 +442,7 @@
                 <mrow>-y''' = 4y^{\mathrm{IV}} + \theta y^{\mathrm{V}}</mrow>
                 <mrow>\text{etc}</mrow>
             </md>
-            ou<fn xml:id="ch6-corrected-17">The original prints <m>2y'''</m> in the first denominator and 1 in the second, in the second line of fractions, an apparent misprint.</fn>
+            ou<fn xml:id="ch6-corrected-17">The original prints <m>2y'''</m> in the first denominator and 1 in the second, in the second line of fractions, an apparent misprint for <m>2y''</m> and 2.</fn>
             <md>
                 <mrow>\frac{y'}{y} = \frac{-y'}{y' + \theta y''} = \frac{-1}{1 + \theta\,\frac{y''}{y'}}</mrow>
                 <mrow>\frac{y''}{y'} = \frac{-y''}{2y'' + \theta y'''} = \frac{-1}{2 + \theta\,\frac{y'''}{y''}}</mrow>
@@ -493,7 +493,7 @@
                 <mrow>u = 1 - \theta + \frac{\theta^2}{2^2} - \frac{\theta^3}{2^2.3^2} + \frac{\theta^4}{2^2.3^2.4^2} - \text{etc.}</mrow>
             </md>
             satisfait à l'équation en <m>u</m> et <m>\theta</m>, on prendra donc pour valeur
-            de <m>u</m> en <m>x</m> celle-ci,<fn xml:id="ch6-corrected-18">The original prints <m>x^9</m> in the last term, an apparent misprint.</fn>
+            de <m>u</m> en <m>x</m> celle-ci,<fn xml:id="ch6-corrected-18">The original prints <m>x^9</m> in the last term, an apparent misprint for <m>x^6</m>.</fn>
             <md>
                 <mrow>u = 1 - \frac{m}{k}.\frac{x^2}{2^2} + \frac{m^2}{k^2}.\frac{x^4}{2^2.4^2} - \frac{m^3}{k^3}.\frac{x^6}{2^2.4^2.6^2} + \text{etc.},</mrow>
             </md>
@@ -519,7 +519,7 @@
             </md>
             donne pour <m>\theta</m> une infinité de valeurs réelles que l'on désigne
             par <m>\theta_1</m>, <m>\theta_2</m>, <m>\theta_3</m>, etc., les valeurs correspondantes de <m>m</m>
-            sont <m>\frac{2^2.k\theta_1}{X^2}</m>, <m>\frac{2^2k\theta_2}{X^2}</m><fn xml:id="ch6-corrected-19">The original prints <m>2^3</m>, an apparent misprint. The other values have <m>2^2</m>.</fn>, <m>\frac{2^2k\theta_3}{X^2}</m>, etc.; ainsi la valeur particulière de
+            sont <m>\frac{2^2.k\theta_1}{X^2}</m>, <m>\frac{2^2k\theta_2}{X^2}</m><fn xml:id="ch6-corrected-19">The original prints <m>2^3</m>, an apparent misprint for <m>2^2</m>. The other values have <m>2^2</m>.</fn>, <m>\frac{2^2k\theta_3}{X^2}</m>, etc.; ainsi la valeur particulière de
             <m>v</m> est exprimée ainsi,
             <md>
                 <mrow>\pi v = e^{\frac{-2^2kt\theta_1}{X^2}}\int\cos.\,\left(2\,\frac{x}{X}\sqrt{\theta_1}\sin.\,q\right)dq.</mrow>
@@ -552,7 +552,7 @@
             </md>
             <!-- page 385 (PDF 417) -->
             dans laquelle <m>u_1</m>, <m>u_2</m>, <m>u_3</m> sont les différentes valeurs que
-            prend la fonction <m>u</m> ou<fn xml:id="ch6-corrected-20">The original prints <m>k^3</m> and <m>k^4</m>, an apparent misprint. So the series stands two pages before.</fn>
+            prend la fonction <m>u</m> ou<fn xml:id="ch6-corrected-20">The original prints <m>k^3</m> and <m>k^4</m>, an apparent misprint for <m>k^2</m> and <m>k^3</m>. So the series stands two pages before.</fn>
             <md>
                 <mrow>1 - \frac{m}{k}\,\frac{x^2}{2^2} + \frac{m^2}{k^2}\,\frac{x^4}{2^2.4^2} - \frac{m^3}{k^3}\,\frac{x^6}{2^2.4^2.6^2} + \text{etc.},</mrow>
             </md>
@@ -583,7 +583,7 @@
             membre s'évanouissent, excepté une seule, savoir,
             celle qui est affectée du coëfficient <m>a_2</m>. En général, on emploie
             une suite de fonctions de <m>x</m> désignées par <m>\sigma_1\sigma_2\sigma_3\sigma_4</m> etc.
-            qui correspondent aux fonctions <m>u_1</m>, <m>u_2</m>, <m>u_3</m> etc.; chacun<fn xml:id="ch6-corrected-21">The original prints <m>u</m>, an apparent misprint.</fn>
+            qui correspondent aux fonctions <m>u_1</m>, <m>u_2</m>, <m>u_3</m> etc.; chacun<fn xml:id="ch6-corrected-21">The original prints <m>u</m>, an apparent misprint for <m>u_3</m>.</fn>
             <!-- page 386 (PDF 418) -->
             de ces facteurs <m>\sigma</m> a la propriété de faire disparaître par l'intégration
             tous les termes qui contiennent des intégrales définies
@@ -633,7 +633,7 @@
             </md>
             on détermine ainsi les constantes <m>C</m> et <m>D</m>. Faisant ensuite
             <m>x = X</m> dans ces mêmes équations, et supposant que l'intégrale
-            est prise depuis <m>x = 0</m> jusqu'à <m>x = X</m>, on aura<fn xml:id="ch6-corrected-22">The original prints <m>\rho</m> in the first term on the right, an apparent misprint.</fn>
+            est prise depuis <m>x = 0</m> jusqu'à <m>x = X</m>, on aura<fn xml:id="ch6-corrected-22">The original prints <m>\rho</m> in the first term on the right, an apparent misprint for <m>\sigma</m>.</fn>
             <md>
                 <mrow>\int\left(\frac{\sigma}{x}.\frac{du}{dx}.\,dx\right) = \left(u\,\frac{\sigma}{x}\right)_\omega - \left(u\,\frac{\sigma}{x}\right)_\alpha - \int u\,d\left(\frac{\sigma}{x}\right)</mrow>
                 <mrow>\text{et } \int\left(\sigma\frac{d^2u}{dx^2}\,dx\right) = \left(\frac{du}{dx}\sigma - u\frac{d\sigma}{dx}\right)_\omega - \left(\frac{du}{dx}\sigma - u\frac{d\sigma}{dx}\right)_\alpha + \int\left(u\frac{d^2\sigma}{dx^2}\,dx\right)</mrow>
@@ -677,7 +677,7 @@
             Il existe entre <m>u</m> et <m>\sigma</m> une relation très-simple qui se découvre,
             lorsque dans l'équation <m>\frac{n}{k}\,\sigma + \frac{d^2\sigma}{dx^2} - \frac{d\left(\frac{\sigma}{x}\right)}{dx} = 0</m>, on
             suppose <m>\sigma = xs</m>; on a, par le résultat de cette substitution,
-            l'équation <m>\frac{n}{k}\,s + \frac{d^2s}{dx^2} + \frac{1}{x}\,\frac{ds}{dx} = 0</m><fn xml:id="ch6-corrected-23">The original prints <m>\sigma</m> in the last two terms, an apparent misprint. The substitution <m>\sigma = xs</m> has been made.</fn>, ce qui fait voir que la
+            l'équation <m>\frac{n}{k}\,s + \frac{d^2s}{dx^2} + \frac{1}{x}\,\frac{ds}{dx} = 0</m><fn xml:id="ch6-corrected-23">The original prints <m>\sigma</m> in the last two terms, an apparent misprint for <m>s</m>. The substitution <m>\sigma = xs</m> has been made.</fn>, ce qui fait voir que la
             fonction <m>s</m> dépend de la fonction <m>u</m> donnée par l'équation
             <md>
                 <mrow>\frac{m}{k}\,u + \frac{d^2u}{dx^2} + \frac{1}{x}\,\frac{du}{dx} = 0.</mrow>
@@ -687,7 +687,7 @@
             de <m>\sigma</m> sera donc <m>x\,\psi\left(x\sqrt{\frac{n}{k}}\right)</m>.
         </p>
         <p>
-            On aura maintenant <m>\frac{du}{dx}\,\sigma - u\frac{d\sigma}{dx} + u\,\frac{\sigma}{x} =</m><fn xml:id="ch6-corrected-24">The original prints <m>\frac{m}{k}</m> under <m>\psi'</m> in the second term of the first line, an apparent misprint. Equation (<m>f</m>) has it.</fn><fn xml:id="ch6-corrected-25">The original prints a plus sign after the first term, an apparent typo. So the expression stands on the page before.</fn>
+            On aura maintenant <m>\frac{du}{dx}\,\sigma - u\frac{d\sigma}{dx} + u\,\frac{\sigma}{x} =</m><fn xml:id="ch6-corrected-24">The original prints <m>\frac{m}{k}</m> under <m>\psi'</m> in the second term of the first line, an apparent misprint for <m>\frac{n}{k}</m>. Equation (<m>f</m>) has it.</fn><fn xml:id="ch6-corrected-25">The original prints a plus sign after the first term, an apparent typo for a minus sign. So the expression stands on the page before.</fn>
             <!-- page 389 (PDF 421) -->
             <md>
                 <mrow>x\sqrt{\frac{m}{k}}\,\psi'\left(x\sqrt{\frac{m}{k}}\right)\psi\left(x\sqrt{\frac{n}{k}}\right) - x\sqrt{\frac{n}{k}}\,\psi'\left(x\sqrt{\frac{n}{k}}\right)\psi\left(x\sqrt{\frac{m}{k}}\right)</mrow>
@@ -765,7 +765,7 @@
             valeur que prend la fonction <m>u</m> ou <m>\psi\left(x\sqrt{\frac{m_i}{k}}\right)</m> lorsqu'on
             suppose <m>x = X</m>. L'indice <m>i</m> désigne le rang de la racine <m>m</m> de
             l'équation déterminée qui donne une infinité de valeurs de <m>m</m>.
-            Si l'on substitue <m>m_i</m> ou <m>\frac{2^2k}{X^2}\theta_i</m><fn xml:id="ch6-corrected-27">The original prints <m>\frac{k}{2^2}X^2\theta_i</m>, an apparent misprint. These are the values of <m>m</m> found before, and the result that follows needs them.</fn> dans <m>\frac{X^2U_i^2}{2}\left(1 + \frac{h^2}{2^2km_i}\right)</m>
+            Si l'on substitue <m>m_i</m> ou <m>\frac{2^2k}{X^2}\theta_i</m><fn xml:id="ch6-corrected-27">The original prints <m>\frac{k}{2^2}X^2\theta_i</m>, an apparent misprint for <m>\frac{2^2k}{X^2}\theta_i</m>. These are the values of <m>m</m> found before, and the result that follows needs them.</fn> dans <m>\frac{X^2U_i^2}{2}\left(1 + \frac{h^2}{2^2km_i}\right)</m>
             <md>
                 <mrow>\text{on aura}\quad X^2U_i^2\left(1 + \left(\frac{hX}{2^2k\sqrt{\theta_i}}\right)^2\right).</mrow>
             </md>
@@ -790,7 +790,7 @@
             dans laquelle il faut déterminer les coëfficients <m>a_1</m>, <m>a_2</m>, <m>a_3</m>,
             etc. On trouvera un de ces coëfficients désigné par <m>a_i</m>, en
             multipliant les deux membres de l'équation par <m>xu_i\,dx</m>, et
-            en intégrant depuis <m>x = 0</m> jusqu'à <m>x = X</m><fn xml:id="ch6-corrected-28">The original prints <m>a</m>, an apparent misprint.</fn>; le second membre
+            en intégrant depuis <m>x = 0</m> jusqu'à <m>x = X</m><fn xml:id="ch6-corrected-28">The original prints <m>a</m>, an apparent misprint for <m>x</m>.</fn>; le second membre
             sera réduit par cette intégration à un seul terme, et l'on aura
             l'équation <m>2\int\left(x\varphi(x)u_i\,dx\right) = a_iX^2U_i^2\left(1 + \left(\frac{hX}{2^2k\sqrt{\theta_i}}\right)^2\right)</m>,
             qui donne la valeur de <m>a_i</m>. Les coëfficients <m>a_1</m>, <m>a_2</m>, <m>a_3</m>, <m>a_i</m>,
@@ -802,7 +802,7 @@
         <p>
             Nous pouvons maintenant donner la solution complète
             de la question<fn xml:id="ch6-corrected-29">The original prints <q>complète de de la</q>, an apparent typo.</fn> proposée; elle est exprimée par l'équation
-            suivante<nbsp/>:<fn xml:id="ch6-corrected-30">The original prints <m>u</m> without a subscript in the third term, an apparent misprint.</fn><fn xml:id="ch6-corrected-31">The original prints <m>u_2</m> in the third term, an apparent misprint.</fn><fn xml:id="ch6-corrected-32">The original prints <m>\theta_2</m> in the exponent of the first term, an apparent misprint.</fn><fn xml:id="ch6-corrected-33">The original prints <m>h^2X</m> in the first denominator, an apparent misprint.</fn><fn xml:id="ch6-corrected-34">The original prints no sign before the second term. The author's own list of errata corrects it.</fn>
+            suivante<nbsp/>:<fn xml:id="ch6-corrected-30">The original prints <m>u</m> without a subscript in the third term, an apparent misprint for <m>u_3</m>.</fn><fn xml:id="ch6-corrected-31">The original prints <m>u_2</m> in the third term, an apparent misprint for <m>u_3</m>.</fn><fn xml:id="ch6-corrected-32">The original prints <m>\theta_2</m> in the exponent of the first term, an apparent misprint for <m>\theta_1</m>.</fn><fn xml:id="ch6-corrected-33">The original prints <m>h^2X</m> in the first denominator, an apparent misprint for <m>h^2X^2</m>.</fn><fn xml:id="ch6-corrected-34">The original prints no sign before the second term. The author's own list of errata corrects it.</fn>
             <md>
                 <mrow>\frac{vX^2}{2} = \frac{\int_0^X(x\varphi x.u_1\,dx)}{U_1^2\left(1 + \frac{h^2X^2}{4^2k^2\theta_1}\right)}\,u_1.\,e^{-\frac{2^2kt}{X^2}\theta_1} + \frac{\int_0^X(x\varphi x.u_2\,dx)}{U_2^2\left(1 + \frac{h^2X^2}{4^2k^2\theta_2}\right)}\,u_2.\,e^{-\frac{2^2kt}{X^2}\theta_2}</mrow>
                 <mrow>\qquad{} + \frac{\int_0^X(x\varphi x.u_3\,dx)}{U_3^2\left(1 + \frac{h^2X^2}{4^2k^2\theta_3}\right)}\,u_3.\,e^{-\frac{2^2kt}{X^2}\theta_3} + \text{etc.}</mrow>

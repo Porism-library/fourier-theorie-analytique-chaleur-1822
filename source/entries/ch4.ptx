@@ -58,7 +58,7 @@
                 on cherchera, en premier lieu, les valeurs particulières les
                 plus simples que l'on puisse attribuer à la variable
                 <m>u</m>; on en
-                composera<fn xml:id="ch4-corrected-1">The original prints <m>a</m>, an apparent misprint. The variable of the equation is <m>u</m>.</fn> ensuite une valeur générale, et l'on démontrera
+                composera<fn xml:id="ch4-corrected-1">The original prints <m>a</m>, an apparent misprint for <m>u</m>. The variable of the equation is <m>u</m>.</fn> ensuite une valeur générale, et l'on démontrera
                 que cette valeur est aussi étendue que l'intégrale qui
                 contient une fonction arbitraire en <m>x</m>, ou plutôt qu'elle est
                 cette intégrale elle-même, mise sous la forme qu'exige la
@@ -82,7 +82,7 @@
                 <m>ae^{-\frac{ki^2t}{r^2}}\sin.\frac{ix}{r}</m> ne pourrait satisfaire à la question
                 proposée qu'autant qu'elle représenterait l'état initial du
                 solide. Or en faisant <m>t = 0</m>, on trouve
-                <m>u = a\sin.\frac{ix}{r}</m><fn xml:id="ch4-corrected-2">The original prints <m>n</m>, an apparent misprint. The sentence goes on with the initial values of <m>u</m>.</fn><nbsp/>: supposons
+                <m>u = a\sin.\frac{ix}{r}</m><fn xml:id="ch4-corrected-2">The original prints <m>n</m>, an apparent misprint for <m>u</m>. The sentence goes on with the initial values of <m>u</m>.</fn><nbsp/>: supposons
                 donc que les valeurs initiales de <m>u</m> soient exprimées
                 en effet par <m>a\sin.\frac{ix}{r}</m>, c'est-à-dire que les températures primitives
                 des différents points soient proportionnelles aux
@@ -140,14 +140,14 @@
                 qu'on ait <m>Fx = \varphi\left(\frac{x}{r}\right)</m>, et concevons que la fonction <m>\varphi\left(\frac{x}{r}\right)</m>
                 est décomposée en une série de sinus ou de cosinus d'arcs
                 multiples affectés de coëfficients convenables. On posera
-                l'équation<fn xml:id="ch4-corrected-3">The original prints <m>a</m> in the first term, an apparent misprint. The other coefficients have their subscripts.</fn>
+                l'équation<fn xml:id="ch4-corrected-3">The original prints <m>a</m> in the first term, an apparent misprint for <m>a_0</m>. The other coefficients have their subscripts.</fn>
                 <!-- The page sets the right-hand side on two lines, with phi(x/r) = centred between them and the label at right. -->
                 <md>
                     <mrow xml:id="ch4-eq-epsilon">\varphi\left(\frac{x}{r}\right) = \begin{array}{l} a_0\sin.\left(0\frac{x}{r}\right) + a_1\sin.\left(1\frac{x}{r}\right) + a_2\sin.\left(2\frac{x}{r}\right) + \text{etc.}\\ {}+ b_0\cos.\left(0\frac{x}{r}\right) + b_1\cos.\left(1\frac{x}{r}\right) + b_2\cos.\left(2\frac{x}{r}\right) + \text{etc.}\end{array} \tag{$\varepsilon$}</mrow>
                 </md>
                 Les nombres <m>a_0\, a_1\, a_2 \ldots\; b_0\, b_1\, b_2\ldots</m> sont regardés comme
                 connus et calculés d'avance. Il est visible que la valeur de
-                <m>u</m> sera alors représentée par l'équation<nbsp/>:<fn xml:id="ch4-corrected-4">The original prints <m>e^{-\frac{kt}{r^2}}</m>, as in the first, in the second exponent, an apparent misprint. The term belongs to twice the arc.</fn><fn xml:id="ch4-corrected-5">The original prints <m>b^0</m> in the first term, an apparent misprint. The coefficients are <m>b_0</m>, <m>b_1</m>, <m>b_2</m>.</fn>
+                <m>u</m> sera alors représentée par l'équation<nbsp/>:<fn xml:id="ch4-corrected-4">The original prints <m>e^{-\frac{kt}{r^2}}</m>, as in the first, in the second exponent, an apparent misprint for <m>e^{-2^2\frac{kt}{r^2}}</m>. The term belongs to twice the arc.</fn><fn xml:id="ch4-corrected-5">The original prints <m>b^0</m> in the first term, an apparent misprint for <m>b_0</m>. The coefficients are <m>b_0</m>, <m>b_1</m>, <m>b_2</m>.</fn>
                 <!-- Fourier's bracket notation: the two terms stacked in a column, closed by a vertical rule, -->
                 <!-- and the second exponent -kt/r^2 as in the first. -->
                 <md>
@@ -203,7 +203,7 @@
                 </md>
                 Connaissant ainsi les valeurs de <m>a_0\, a_1\, a_2\, a_3 \ldots b_0\, b_1\, b_2\, b_3</m>, etc.
                 on les substituera dans l'équation, et l'on aura l'équation
-                suivante, qui contient la solution complète de la question<fn xml:id="ch4-corrected-6">The original prints <m>e^{-\frac{kt}{r^2}}</m>, as in the first, in the second exponent, an apparent misprint. The term belongs to twice the arc.</fn>
+                suivante, qui contient la solution complète de la question<fn xml:id="ch4-corrected-6">The original prints <m>e^{-\frac{kt}{r^2}}</m>, as in the first, in the second exponent, an apparent misprint for <m>e^{-2^2\frac{kt}{r^2}}</m>. The term belongs to twice the arc.</fn>
                 <md>
                     <mrow xml:id="ch4-eq-E">\pi rv = e^{-ht}\left(\frac{1}{2}\int fx\,dx + \left.\begin{array}{r} \sin.\frac{x}{r}\int\left(\sin.\frac{x}{r}fx\,dx\right)\\ \\ \cos.\frac{x}{r}\int\left(\cos.\frac{x}{r}fx\,dx\right)\end{array}\right|\, e^{-\frac{kt}{r^2}} + \left.\begin{array}{r} \sin.\left(2\frac{x}{r}\right)\int\sin.\left(2\frac{x}{r}\right)fx\,dx\\ \\ \cos.\left(2\frac{x}{r}\right)\int\cos.\left(2\frac{x}{r}\right)fx\,dx\end{array}\right|\, e^{-2^2\frac{kt}{r^2}} + \text{etc.}\right. \tag{E}</mrow>
                 </md>
@@ -442,7 +442,7 @@
                 </md>
                 Si l'on prend maintenant pour origine des abscisses le point
                 qui répondait à l'abscisse <m>X</m>, et que l'on désigne par <m>u</m> la
-                nouvelle abscisse <m>x - X</m>, on aura<fn xml:id="ch4-corrected-7">The original prints <m>a_a</m>, an apparent misprint.</fn>
+                nouvelle abscisse <m>x - X</m>, on aura<fn xml:id="ch4-corrected-7">The original prints <m>a_a</m>, an apparent misprint for <m>a_0</m>.</fn>
                 <md>
                     <mrow>v = e^{-ht}\left(a_0 + b\sin.\frac{u}{r}\,e^{-\frac{kt}{r^2}}\right).</mrow>
                 </md>
@@ -620,7 +620,7 @@
                 masse la température <m>\alpha</m>, et dès qu'elle touche le second
                 corps affecté de la température <m>\beta</m>, elle prend en même temps
                 que lui une température égale à
-                <m>\frac{m\beta + \alpha\omega}{m + \omega}</m><fn xml:id="ch4-corrected-8">The original prints <m>a</m>, an apparent misprint. The slice has the temperature <m>\alpha</m>, and the next formula has it.</fn>. La tranche <m>\omega</m> retenant
+                <m>\frac{m\beta + \alpha\omega}{m + \omega}</m><fn xml:id="ch4-corrected-8">The original prints <m>a</m>, an apparent misprint for <m>\alpha</m>. The slice has the temperature <m>\alpha</m>, and the next formula has it.</fn>. La tranche <m>\omega</m> retenant
                 cette dernière température, retourne au premier
                 corps dont la masse est <m>m - \omega</m> et la température <m>\alpha</m>. On trouvera
                 donc pour la température après le second contact
@@ -630,7 +630,7 @@
             </p>
             <p>
                 Les températures variables <m>\alpha</m> et <m>\beta</m> deviennent, après l'instant
-                <m>dt</m>, <m>\alpha - (\alpha - \beta)\frac{\omega}{m}</m><fn xml:id="ch4-corrected-9">The original prints a plus sign after the first <m>\alpha</m>, an apparent misprint. The value of <m>d\alpha</m> that follows has it.</fn> et <m>\beta + (\alpha - \beta)\frac{\omega}{m}</m>; on trouve
+                <m>dt</m>, <m>\alpha - (\alpha - \beta)\frac{\omega}{m}</m><fn xml:id="ch4-corrected-9">The original prints a plus sign after the first <m>\alpha</m>, an apparent misprint for a minus sign. The value of <m>d\alpha</m> that follows has it.</fn> et <m>\beta + (\alpha - \beta)\frac{\omega}{m}</m>; on trouve
                 ces valeurs en supprimant les puissances supérieures de <m>\omega</m>.
                 On a ainsi <m>d\alpha = -(\alpha - \beta)\frac{\omega}{m}</m> et <m>d\beta = (\alpha - \beta)\frac{\omega}{m}</m>; la masse
                 qui avait la température initiale <m>\beta</m> a reçu, dans un instant,
@@ -645,7 +645,7 @@
                 petite <m>\omega</m> pourra être remplacée par <m>k\,dt</m>, <m>k</m> étant le
                 nombre des unités de masse dont la somme contient <m>\omega</m> autant
                 de fois que l'unité de temps contient <m>dt</m>, en sorte que
-                l'on a <m>\frac{K}{\omega} = \frac{1}{dt}</m>. On obtient ainsi les équations<fn xml:id="ch4-corrected-10">The original prints <q>et de</q>, an apparent typo.</fn>
+                l'on a <m>\frac{K}{\omega} = \frac{1}{dt}</m>. On obtient ainsi les équations<fn xml:id="ch4-corrected-10">The original prints <q>et de</q>, an apparent typo for <q>et</q>.</fn>
                 <md>
                     <mrow>d\alpha = -(\alpha - \beta)\frac{K}{m}\,dt\text{ et }d\beta = (\alpha - \beta)\frac{K}{m}\,dt.</mrow>
                 </md>
@@ -718,7 +718,7 @@
                 s'agit de trouver les valeurs de <m>y</m> et de <m>z</m>, lorsqu'on les suppose
                 très-petites, on ne doit retenir dans les résultats des
                 substitutions que la première puissance de <m>y</m> et de <m>z</m>. On
-                trouvera donc les deux équations<fn xml:id="ch4-corrected-11">The original prints a comma after <m>\frac{K}{m}</m> in the first equation, an apparent misprint. The second equation has it.</fn>
+                trouvera donc les deux équations<fn xml:id="ch4-corrected-11">The original prints a comma after <m>\frac{K}{m}</m> in the first equation, an apparent misprint for <m>\varphi</m>. The second equation has it.</fn>
                 <!-- page 287 (PDF 319) -->
                 <!-- FLAG y/gamma (conventions: not settled): every y on this page read as italic y, the unknown paired with z; context settles it. -->
                 <md>
@@ -769,7 +769,7 @@
                 initiales <m>a, b, c, d</m>, etc. Lorsque les tranches <m>\omega</m> se seront
                 séparées des <m>\overline{n-1}</m> premières masses, et mises en contact
                 avec les masses voisines, il est aisé de voir que les températures
-                seront devenues<fn xml:id="ch4-corrected-12">The original prints <m>\omega</m> without a bar in the last term, an apparent misprint. <m>\omega</m> is the slice; the last temperature is <m>\bar{\omega}</m>.</fn>
+                seront devenues<fn xml:id="ch4-corrected-12">The original prints <m>\omega</m> without a bar in the last term, an apparent misprint for <m>\bar{\omega}</m>. <m>\omega</m> is the slice; the last temperature is <m>\bar{\omega}</m>.</fn>
                 <md>
                     <mrow>\frac{\alpha(m - \omega)}{m - \omega},\ \frac{\beta(m - \omega) + \alpha\omega}{m},\ \frac{\gamma(m - \omega) + \beta\omega}{m},\ \frac{\delta(m - \omega) + \gamma\omega}{m}\ldots\ \frac{\bar{\omega}m + \psi\omega}{m + \omega}</mrow>
                     <!-- after psi (a space or rule that took ink) is not transcribed. -->
@@ -779,7 +779,7 @@
                 places, on trouvera les valeurs des nouvelles températures
                 en suivant la même règle qui consiste à diviser la somme
                 des quantités de chaleur par la somme des masses, et l'on
-                aura pour les valeurs de <m>\alpha</m>, <m>\beta</m>, <m>\gamma</m>, <m>\delta</m>, etc. après l'instant <m>dt</m><fn xml:id="ch4-corrected-13">The original prints <m>\omega</m> without a bar in the last term, an apparent misprint. <m>\omega</m> is the slice; the last temperature is <m>\bar{\omega}</m>.</fn>
+                aura pour les valeurs de <m>\alpha</m>, <m>\beta</m>, <m>\gamma</m>, <m>\delta</m>, etc. après l'instant <m>dt</m><fn xml:id="ch4-corrected-13">The original prints <m>\omega</m> without a bar in the last term, an apparent misprint for <m>\bar{\omega}</m>. <m>\omega</m> is the slice; the last temperature is <m>\bar{\omega}</m>.</fn>
                 <md>
                     <mrow>\alpha - (\alpha - \beta)\frac{\omega}{m},\ \beta + (\alpha - \beta - \overline{\beta - \gamma})\frac{\omega}{m},\ \gamma + (\beta - \gamma - \overline{\gamma - \delta})\frac{\omega}{m},\ \bar{\omega} + (\psi - \bar{\omega})\frac{\omega}{m}.</mrow>
                 </md>
@@ -791,7 +791,7 @@
                 que le terme <m>\omega</m> est suivi d'un terme égal à <m>\bar{\omega}</m>. On aura donc,
                 <!-- page 289 (PDF 321) -->
                 en substituant, comme précédemment <m>k\,dt</m> à <m>\omega</m>, les équations
-                suivantes<nbsp/>:<fn xml:id="ch4-corrected-14">The original prints <m>d\beta</m> in the third equation, an apparent misprint.</fn>
+                suivantes<nbsp/>:<fn xml:id="ch4-corrected-14">The original prints <m>d\beta</m> in the third equation, an apparent misprint for <m>d\gamma</m>.</fn>
                 <!-- As printed: the third line begins "d beta" (for d gamma); the last line has no bars over omega (zoomed). -->
                 <md>
                     <mrow>d\alpha = \frac{k}{m}\,dt\bigl((\beta - \alpha) - (\alpha - \alpha)\bigr)</mrow>
@@ -868,7 +868,7 @@
             <title/>
             <p>
                 Ecrivant la lettre <m>q</m> au lieu de <m>\frac{hm}{k}</m>, on aura les équations
-                suivantes<nbsp/>:<fn xml:id="ch4-corrected-15">The original prints <m>a_1</m> in the last place, in the last equation, an apparent misprint. It follows the rule of the other equations.</fn>
+                suivantes<nbsp/>:<fn xml:id="ch4-corrected-15">The original prints <m>a_1</m> in the last place, in the last equation, an apparent misprint for <m>a_{n-1}</m>. It follows the rule of the other equations.</fn>
                 <!-- As printed: the last line ends "- a_1" (zoomed at 600 dpi). -->
                 <md>
                     <mrow>a_0 \amp = a_0</mrow>
@@ -897,7 +897,7 @@
                     <mrow>\sin.mu = 2\cos.u\sin.\overline{m-1}\,u - \sin.\overline{m-2}\,u,</mrow>
                 </md>
                 qui exprime une propriété connue de sinus d'arcs croissants
-                en progression arithmétique, on en conclut <m>q + 2 = 2\cos.u</m><fn xml:id="ch4-corrected-16">The original prints <m>\cos.u</m>, an apparent misprint. The value <m>q = -2\sin.\text{vers.}\,u</m> follows from it.</fn>,
+                en progression arithmétique, on en conclut <m>q + 2 = 2\cos.u</m><fn xml:id="ch4-corrected-16">The original prints <m>\cos.u</m>, an apparent misprint for <m>2\cos.u</m>. The value <m>q = -2\sin.\text{vers.}\,u</m> follows from it.</fn>,
                 ou <m>q = -2\sin.\text{vers.}\,u</m>; il ne reste plus qu'à déterminer
                 la valeur de l'arc <m>u</m>.
             </p>
@@ -982,7 +982,7 @@
             </p>
             <p>
                 Quant aux valeurs générales de <m>\alpha, \beta, \gamma \ldots \omega</m>, elles sont exprimées
-                par les équations suivantes<nbsp/>:<fn xml:id="ch4-corrected-17">The original prints <m>\sin.u</m> in the third term, an apparent misprint. The first two terms show the rule.</fn>
+                par les équations suivantes<nbsp/>:<fn xml:id="ch4-corrected-17">The original prints <m>\sin.u</m> in the third term, an apparent misprint for <m>\sin.u''</m>. The first two terms show the rule.</fn>
                 <!-- As printed: the denominator of the third term is sin. u (not sin. u''). -->
                 <md>
                     <mrow>\alpha = \frac{1}{n}(a + b + c + \text{etc.}) + a_1\left(\frac{\sin.u - \sin.0u}{\sin.u}\right)e^{-2\frac{k}{m}t\sin.\text{V}.u}</mrow>
@@ -994,7 +994,7 @@
                     <mrow>\beta = \frac{1}{n}(a + b + c + \text{etc.}) + a_1\left(\frac{\sin.2u - \sin.u}{\sin.u}\right)e^{-2\frac{k}{m}t\sin.\text{V}u}</mrow>
                     <mrow>\qquad + b_1\left(\frac{\sin.2u' - \sin.u'}{\sin.u'}\right)e^{-2\frac{k}{m}t\sin.\text{V}u'}</mrow>
                     <mrow>\qquad + c_1\left(\frac{\sin.2u'' - \sin.u''}{\sin.u''}\right)e^{-2\frac{k}{m}t\sin.\text{V}u''} + \text{etc.}</mrow>
-                </md><fn xml:id="ch4-corrected-18">The original prints <m>\sin.3u''</m> twice in the third term, an apparent misprint.</fn><fn xml:id="ch4-corrected-19">The original prints <m>u''</m> in the exponent of the second term, an apparent misprint.</fn><fn xml:id="ch4-corrected-20">The original prints <m>\sin.u</m> in the first term, an apparent misprint. The next term has <m>\sin.2u'</m>.</fn><fn xml:id="ch4-corrected-21">The original prints <m>\delta</m> in the second value, an apparent misprint. The value before it is that of <m>\beta</m>, and the arcs are those of <m>\gamma</m>.</fn>
+                </md><fn xml:id="ch4-corrected-18">The original prints <m>\sin.3u''</m> twice in the third term, an apparent misprint for <m>\sin.3u''</m> and <m>\sin.2u''</m>.</fn><fn xml:id="ch4-corrected-19">The original prints <m>u''</m> in the exponent of the second term, an apparent misprint for <m>u'</m>.</fn><fn xml:id="ch4-corrected-20">The original prints <m>\sin.u</m> in the first term, an apparent misprint for <m>\sin.2u</m>. The next term has <m>\sin.2u'</m>.</fn><fn xml:id="ch4-corrected-21">The original prints <m>\delta</m> in the second value, an apparent misprint for <m>\gamma</m>. The value before it is that of <m>\beta</m>, and the arcs are those of <m>\gamma</m>.</fn>
                 <!-- As printed (zoomed at 600 dpi): this block begins with delta where gamma is meant, its first -->
                 <!-- fraction is (sin. 3u - sin. u), the exponent of the second line ends sin. V u'', and the third -->
                 <!-- numerator is sin. 3u'' - sin. 3u'.  The m of the first exponent is faint. -->
@@ -1030,7 +1030,7 @@
                     <mrow>\Delta\sin.0u,\ \Delta\sin.u,\ \Delta\sin.2u,\ \Delta\sin.3u,\ \Delta\sin4u \ldots \Delta\sin.\overline{n-1}\,u;</mrow>
                 </md>
                 les équations propres à déterminer les constantes sont, en
-                représentant par <m>\mathrm{c}</m> la température moyenne initiale,<fn xml:id="ch4-corrected-22">The original prints <m>\sin.u</m> in the last term of the line for <m>d</m>, an apparent misprint.</fn>
+                représentant par <m>\mathrm{c}</m> la température moyenne initiale,<fn xml:id="ch4-corrected-22">The original prints <m>\sin.u</m> in the last term of the line for <m>d</m>, an apparent misprint for <m>\sin.u''</m>.</fn>
                 <!-- The page sets some c's upright (c_1 throughout, the left side of the third line, and the c of the -->
                 <!-- sentence above), others italic (the c after each sign =): kept as printed, the upright ones as \mathrm{c}. -->
                 <!-- As printed: the denominator of the last term of the line for d is sin. u. -->
@@ -1064,7 +1064,7 @@
                 des variables <m>\alpha, \beta, \gamma \ldots \omega</m>, on voit que le temps
                 venant à augmenter les termes qui se succèdent dans la
                 valeur de chaque variable décroissent très-inégalement<nbsp/>: car
-                les valeurs de <m>u, u', u'', u'''</m>, etc. étant<fn xml:id="ch4-corrected-23">The original prints <m>\omega</m> four times, an apparent misprint. The arcs are parts of the half circumference <m>\pi</m>.</fn>
+                les valeurs de <m>u, u', u'', u'''</m>, etc. étant<fn xml:id="ch4-corrected-23">The original prints <m>\omega</m> four times, an apparent misprint for <m>\pi</m>. The arcs are parts of the half circumference <m>\pi</m>.</fn>
                 <md>
                     <mrow>1.\frac{\pi}{n},\ 2.\frac{\pi}{n},\ 3.\frac{\pi}{n},\ 4.\frac{\pi}{n},\text{ etc.},</mrow>
                 </md>
@@ -1183,7 +1183,7 @@
                 tranche infiniment mince se sépare de la première masse
                 pour se réunir à la seconde, qui est placée vers la droite;
                 dans le même temps une tranche
-                parallèle<fn xml:id="ch4-corrected-24">The original prints <q>parelèle</q>, an apparent typo.</fn> se sépare de la
+                parallèle<fn xml:id="ch4-corrected-24">The original prints <q>parelèle</q>, an apparent typo for <q>parallèle</q>.</fn> se sépare de la
                 seconde masse en se portant de gauche à droite, et se joint
                 à la troisième; il en est de même de toutes les autres masses,
                 de chacune desquelles une tranche infiniment mince se sépare
@@ -1255,9 +1255,9 @@
                 fois que <m>dt</m> est contenu dans l'unité de temps, on aura
                 <m>\omega = k\,dt</m>. En appelant <m>d\alpha_1 \ldots d\alpha_2 \ldots d\alpha_3 \ldots d\alpha_i \ldots d\alpha_n</m> les
                 accroissements infiniment petits que reçoivent
-                pendant l'instant<fn xml:id="ch4-corrected-25">The original prints <q>pendent</q>, an apparent typo.</fn>
+                pendant l'instant<fn xml:id="ch4-corrected-25">The original prints <q>pendent</q>, an apparent typo for <q>pendant</q>.</fn>
                 <m>dt</m> les températures <m>\alpha_1, \alpha_2 \ldots \alpha_i, \alpha_n</m>, on aura les équations
-                différentielles suivantes<nbsp/>:<fn xml:id="ch4-corrected-26">The original prints <m>a_n</m> in the first equation, an apparent misprint. The temperatures are the <m>\alpha</m>.</fn>
+                différentielles suivantes<nbsp/>:<fn xml:id="ch4-corrected-26">The original prints <m>a_n</m> in the first equation, an apparent misprint for <m>\alpha_n</m>. The temperatures are the <m>\alpha</m>.</fn>
                 <md>
                     <mrow>d\alpha_1 \amp = \frac{k}{m}\,dt\,(\alpha_n - 2\alpha_1 + \alpha_2)</mrow>
                     <mrow>d\alpha_2 \amp = \frac{k}{m}\,dt\,(\alpha_1 - 2\alpha_2 + \alpha_3)</mrow>
@@ -1288,7 +1288,7 @@
                 <!-- page 303 (PDF 335) -->
                 Les quantités <m>b_1\, b_2\, b_3 \ldots b_n</m> sont des constantes indéterminées,
                 ainsi que l'exposant <m>h</m>. Il est facile de voir que ces
-                valeurs de <m>\alpha_1\, \alpha_2\, \alpha_3 \ldots \alpha_n</m> satisfont<fn xml:id="ch4-corrected-27">The original prints <m>a_1 a_2 a_3 \ldots a_n</m>, an apparent misprint. These are the variable temperatures; the <m>a</m> are their initial values.</fn> aux équations différentielles,
+                valeurs de <m>\alpha_1\, \alpha_2\, \alpha_3 \ldots \alpha_n</m> satisfont<fn xml:id="ch4-corrected-27">The original prints <m>a_1 a_2 a_3 \ldots a_n</m>, an apparent misprint for <m>\alpha_1\, \alpha_2\, \alpha_3 \ldots \alpha_n</m>. These are the variable temperatures; the <m>a</m> are their initial values.</fn> aux équations différentielles,
                 si l'on a les conditions suivantes<nbsp/>:
                 <!-- Faint print: the subscripts of b_2 (line 2, left), b_{n-1} (line 4, left) and the last b_n of line 4, -->
                 <md>
@@ -1325,8 +1325,8 @@
                 <m>\sin.iu = 2\cos.u.\sin.(i - 1)u. - \sin.(i - 2)u</m>. On
                 prendra donc pour <m>b_1, b_2, b_3 \ldots b_i \ldots b_n</m> les quantités
                 <m>\sin.0u, \sin.1u, \sin.2u \ldots \sin.\overline{n-1}\,u</m> et l'on aura ensuite
-                <m>q + 2 = 2\cos.u</m> ou <m>q = -2\sin.\text{V}.(u)</m><fn xml:id="ch4-corrected-28">The original prints <m>\sin.\text{V}</m>, an apparent misprint. It follows from <m>q + 2 = 2\cos.u</m>.</fn> ou
-                <m>q = -2\sin.\text{V}\left(2\frac{\pi}{n}\right)</m><fn xml:id="ch4-corrected-29">The original prints <m>b</m>, an apparent misprint. It is the same value with the arc <m>u</m> written out.</fn>. On a mis précédemment la lettre <m>q</m> au
+                <m>q + 2 = 2\cos.u</m> ou <m>q = -2\sin.\text{V}.(u)</m><fn xml:id="ch4-corrected-28">The original prints <m>\sin.\text{V}</m>, an apparent misprint for <m>2\sin.\text{V}</m>. It follows from <m>q + 2 = 2\cos.u</m>.</fn> ou
+                <m>q = -2\sin.\text{V}\left(2\frac{\pi}{n}\right)</m><fn xml:id="ch4-corrected-29">The original prints <m>b</m>, an apparent misprint for <m>q</m>. It is the same value with the arc <m>u</m> written out.</fn>. On a mis précédemment la lettre <m>q</m> au
                 lieu de <m>\frac{hm}{k}</m> en sorte que la valeur de <m>h</m> est <m>\frac{2k}{m}\sin.\text{V}\left(\frac{2\pi}{n}\right)</m>,
                 en substituant dans les équations ces valeurs de <m>b_i</m> et de <m>h</m>,
                 on aura
@@ -1392,7 +1392,7 @@
                 <!-- The first term is printed "cos. ou", the 0u set upright like the word "ou". -->
                 Ces quantités <m>\cos.0u, \cos.1u, \cos.2u \ldots \cos.\overline{n-1}\,u</m> dans
                 lesquelles <m>u</m> désigne
-                l'arc. <m>2\frac{\pi}{n}</m><fn xml:id="ch4-corrected-30">The original prints <q>l'art.</q>, an apparent typo.</fn> forment aussi une série recurrente
+                l'arc. <m>2\frac{\pi}{n}</m><fn xml:id="ch4-corrected-30">The original prints <q>l'art.</q>, an apparent typo for <q>l'arc.</q>.</fn> forment aussi une série recurrente
                 dont l'échelle de relation a les deux termes <m>2\cos.u</m> et
                 <m>-1</m>, c'est pourquoi l'on pourrait prendre pour satisfaire aux
                 équations différentielles, les équations suivantes<nbsp/>:
@@ -1462,7 +1462,7 @@
                 Il suit de là qu'en désignant par <m>A_1B_1\, A_2B_2\, A_3B_3 \ldots A_nB_n</m>
                 des coëfficients quelconques, on pourra prendre, pour
                 exprimer la valeur générale d'une des variables, par exemple,
-                de <m>\alpha_{m+1}</m> l'équation<fn xml:id="ch4-corrected-31">The original prints <m>a_{m+1}</m>, an apparent misprint. So it stands in the equation.</fn>
+                de <m>\alpha_{m+1}</m> l'équation<fn xml:id="ch4-corrected-31">The original prints <m>a_{m+1}</m>, an apparent misprint for <m>\alpha_{m+1}</m>. So it stands in the equation.</fn>
                 <md>
                     <mrow>\alpha_{m+1} = (A_1\sin.mu_1 + B_1\cos.mu_1)e^{-2\frac{k}{m}t.\sin.\text{V}.u_1}</mrow>
                     <mrow>\qquad + (A_2\sin.mu_2 + B_2\cos.mu_2)e^{-2\frac{k}{m}t.\sin.\text{V}.u_2}</mrow>
@@ -1475,7 +1475,7 @@
                     <mrow>u_1 = 0.\frac{2\pi}{n},\ u_2 = 1.\frac{2\pi}{n},\ u_3 = 2.\frac{2\pi}{n} \ldots u_n = \overline{n-1}.\frac{2\pi}{n}.</mrow>
                 </md>
                 Les valeurs des variables générales <m>\alpha_1\, \alpha_2\, \alpha_3 \ldots \alpha_n</m> sont donc
-                exprimées par les équations suivantes<nbsp/>:<fn xml:id="ch4-corrected-32">The original prints <m>u_2</m> in the exponent of the third term, an apparent misprint.</fn>
+                exprimées par les équations suivantes<nbsp/>:<fn xml:id="ch4-corrected-32">The original prints <m>u_2</m> in the exponent of the third term, an apparent misprint for <m>u_3</m>.</fn>
                 <!-- As printed: the exponent of the third term for alpha_1 ends u_2 (zoomed at 600 dpi). -->
                 <md>
                     <mrow>\alpha_1 = (A_1\sin.0.u_1 + B_1\cos.0.u_1)e^{-2\frac{k}{m}t\sin.\text{V}.u_1}</mrow>
@@ -1486,7 +1486,7 @@
                     <mrow>\alpha_2 = (A_1\sin.1.u_1 + B_1\cos.1.u_1)e^{-2\frac{k}{m}t\sin.\text{V}.u_1}</mrow>
                     <mrow>\qquad + (A_2\sin.1.u_2 + B_2\cos.1.u_2)e^{-2\frac{k}{m}t\sin.\text{V}.u_2}</mrow>
                     <mrow>\qquad + (A_3\sin.1.u_3 + B_3\cos.1.u_3)e^{-2\frac{k}{m}t\sin.\text{V}.u_3} + \text{etc.}</mrow>
-                </md><fn xml:id="ch4-corrected-33">The original prints <m>B_1\sin.2.u_1</m> in the first line, and a plus sign before <q>sin. v</q> in the three exponents, in the value of <m>\alpha_3</m>, an apparent misprint. The values of <m>\alpha_1</m> and <m>\alpha_2</m> show the rule.</fn>
+                </md><fn xml:id="ch4-corrected-33">The original prints <m>B_1\sin.2.u_1</m> in the first line, and a plus sign before <q>sin. v</q> in the three exponents, in the value of <m>\alpha_3</m>, an apparent misprint for <m>B_1\cos.2.u_1</m> and the factor <m>t</m>. The values of <m>\alpha_1</m> and <m>\alpha_2</m> show the rule.</fn>
                 <!-- page 309 (PDF 341) -->
                 <!-- As printed on this page: in every exponent a sign + stands where t is, and a small v where the other -->
                 <!-- pages have V; the first line for alpha_3 has B_1 sin. (for cos.).  In the block for alpha_n the first -->
@@ -1495,7 +1495,7 @@
                     <mrow>\alpha_3 = (A_1\sin.2.u_1 + B_1\cos.2.u_1)e^{-2\frac{k}{m}t\sin.\text{v}.u_1}</mrow>
                     <mrow>\qquad + (A_2\sin.2.u_2 + B_2\cos.2.u_2)e^{-2\frac{k}{m}t\sin.\text{v}.u_2}</mrow>
                     <mrow>\qquad + (A_3\sin.2.u_3 + B_3\cos.2.u_3)e^{-2\frac{k}{m}t\sin.\text{v}.u_3} + \text{etc.}</mrow>
-                </md><fn xml:id="ch4-corrected-34">The original prints <m>u_2</m> in the value of <m>\alpha_n</m>, an apparent misprint.</fn><fn xml:id="ch4-corrected-35">The original prints <m>u_2</m> after <m>B_1</m>, <m>B_2</m> in the last line, and a plus sign before <q>sin. v</q> in the three exponents, in the value of <m>\alpha_n</m>, an apparent misprint. The values of <m>\alpha_1</m> and <m>\alpha_2</m> show the rule.</fn>
+                </md><fn xml:id="ch4-corrected-34">The original prints <m>u_2</m> in the value of <m>\alpha_n</m>, an apparent misprint for <m>u_1</m>.</fn><fn xml:id="ch4-corrected-35">The original prints <m>u_2</m> after <m>B_1</m>, <m>B_2</m> in the last line, and a plus sign before <q>sin. v</q> in the three exponents, in the value of <m>\alpha_n</m>, an apparent misprint for <m>u_1</m>, <m>B_3</m> and the factor <m>t</m>. The values of <m>\alpha_1</m> and <m>\alpha_2</m> show the rule.</fn>
                 <md>
                     <mrow>\alpha_n = (A_1\sin.\overline{n-1}.u_1 + B_1\cos.\overline{n-1}.u_1)e^{-2\frac{k}{m}t\sin.\text{v}.u_1}</mrow>
                     <mrow>\qquad + (A_2\sin.\overline{n-1}.u_2 + B_2\cos.\overline{n-1}.u_2)e^{-2\frac{k}{m}t\sin.\text{v}.u_2}</mrow>
@@ -1565,7 +1565,7 @@
             <title/>
             <p>
                 L'analyse précédente nous fournit, pour exprimer les valeurs
-                générales des températures <m>\alpha_1\, \alpha_2\, \alpha_3 \ldots \alpha_n</m>, les équations<fn xml:id="ch4-corrected-36">The original prints <m>2.0</m> twice in the value of <m>\alpha_3</m>, the second line, an apparent misprint.</fn><fn xml:id="ch4-corrected-37">The original prints <m>\pi</m> in the value of <m>\alpha_3</m>, the first line, an apparent misprint.</fn>
+                générales des températures <m>\alpha_1\, \alpha_2\, \alpha_3 \ldots \alpha_n</m>, les équations<fn xml:id="ch4-corrected-36">The original prints <m>2.0</m> twice in the value of <m>\alpha_3</m>, the second line, an apparent misprint for <m>2.1</m>.</fn><fn xml:id="ch4-corrected-37">The original prints <m>\pi</m> in the value of <m>\alpha_3</m>, the first line, an apparent misprint for <m>n</m>.</fn>
                 <!-- The label (mu) stands at the right of the last line and applies to the whole system. -->
                 <!-- As printed: in the block for alpha_3 the first cos. term has 2pi/pi, and the second line has -->
                 <!-- sin. 2.0 and cos. 2.0 (zoomed). -->
@@ -1592,7 +1592,7 @@
                     <mrow>\qquad + \text{etc.}</mrow>
                 </md>
                 Pour former ces équations, il faut continuer dans chacune
-                la suite des termes qui contiennent<fn xml:id="ch4-corrected-38">The original prints <m>3</m> in the third term, an apparent misprint.</fn>
+                la suite des termes qui contiennent<fn xml:id="ch4-corrected-38">The original prints <m>3</m> in the third term, an apparent misprint for <m>2</m>.</fn>
                 <md>
                     <mrow>\sin.\text{v}.0.\frac{2\pi}{n},\quad \sin.\text{V}.1.\frac{2\pi}{n},\quad \sin.\text{V}.2.\frac{2\pi}{n},\text{ etc.}</mrow>
                 </md>
@@ -1620,7 +1620,7 @@
                 au lieu de <m>\alpha_1\, \alpha_2\, \alpha_3</m> etc., les quantités données <m>a_1\, a_2\, a_3</m> etc, qui
                 sont les valeurs initiales des températures. On aura donc,
                 <!-- page 313 (PDF 345) -->
-                pour déterminer <m>A_1B_1\, A_2B_2\, A_3B_3</m> etc., les équations suivantes<nbsp/>:<fn xml:id="ch4-corrected-39">The original prints <q>sin.</q>, and nothing after <m>\overline{n-1}</m> in the last equation, an apparent misprint.</fn><fn xml:id="ch4-corrected-40">The original prints nothing after <m>\overline{n-1}</m> in the last equation, an apparent misprint.</fn><fn xml:id="ch4-corrected-41">The original prints <m>\alpha_n</m> in the last equation, an apparent misprint. The equations hold for the initial temperatures.</fn><fn xml:id="ch4-corrected-42">The original prints <m>\alpha_3</m> in the third equation, an apparent misprint. The equations hold for the initial temperatures.</fn><fn xml:id="ch4-corrected-43">The original prints <m>\sin</m> in the value of <m>a_2</m>, an apparent misprint.</fn><fn xml:id="ch4-corrected-44">The original prints <m>\cos.0.1</m> in the value of <m>a_2</m>, an apparent misprint.</fn><fn xml:id="ch4-corrected-45">The original prints <m>1.1</m> in the value of <m>a_1</m>, an apparent misprint.</fn>
+                pour déterminer <m>A_1B_1\, A_2B_2\, A_3B_3</m> etc., les équations suivantes<nbsp/>:<fn xml:id="ch4-corrected-39">The original prints <q>sin.</q>, and nothing after <m>\overline{n-1}</m> in the last equation, an apparent misprint.</fn><fn xml:id="ch4-corrected-40">The original prints nothing after <m>\overline{n-1}</m> in the last equation, an apparent misprint.</fn><fn xml:id="ch4-corrected-41">The original prints <m>\alpha_n</m> in the last equation, an apparent misprint for <m>a_n</m>. The equations hold for the initial temperatures.</fn><fn xml:id="ch4-corrected-42">The original prints <m>\alpha_3</m> in the third equation, an apparent misprint for <m>a_3</m>. The equations hold for the initial temperatures.</fn><fn xml:id="ch4-corrected-43">The original prints <m>\sin</m> in the value of <m>a_2</m>, an apparent misprint for <m>\cos</m>.</fn><fn xml:id="ch4-corrected-44">The original prints <m>\cos.0.1</m> in the value of <m>a_2</m>, an apparent misprint for <m>\sin.1.1</m>.</fn><fn xml:id="ch4-corrected-45">The original prints <m>1.1</m> in the value of <m>a_1</m>, an apparent misprint for <m>0.1</m>.</fn>
                 <!-- As printed (zoomed): B_2 cos. 1.1 in the second line; A_2 cos. 0.1 and B_2 sin. 1.1 in the block for -->
                 <!-- a_2; the left sides of the last two blocks are alpha_3 and an alpha whose subscript is broken -->
                 <!-- (read n); the third terms of the last block stop at "n-1" before "+ etc.".  The label (m) stands -->
@@ -1720,7 +1720,7 @@
                     <mrow>\qquad + \frac{1}{2}\cos.3\overline{\mu - \nu}\,q + \ldots + \frac{1}{2}\cos.\left(\overline{n-1}.\overline{\mu - \nu}.q\right)</mrow>
                 </md>
                 <!-- page 316 (PDF 348) -->
-                aura une valeur nulle, et qu'il en sera de même de la suite.<fn xml:id="ch4-corrected-47">The original prints <m>0</m> in the third term, an apparent misprint.</fn>
+                aura une valeur nulle, et qu'il en sera de même de la suite.<fn xml:id="ch4-corrected-47">The original prints <m>0</m> in the third term, an apparent misprint for <m>2</m>.</fn>
                 <md>
                     <mrow>\frac{1}{2}\cos.0\overline{\mu + \nu}\,q + \frac{1}{2}\cos.1.\overline{\mu + \nu}\,q + \frac{1}{2}\cos.2\overline{\mu + \nu}\,q</mrow>
                     <mrow>\qquad + \frac{1}{2}\cos.3\overline{\mu + \nu}\,q \ldots + \frac{1}{2}\cos.\left(\overline{n-1}.\overline{\mu + \nu}.q\right);</mrow>
@@ -1749,7 +1749,7 @@
                 On trouvera de même que la somme des termes dus au développement
                 de <m>\frac{1}{2}\cos.(j\overline{\mu + \nu}\,q)</m> est nulle. Il faut excepter
                 le cas ou l'arc représenté par <m>\alpha</m> serait nul, on aurait alors
-                <m>1 - \cos.\alpha = 0</m><fn xml:id="ch4-corrected-49">The original prints <m>1</m>, an apparent misprint. The arc <m>\alpha</m> is zero.</fn>; c'est-à-dire, que les arcs <m>u</m> et <m>v</m> seraient les
+                <m>1 - \cos.\alpha = 0</m><fn xml:id="ch4-corrected-49">The original prints <m>1</m>, an apparent misprint for <m>0</m>. The arc <m>\alpha</m> is zero.</fn>; c'est-à-dire, que les arcs <m>u</m> et <m>v</m> seraient les
                 <!-- page 317 (PDF 349) -->
                 mêmes. Dans ce cas, le terme <m>\frac{1}{2}\cos.j\overline{\mu + \nu}\,q</m> donne encore
                 un développement dont la somme est nulle<nbsp/>: mais la quantité
@@ -1766,7 +1766,7 @@
                 <md>
                     <mrow>\sum\frac{1}{2}\cos.j\overline{\mu + \nu}\,q</mrow>
                 </md>
-                est nulle, et que<fn xml:id="ch4-corrected-50">The original prints <q>est que</q>, an apparent typo.</fn> <m>\sum\frac{1}{2}\cos.j\overline{\mu - \nu}\,q</m> est nulle, excepté le cas
+                est nulle, et que<fn xml:id="ch4-corrected-50">The original prints <q>est que</q>, an apparent typo for <q>et que</q>.</fn> <m>\sum\frac{1}{2}\cos.j\overline{\mu - \nu}\,q</m> est nulle, excepté le cas
                 ou <m>\mu = \nu</m>. Il suit de là que la somme des produits terme à
                 terme des deux secondes séries ou <m>\sum\cos.j\mu q.\cos.j\nu q</m> est
                 toujours nulle, lorsque les arcs <m>u</m> et <m>v</m> sont différents, et
@@ -1838,7 +1838,7 @@
                 nuls; pour trouver <m>B_1</m> on multipliera les deux membres
                 de chaque équation par le coëfficient de <m>B_1</m> dans cette même
                 équation, et l'on ajoutera toutes les équations ainsi multipliées,
-                on trouvera <m>a_1 + a_2 + a_3 + \ldots a_n = nB_1</m><fn xml:id="ch4-corrected-52">The original prints <m>B_1</m>, an apparent misprint. So it stands in the results of the next article.</fn>.
+                on trouvera <m>a_1 + a_2 + a_3 + \ldots a_n = nB_1</m><fn xml:id="ch4-corrected-52">The original prints <m>B_1</m>, an apparent misprint for <m>nB_1</m>. So it stands in the results of the next article.</fn>.
             </p>
             <p>
                 Pour déterminer <m>A_2</m> on multipliera les deux membres de
@@ -1848,7 +1848,7 @@
                 <md>
                     <mrow>a_1\sin.0.q + a_2\sin.1.q + a_3\sin.2.q + \ldots a_n\sin.\overline{n-1}.q = \frac{1}{2}n.A_2.</mrow>
                 </md>
-                On aura pareillement pour déterminer <m>B_2</m><fn xml:id="ch4-corrected-53">The original prints <m>3q</m> in the third term, an apparent misprint.</fn>
+                On aura pareillement pour déterminer <m>B_2</m><fn xml:id="ch4-corrected-53">The original prints <m>3q</m> in the third term, an apparent misprint for <m>2q</m>.</fn>
                 <md>
                     <mrow>a_1\cos.0q + a_2\cos.1.q + a_3\cos.2q + \ldots a_n\cos.\overline{n-1}.q = \frac{1}{2}nB_2.</mrow>
                 </md>
@@ -1858,7 +1858,7 @@
                 les deux membres de chaque équation par le coëfficient
                 <!-- page 320 (PDF 352) -->
                 de l'indéterminée dans cette même équation, et en
-                ajoutant les produits. On parvient ainsi aux résultats suivants<nbsp/>:<fn xml:id="ch4-corrected-54">The original prints <m>0.3</m>, <m>1.3</m>, <m>2.3</m> in the value of <m>B_3</m>, an apparent misprint. The sum at the end of the line has 2.</fn><fn xml:id="ch4-corrected-55">The original prints <q>cos.</q> in the sum, in the value of <m>A_3</m>, an apparent misprint.</fn><fn xml:id="ch4-corrected-56">The original prints <m>0.3</m> in the value of <m>A_3</m>, an apparent misprint.</fn>
+                ajoutant les produits. On parvient ainsi aux résultats suivants<nbsp/>:<fn xml:id="ch4-corrected-54">The original prints <m>0.3</m>, <m>1.3</m>, <m>2.3</m> in the value of <m>B_3</m>, an apparent misprint for <m>0.2</m>, <m>1.2</m>, <m>2.2</m>. The sum at the end of the line has 2.</fn><fn xml:id="ch4-corrected-55">The original prints <q>cos.</q> in the sum, in the value of <m>A_3</m>, an apparent misprint for <q>sin.</q>.</fn><fn xml:id="ch4-corrected-56">The original prints <m>0.3</m> in the value of <m>A_3</m>, an apparent misprint for <m>0.2</m>.</fn>
                 <!-- As printed (zoomed): the line for A_3 has sin. 0.3 in its first term and cos. on the right; the lines -->
                 <!-- for B_3, A_4 and B_4 all have 0.3, 1.3, 2.3.  The label (M) stands at the right of "+ etc.". -->
                 <md>
@@ -1895,7 +1895,7 @@
             <p>
                 Il faut maintenant substituer les valeurs connues des
                 coëfficients <m>A_1B_1\, A_2B_2\, A_3B_3 \ldots</m> etc., dans les <xref ref="ch4-eq-mu" text="custom">équations (μ)</xref>,
-                <xref ref="ch4-art-266" text="custom">art. 266</xref>, et l'on trouvera les valeurs suivantes<nbsp/>:<fn xml:id="ch4-corrected-57">The original prints <m>q</m> without a subscript in the second exponent, in the value of <m>\alpha_n</m>, an apparent misprint.</fn><fn xml:id="ch4-corrected-58">The original prints nothing after <q>sin. V.</q> in the second exponent, in the value of <m>\alpha_j</m>, an apparent misprint.</fn><fn xml:id="ch4-corrected-59">The original prints <q>esc.</q>, an apparent typo.</fn>
+                <xref ref="ch4-art-266" text="custom">art. 266</xref>, et l'on trouvera les valeurs suivantes<nbsp/>:<fn xml:id="ch4-corrected-57">The original prints <m>q</m> without a subscript in the second exponent, in the value of <m>\alpha_n</m>, an apparent misprint for <m>q_2</m>.</fn><fn xml:id="ch4-corrected-58">The original prints nothing after <q>sin. V.</q> in the second exponent, in the value of <m>\alpha_j</m>, an apparent misprint.</fn><fn xml:id="ch4-corrected-59">The original prints <q>esc.</q>, an apparent typo for <q>etc.</q>.</fn>
                 <!-- The subscripts of alpha_3 and of N_0 in the lines for alpha_3 and alpha_n are faint (read 3 and 0). -->
                 <!-- As printed: "+ esc." at the end of the line for alpha_3; the second exponent of the line for alpha_j -->
                 <!-- stops at "t sin. V." at the margin, and that of alpha_n ends with q without subscript. -->
@@ -1910,7 +1910,7 @@
                     <mrow>\alpha_n = N_0 + (M_1\sin.\overline{n-1}\,q_1 + N_1\cos.\overline{n-1}\,q_1)\varepsilon^{t\sin.\text{V}.q_1} + (M_2\sin.\overline{n-1}\,q_2 + N_2\cos.\overline{n-1}\,q_2)\varepsilon^{t\sin.\text{V}.q_2}</mrow>
                     <mrow>\qquad + \text{etc.}</mrow>
                 </md>
-                dans ces équations<fn xml:id="ch4-corrected-60">The original prints <m>M_3</m> in the second line, an apparent misprint.</fn><fn xml:id="ch4-corrected-61">The original prints <m>a</m> in the value of <m>N_2</m>, an apparent misprint.</fn>
+                dans ces équations<fn xml:id="ch4-corrected-60">The original prints <m>M_3</m> in the second line, an apparent misprint for <m>M_2</m>.</fn><fn xml:id="ch4-corrected-61">The original prints <m>a</m> in the value of <m>N_2</m>, an apparent misprint for <m>n</m>.</fn>
                 <!-- As printed (zoomed): 2/a in the second line, whose N has a faint subscript (read N_2), and M_3 there. -->
                 <md>
                     <mrow>\varepsilon = e^{-2\frac{k}{m}},\quad q_1 = 1.\frac{2\pi}{n},\quad q_2 = 2.\frac{2\pi}{n},\quad q_3 = 3.\frac{2\pi}{n},\text{ etc.}</mrow>
@@ -1998,7 +1998,7 @@
                 <!-- page 324 (PDF 356) -->
                 et si l'on supposait que toutes les températures initiales
                 fussent nulles, excepté <m>a_1</m> et <m>a_2</m>, on trouverait pour la valeur
-                de <m>\alpha_j</m> la somme<fn xml:id="ch4-corrected-62">The original prints <m>a_j</m>, an apparent misprint. The value sought is that of <m>\alpha_j</m>.</fn> des valeurs trouvées dans chacune des
+                de <m>\alpha_j</m> la somme<fn xml:id="ch4-corrected-62">The original prints <m>a_j</m>, an apparent misprint for <m>\alpha_j</m>. The value sought is that of <m>\alpha_j</m>.</fn> des valeurs trouvées dans chacune des
                 deux hypothèses précédentes. En général, il est facile de
                 conclure de l'<xref ref="ch4-eq-epsilon-273" text="custom">équation générale (ε)</xref> <xref ref="ch4-art-273" text="custom">art. 273</xref> que pour trouver
                 la loi suivant laquelle les quantités initiales de chaleur se
@@ -2032,7 +2032,7 @@
                 du second par rapport aux termes qui le suivent; et, lorsque
                 le temps a acquis une valeur considérable, la valeur de
                 <!-- page 325 (PDF 357) -->
-                <m>\alpha_j</m> est représentée sans erreur sensible par l'équation suivante<nbsp/>:<fn xml:id="ch4-corrected-63">The original prints <m>\alpha_i</m> in the second line, an apparent misprint. The first line has it.</fn>
+                <m>\alpha_j</m> est représentée sans erreur sensible par l'équation suivante<nbsp/>:<fn xml:id="ch4-corrected-63">The original prints <m>\alpha_i</m> in the second line, an apparent misprint for <m>a_i</m>. The first line has it.</fn>
                 <md>
                     <mrow>\alpha_j = \frac{1}{n}\mathrm{S}a_i + \frac{2}{n}\left(\sin.\overline{j-1}\,\frac{2\pi}{n}.\mathrm{S}a_i\sin.\overline{i-1}\,\frac{2\pi}{n}\right.</mrow>
                     <mrow>\qquad\left. + \cos.\overline{j-1}.\frac{2\pi}{n}\mathrm{S}a_i\cos.\overline{i-1}.\frac{2\pi}{n}\right)e^{-2\frac{k}{m}t\sin.\text{V}.\frac{2\pi}{n}}.</mrow>
@@ -2177,7 +2177,7 @@
                 <m>\alpha_1, \alpha_2, \alpha_3</m>, ces températures sont des variables qui
                 dépendent des deux quantités <m>x</m> et <m>t</m>. En désignant par <m>v</m>
                 cette variable on aura <m>v = \varphi(x, t)</m>. L'indice <m>j</m> qui marque
-                la place que l'un des corps occupe sera remplacé par <m>\frac{x}{dx}</m>.<fn xml:id="ch4-corrected-64">The original prints <m>\frac{dx}{x}</m>, an apparent misprint. So it stands in the list below.</fn>
+                la place que l'un des corps occupe sera remplacé par <m>\frac{x}{dx}</m>.<fn xml:id="ch4-corrected-64">The original prints <m>\frac{dx}{x}</m>, an apparent misprint for <m>\frac{x}{dx}</m>. So it stands in the list below.</fn>
                 Ainsi pour appliquer l'analyse précédente au cas où l'on
                 aurait une infinité de tranches, formant un corps continu
                 dont la forme serait celle d'une armille, il faudra substituer
@@ -2188,7 +2188,7 @@
                 Le premier terme <m>\frac{1}{n}\mathrm{S}a_i</m> devient la valeur de l'intégrale
                 <m>\frac{1}{\pi}\int fx\,dx</m> prise depuis <m>x = 0</m> jusqu'à <m>x = 2\pi</m>; la quantité
                 <m>\sin.(j - 1)\frac{2\pi}{n}</m> devient <m>\sin.j\,dx</m> ou <m>\sin.x</m>; la valeur de
-                <m>\cos.(j - 1)\frac{2\pi}{n}</m> est<fn xml:id="ch4-corrected-65">The original prints <m>dx</m>, an apparent misprint. The formula for the sine has <m>n</m>.</fn> <m>\cos.x</m>; celle de
+                <m>\cos.(j - 1)\frac{2\pi}{n}</m> est<fn xml:id="ch4-corrected-65">The original prints <m>dx</m>, an apparent misprint for <m>n</m>. The formula for the sine has <m>n</m>.</fn> <m>\cos.x</m>; celle de
                 <m>\frac{2}{n}\int(a_i\sin.(i - 1)\frac{2\pi}{n}</m> est
                 <m>\frac{2}{\pi}\int fx\sin.x\,dx</m>, l'intégrale étant prise depuis <m>x = 0</m> jusqu'à
                 <!-- page 330 (PDF 362) -->
@@ -2293,7 +2293,7 @@
             <p>
                 La fonction <m>\varphi(x, t)</m> qui satisfait à la question, et dont la
                 valeur est déterminée par l'<xref ref="ch4-eq-E-277" text="custom">équation (E) pag. 330</xref> peut être
-                exprimée comme il suit<fn xml:id="ch4-corrected-66">The original prints <m>\cos.2</m> in the first line, an apparent misprint.</fn>
+                exprimée comme il suit<fn xml:id="ch4-corrected-66">The original prints <m>\cos.2</m> in the first line, an apparent misprint for <m>\cos.\alpha</m>.</fn>
                 <!-- page 333 (PDF 365) -->
                 <!-- The parentheses round x, t on the left of the first line are faint (the closing one barely visible). -->
                 <!-- As printed (zoomed at 600 dpi): "cos. 2" (for cos. alpha) in the first line after "ou". -->
@@ -2395,7 +2395,7 @@
             </p>
             <p>
                 C'est par la même raison que l'intégrale de l'équation
-                <m>\frac{dv}{dt} = k\frac{d^2v}{dx^2}</m><fn xml:id="ch4-corrected-67">The original prints <m>dt^2</m>, an apparent misprint. So the equation stands above.</fn> ne peut contenir qu'une seule fonction arbitraire
+                <m>\frac{dv}{dt} = k\frac{d^2v}{dx^2}</m><fn xml:id="ch4-corrected-67">The original prints <m>dt^2</m>, an apparent misprint for <m>dx^2</m>. So the equation stands above.</fn> ne peut contenir qu'une seule fonction arbitraire
                 en <m>x</m>. En effet, lorsqu'une valeur de <m>v</m> est donnée en fonction
                 <!-- page 336 (PDF 368) -->
                 de <m>x</m> pour une certaine valeur du temps <m>t</m>, il est évident

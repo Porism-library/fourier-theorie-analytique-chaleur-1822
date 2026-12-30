@@ -28,7 +28,7 @@
             <md>
                 <mrow>\frac{h}{k}\,v + \frac{dv}{dy} = 0,</mrow>
             </md>
-            lorsque <m>y = l</m> ou <m>-l</m>, et à l'équation <m>\frac{h}{k}\,v + \frac{dv}{dz} = 0</m>, lorsque<fn xml:id="ch7-corrected-1">The original prints <m>\frac{dv}{dy}</m>, an apparent misprint. The condition concerns <m>z</m>.</fn>
+            lorsque <m>y = l</m> ou <m>-l</m>, et à l'équation <m>\frac{h}{k}\,v + \frac{dv}{dz} = 0</m>, lorsque<fn xml:id="ch7-corrected-1">The original prints <m>\frac{dv}{dy}</m>, an apparent misprint for <m>\frac{dv}{dz}</m>. The condition concerns <m>z</m>.</fn>
             <!-- page 396 (PDF 428) -->
             <m>z = l</m> ou <m>-l</m>, <xref ref="ch2-sec-4" text="custom">section IV du chapitre II</xref>, <xref ref="ch2-art-125" text="custom">article 125</xref>. Si
             l'on donne à <m>v</m> la valeur précédente, on aura
@@ -71,7 +71,7 @@
             <!-- page 397 (PDF 429) -->
             valeurs possibles qui sont <m>\frac{\varepsilon_1}{l}</m>, <m>\frac{\varepsilon_2}{l}</m>, <m>\frac{\varepsilon_3}{l}</m> etc. Désignant par <m>a_1\,a_2\,a_3</m>
             etc., <m>b_1\,b_2\,b_3</m> etc. des coëfficients constants, on exprimera
-            la valeur de <m>v</m> par l'équation suivante<nbsp/>:<fn xml:id="ch7-corrected-2">The original prints <m>n</m> without a subscript in the first term, an apparent misprint.</fn>
+            la valeur de <m>v</m> par l'équation suivante<nbsp/>:<fn xml:id="ch7-corrected-2">The original prints <m>n</m> without a subscript in the first term, an apparent misprint for <m>n_1</m>.</fn>
             <!-- Several subscripts of n in the right half are worn (PDF 429); read n_2 y, n_1 z / n_2 y, n_2 z / n_2 y, n_3 z by the pattern. -->
             <md>
                 <mrow>v = \left(a_1e^{-x\sqrt{n_1^2+n_1^2}}.\cos.\,n_1y + a_2e^{-x\sqrt{n_2^2+n_1^2}}.\cos.\,n_2y + \text{etc.}\right)b_1\cos.\,n_1z</mrow>
@@ -90,8 +90,8 @@
             que chaque point de la section A conserve une température
             constante. Il est donc nécessaire qu'en faisant <m>x = 0</m>, la valeur
             de <m>v</m> soit toujours la même, quelque valeur que l'on
-<fn xml:id="ch7-corrected-3">The original prints <q>onl'</q>, an apparent typo.</fn>puisse donner à <m>y</m>, ou à <m>z</m>; pourvu que ces valeurs soient
-            comprises entre <m>0</m> et <m>l</m>. Or en faisant <m>x = 0</m><fn xml:id="ch7-corrected-4">The original prints <m>l</m>, an apparent misprint.</fn>, on trouve
+<fn xml:id="ch7-corrected-3">The original prints <q>onl'</q>, an apparent typo for <q>l'on</q>.</fn>puisse donner à <m>y</m>, ou à <m>z</m>; pourvu que ces valeurs soient
+            comprises entre <m>0</m> et <m>l</m>. Or en faisant <m>x = 0</m><fn xml:id="ch7-corrected-4">The original prints <m>l</m>, an apparent misprint for <m>x</m>.</fn>, on trouve
             <md>
                 <mrow>v = (a_1\cos.\,n_1y + a_2\cos.\,n_2y + a_3\cos.\,n_3y + \text{etc.})</mrow>
                 <mrow>(b_1\cos.\,n_1z + b_2\cos.\,n_2z + b_3\cos.\,n_3z + \text{etc.}).</mrow>
@@ -366,7 +366,7 @@
             axe situé à la distance <m>x + 1</m>, 1 étant l'unité de mesure; on
             aura alors <m>y = 0</m>, <m>z = 0</m>, et le rapport de la seconde température
             à la première sera sensiblement égal à la fraction
-            <m>e^{-\sqrt{2n_1^2}}</m>. Cette valeur<fn xml:id="ch7-corrected-6">The original prints <m>e^{-x\sqrt{2n_1^2}}</m>, an apparent misprint. The two points are at the distances <m>x</m> and <m>x + 1</m>.</fn> du rapport des températures des
+            <m>e^{-\sqrt{2n_1^2}}</m>. Cette valeur<fn xml:id="ch7-corrected-6">The original prints <m>e^{-x\sqrt{2n_1^2}}</m>, an apparent misprint for <m>e^{-\sqrt{2n_1^2}}</m>. The two points are at the distances <m>x</m> and <m>x + 1</m>.</fn> du rapport des températures des
             deux points de l'axe est d'autant plus exacte, que la distance
             <m>x</m> est plus grande.
         </p>
@@ -375,7 +375,7 @@
             chacun fût distant du précédent de l'unité de mesure, le
             rapport de la température d'un point à celle du point qui
             précède, convergerait continuellement vers la fraction
-            <m>e^{-\sqrt{2n_1^2}}</m>; ainsi<fn xml:id="ch7-corrected-7">The original prints <m>e^{-x\sqrt{2n_1^2}}</m>, an apparent misprint. The points are at the distance 1 from each other.</fn> les températures des points placés à distances
+            <m>e^{-\sqrt{2n_1^2}}</m>; ainsi<fn xml:id="ch7-corrected-7">The original prints <m>e^{-x\sqrt{2n_1^2}}</m>, an apparent misprint for <m>e^{-\sqrt{2n_1^2}}</m>. The points are at the distance 1 from each other.</fn> les températures des points placés à distances
             égales finissent par décroître en progression géométrique.
             Cette loi aura toujours lieu, quelle que soit l'épaisseur
             de la barre, pourvu que l'on considère des points situés à
@@ -463,7 +463,7 @@
             rapport <m>\frac{dv}{dx}</m> pris avec un signe contraire. Il faudra donc prendre
             <!-- page 407 (PDF 439) -->
             l'intégrale <m>-k\int dy\int dz\,\frac{dv}{dx}</m>, depuis <m>z = 0</m> jusqu'à
-            <m>z = l</m>, demi<fn xml:id="ch7-corrected-8">The original prints <m>x</m> twice, an apparent misprint. The integral is taken over <m>y</m> and <m>z</m>.</fn>-épaisseur de la barre, et ensuite depuis <m>y = 0</m>
+            <m>z = l</m>, demi<fn xml:id="ch7-corrected-8">The original prints <m>x</m> twice, an apparent misprint for <m>z</m>. The integral is taken over <m>y</m> and <m>z</m>.</fn>-épaisseur de la barre, et ensuite depuis <m>y = 0</m>
             jusqu'à <m>y = l</m>. On aura ainsi la quatrième partie du flux
             total.
         </p>
@@ -547,7 +547,7 @@
                 <mrow>k(m^2+n^2)\sin.\,ml\sin.\,nl = hm\cos.\,ml\sin.\,nl</mrow>
                 <mrow>+ hn\sin.\,ml\cos.\,nl:</mrow>
             </md>
-            or on a séparément <m>km^2\sin.\,ml\sin.\,nl = hm\cos.\,ml\sin.\,nl</m><fn xml:id="ch7-corrected-9">The original prints <m>K</m>, an apparent misprint. The equation above has <m>k</m>.</fn>.
+            or on a séparément <m>km^2\sin.\,ml\sin.\,nl = hm\cos.\,ml\sin.\,nl</m><fn xml:id="ch7-corrected-9">The original prints <m>K</m>, an apparent misprint for <m>k</m>. The equation above has <m>k</m>.</fn>.
             ou <m>\frac{m\sin.\,ml}{\cos.\,ml} = \frac{h}{k}</m><fn xml:id="ch7-corrected-10">The original prints a factor <m>m</m> before the fraction, and <m>\frac{h}{h}</m>, an apparent misprint. It follows from the equation before.</fn>; on a aussi
             <md>
                 <mrow>kn^2\sin.\,nl,\ \sin.\,ml = hn\cos.\,nl\sin.\,ml.</mrow>
@@ -574,14 +574,14 @@
             au prisme, soit une ligne extrêmement grande, et que l'on
             veuille connaître la loi suivant laquelle les températures décroissent
             pour les différents points de l'axe; on donnera à <m>y</m>
-            et à <m>z</m><fn xml:id="ch7-corrected-11">The original prints <m>x</m>, an apparent misprint. These are the points of the axis.</fn> des valeurs nulles dans l'équation générale, et à <m>l</m> une
+            et à <m>z</m><fn xml:id="ch7-corrected-11">The original prints <m>x</m>, an apparent misprint for <m>z</m>. These are the points of the axis.</fn> des valeurs nulles dans l'équation générale, et à <m>l</m> une
             valeur extrêmement grande. Or la construction fait connaître
             dans ce cas que la première valeur de <m>\varepsilon</m> est <m>\frac{\pi}{2}</m>, la seconde
             <m>3\,\frac{\pi}{2}</m>, la troisième <m>5\,\frac{\pi}{2}</m> etc. On fera ces substitutions dans l'équation
             <!-- page 410 (PDF 442) -->
             générale, et l'on remplacera <m>n_1l</m>, <m>n_2l</m>, <m>n_3l</m>, <m>n_4l</m>, etc. par
             leurs valeurs <m>\frac{\pi}{2}</m>, <m>\frac{3\pi}{2}</m>, <m>\frac{5\pi}{2}</m>, <m>\frac{7\pi}{2}</m>, et l'on mettra aussi la fraction
-            <m>\alpha</m> au lieu de <m>e^{-\frac{x}{l}.\frac{\pi}{2}}</m><fn xml:id="ch7-corrected-12">The original prints <m>2</m>, an apparent misprint.</fn>. On trouve alors<fn xml:id="ch7-corrected-13">The original prints <m>2^2</m> in the second line, an apparent misprint.</fn>
+            <m>\alpha</m> au lieu de <m>e^{-\frac{x}{l}.\frac{\pi}{2}}</m><fn xml:id="ch7-corrected-12">The original prints <m>2</m>, an apparent misprint for <m>l</m>.</fn>. On trouve alors<fn xml:id="ch7-corrected-13">The original prints <m>2^2</m> in the second line, an apparent misprint for <m>3^2</m>.</fn>
             <!-- UNREADABLE: PDF page 442, fourth line of the display: the base under the radical is almost gone; 7^2 supplied, as the factor 1/7 and the series require. -->
             <md>
                 <mrow>v\left(\frac{\pi}{4}\right)^2 = 1\left(\alpha^{\sqrt{1^2+1^2}} - \frac{1}{3}\,\alpha^{\sqrt{1^2+3^2}} + \frac{1}{5}\,\alpha^{\sqrt{1^2+5^2}} - \text{etc.}\right)</mrow>

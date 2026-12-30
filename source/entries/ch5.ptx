@@ -62,7 +62,7 @@
                 remarquera d'abord que la constante <m>A</m> doit être nulle; car
                 la valeur de <m>v</m> qui exprime la température du centre, lorsqu'on
                 fait <m>x = 0</m> ne peut pas être infinie, donc le terme
-                <m>A\cos.nx</m> doit<fn xml:id="ch5-corrected-1">The original prints <m>A\cos.x</m>, an apparent misprint.</fn> être omis.
+                <m>A\cos.nx</m> doit<fn xml:id="ch5-corrected-1">The original prints <m>A\cos.x</m>, an apparent misprint for <m>A\cos.nx</m>.</fn> être omis.
             </p>
             <p>
                 De plus le nombre <m>n</m> ne peut pas être pris arbitrairement.
@@ -106,7 +106,7 @@
                 <!-- Point labels: "o 1 ω 1", an old-style 1 and a small upright omega (PDF 375, zoomed). -->
                 quarré <m>o\,1\,\omega\,1</m>, et portant la quantité <m>hX</m> de <m>\omega</m> en <m>h</m>, on
                 joint le point <m>h</m> avec l'origine <m>o</m>. La courbe dont l'équation
-                est <m>u = \operatorname{tang.}\varepsilon</m> a pour tangente à l'origine <m>o</m> une ligne<fn xml:id="ch5-corrected-3">The original prints <m>n\,o\,n</m>. The author's own list of errata corrects it.</fn> qui
+                est <m>u = \operatorname{tang.}\varepsilon</m> a pour tangente à l'origine <m>o</m> une ligne<fn xml:id="ch5-corrected-3">The original prints <m>n\,o\,n</m>. The author's own list of errata corrects it to <m>o</m>.</fn> qui
                 divise l'angle droit en deux parties égales, parce que la dernière
                 raison de l'arc à sa tangente est 1. On conclut de là que
                 si <m>\lambda</m> ou <m>1 - hX</m> est une quantité moindre que l'unité, la droite
@@ -114,7 +114,7 @@
                 a un point d'intersection de cette droite avec la première
                 branche. Il est également évident que la même droite coupe
                 <!-- "n ω n, n 2 ω n": a round omega, not the π of this page (PDF 375, zoomed). -->
-                toutes les branches ultérieures <m>n\,\pi\,n</m>, <m>n\,2\,\pi\,n</m><fn xml:id="ch5-corrected-4">The original prints <m>n\,\omega\,n</m> and <m>n\,2\,\omega\,n</m>. The author's own list of errata corrects it.</fn>, etc. Donc
+                toutes les branches ultérieures <m>n\,\pi\,n</m>, <m>n\,2\,\pi\,n</m><fn xml:id="ch5-corrected-4">The original prints <m>n\,\omega\,n</m> and <m>n\,2\,\omega\,n</m>. The author's own list of errata corrects it to <m>n\,\pi\,n</m> and <m>n\,2\,\pi\,n</m>.</fn>, etc. Donc
                 l'équation <m>\frac{\varepsilon}{\operatorname{tang.}\varepsilon} = \lambda</m> a un nombre infini de racines réelles.
                 La première est comprise entre <m>0</m> et <m>\frac{\pi}{2}</m>, la seconde entre <m>\pi</m>
                 et <m>3\,\frac{\pi}{2}</m>, la troisième entre <m>2\pi</m> et <m>5\,\frac{\pi}{2}</m>, ainsi de suite. Ces racines
@@ -156,7 +156,7 @@
                 <!-- page 344 (PDF 376) -->
                 de <m>u</m>. En la substituant dans la première équation on aura
                 une nouvelle valeur de <m>\varepsilon</m>. On continuera ainsi de déterminer
-                <m>u</m> par la seconde équation<fn xml:id="ch5-corrected-5">The original prints <q>équatiou</q>, an apparent typo.</fn>, et <m>\varepsilon</m> par la première. Cette opération
+                <m>u</m> par la seconde équation<fn xml:id="ch5-corrected-5">The original prints <q>équatiou</q>, an apparent typo for <q>équation</q>.</fn>, et <m>\varepsilon</m> par la première. Cette opération
                 donnera des valeurs de plus en plus approchées de
                 l'inconnue <m>\varepsilon</m>, la construction suivante rend cette convergence
                 manifeste.
@@ -170,7 +170,7 @@
                 abscisse <m>\varepsilon</m> dans la seconde équation <m>u = \frac{\varepsilon}{\lambda}</m>, on trouvera une
                 ordonnée <m>u'</m> qui correspond au point <m>u'</m>. Substituant <m>u'</m> dans
                 la première équation, on trouvera une abscisse <m>\varepsilon'</m> qui répond
-                au point <m>\varepsilon'</m>; ensuite cette abscisse<fn xml:id="ch5-corrected-6">The original prints <q>abcisse</q>, an apparent typo.</fn> étant substituée dans la
+                au point <m>\varepsilon'</m>; ensuite cette abscisse<fn xml:id="ch5-corrected-6">The original prints <q>abcisse</q>, an apparent typo for <q>abscisse</q>.</fn> étant substituée dans la
                 seconde équation fera connaître une ordonnée <m>u''</m> qui, étant
                 substituée dans la première, fera connaître une troisième
                 abscisse <m>\varepsilon''</m>, ainsi de suite à l'infini. C'est-à-dire que, pour
@@ -365,7 +365,7 @@
             <title/>
             <p>
                 Pour déterminer le coëfficient <m>a_1</m>, on multipliera les deux
-                membres de l'équation<fn xml:id="ch5-corrected-7">The original prints <q>nombres</q>, an apparent typo.</fn> par <m>x\sin.nx\,dx</m>, et l'on intégrera
+                membres de l'équation<fn xml:id="ch5-corrected-7">The original prints <q>nombres</q>, an apparent typo for <q>membres</q>.</fn> par <m>x\sin.nx\,dx</m>, et l'on intégrera
                 depuis <m>x = 0</m> jusqu'à <m>x = X</m>. L'intégrale <m>\int\sin.mx\sin.nx\,dx</m>
                 prise entre ces limites, est
                 <md>
@@ -375,7 +375,7 @@
                 <!-- The c of "racines" is worn (PDF 381). -->
                 Si <m>m</m> et <m>n</m> sont des nombres choisis parmi les racines
                 <m>n_1\,n_2\,n_3\,n_4</m>, et qui satisfont à l'équation <m>\frac{nX}{\operatorname{tang.}nX} = 1 - hX</m>,
-                on aura<fn xml:id="ch5-corrected-8">The original prints <m>nx</m> in the last factor, an apparent misprint. The other arcs have <m>X</m>.</fn>
+                on aura<fn xml:id="ch5-corrected-8">The original prints <m>nx</m> in the last factor, an apparent misprint for <m>nX</m>. The other arcs have <m>X</m>.</fn>
                 <!-- The last factor prints "cos. nx" with a small italic x (PDF 381, zoomed), where the rest has X. -->
                 <md>
                     <mrow>\frac{mX}{\operatorname{tang.}mX} = \frac{nX}{\operatorname{tang.}nX} \text{ ou } m\cos.mX\sin.nX - n\sin.mX\cos.nX = 0.</mrow>
@@ -485,7 +485,7 @@
             </p>
             <p>
                 Il est aisé maintenant de former la valeur générale; elle
-                est donnée par l'équation<fn xml:id="ch5-corrected-9">The original prints <m>n</m> in the second denominator, an apparent misprint.</fn>
+                est donnée par l'équation<fn xml:id="ch5-corrected-9">The original prints <m>n</m> in the second denominator, an apparent misprint for <m>n_2</m>.</fn>
                 <md>
                     <mrow>\frac{vx}{2Xh} = \frac{e^{-kn_1^2t}\sin.n_1x}{n_1(n_1X\operatorname{cosec.}n_1X - \cos.n_1X)} + \frac{e^{-kn_2^2t}\sin.n_2x}{n_2(n_2X\operatorname{cosec.}n_2X - \cos.n_2X)} + \text{etc.}</mrow>
                 </md>
@@ -495,7 +495,7 @@
                 par <m>\varepsilon_1\,\varepsilon_2\,\varepsilon_3</m>, etc., et mettant au lieu de <m>K</m> et <m>h</m> leurs valeurs
                 <m>\frac{K}{C.D}</m> et <m>\frac{h}{K}</m>, on aura pour exprimer les variations des températures
                 pendant le refroidissement d'une sphère solide qui
-                avait été uniformément échauffée, l'équation<fn xml:id="ch5-corrected-10">The original prints <m>X_2</m> in the second exponent, an apparent misprint.</fn><fn xml:id="ch5-corrected-11">The original prints <m>\varepsilon^1</m> in the first term, an apparent misprint.</fn><fn xml:id="ch5-corrected-12">The original prints <m>\frac{x}{x}</m> twice in the first term. The author's own list of errata corrects it.</fn>
+                avait été uniformément échauffée, l'équation<fn xml:id="ch5-corrected-10">The original prints <m>X_2</m> in the second exponent, an apparent misprint for <m>X^2</m>.</fn><fn xml:id="ch5-corrected-11">The original prints <m>\varepsilon^1</m> in the first term, an apparent misprint for <m>\varepsilon_1</m>.</fn><fn xml:id="ch5-corrected-12">The original prints <m>\frac{x}{x}</m> twice in the first term. The author's own list of errata corrects it to <m>\frac{x}{X}</m>.</fn>
                 <!-- first exponent has X squared, the second X with a subscript 2. Large braces enclose the sum. -->
                 <md>
                     <mrow>v = \frac{2h}{K}X\left\{\frac{\sin.\varepsilon_1\frac{x}{X}}{\varepsilon_1\frac{x}{X}}\,\frac{e^{-\frac{K}{C.D}\frac{\varepsilon_1^2}{X^2}t}}{\varepsilon_1\operatorname{cosec.}\varepsilon_1 - \cos.\varepsilon_1} + \frac{\sin.\varepsilon_2\frac{x}{X}}{\varepsilon_2\frac{x}{X}}\,\frac{e^{-\frac{K}{C.D}\frac{\varepsilon_2^2}{X^2}t}}{\varepsilon_2\operatorname{cosec.}\varepsilon_2 - \cos.\varepsilon_2} + \text{etc.}\right\}</mrow>
@@ -677,7 +677,7 @@
                 celle de l'air, et <m>t</m> le temps correspondant à ces deux valeurs
                 <m>v</m> et <m>u</m>. Au commencement de l'instant <m>dt</m> qui va s'écouler,
                 la différence de la température du thermomètre à celle du
-                liquide étant<fn xml:id="ch5-corrected-13">The original prints <q>mercure</q>, an apparent typo. The temperature <m>u</m> is that of the liquid.</fn> <m>v - u</m> la variable <m>v</m> tend à diminuer, et elle
+                liquide étant<fn xml:id="ch5-corrected-13">The original prints <q>mercure</q>, an apparent typo for <q>liquide</q>. The temperature <m>u</m> is that of the liquid.</fn> <m>v - u</m> la variable <m>v</m> tend à diminuer, et elle
                 perdra dans l'instant <m>dt</m> une quantité proportionnelle à
                 <m>v - u</m>; en sorte que l'on aura l'équation <m>dv = -h(v - u)dt</m>.
                 Pendant le même instant <m>dt</m> la variable <m>u</m> tend à diminuer,
@@ -693,7 +693,7 @@
                 dans le liquide entretenu à une température constante.
                 Les deux équations <m>du = -Hu\,dt</m> et <m>dv = -h(v - u)dt</m>
                 <!-- The exponent of "hAe^{-ht}" prints a small italic h (PDF 390, zoomed at 800 dpi), where u = Ae^{-Ht}. -->
-                ou <m>u = Ae^{-Ht}</m> et <m>\frac{dv}{dt} = -hv + hAe^{-Ht}</m><fn xml:id="ch5-corrected-14">The original prints <m>h</m>, an apparent misprint. It is <m>h u</m>, and <m>u = Ae^{-Ht}</m>.</fn> fournissent
+                ou <m>u = Ae^{-Ht}</m> et <m>\frac{dv}{dt} = -hv + hAe^{-Ht}</m><fn xml:id="ch5-corrected-14">The original prints <m>h</m>, an apparent misprint for <m>H</m>. It is <m>h u</m>, and <m>u = Ae^{-Ht}</m>.</fn> fournissent
                 celle-ci <m>v - u = be^{-ht} + aHe^{-Ht}</m>, <m>a</m> et <m>b</m> étant des constantes
                 arbitraires. Supposons maintenant que la valeur
                 initiale de <m>v - u</m> soit <m>\Delta</m>, c'est-à-dire que la hauteur du
@@ -871,7 +871,7 @@
                     <mrow>\left.\qquad + a_2\frac{\sin.n_2X - n_2X\cos.n_2X}{n_2^2}\,4e^{-kn_2^2t} + \text{etc.}\right\}</mrow>
                 </md>
                 On a trouvé précédemment <m>a_1 = \frac{2}{n_1}\cdot\frac{\sin.n_1X - n_1X\cos.n_1X}{2n_1X - \frac{1}{2}\sin.2n_1X}</m>. On
-                aura donc, en désignant par <m>z</m> la température moyenne,<fn xml:id="ch5-corrected-15">The original prints the fraction upside down, <m>\frac{C.D.X^2}{\varepsilon_2^2}</m> in the second exponent, an apparent misprint.</fn>
+                aura donc, en désignant par <m>z</m> la température moyenne,<fn xml:id="ch5-corrected-15">The original prints the fraction upside down, <m>\frac{C.D.X^2}{\varepsilon_2^2}</m> in the second exponent, an apparent misprint for <m>\frac{\varepsilon_2^2}{C.D.X^2}</m>.</fn>
                 <!-- ("ε_1^2(2ε_1 - sin. 2ε_1) ε_1"), and the second exponent is the inverted fraction C.D.X^2 / ε_2^2. -->
                 <md>
                     <mrow>\frac{z}{3.4} = \frac{\sin.\varepsilon_1 - \varepsilon_1\cos.\varepsilon_1}{\varepsilon_1^2(2\varepsilon_1 - \sin.2\varepsilon_1)\varepsilon_1}\,e^{-K\frac{\varepsilon_1^2}{C.D.X^2}t} + \frac{\sin.\varepsilon_2 - \varepsilon_2\cos.\varepsilon_2}{\varepsilon_2^2(2\varepsilon_2 - \sin.2\varepsilon_2)\varepsilon_2}\,e^{-K\frac{\varepsilon_2^2}{C.D.X^2}t} + \text{etc.}</mrow>
@@ -888,7 +888,7 @@
                 Nous considérerons le cas où toutes les autres conditions
                 demeurant les mêmes, la valeur <m>X</m> du rayon de la sphère
                 deviendra infiniment grande. En reprenant la construction
-                rapportée en l'<xref ref="ch5-art-285" text="custom">article 285</xref>, on voit que la quantité <m>\frac{hX}{K}</m><fn xml:id="ch5-corrected-16">The original prints <m>HX</m>, an apparent misprint. The external conducting power is <m>h</m>.</fn> devenant
+                rapportée en l'<xref ref="ch5-art-285" text="custom">article 285</xref>, on voit que la quantité <m>\frac{hX}{K}</m><fn xml:id="ch5-corrected-16">The original prints <m>HX</m>, an apparent misprint for <m>hX</m>. The external conducting power is <m>h</m>.</fn> devenant
                 infinie, la droite menée par l'origine, et qui doit couper
                 les différentes branches de la courbe se confond avec l'axe
                 des <m>x</m>. On trouve donc pour les différentes valeurs de <m>\varepsilon</m> les
@@ -1036,7 +1036,7 @@
                 distinctifs de celles qui ont toutes leurs racines réelles.
                 De là on conclut rigoureusement que l'équation <m>\frac{\varepsilon}{\operatorname{tang.}\varepsilon} = \lambda</m>,
                 dans laquelle <m>\lambda</m> est moindre que l'unité ne peut avoir aucune
-                racine imaginaire. Cette même proposition<fn xml:id="ch5-corrected-18">The original prints <q>propoposition</q>, an apparent typo.</fn> pourrait
+                racine imaginaire. Cette même proposition<fn xml:id="ch5-corrected-18">The original prints <q>propoposition</q>, an apparent typo for <q>proposition</q>.</fn> pourrait
                 <!-- page 368 (PDF 400) -->
                 encore être déduite d'une analyse différente que nous emploierons
                 dans un des chapitres suivants.

@@ -303,7 +303,7 @@
             <title>Loi des températures permanentes dans un prisme d'une petite épaisseur</title>
 
             <p>
-                Art. <xref ref="ch1-art-73" text="custom">73</xref>, <xref ref="ch1-art-74" text="custom">74</xref>, <xref ref="ch1-art-75" text="custom">75</xref>, <xref ref="ch1-art-76" text="custom">76</xref>, <xref ref="ch1-art-77" text="custom">77</xref>, <xref ref="ch1-art-78" text="custom">78</xref>, <xref ref="ch1-art-79" text="custom">79</xref>, <xref ref="ch1-art-80" text="custom">80</xref>.<fn xml:id="table-corrected-1">The original prints <q>dens</q>, an apparent typo.</fn>
+                Art. <xref ref="ch1-art-73" text="custom">73</xref>, <xref ref="ch1-art-74" text="custom">74</xref>, <xref ref="ch1-art-75" text="custom">75</xref>, <xref ref="ch1-art-76" text="custom">76</xref>, <xref ref="ch1-art-77" text="custom">77</xref>, <xref ref="ch1-art-78" text="custom">78</xref>, <xref ref="ch1-art-79" text="custom">79</xref>, <xref ref="ch1-art-80" text="custom">80</xref>.<fn xml:id="table-corrected-1">The original prints <q>dens</q>, an apparent typo for <q>dans</q>.</fn>
             </p>
             <p>
                 <xref ref="ch1-art-73" text="custom">60</xref>. Équation du mouvement linéaire de la chaleur dans le prisme.
@@ -320,7 +320,7 @@
             </p>
             <p>
                 <xref ref="ch1-art-81" text="custom">68</xref>. L'état final de l'enceinte solide qui termine l'espace échauffé par
-                une surface <m>\sigma</m><fn xml:id="table-corrected-2">The original prints <m>b</m>, an apparent misprint. The same heated surface is called <m>\sigma</m> four lines below and in the value of <m>P</m>, and the body (art. 81) names it <m>\sigma</m>.</fn>, maintenue à la température <m>\alpha</m>, est exprimée par
+                une surface <m>\sigma</m><fn xml:id="table-corrected-2">The original prints <m>b</m>, an apparent misprint for <m>\sigma</m>. The same heated surface is called <m>\sigma</m> four lines below and in the value of <m>P</m>, and the body (art. 81) names it <m>\sigma</m>.</fn>, maintenue à la température <m>\alpha</m>, est exprimée par
                 l'équation suivante<nbsp/>:
                 <md>
                     <mrow>m - n = (\alpha - n)\,\frac{P}{1+P}.</mrow>
@@ -510,7 +510,7 @@
                 <md>
                     <mrow>\frac{d^2v}{dx^2} + \frac{d^2v}{dy^2} + \frac{d^2v}{dz^2} = 0;</mrow>
                 </md>
-                <m>v</m> est la température d'un point dont les coordonnées<fn xml:id="table-corrected-3">The original prints <q>cordonnées</q>, an apparent typo.</fn> sont <m>x</m>, <m>y</m>, <m>z</m>.
+                <m>v</m> est la température d'un point dont les coordonnées<fn xml:id="table-corrected-3">The original prints <q>cordonnées</q>, an apparent typo for <q>coordonnées</q>.</fn> sont <m>x</m>, <m>y</m>, <m>z</m>.
             </p>
 
             <p>
@@ -543,7 +543,7 @@
             <title>Equation générale de la propagation de la chaleur dans l'intérieur des solides</title>
 
             <p>
-                Art. <xref ref="ch2-art-132" text="custom">132</xref>, <xref ref="ch2-art-133" text="custom">133</xref>, <xref ref="ch2-art-134" text="custom">134</xref>, <xref ref="ch2-art-135" text="custom">135</xref>, <xref ref="ch2-art-136" text="custom">136</xref>, <xref ref="ch2-art-137" text="custom">137</xref>, <xref ref="ch2-art-138" text="custom">138</xref>, <xref ref="ch2-art-139" text="custom">139</xref>.<fn xml:id="table-corrected-4">The original prints <q>des solide</q>, an apparent typo.</fn>
+                Art. <xref ref="ch2-art-132" text="custom">132</xref>, <xref ref="ch2-art-133" text="custom">133</xref>, <xref ref="ch2-art-134" text="custom">134</xref>, <xref ref="ch2-art-135" text="custom">135</xref>, <xref ref="ch2-art-136" text="custom">136</xref>, <xref ref="ch2-art-137" text="custom">137</xref>, <xref ref="ch2-art-138" text="custom">138</xref>, <xref ref="ch2-art-139" text="custom">139</xref>.<fn xml:id="table-corrected-4">The original prints <q>des solide</q>, an apparent typo for <q>des solides</q>.</fn>
             </p>
             <p>
                 <!-- The page number is faint; read 124 (PDF 643). In the display, no sign shows between "ax" and
@@ -857,7 +857,7 @@
                 <md>
                     <mrow>a\sin.\,x + b\sin.\,2x + c\sin.\,3x + d\sin.\,4x + \text{etc.}</mrow>
                 </md>
-                la fonction<fn xml:id="table-corrected-5">The original prints <q>fraction</q>, an apparent typo.</fn> <m>\varphi x</m>, que l'on suppose d'abord ne contenir que des
+                la fonction<fn xml:id="table-corrected-5">The original prints <q>fraction</q>, an apparent typo for <q>fonction</q>.</fn> <m>\varphi x</m>, que l'on suppose d'abord ne contenir que des
                 puissances impaires de <m>x</m>.
             </p>
 
@@ -880,7 +880,7 @@
                     <mrow>a\sin.\,x + a_2\sin.\,2x + a_3\sin.\,3x \ldots + a_i\sin.\,ix + \text{etc.}</mrow>
                 </md>
                 La valeur du coëfficient général <m>a_i</m> est <m>\frac{2}{\pi}\int_0^\pi dx\,\varphi x\sin.\,ix</m>. On en
-                conclut ce théorême très-simple<fn xml:id="table-corrected-6">The original prints <m>\frac{\pi}{2} = \sin. x \ldots</m>, an apparent misprint. The right member is the sine development of <m>\varphi x</m> with <m>a_i = \frac{2}{\pi}\int_0^\pi dx\,\varphi x \sin. ix</m>, and the next display gives the same theorem as <m>\frac{\pi}{2}\varphi x = \sum \ldots</m>.</fn><fn xml:id="table-reading-2">The original prints <m>\sin. 3x \int d\alpha\,\varphi\alpha \sin. i\alpha</m>, perhaps a misprint for <m>\sin. 3x \int d\alpha\,\varphi\alpha \sin. 3\alpha</m>. The terms run <m>\sin. x \int \varphi\alpha \sin. \alpha</m>, <m>\sin. 2x \int \varphi\alpha \sin. 2\alpha</m>, so the third must have <m>\sin. 3\alpha</m>. <url href="https://github.com/Porism-library/fourier-theorie-analytique-chaleur-1822/issues/18" visual="the question on GitHub">See the question on GitHub</url></fn><nbsp/>:
+                conclut ce théorême très-simple<fn xml:id="table-corrected-6">The original prints <m>\frac{\pi}{2} = \sin. x \ldots</m>, an apparent misprint for <m>\frac{\pi}{2}\varphi x = \sin. x \ldots</m>. The right member is the sine development of <m>\varphi x</m> with <m>a_i = \frac{2}{\pi}\int_0^\pi dx\,\varphi x \sin. ix</m>, and the next display gives the same theorem as <m>\frac{\pi}{2}\varphi x = \sum \ldots</m>.</fn><fn xml:id="table-reading-2">The original prints <m>\sin. 3x \int d\alpha\,\varphi\alpha \sin. i\alpha</m>, perhaps a misprint for <m>\sin. 3x \int d\alpha\,\varphi\alpha \sin. 3\alpha</m>. The terms run <m>\sin. x \int \varphi\alpha \sin. \alpha</m>, <m>\sin. 2x \int \varphi\alpha \sin. 2\alpha</m>, so the third must have <m>\sin. 3\alpha</m>. <url href="https://github.com/Porism-library/fourier-theorie-analytique-chaleur-1822/issues/18" visual="the question on GitHub">See the question on GitHub</url></fn><nbsp/>:
                 <md>
                     <mrow>\frac{\pi}{2}\varphi x = \sin.\,x\int_0^\pi d\alpha\,\varphi\alpha.\sin.\,\alpha + \sin.\,2x.\int_0^\pi d\alpha\,\varphi\alpha\sin.\,2\alpha + \sin.\,3x.\int_0^\pi d\alpha\,\varphi\alpha\sin.\,i\alpha + \text{etc.}</mrow>
                 </md>
@@ -895,7 +895,7 @@
                 Art. <xref ref="ch3-art-222" text="custom">222</xref>, <xref ref="ch3-art-223" text="custom">223</xref>.
             </p>
             <p>
-                <xref ref="ch3-art-222" text="custom">237</xref>. Application de ce théorême; on en déduit cette série remarquable<fn xml:id="table-corrected-7">The original prints <m>\sin. x</m>, <m>\sin. 7x</m>, <m>\sin. 9x</m>, an apparent misprint. The coefficient <m>\frac{2n}{(2n-1)(2n+1)}</m> goes with <m>\sin. 2nx</m>; the body (art. 223, p. 239) develops <m>\cos. x</m> in <m>\sin. 2x</m>, <m>\sin. 4x</m>, <m>\sin. 6x</m>, <m>\sin. 8x</m>.</fn>:
+                <xref ref="ch3-art-222" text="custom">237</xref>. Application de ce théorême; on en déduit cette série remarquable<fn xml:id="table-corrected-7">The original prints <m>\sin. x</m>, <m>\sin. 7x</m>, <m>\sin. 9x</m>, an apparent misprint for <m>\sin. 2x</m>, <m>\sin. 6x</m>, <m>\sin. 8x</m>. The coefficient <m>\frac{2n}{(2n-1)(2n+1)}</m> goes with <m>\sin. 2nx</m>; the body (art. 223, p. 239) develops <m>\cos. x</m> in <m>\sin. 2x</m>, <m>\sin. 4x</m>, <m>\sin. 6x</m>, <m>\sin. 8x</m>.</fn>:
                 <md>
                     <mrow>\frac{\pi}{4}\cos.\,x = \frac{2}{1.3}\sin.\,2x + \frac{4}{3.5}\sin.\,4x + \frac{6}{5.7}\sin.\,6x + \frac{8}{7.9}\sin.\,8x + \text{etc.}</mrow>
                 </md>
@@ -905,7 +905,7 @@
                 Art. <xref ref="ch3-art-224" text="custom">224</xref>, <xref ref="ch3-art-225" text="custom">225</xref>, <xref ref="ch3-art-226" text="custom">226</xref>.
             </p>
             <p>
-                <xref ref="ch3-art-224" text="custom">239</xref>. Second théorême sur le développement des fonctions en séries trigonométriques<fn xml:id="table-corrected-8">The original prints <m>\int d\alpha \cos. i\alpha\,\psi</m>, an apparent misprint. The integrand is a function of the variable of integration <m>\alpha</m>, as in the companion theorem of p. 231.</fn><nbsp/>:
+                <xref ref="ch3-art-224" text="custom">239</xref>. Second théorême sur le développement des fonctions en séries trigonométriques<fn xml:id="table-corrected-8">The original prints <m>\int d\alpha \cos. i\alpha\,\psi</m>, an apparent misprint for <m>\int d\alpha \cos. i\alpha\,\psi\alpha</m>. The integrand is a function of the variable of integration <m>\alpha</m>, as in the companion theorem of p. 231.</fn><nbsp/>:
                 <md>
                     <mrow>\frac{\pi}{2}\psi x = \sum_{i=-\infty}^{i=\infty}\cos.\,ix\int_0^\pi d\alpha\cos.\,i\alpha\,\psi\alpha</mrow>
                 </md>
@@ -1019,7 +1019,7 @@
 
             <p>
                 <!-- The printed 245 is left unlinked; the page number is linked to article 242. -->
-                Art. 242<fn xml:id="table-corrected-9">The original prints <q>245</q>, an apparent typo. Article 242 begins on p. 272, the page given for this group, and 245 heads the next group.</fn>, <xref ref="ch4-art-243" text="custom">243</xref>, <xref ref="ch4-art-244" text="custom">244</xref>.
+                Art. 242<fn xml:id="table-corrected-9">The original prints <q>245</q>, an apparent typo for <q>242</q>. Article 242 begins on p. 272, the page given for this group, and 245 heads the next group.</fn>, <xref ref="ch4-art-243" text="custom">243</xref>, <xref ref="ch4-art-244" text="custom">244</xref>.
             </p>
             <p>
                 <xref ref="ch4-art-242" text="custom">272</xref>. Application à des exemples remarquables. Conséquences diverses
@@ -1143,7 +1143,7 @@
             <p>
                 <xref ref="ch4-art-280" text="custom">334</xref>. On démontre que la question du mouvement de la chaleur dans
                 l'armille, n'admet aucune autre solution. Cette intégrale de
-                l'équation <m>\frac{dv}{dt} = \frac{d^2v}{dx^2}</m><fn xml:id="table-corrected-10">The original prints <m>\frac{dv}{dx}</m>, an apparent misprint. The equation of the variable movement in the armille, whose integral is meant, is <m>\frac{dv}{dt} = \frac{d^2v}{dx^2}</m> (with the constants reduced), as everywhere else in the table.</fn> est évidemment la plus générale que l'on
+                l'équation <m>\frac{dv}{dt} = \frac{d^2v}{dx^2}</m><fn xml:id="table-corrected-10">The original prints <m>\frac{dv}{dx}</m>, an apparent misprint for <m>\frac{dv}{dt}</m>. The equation of the variable movement in the armille, whose integral is meant, is <m>\frac{dv}{dt} = \frac{d^2v}{dx^2}</m> (with the constants reduced), as everywhere else in the table.</fn> est évidemment la plus générale que l'on
                 puisse former.
             </p>
         </subsection>
@@ -1160,7 +1160,7 @@
 
             <p>
                 <!-- The printed 237 is left unlinked. -->
-                Art. <xref ref="ch5-art-283" text="custom">283</xref>, <xref ref="ch5-art-284" text="custom">284</xref>, <xref ref="ch5-art-285" text="custom">285</xref>, <xref ref="ch5-art-286" text="custom">286</xref>, 287<fn xml:id="table-corrected-11">The original prints <q>237</q>, an apparent typo. It stands between 286 and 288 in the run 283 to 289.</fn>,<xref ref="ch5-art-288" text="custom">288</xref>, <xref ref="ch5-art-289" text="custom">289</xref>.
+                Art. <xref ref="ch5-art-283" text="custom">283</xref>, <xref ref="ch5-art-284" text="custom">284</xref>, <xref ref="ch5-art-285" text="custom">285</xref>, <xref ref="ch5-art-286" text="custom">286</xref>, 287<fn xml:id="table-corrected-11">The original prints <q>237</q>, an apparent typo for <q>287</q>. It stands between 286 and 288 in the run 283 to 289.</fn>,<xref ref="ch5-art-288" text="custom">288</xref>, <xref ref="ch5-art-289" text="custom">289</xref>.
             </p>
             <p>
                 <xref ref="ch5-art-283" text="custom">340</xref>. On considère en premier lieu que le rapport des températures variables
@@ -1526,7 +1526,7 @@
                 <xref ref="ch9-art-351" text="custom">435</xref>. On considère le mouvement linéaire de la chaleur dans une ligne
                 infinie dont les températures initiales sont représentées par <m>v = fx</m>
                 à la distance <m>x</m> vers la droite de l'origine, et par <m>v = -fx</m> à la
-                distance <m>x</m> vers la gauche<fn xml:id="table-corrected-12">The original prints <q>ganche</q>, an apparent typo.</fn> de l'origine. Expression de la température
+                distance <m>x</m> vers la gauche<fn xml:id="table-corrected-12">The original prints <q>ganche</q>, an apparent typo for <q>gauche</q>.</fn> de l'origine. Expression de la température
                 variable d'un point quelconque. On déduit cette solution
                 de l'analyse qui exprime le mouvement de la chaleur dans une
                 ligne infinie.
@@ -1755,8 +1755,8 @@
             </p>
             <p>
                 <xref ref="ch9-art-399" text="custom">514</xref>. Premier développement de la valeur de <m>v</m> selon les puissances croissantes
-                du temps <m>t</m>. Deuxième développement, selon les puissances de <m>x</m><fn xml:id="table-corrected-13">The original prints "puissanses de <m>v</m>", an apparent misprint. The value of <m>v</m> cannot be developed in powers of <m>v</m>; the body (art. 400, p. 514) gives the second development "selon les puissances ascendantes de <m>x</m>".</fn>.
-                Le premier doit contenir une seule fonction arbitraire de <m>x</m><fn xml:id="table-corrected-14">The original prints "une seule fonction arbitraire de <m>t</m>", an apparent misprint. In the first development, in powers of <m>t</m>, the constant "représente ici une fonction quelconque de <m>x</m>" (body, art. 399, p. 514); it is the second development that holds two arbitrary functions of <m>t</m>.</fn>.
+                du temps <m>t</m>. Deuxième développement, selon les puissances de <m>x</m><fn xml:id="table-corrected-13">The original prints "puissanses de <m>v</m>", an apparent misprint for <q>puissances de <m>x</m></q>. The value of <m>v</m> cannot be developed in powers of <m>v</m>; the body (art. 400, p. 514) gives the second development "selon les puissances ascendantes de <m>x</m>".</fn>.
+                Le premier doit contenir une seule fonction arbitraire de <m>x</m><fn xml:id="table-corrected-14">The original prints "une seule fonction arbitraire de <m>t</m>", an apparent misprint for <q>une seule fonction arbitraire de <m>x</m></q>. In the first development, in powers of <m>t</m>, the constant "représente ici une fonction quelconque de <m>x</m>" (body, art. 399, p. 514); it is the second development that holds two arbitrary functions of <m>t</m>.</fn>.
             </p>
 
             <p>
@@ -1928,7 +1928,7 @@
                 <xref ref="ch9-art-419" text="custom">557</xref>. Le caractère principal du théorême exprimé par l'équation (<xref ref="table-eq-B-415" text="custom">B</xref>),
                 consiste en ce que le signe <m>f</m> de fonction est transporté à une
                 <!-- page 636 (PDF 668) -->
-                autre indéterminée <m>\alpha</m>, et que la variable principale <m>x</m><fn xml:id="table-corrected-15">The original prints <m>v</m>, an apparent misprint. In equation <xref ref="table-eq-B-415" text="custom">(B)</xref> the function sign is carried over to <m>\alpha</m>, and <m>x</m> is the variable that remains only under the cosine, in <m>\cos.(px - p\alpha)</m>; <m>v</m> does not occur there.</fn> n'est plus
+                autre indéterminée <m>\alpha</m>, et que la variable principale <m>x</m><fn xml:id="table-corrected-15">The original prints <m>v</m>, an apparent misprint for <m>x</m>. In equation <xref ref="table-eq-B-415" text="custom">(B)</xref> the function sign is carried over to <m>\alpha</m>, and <m>x</m> is the variable that remains only under the cosine, in <m>\cos.(px - p\alpha)</m>; <m>v</m> does not occur there.</fn> n'est plus
                 que sous le signe cosinus.
             </p>
 
